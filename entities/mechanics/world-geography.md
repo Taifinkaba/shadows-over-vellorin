@@ -542,13 +542,13 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "tiravel",
-      "kind": "landmark",
+      "kind": "territory",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
     {
       "id": "northern-highlands",
-      "kind": "landmark",
+      "kind": "region",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
@@ -572,19 +572,27 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "stormspire-peaks",
-      "kind": "landmark",
+      "kind": "region",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
     {
       "id": "stormspire-ward-station",
-      "kind": "landmark",
+      "kind": "watch-station",
       "classification": "CONFIRMED CANON",
-      "parents": []
+      "parents": [
+        {
+          "id": "stormspire-peaks",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year857-day173-sovereign-confluence.md"
+          ]
+        }
+      ]
     },
     {
       "id": "rootward-settlement",
-      "kind": "landmark",
+      "kind": "settlement",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
@@ -602,7 +610,7 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "deepstone-sanctuary",
-      "kind": "landmark",
+      "kind": "sanctuary",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
@@ -614,7 +622,7 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "aereth",
-      "kind": "landmark",
+      "kind": "territory",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
@@ -632,9 +640,17 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "suspended-sanctuary",
-      "kind": "landmark",
+      "kind": "sanctuary",
       "classification": "CONFIRMED CANON",
-      "parents": []
+      "parents": [
+        {
+          "id": "aereth",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year857-day173-sovereign-confluence.md"
+          ]
+        }
+      ]
     },
     {
       "id": "highwind-plateau",
@@ -644,7 +660,7 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "nareth",
-      "kind": "landmark",
+      "kind": "territory",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
@@ -652,7 +668,15 @@ The following single JSON block owns directory membership and containment edges.
       "id": "lake-veyl",
       "kind": "landmark",
       "classification": "CONFIRMED CANON",
-      "parents": []
+      "parents": [
+        {
+          "id": "nareth",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year857-day173-sovereign-confluence.md"
+          ]
+        }
+      ]
     },
     {
       "id": "velshore",
@@ -662,9 +686,17 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "lake-veyl-island-sanctuary",
-      "kind": "landmark",
+      "kind": "sanctuary",
       "classification": "CONFIRMED CANON",
-      "parents": []
+      "parents": [
+        {
+          "id": "lake-veyl",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year857-day173-sovereign-confluence.md"
+          ]
+        }
+      ]
     },
     {
       "id": "umbral-hollow",
@@ -674,13 +706,13 @@ The following single JSON block owns directory membership and containment edges.
     },
     {
       "id": "crownway-property",
-      "kind": "landmark",
+      "kind": "property",
       "classification": "CONFIRMED CANON",
       "parents": []
     },
     {
       "id": "westwind-coastal-estate",
-      "kind": "landmark",
+      "kind": "property",
       "classification": "CONFIRMED CANON",
       "parents": []
     }
