@@ -1,3 +1,7 @@
+# Year 857 Day 173 — Sovereign Confluence
+
+Adopted the paused endpoint, updated current spell, reservoir, equipment, Dragon Slayer, expedition, research, material and commercial owners, and preserved the prior state. [Chronicle](chronicles/year857-day173-sovereign-confluence.md)
+
 # Year 853 Day 145 — Sovereign Legacy
 
 Adopted the paused Day 145 endpoint, new evidence and official custody, corrected DSI and Guild progression, reconciled independent ledgers and updated current owners. [Chronicle](chronicles/year853-day145-reconciliation.md) · [Day 52 checkpoint archive](../archive/checkpoints/year853-day52.json)

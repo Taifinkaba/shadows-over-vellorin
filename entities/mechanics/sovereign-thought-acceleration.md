@@ -4,10 +4,28 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Preserve established mastery 5/5.
+
+Established mechanics:
+
+- 6× subjective thought acceleration.
+- 40 personal MP per activation.
+- 10-minute recovery requirement.
+- Previously established subjective and external duration constraints.
+
+Passive mana assimilation replenishes mana spent on the ability but does not remove its recovery interval.
+
+Do not confuse accelerated thought with physical time manipulation or Chronos Eye.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

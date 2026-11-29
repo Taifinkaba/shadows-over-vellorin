@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -11,6 +12,18 @@ source_refs:
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - changes/chronicles/character-reference-design-approval.md
 ---
+
+## Year 857 Day 173 current record
+
+Black ram mask, charcoal work armor, reinforced bronze gauntlets, engineering cloak and insulated runecrafting tools.
+
+Equipment DEF contribution: +4.
+
+Equipment reserve: 40 MP.
+
+Emergency Workshop Ward: 12 MP, absorbs 15 damage.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -139,12 +152,15 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/bren.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Bren, masculine-presenting,
-    humanoid. Age presentation: 42. Appearance: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build, thick
-    forearms and a modest belly. Weathered ruddy skin; square face, slightly crooked nose, hazel eyes. Short
-    chestnut hair graying at temples; close uneven beard. Callused hands and small working scars. Clothing and
-    posed props: Faded brown wool shirt, rolled sleeves, patched trousers, heavy boots, worn leather tool belt;
-    measuring cord and carpenter''s square. Match the established face, build, colors and costume in artwork/character-references/bren.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 42. Appearance: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build,
+    thick forearms and a modest belly. Weathered ruddy skin; square face, slightly crooked nose, hazel
+    eyes. Short chestnut hair graying at temples; close uneven beard. Callused hands and small working
+    scars. Clothing and posed props: Faded brown wool shirt, rolled sleeves, patched trousers, heavy boots,
+    worn leather tool belt; measuring cord and carpenter''s square. Match the established face, build,
+    colors and costume in artwork/character-references/bren.png if supplied as a reference image. Three-quarter
+    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
+    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
+    props: Ironhorn kit: black ram mask, charcoal work armor, reinforced bronze gauntlets, engineering
+    cloak and insulated tools. Preserve the established face and physique.'
 ```

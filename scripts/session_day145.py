@@ -44,7 +44,7 @@ def validate_checkpoint(root, state):
             'Sovereign Legacy: ending observations or incomplete bridge differ')
 
 
-def validate_finances(root, state, ledger):
+def validate_finances(root, state, ledger, *, academy=None, live_registries=None):
     previous_state = read_json(root / (PRIOR + '.json'))
     previous = read_json(root / (PRIOR + '-finance-ledger.json'))
     previous_academy = read_json(root / (PRIOR + '-dsi-finance-ledger.json'))
@@ -119,12 +119,13 @@ def validate_finances(root, state, ledger):
     require(salary['potential_outstanding_cp'] == 7500 and salary['paid'] is False
             and sum(row['amount_cp'] for row in rows[len(historical):] if 'salaries' in row['name']) == 15000,
             'Sovereign Legacy: outstanding salary treated as paid')
-    validate_academy(root, state, previous_academy)
-    validate_registries(root)
+    validate_academy(root, state, previous_academy, ledger=academy)
+    validate_registries(root, archived=live_registries)
 
 
-def validate_academy(root, state, previous):
-    ledger = read_json(root / 'state/dsi-finance-ledger.json')
+def validate_academy(root, state, previous, *, ledger=None):
+    if ledger is None:
+        ledger = read_json(root / 'state/dsi-finance-ledger.json')
     require(set(ledger) == set(previous) | {'sovereign_legacy_reconciliation'}
             and ledger['previous_ledger_ref'] == PRIOR + '-dsi-finance-ledger.json'
             and all(ledger[k] == previous[k] for k in previous if k != 'previous_ledger_ref'),
@@ -159,13 +160,13 @@ def validate_academy(root, state, previous):
         integer(amount, 'Sovereign Legacy DSI individual balance')
 
 
-def validate_registries(root):
+def validate_registries(root, *, archived=None):
     def registry(path, language):
         text = (root / path).read_text()
         match = re.search(r'```' + language + r'\n(.*?)\n```', text, re.S)
         require(match is not None, 'Sovereign Legacy DSI: missing registry')
         return json.loads(match[1], object_pairs_hook=unique_json)
-    roster = registry('entities/factions/dragon-slayer-academy.md','dsi-roster')
+    roster = archived['roster'] if archived else registry('entities/factions/dragon-slayer-academy.md','dsi-roster')
     expected = {person:dict(guild_rank=rank,general_level=level)
                 for people,rank,level in ((INITIATED,'E',3),(F_LEVEL_TWO,'F',2),(F_LEVEL_ONE,'F',1))
                 for person in people}
@@ -173,6 +174,6 @@ def validate_registries(root):
             and roster['mira-thorne'] == dict(guild_rank=None,general_level=None)
             and {person for person, row in roster.items() if 'conditional_registration' in row} == CONDITIONAL,
             'Sovereign Legacy DSI: ordinary roster or Mira correction differs')
-    disciples = registry('entities/mechanics/way-of-the-dragon.md','dragon-slayer-registry')
+    disciples = archived['disciples'] if archived else registry('entities/mechanics/way-of-the-dragon.md','dragon-slayer-registry')
     require(disciples == {p:dict(rank='F',level=5 if p in SENIORS else 2) for p in INITIATED},
             'Sovereign Legacy DSI: corrected six Dragon Slayers must remain F Rank')

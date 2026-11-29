@@ -4,33 +4,34 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: Year 853 Day 145
-  time: "20:05"
-  location: Theron's Commercial Estate
+  date: Year 857 Day 173
+  time: "20:15"
+  location: Ashvale Lodge, Theron’s Commercial Estate
   status: PAUSED
-  theron.hp: 108
-  theron.hp_max: 108
-  theron.mp: 420
-  theron.mp_max: 420
+  theron.hp: 124
+  theron.hp_max: 124
+  theron.mp: 460
+  theron.mp_max: 460
   theron.defense: 46
   theron.rank: S+
-  theron.level: 7
-  theron.str: 14
+  theron.level: 11
+  theron.str: 20
   theron.dex: 20
-  theron.con: 19
-  theron.int: 21
+  theron.con: 20
+  theron.int: 24
   theron.wis: 20
   theron.cha: 20
-  theron.unspent_attributes: 2
-  resources.equipped_defense: 49
-  resources.bracers_defense_bonus: 3
-  resources.staff_mp: 180
-  resources.staff_mp_max: 180
+  theron.unspent_attributes: 0
+  resources.equipped_defense: 64
+  resources.bracers_defense_bonus: 5
+  resources.staff_mp: 6000
+  resources.staff_mp_max: 6000
   resources.wagon_mp: null
   resources.wagon_mp_max: 60
   resources.chronos_eye_locked: true
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -51,6 +52,100 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 857 Day 173 current record
+
+Year 857, Day 173, 8:15 PM.
+
+Location: Ashvale Lodge at Theron's Commercial Estate.
+
+Campaign paused following Operation Sovereign Confluence and the approved Dragon Slayer system overhaul.
+
+No additional campaign time is consumed by the rules overhaul.
+
+## Theron Ashvale
+
+Aliases and identities:
+
+- Theron Ashvale
+- Blackscale
+
+These are the same person. Never register Blackscale as a separate adventurer.
+
+Ancestry: Elf.
+
+Gender: Male.
+
+Reference age: 25 at original registration. Maintain age chronology according to existing repository rules.
+
+Height: 5 feet 5 inches.
+
+Reference weight: 400 pounds.
+
+Physique: Heavyset, broad-bodied.
+
+Class and recognized disciplines:
+
+- Battlemage
+- Advanced Runecrafter
+- Eighth Witness
+
+Guild rank: S+.
+
+General character level: 11.
+
+### Permanent attributes
+
+| Attribute | Value |
+|---|---:|
+| STR | 20 |
+| DEX | 20 |
+| CON | 20 |
+| INT | 24 |
+| WIS | 20 |
+| CHA | 20 |
+
+Unspent attribute points: 0.
+
+Level 11 was formally achieved on Year 857 Day 66. Rewards were +4 maximum HP, +10 maximum personal MP and two attribute points.
+
+The player allocated both points to INT, increasing INT from 22 to 24.
+
+### Current resources
+
+| Reservoir | Current | Maximum |
+|---|---:|---:|
+| HP | 124 | 124 |
+| Personal MP | 460 | 460 |
+| Sovereign Nexus Mark XII | 6,000 | 6,000 |
+| Black Dragon-Scale Runeblade | 150 | 150 |
+| White matched Runeblade | 150 | 150 |
+| Sovereign Heart II | 250 | 250 |
+
+Combined mana storage: 7,010 MP.
+
+Do not treat this combined figure as one freely interchangeable reservoir.
+
+Base DEF: 46.
+
+Equipped DEF without mask: 64.
+
+Fully equipped DEF: 68.
+
+All listed resources are recovered at the final checkpoint.
+
+### Dragon Slayer status
+
+Theron is NOT an initiated Dragon Slayer.
+
+Draconic Resonance, dragon-scale armor, dragon friendships and runeblade ownership do not constitute initiation.
+
+Chronos Eye remains locked and unknown to Theron.
+
+No humanoid Dragon Form, Dragon Force, lineage-specific Dragon Slayer magic or full dragon transformation is currently available to him.
+Level 11 was achieved on Year 857 Day 66. Blackscale is Theron’s personal alternate identity.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -253,20 +348,20 @@ character_sheet:
   age: 25
   role: Battlemage, runecrafter and Eighth Witness
   rank: S+
-  level: 7
-  hp: 108
-  hp_max: 108
-  mp: 420
-  mp_max: 420
+  level: 11
+  hp: 124
+  hp_max: 124
+  mp: 460
+  mp_max: 460
   defense: 46
-  equipped_defense: 49
-  str: 14
+  equipped_defense: 64
+  str: 20
   dex: 20
-  con: 19
-  int: 21
+  con: 20
+  int: 24
   wis: 20
   cha: 20
-  unspent_attributes: 2
+  unspent_attributes: 0
   skills:
     Masterwork Runic Engineering: 5/5
     Coordinated Anti-Dragon Defense: 5/5
@@ -286,11 +381,12 @@ character_sheet:
   - Chronos Eye approximately 19%, locked
   - Dragon Slayer locked
   equipment:
+  - Blackscale Sovereign Regalia Mark II
+  - Sovereign Nexus XII
   - Black Dragon-Scale Runeblade
-  - White matched blade held pending custody review
-  - Sovereign Nexus
-  - Frostguard Bracers
-  - Night Sovereign, last observed worn; closing configuration unverified
+  - White matched Runeblade
+  - Sovereign Heart II
+  - Guardian Links V
   mount: null
   personal_cash: null
   relationships:
@@ -299,23 +395,21 @@ character_sheet:
     uncle: caelan-ashvale
     bonded_wolf: shade
     mother: therons-mother
-  assessment: Year 853 Day 141 Regional Adventurers Guild assessment and Day 145 narrated
-    endpoint.
-  recorded_context: Paused at Theron’s Commercial Estate Grand Council Hall; reads 108/108
-    HP and 420/420 MP. Closing wearing configuration and intervening resource bridge
-    are unverified.
+  assessment: Y857 D66 Level 11 assessment and Y857 D173 closing measurements.
+  recorded_context: Paused at Ashvale Lodge at 8:15 PM. The unmasked DEF reference is
+    64 and fully equipped masked DEF is 68.
   conditional_defense:
-    with_frostguard_bracers_and_night_sovereign: 51
+    with_frostguard_bracers_and_night_sovereign: 68
     currently_worn: null
   equipment_refs:
   - frostguard-bracers
   - night-sovereign
   - sovereign-nexus
   resources:
-    equipped_defense: 49
-    bracers_defense_bonus: 3
-    staff_mp: 180
-    staff_mp_max: 180
+    equipped_defense: 64
+    bracers_defense_bonus: 5
+    staff_mp: 6000
+    staff_mp_max: 6000
     wagon_mp: null
     wagon_mp_max: 60
     chronos_eye_locked: true
@@ -333,6 +427,7 @@ character_sheet:
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
   - changes/chronicles/year853-end-session.md
@@ -364,11 +459,9 @@ character_sheet:
     abilities_and_techniques:
     - Use the established spell and ability registers for runecrafting, battlemagic and healing.
     portrait_reference: artwork/player-cards/theron-ashvale.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Theron Ashvale / Blackscale,
-    Male, Elf. Version shown at apparent age 25. Appearance: short, very heavyset male elf with established
-    Blackscale portrait features. Clothing and posed props: player-card outfit with Sovereign Nexus as an optional
-    posed prop. Match the established face, build, colors and costume in artwork/player-cards/theron-ashvale.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  image_generator_prompt: Use the approved Theron Ashvale / Blackscale player-card face in artwork/player-cards/theron-ashvale.png, height and
+    distinctive heavyset build, 5 ft 5 in and about 400 lb. Depict the Blackscale Sovereign
+    Regalia Mark II with functional black dragon-scale plates, blackened silver, dark
+    crimson lining, frost-blue runes and hood. Full body, optional established black
+    dragon mask, Sovereign Nexus XII and paired Runeblades. No automatic draconic transformation.
 ```

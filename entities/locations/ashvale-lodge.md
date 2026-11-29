@@ -4,10 +4,17 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year848-suncrest262-end-session.md
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Paused campaign endpoint at Year 857 Day 173, 8:15 PM, on Theron’s Commercial Estate. Exact room and individual attendance unverified.
+
+## Earlier and standing records
 
 ## Year 848, Suncrest 262 update
 

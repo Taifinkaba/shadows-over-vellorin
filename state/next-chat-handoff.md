@@ -1,6 +1,18 @@
-# Next-chat handoff — Year 853 Day 145
+# Next-chat handoff — Year 857 Day 173
 
-**PAUSED · 8:05 PM | Theron’s Commercial Estate, Grand Council Hall.** Operation Sovereign Legacy completed. The player has not selected the next chapter. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year853-day145-reconciliation.md) · [Verification queue](open-verifications.md)
+**PAUSED · 8:15 PM | Ashvale Lodge, Theron’s Commercial Estate.** Await player direction. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year857-day173-sovereign-confluence.md) · [Verification queue](open-verifications.md)
+
+- Theron is S+ general Level 11, 124/124 HP and 460/460 personal MP. Nexus XII 6,000/6,000; both blades 150/150 each; Heart II 250/250 protective only. DEF 46 base, 64 unmasked equipped and 68 masked.
+- Passive assimilation is 54 personal MP per actual eligible second, capped by missing mana and ambient supply. Caelrix has one active magical action per exchange and one independent concentration effect.
+- Theron remains uninitiated. Thirteen DSI disciples and Maeryn are registered; form eligibility and individual certification are separate.
+- Treasury reported 1,915,643 GP, including earmarked 110,775 GP. DSI and student funds remain independent.
+- The Confluence has seven authenticated waymarks. Crossing authorization remains incomplete.
+
+## Historical Day 145 handoff
+
+### Archived snapshot — Year 853 Day 145
+
+**PAUSED · 8:05 PM | Theron’s Commercial Estate, Grand Council Hall.** Operation Sovereign Legacy completed. The player has not selected the next chapter. [Checkpoint](../archive/checkpoints/year853-day145.json) · [Chronicle](../changes/chronicles/year853-day145-reconciliation.md) · [Verification queue](open-verifications.md)
 
 - Theron is S+ Level 7, 108/108 HP, 420/420 personal MP, Nexus 180/180, with two unspent attribute points. Closing wearing and transit details are unverified.
 - Controlled treasury 288,928 GP. Independent academy cash 1,547.5 GP; student accounted balances 2,230.5 GP. A potential 75 GP salary has not been recorded as paid.

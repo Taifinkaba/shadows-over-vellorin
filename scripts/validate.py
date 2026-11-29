@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+CONFLUENCE_SOURCE = "changes/chronicles/year857-day173-sovereign-confluence.md"
 DAY145_SOURCE = "changes/chronicles/year853-day145-reconciliation.md"
 WESTBRIDGE_SOURCE = "changes/chronicles/year853-day52.md"
 YEAR853_SOURCE = "changes/chronicles/year853-end-session.md"
@@ -148,7 +149,8 @@ def validate_state(state):
     version = state.get("schema_version")
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE}
+    confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -189,7 +191,8 @@ def validate_state(state):
                 string(state["money"][field], f"money.{field}")
         resources = state["resources"]
         has_refits = v6 and "refitted_wagon_mana" in resources
-        keys(resources, RESOURCES | ({"refitted_wagon_mana"} if has_refits else set()), "checkpoint.resources")
+        keys(resources, RESOURCES | ({"refitted_wagon_mana"} if has_refits else set())
+             | ({"aux_mana", "equipped_defense_contributions"} if confluence else set()), "checkpoint.resources")
         if has_refits:
             refits = resources["refitted_wagon_mana"]
             keys(refits, {"vanguard-wagon", "ashvale-wagon"}, "independent refitted wagon reservoirs")
@@ -210,7 +213,8 @@ def validate_state(state):
                 require(resources[f"{pool}_mp"] is None, f"resources: {pool} closing charge unverified")
             else:
                 require(resources[f"{pool}_mp"] <= resources[f"{pool}_mp_max"], f"resources: {pool} mana exceeds maximum")
-        require(resources["equipped_defense"] == stats["defense"] + resources["bracers_defense_bonus"],
+        bonus = sum(resources["equipped_defense_contributions"].values()) if confluence else resources["bracers_defense_bonus"]
+        require(resources["equipped_defense"] == stats["defense"] + bonus,
                 "resources: equipped Defense must equal permanent base plus equipment bonus")
         for field in ("chronos_eye_locked", "dragon_slayer_locked"):
             require(resources[field] is True, f"resources: {field} must remain locked by player ruling")
@@ -310,6 +314,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state['source'] == CONFLUENCE_SOURCE:
+        if __package__:
+            from .session_confluence import validate_finances
+        else:
+            from session_confluence import validate_finances
+        return validate_finances(root, state, ledger)
     if state['source'] == DAY145_SOURCE:
         if __package__:
             from .session_day145 import validate_finances

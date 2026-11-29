@@ -4,9 +4,16 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Dragon Slayer C Rank Level 18. Vaeltharion lineage. Ranged support. Rank establishes form eligibility; individual certification, mastery, and nutrition measurements are unassessed.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -69,6 +76,7 @@ character_sheet:
     - Field archery
     - Tracking exercise
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-end-session.md
   recorded_context: Year 853. Further assessments pending.
@@ -103,4 +111,12 @@ character_sheet:
     and posed props: plain academy field tunic and training bow. Three-quarter stance, unobstructed face and
     hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative.
     No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  dragon_slayer:
+    rank: C
+    level: 18
+    donor: vaeltharion
+    role: Ranged support
+    individual_form_certification: null
+    mastery: null
+    nutritional_reserve_percent: null
 ```

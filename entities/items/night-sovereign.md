@@ -4,10 +4,17 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Mark III replaces prior versions. +4 equipped DEF. Veil 12 MP and reinforcement 18 MP are mutually exclusive. Spectral Sense II is independent of concentration and compatible with either.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

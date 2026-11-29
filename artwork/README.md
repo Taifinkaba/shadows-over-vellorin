@@ -35,3 +35,4 @@ Theron’s mother remains unnamed. Frostmoon is not depicted separately because 
 - [Ashvale Estate](places/ashvale-estate.png)
 - [Wayfarers’ Guild](places/wayfarers-guild.png)
 
+- [Sovereign Confluence specifications](sovereign-confluence-specifications.md) — updated equipment and Dragon Slayer form concepts.

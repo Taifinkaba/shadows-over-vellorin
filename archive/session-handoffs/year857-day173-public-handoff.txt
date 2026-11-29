@@ -1,0 +1,2660 @@
+# SHADOWS OVER VELLORIN
+## Comprehensive Canon Implementation, Mechanics Expansion and Repository Reconciliation
+
+Repository: `Taifinkaba/shadows-over-vellorin`
+
+Target campaign checkpoint: **Year 857, Day 173, 8:15 PM**
+
+Location: Ashvale Lodge, Theron's Commercial Estate.
+
+This is an implementation request, not merely a request to produce another session summary. Update the actual repository files, structured data, mechanics, entity records, financial ledgers, validation systems, artwork specifications and campaign handoff documents.
+
+Do not advance campaign time.
+
+---
+
+## 1. Repository implementation requirements
+
+Before modifying files:
+
+1. Read the repository's existing instructions, architecture, schemas, entity conventions, canonical indexes, validation scripts, campaign chronology and most recent implemented checkpoint.
+2. Determine which developments in this handoff have already been implemented.
+3. Reconcile the repository's current state with the newly played canon. Do not duplicate existing transactions, equipment, characters or events.
+4. Preserve previously established lore, ownership, relationships and historical records unless explicitly superseded by an approved correction.
+5. Follow the repository's existing file naming, Markdown structure, metadata, cross-reference and structured-data conventions.
+6. Create new canonical modules where a genuinely new system requires one. Do not create competing versions of existing canonical systems.
+7. Update all dependent indexes, player cards, spell registries, entity relationships, state trackers and validation fixtures.
+8. Keep historical sessions as historical records. Current canonical state must reflect the latest approved mechanics.
+9. Clearly distinguish certified abilities, proposed developments, unknown properties, unassessed statistics and locked abilities.
+10. Run the full available test and validation suite after implementation.
+
+Do not simply append this entire document to a miscellaneous notes file.
+
+Distribute its contents into their appropriate canonical locations.
+
+### Expected implementation areas
+
+Use the actual repository architecture, rather than assuming these conceptual names are exact existing paths:
+
+- Campaign current-state registry
+- Campaign chronology and session records
+- Character and companion entities
+- Dragon entities and lineage registry
+- Dragon Slayer mechanics
+- Transformation progression
+- Spellcasting and spell mastery
+- Mana recovery and transfer mechanics
+- Autonomous casting
+- Equipment and item entities
+- Damage resolution
+- Nutrition and biological endurance
+- Dragon material inventory
+- Crafting and equipment development
+- Estate and commercial entities
+- Naval fleet and international commerce
+- DSI Academy
+- Sovereign Fellowship
+- Research projects
+- Historical investigations
+- Artwork generation specifications
+- GM-only discovery information
+- Next-session handoff
+- Automated validation and consistency tests
+
+---
+
+# 2. Global campaign rules
+
+## Narrative presentation
+
+Future GPT sessions must use story-first DM narration.
+
+Prioritize:
+
+- Immersive scenes.
+- Natural character dialogue.
+- Distinct personalities.
+- Character relationships.
+- Meaningful encounters.
+- Interesting environments.
+- Detailed and engaging combat.
+- Natural discoveries.
+- Independent actions and ambitions of NPCs.
+- Player agency.
+
+Do not narrate invented dialogue for Theron or assign major personal decisions to him without authorization.
+
+The player frequently authorizes combined operations. When doing so, conduct compatible objectives concurrently rather than serially.
+
+Place detailed mechanics, financial tables, equipment inventories, assignment trackers, graphs, combat calculations, research statistics and organizational reports in expandable sections that are collapsed by default.
+
+The visible story should remain readable without opening these sections.
+
+Keep a compact player status header visible, with the full player card available on expansion.
+
+Use approved repository artwork when suitable.
+
+Do not substitute unrelated visual references for finalized canonical character artwork.
+
+## Parallel execution
+
+This is a permanent operating rule.
+
+Conduct compatible tasks asynchronously within the fictional campaign timeline:
+
+- Study grimoires during passenger travel.
+- Review theory during meals.
+- Conduct mental simulations during suitable downtime.
+- Practice physical techniques during existing camp stops.
+- Allow passive mana recovery during all compatible activities.
+- Allow Raze and Aegis to perform independent mental work.
+- Allow Caelrix to operate certified staff functions autonomously.
+- Let independent teams complete assigned missions without Theron.
+- Perform commercial management, procurement, research, construction and administrative work concurrently.
+- Prepare equipment components while their owners are traveling.
+- Require their presence only for actual measurements, necessary fitting, integration or testing.
+- Do not create unnecessary waiting days for ordinary reports and meetings.
+
+Actual travel distances, fatigue, physical recovery, material delivery and practical certification remain meaningful.
+
+Do not award mastery merely because time passed.
+
+## Ownership and money
+
+All main expedition party net Guild proceeds belong to Theron's controlled treasury because he funds the expedition and its equipment.
+
+Companions do not automatically receive individual shares of those proceeds.
+
+Exceptions:
+
+- DSI Academy finances are independent.
+- DSI student mission proceeds belong to the students, subject to the academy tithe.
+- Lyanna's independent Dawnbreaker Expedition Unit earnings remain separate.
+- Historical evidence, restricted artifacts and noncash material stock are not liquid treasury assets.
+- Family-owned properties and accounts remain separate unless explicitly transferred.
+
+Never invent money to repair an accounting gap.
+
+Record the reason, source, amount, payment status, date, responsible party and completion status of every material expenditure.
+
+---
+
+# 3. Final checkpoint
+
+Year 857, Day 173, 8:15 PM.
+
+Location: Ashvale Lodge at Theron's Commercial Estate.
+
+Campaign paused following Operation Sovereign Confluence and the approved Dragon Slayer system overhaul.
+
+No additional campaign time is consumed by the rules overhaul.
+
+## Theron Ashvale
+
+Aliases and identities:
+
+- Theron Ashvale
+- Blackscale
+
+These are the same person. Never register Blackscale as a separate adventurer.
+
+Ancestry: Elf.
+
+Gender: Male.
+
+Reference age: 25 at original registration. Maintain age chronology according to existing repository rules.
+
+Height: 5 feet 5 inches.
+
+Reference weight: 400 pounds.
+
+Physique: Heavyset, broad-bodied.
+
+Class and recognized disciplines:
+
+- Battlemage
+- Advanced Runecrafter
+- Eighth Witness
+
+Guild rank: S+.
+
+General character level: 11.
+
+### Permanent attributes
+
+| Attribute | Value |
+|---|---:|
+| STR | 20 |
+| DEX | 20 |
+| CON | 20 |
+| INT | 24 |
+| WIS | 20 |
+| CHA | 20 |
+
+Unspent attribute points: 0.
+
+Level 11 was formally achieved on Year 857 Day 66. Rewards were +4 maximum HP, +10 maximum personal MP and two attribute points.
+
+The player allocated both points to INT, increasing INT from 22 to 24.
+
+### Current resources
+
+| Reservoir | Current | Maximum |
+|---|---:|---:|
+| HP | 124 | 124 |
+| Personal MP | 460 | 460 |
+| Sovereign Nexus Mark XII | 6,000 | 6,000 |
+| Black Dragon-Scale Runeblade | 150 | 150 |
+| White matched Runeblade | 150 | 150 |
+| Sovereign Heart II | 250 | 250 |
+
+Combined mana storage: 7,010 MP.
+
+Do not treat this combined figure as one freely interchangeable reservoir.
+
+Base DEF: 46.
+
+Equipped DEF without mask: 64.
+
+Fully equipped DEF: 68.
+
+All listed resources are recovered at the final checkpoint.
+
+### Dragon Slayer status
+
+Theron is NOT an initiated Dragon Slayer.
+
+Draconic Resonance, dragon-scale armor, dragon friendships and runeblade ownership do not constitute initiation.
+
+Chronos Eye remains locked and unknown to Theron.
+
+No humanoid Dragon Form, Dragon Force, lineage-specific Dragon Slayer magic or full dragon transformation is currently available to him.
+
+---
+
+# 4. Mastery registry
+
+Preserve all previously established mastered disciplines.
+
+New or recently developed mastery states:
+
+| Discipline | Mastery |
+|---|---|
+| Sovereign Passive Mana Assimilation | 5/5 |
+| Mana Siphoning | 5/5 |
+| Parallel Arcane Preparation | 5/5 |
+| Autonomous Casting Coordination | 5/5 |
+| Advanced Cryomancy | 5/5 |
+| Dual-Runeblade Swordsmanship | 5/5 |
+| Advanced Defensive Combat | 5/5 |
+| Combat Countermagic | 5/5 |
+| Blackscale Sovereign Combat Method | 5/5 |
+| Sovereign Regalia Integration | 5/5 |
+| Sovereign Thought Acceleration | 5/5 |
+| Draconic Resonance | 5/5 |
+| Caelrix Bond | 5/5 |
+| Defensive Synchronization | 5/5 |
+| Chronal Theory | 4/5 |
+
+Preserve original mastery tracks, including Independent Dual-Mind 3/3, Mental Magic 5/5, Advanced Runecrafting 5/5, Guardian Interposition 3/3, Dual-casting 5/5, Sacred Healing Theory 3/3 and Mana Efficiency 5/5.
+
+The upgraded Sovereign Regalia introduces new individual enchantments. Do not automatically assume every newly installed enchantment is individually mastered merely because integration of the equipment system is mastered.
+
+## Independent magical companions
+
+Raze:
+
+- Independent mental construct residing within Theron's mind.
+- Analysis, simulation, theoretical study, pattern recognition and spell preparation.
+- Does not create free magical energy.
+- Does not grant unrestricted future knowledge.
+
+Aegis:
+
+- Independent mental construct residing within Theron's mind.
+- Threat detection, defensive coordination, stability monitoring and equipment warnings.
+- Supports passive assimilation safety.
+- Does not automatically negate attacks.
+
+Caelrix:
+
+- Independent spirit residing within the Sovereign Nexus.
+- Bond 5/5.
+- Independent personality and magical decision-making.
+- Can cast authorized spells from the staff's reservoir.
+- Can independently heal Theron.
+- Can independently protect Theron.
+- Can operate mana transfers and compatible equipment.
+- Can maintain one separate concentration effect.
+- Retains one independent active magical action per combat exchange.
+
+Routine diagnostics, regulation and equipment monitoring do not consume Caelrix's active magical action following the Mark XII upgrade.
+
+Active healing, protection, offense, interruption and emergency combat transfers compete for that action.
+
+No unlimited autonomous actions.
+
+---
+
+# 5. Sovereign Passive Mana Assimilation
+
+Implement this as the evolved form of Spirit Mana Assimilation II.
+
+Former recovery: 24 personal MP per uninterrupted ten-minute interval.
+
+New mastered recovery: **54 personal MP per actual elapsed second** under sufficient ambient mana conditions.
+
+This replaces, rather than stacks with, the previous assimilation rate.
+
+## Progression
+
+| Mastery | Recovery | Capability |
+|---|---:|---|
+| 1/5 | 1 MP/sec | Stationary conscious assimilation |
+| 2/5 | 6 MP/sec | Continuous ordinary activity |
+| 3/5 | 18 MP/sec | Subconscious movement and rest |
+| 4/5 | 36 MP/sec | Active combat assimilation |
+| 5/5 | 54 MP/sec | Fully integrated passive operation |
+
+Development chronology:
+
+- Y857 D126: development begins.
+- D128: stable 1 MP/sec.
+- D133: stable 6 MP/sec.
+- D139: stable 18 MP/sec.
+- D143: first successful combat integration, 36 MP/sec.
+- D158: 54 MP/sec mastery certified.
+
+## Operating rules
+
+- Always active by default.
+- No conscious activation required.
+- No concentration slot required.
+- Continues during combat.
+- Continues during spellcasting.
+- Continues during travel, meals, rest and sleep.
+- Continues while Theron maintains a separate concentration spell.
+- Stops intake when personal mana is full.
+- Resumes when personal mana is spent.
+- Subject to actual environmental mana availability.
+- Anti-magic environments may suppress it.
+- Does not directly restore HP.
+- Does not directly satisfy hunger, thirst or physical fatigue.
+- Does not directly refill the staff or equipment.
+- Can indirectly charge equipment through the certified bidirectional circuit.
+
+Recovery must be calculated from actual elapsed time.
+
+Recommended calculation:
+
+`recovered = min(personal_max - personal_current, 54 × eligible_elapsed_seconds, available_ambient_mana)`
+
+Do not add 54 MP merely because an action or exchange occurred without determining elapsed time.
+
+Do not calculate an entire encounter's recovery as a single unrestricted pool that retroactively funds spells which could not have been cast at their actual activation time.
+
+At current maximum of 460 personal MP, complete recovery from empty takes approximately 8.52 seconds under suitable conditions.
+
+Maximum theoretical throughput:
+
+- 54 MP/sec
+- 3,240 MP/min
+- 194,400 MP/hour
+
+These are throughput figures, not stored mana capacity.
+
+## Sovereign Thought Acceleration
+
+Preserve established mastery 5/5.
+
+Established mechanics:
+
+- 6× subjective thought acceleration.
+- 40 personal MP per activation.
+- 10-minute recovery requirement.
+- Previously established subjective and external duration constraints.
+
+Passive mana assimilation replenishes mana spent on the ability but does not remove its recovery interval.
+
+Do not confuse accelerated thought with physical time manipulation or Chronos Eye.
+
+---
+
+# 6. Sovereign Nexus Mark XII
+
+Latest certified staff configuration.
+
+Earlier development sequence:
+
+- Mark IX: 3,500 MP, 120 MP/hour.
+- Mark X: 4,000 MP, 140 MP/hour.
+- Mark XI: 4,500 MP, 160 MP/hour, seven modules.
+- Mark XI-B: 4,500 MP, 200 MP/hour.
+- Mark XII: 6,000 MP, 400 MP/hour, nine modules.
+
+Preserve earlier versions as historical equipment configurations, not separate simultaneous staffs.
+
+## Current specifications
+
+| Property | Value |
+|---|---|
+| Capacity | 6,000 MP |
+| Direct ambient collection | 400 MP/hour |
+| Enchantment modules | 9 |
+| Ordinary established spell efficiency | 40% discount |
+| Caelrix bond | 5/5 |
+| Defensive Synchronization | 5/5 |
+| Autonomous active actions | One per exchange |
+| Independent concentration | One effect |
+
+### Installed modules
+
+1. Reservoir
+2. Chronal Conduit
+3. Draconic Conduit
+4. Vitality Conduit
+5. Cognitive Conduit
+6. Combat Conduit
+7. Distribution Conduit
+8. Autonomous Regulation
+9. Assimilation Interface
+
+Preserve existing staff identity, construction history and Caelrix's independent residence.
+
+## Bidirectional Sovereign Mana Circuit
+
+| Transfer | Current certified rate |
+|---|---:|
+| Ambient to personal | 54 MP/sec |
+| Ambient directly to staff | 400 MP/hour |
+| Personal to staff | 600 MP/min |
+| Staff to personal, ordinary | 60 MP/min |
+| Staff to personal, emergency combat | 60 MP/exchange |
+| Staff to auxiliary equipment | 60 MP/min combined |
+
+Personal-to-staff charging is available in safe charging conditions during travel and rest.
+
+It is not yet certified during active exchanges of blows.
+
+All transfers are 1:1 energy transfers. Subtract from the sending reservoir and add to the receiving reservoir.
+
+Do not count transfers as newly generated mana.
+
+Automatically stop when the receiving reservoir is full, the source is depleted or a configured safety threshold is reached.
+
+Direct staff ambient collection and Theron's personal ambient collection may operate simultaneously if environmental supply supports both.
+
+A fully depleted staff can recover in approximately ten minutes through Theron's personal-to-staff charging pathway alone.
+
+## Caelrix's autonomous spell permissions
+
+| Spell | Staff MP |
+|---|---:|
+| Frost Lance | 5 |
+| Rune Barrier | 8 |
+| Minor Restoration | 11 |
+| Deep Mend | 17 |
+| Frost Bastion | 18 |
+| Kinetic Aegis | 20 |
+| Greater Healing | 21 |
+| Greater Rune Barrier | 24 |
+| Arcane Severance | 24 |
+| Regenerative Weave | 32 |
+| Deep Restoration | 36 |
+| Master Restoration Weave | 48 |
+| Winterglass Aegis | 38 |
+| Blackscale's Final Intercession | 60 |
+
+Total: 14 certified autonomous spells.
+
+Greater Healing restores up to 45 HP, capped at actual missing health.
+
+Use original registered effects for restoration spells.
+
+Do not invent additional healing values for spells whose existing effects require verification.
+
+Caelrix prioritizes immediate protection, appropriate restoration, emergency replenishment, interruption and authorized offense.
+
+He is a companion with agency, not an unlimited automatic casting machine.
+
+---
+
+# 7. Advanced spell registry
+
+Preserve the entire original spellbook.
+
+Register the following newer spells with their individual costs, limitations and mastery.
+
+All listed staff tariffs are final.
+
+Do not apply another 40% discount to an already established staff tariff.
+
+Where a personal-only tariff has not been certified, do not reverse-engineer one automatically.
+
+## Previously acquired advanced spells
+
+| Spell | Staff MP | Latest established mastery |
+|---|---:|---|
+| Frost Bastion | 18 | 3/5 |
+| Shatter Lance | 22 | 3/5 |
+| Winter Dominion | 26 | 3/5 |
+| Runic Parry | 16 | 5/5 |
+| Kinetic Aegis | 20 | 3/5 |
+| Arcane Severance | 24 | 5/5 |
+| Glacial Bulwark | 34 | 3/5 |
+| Rimebrand | 28 | 3/5 |
+| Winterglass Aegis | 38 | 5/5 |
+| Boreal Crescent | 30 | 3/5 |
+| White Citadel | 42 | 4/5 |
+| Glacial Sovereignty | 52 | 4/5 |
+| Blackscale's Winterfang | 44 | 4/5 |
+| Sovereign Frost Arsenal | 60 | 4/5 |
+| Severance Field | 56 | 3/5 |
+| Sovereign Glacial Dominion | 54 | 1/5 |
+| Blackscale's Final Intercession | 60 | 1/5 |
+
+Retain higher verified mastery if already present in the repository.
+
+## Spell mechanics
+
+Frost Bastion: 18 staff MP; self or nearby protected location within 20 feet; up to 30 seconds, concentration; absorbs 20 damage.
+
+Shatter Lance: 22 staff MP; range 60 feet; 3d8 cold damage on successful hit.
+
+Winter Dominion: 26 staff MP; 20-foot-radius area within 60 feet; 30 seconds, concentration; DC 18 mobility resistance.
+
+Runic Parry: 16 staff MP; +4 to one opposed physical parry exchange.
+
+Kinetic Aegis: 20 staff MP; absorbs up to 25 damage from one physical impact.
+
+Arcane Severance: 24 staff MP; range 40 feet; opposed magical check to interrupt one ongoing hostile spell. Does not automatically destroy permanent enchantments or ancient artifacts.
+
+Glacial Bulwark: 34 staff MP; controlled crystalline obstruction. Preserve the established detailed spell definition if available.
+
+Rimebrand: 28 staff MP; weapon frost channeling. Preserve established damage and duration records. Do not fabricate missing details.
+
+Winterglass Aegis: 38 staff MP; self or adjacent ally; directional layered crystalline defense; absorbs up to 40 damage; 45 seconds, concentration.
+
+Boreal Crescent: 30 staff MP; 30-foot forward cone; 3d8 cold damage, halved on successful DC 19 mobility save; requires wielded blade and free movement.
+
+White Citadel: 42 staff MP; centered within 20 feet; 10-foot-radius enclosure; 45 shared absorption; 60 seconds, concentration.
+
+Glacial Sovereignty: 52 staff MP; range 60 feet; 25-foot-radius controlled crystalline terrain; 60 seconds, concentration; DC 20 mobility resistance; up to three temporary ice obstacles with 15 absorption each.
+
+Blackscale's Winterfang: 44 staff MP; adds 4d6 cold damage to one successful Runeblade strike within ten seconds.
+
+Sovereign Frost Arsenal: 60 staff MP; three suspended crystalline projectiles; 2d8 cold damage each; range 60 feet; 30 seconds, concentration; one projectile release per casting action.
+
+Severance Field: 56 staff MP; 15-foot-radius area; 30 seconds, concentration; maximum three interruption attempts; each requires a separate reaction and opposed magical check.
+
+Sovereign Glacial Dominion: 90 personal MP or 54 staff MP; 30-foot-radius area within 90 feet; 60 seconds, concentration; DC 22 mobility resistance; up to four crystalline obstacles with 20 absorption each.
+
+Blackscale's Final Intercession: 100 personal MP or 60 staff MP; self or one ally within 30 feet; absorbs up to 65 damage from one incoming physical or magical impact; one reaction.
+
+## Combat limitations
+
+- Rimebrand, Guardian's Fang and Blackscale's Winterfang do not stack elemental damage on the same strike.
+- Different protective layers cannot absorb the same damage more than once.
+- Concentration rules remain applicable.
+- Caelrix's concentration is independent of Theron's.
+- Raze and Aegis do not provide unlimited extra casting actions.
+
+---
+
+# 8. Blackscale Sovereign Regalia — Mark II
+
+Preserve the established dark dragon-themed appearance.
+
+The armor is custom-fitted to Theron's heavyset, 5-foot-5-inch, approximately 400-pound physique.
+
+Do not depict him as conventionally thin or tall in new artwork.
+
+Visual identity:
+
+- Black dragon-scale plating.
+- Blackened silver detailing.
+- Dark crimson inner lining.
+- Frost-blue runes.
+- Hooded silhouette.
+- Black dragon mask.
+- Eerie and imposing appearance.
+- Functional construction rather than excessive decorative spikes.
+
+## Current equipment
+
+| Slot | Equipment | Passive contribution |
+|---|---|---|
+| Face | Night Sovereign III | +4 DEF |
+| Torso, shoulders, legs | Sovereign Dragonplate II | +9 DEF |
+| Forearms | Frostguard Bracers III | +5 DEF |
+| Feet | Sovereign Treads II | +2 DEF |
+| Back | Sovereign Mantle II | +2 DEF |
+| Hands | Runic Gauntlets II | +2 fine-control runecrafting checks |
+| Neck | Sovereign Heart II | 250 MP protective reserve |
+| Waist | Sovereign Utility Belt II | Dimensional storage |
+| Finger | Defensive Signet II | Reactive protective function |
+| Finger | Arcane Signet II | Magical diagnostics |
+| Wrist | Guardian Link V | Companion support |
+| Main hand | Black Dragon-Scale Runeblade | 1d8+5 |
+| Offhand | White matched Runeblade | 1d8+3 |
+| Casting focus | Sovereign Nexus XII | 6,000 MP |
+
+Total equipment DEF contribution: +22.
+
+Base 46 + equipment 22 = 68 equipped DEF.
+
+Without mask: 64.
+
+Earlier versions of the same equipment are replaced, not stacked.
+
+## Active equipment enchantments
+
+| Enchantment | MP | Effect |
+|---|---:|---|
+| Winter Shell II | 40 | Absorbs up to 50 damage |
+| Reactive Frost II | 20 | Absorbs up to 30 damage from one intercepted impact |
+| Anchor II | 12 | +5 forced-movement resistance check |
+| Froststride | 15 | +3 difficult movement check |
+| Spectral Sense II | 15 | Detect exposed magical signatures within 60 ft for two minutes |
+| Night Sovereign Veil | 12 | Concealment for up to three minutes |
+| Night Sovereign Reinforcement | 18 | Established reinforcement function |
+| Mantle Environmental Ward II | 18 | Cold, heat and severe-weather protection for 15 minutes |
+| Defensive Signet II | 20 | Absorbs up to 25 incoming damage |
+| Arcane Diagnostics II | 10 | +3 accessible enchantment diagnostic check |
+
+Spectral Sense operates independently of concentration and can coexist with either mask concealment or reinforcement.
+
+Mask concealment and reinforcement remain mutually exclusive.
+
+Defensive Signet II may respond to an authorized Aegis warning. Its actual mana cost must be deducted.
+
+Sovereign Heart's reserve remains restricted to protective equipment functions.
+
+## Dimensional utility belt
+
+Capacity:
+
+- 100 pounds of ordinary nonliving equipment.
+- 12 cubic feet of internal space.
+
+Restrictions:
+
+- No living creatures.
+- No unstable dimensional artifacts.
+- No nesting active dimensional containers.
+
+---
+
+# 9. Twin Runeblades
+
+Preserve the entire established historical provenance of both swords.
+
+Black sword:
+
+- Legendary dragon-scale shortsword.
+- Crafted by Gareth.
+- Guardian principle.
+- Associated with Veyrathion.
+- Current damage 1d8+5.
+- Independent 150 MP reservoir.
+
+White sword:
+
+- Matching reflective frost blade.
+- Crafted by Gareth.
+- Reflection principle.
+- Associated with Iskalyth.
+- Current certified damage 1d8+3.
+- Independent 150 MP reservoir.
+- Historical ownership title remains unresolved.
+- All newly installed enhancements remain reversible.
+
+Preserve the original inscriptions:
+
+“WHEN WINTER GUARDS THE THRESHOLD...”
+
+“...ITS REFLECTION SHALL REMEMBER THE WAY.”
+
+## Current weapon enchantments
+
+Guardian's Fang II:
+
+- 15 MP.
+- Adds 2d6 cold damage to one successful melee strike within ten seconds.
+
+Reflection's Edge II:
+
+- 18 MP.
+- +5 to one opposed defensive check against incoming magic.
+
+Reflective Return:
+
+- 30 MP.
+- Following successful opposed magical defense, redirects a compatible single-target magical projectile.
+- Requires a second successful control check.
+- Does not reflect arbitrary area magic, permanent enchantments or every ancient magical effect.
+
+Twin Eclipse II:
+
+- 20 MP from each blade.
+- Stable resonance for up to 30 minutes.
+- Certified continuous combat window: five minutes.
+- +3 to one paired-blade coordination check per exchange during that combat window.
+
+No actual fusion of the two original legendary blades.
+
+Do not overwrite dormant original properties with newly installed craftsmanship.
+
+---
+
+# 10. Guardian Links and animal companions
+
+Current version: Guardian Links Mark V.
+
+| Property | Current |
+|---|---|
+| Ordinary unobstructed communication | 5 km |
+| Tracking | 10 km |
+| Shade equipment reserve | 120 MP |
+| Ember equipment reserve | 120 MP |
+| Automatic emergency ward | 20 MP cost, 25 absorption |
+| Emergency ward recovery interval | 60 seconds |
+
+Preserve vital warnings and paired communication.
+
+Automatic healing and emergency teleportation remain unverified unless supported by an earlier distinct certified mechanism.
+
+No resurrection.
+
+Shade: bond 3/5.
+
+Ember: bond 5/5; associated with Nyx.
+
+Alpha: unbound; voluntarily accepts removable protective harness.
+
+Aurelion: last established bond 4/5; current equipment requires assessment.
+
+Do not invent missing animal locations, new bonds or companion ownership changes.
+
+---
+
+# 11. DRAGON SLAYER SYSTEM — MAJOR CANON OVERHAUL
+
+The player explicitly approved a comprehensive redefinition inspired by Fairy Tail's Dragon Slayer Magic and Dragon Force.
+
+The rules below are custom Shadows Over Vellorin mechanics.
+
+Do not import incompatible franchise lore wholesale.
+
+Becoming a Dragon Slayer is a fundamental physiological and magical evolution following legitimate voluntary initiation with a dragon donor.
+
+It grants access to:
+
+1. Draconic physiology.
+2. Heightened senses.
+3. Donor-specific elemental affinity.
+4. Compatible elemental consumption.
+5. Natural elemental resistance.
+6. Progressive humanoid Dragon Forms.
+7. Increased physical attributes.
+8. Increased transformed HP.
+9. Natural dragon-scale durability.
+10. Specialized Dragon Slayer techniques.
+11. Potential Ultimate Dragon Arts.
+12. Advanced metabolic and transformation endurance development.
+
+These are intrinsic characteristics. Dragon-scale equipment does not grant them.
+
+## Initiation
+
+Dragon Slayer initiation requires:
+
+- A willing dragon donor.
+- A willing, eligible candidate.
+- Established compatibility and preparation.
+- Demonstrated foundational control.
+- Appropriate commencement and supervision.
+- Individual registration of the lineage.
+
+Record the actual donor, not merely the dragon species or academy affiliation.
+
+A Dragon Slayer may learn magic corresponding to their donor dragon's type.
+
+Do not assume every dragon has only one known affinity if established lore identifies more.
+
+Do not grant unrelated elements automatically.
+
+Do not assume a single shed scale conveys the donor's essence or initiates its owner.
+
+## Transformation appearance
+
+Dragon Slayers retain their original:
+
+- Identity
+- Gender
+- Ancestry
+- Height
+- General body proportions
+- Recognizable facial structure
+- Established physique
+
+Transformation manifests natural dragon characteristics:
+
+- Scales
+- Claws
+- Fangs
+- Slitted pupils
+- Altered eye coloration
+- Reinforced muscles
+- Stronger skeleton
+- Adapted respiratory structures
+- Enhanced sensory processing
+- Advanced horns where appropriate
+
+Scale coloration must match the actual donor dragon.
+
+The transformation is humanoid. It does not automatically change the character into an actual dragon.
+
+A heavyset individual remains recognizably heavyset.
+
+Armor must be designed to accommodate the transformation rather than inexplicably remaining unchanged when physical features emerge.
+
+## Transformation progression
+
+Preserve the existing F through S+ Dragon Slayer rank and level mapping.
+
+| Rank | DS level | Form | Bonus max HP | Natural DR | STR/DEX/CON bonus | Duration benchmark | Metabolic multiplier |
+|---|---|---|---:|---:|---:|---|---:|
+| F | 1–5 | Dragon Awakening | +10% | 10% | +1 each | 30 seconds | 5× |
+| E | 6–10 | Partial Dragon Form | +20% | 15% | +2 each | 2 minutes | 4.5× |
+| D | 11–15 | Dragon Warrior | +30% | 25% | +3 each | 5 minutes | 4× |
+| C | 16–20 | Advanced Dragon Form | +45% | 35% | +4 each | 15 minutes | 3.5× |
+| B | 21–25 | Greater Dragon Form | +60% | 45% | +5 each | 30 minutes | 3× |
+| A | 26–30 | Dragon Force | +80% | 55% | +7 each | 1 hour | 2.5× |
+| S | 31–35 | True Dragon Force | +100% | 65% | +10 each | 3 hours | 2× |
+| S+ | 36–40 | Perfect Dragon Force | +150% | 75% | +15 each | 6 hours | 1.5× |
+
+These values are stage benchmarks for a properly controlled form.
+
+Existing rank establishes eligibility, not automatic mastery of every transformation capability.
+
+Individual control, endurance and transformation certification are required.
+
+Lower forms remain available as appropriate after higher forms become eligible.
+
+Do not combine all lower-stage bonuses with the active higher-stage bonus.
+
+### Stage appearance
+
+F: Draconic eyes, fangs and small patches of natural scales.
+
+E: Partial arm and facial scales; functional claws.
+
+D: More extensive torso and limb protection, reliable breath channeling and reinforced physical combat.
+
+C: Extensive natural scales, enhanced claws, reactions and elemental control.
+
+B: Nearly complete scale coverage and mature draconic features.
+
+A: Complete humanoid Dragon Force, including extensive scales, claws, fangs, horns and strong elemental circulation.
+
+S: Refined and exceptionally durable True Dragon Force.
+
+S+: Perfect humanoid transformation and high integration of the donor's essence.
+
+### True full dragon transformation
+
+Potential future development beyond Perfect Dragon Force.
+
+Not currently certified or available to any existing disciple merely because this framework exists.
+
+Do not automatically award it at DS Level 40.
+
+Its actual existence, requirements, risks and mechanics must emerge through natural discoveries and approved gameplay.
+
+Keep unknown information out of character-visible knowledge.
+
+## Transformed health
+
+Maximum transformed HP:
+
+`floor(normal_max_HP × (1 + active_form_HP_bonus))`
+
+Temporary physical bonuses affect STR, DEX and CON.
+
+Do not permanently modify character attributes when transforming.
+
+INT, WIS and CHA remain unchanged unless an individually certified lineage technique explicitly provides a temporary effect.
+
+Maintain separate transformed health accounting.
+
+Transformation and reversion must not become a free healing exploit.
+
+Implement a consistent transition policy that preserves injuries and prevents repeated transformations from restoring previously lost bonus HP.
+
+The precise state-transition algorithm may require implementation clarification against the existing health system. Do not introduce a hidden exploitable healing rule.
+
+## Dragon-scale durability and damage resolution
+
+Natural scales are an intrinsic defensive layer.
+
+Ordinary weapons should struggle to penetrate advanced dragon scales.
+
+Possible penetration sources:
+
+- Sufficiently powerful physical attacks.
+- Exceptional enchanted weapons.
+- Legendary weapons.
+- Dragon Slayer magic.
+- True dragon attacks.
+- Individually assessed ancient magic.
+
+Resolve combat in the following order:
+
+1. Attack accuracy and equipped DEF.
+2. Applicable magical barrier absorption.
+3. Natural-scale penetration evaluation.
+4. Remaining natural damage reduction.
+5. HP damage.
+
+For an intact, unpenetrated form:
+
+`final_damage = ceil(remaining_damage × (1 - natural_damage_reduction))`
+
+Do not automatically apply both complete attack immunity and percentage reduction to the same attack without an established penetration outcome.
+
+Penetration may reduce the natural resistance percentage.
+
+Do not assume all Dragon Slayer attacks bypass 100% of natural resistance.
+
+Scale damage may reduce protection and require biological recovery.
+
+Natural scales are living tissue, not ordinary wearable armor.
+
+Nutrition, rest and appropriate healing support their restoration.
+
+## Donor-affinity magic
+
+Dragon Slayers may:
+
+- Learn techniques demonstrated by their donor.
+- Study other compatible magic of the same elemental domain.
+- Create original techniques within their affinity.
+- Develop personalized combat styles.
+
+Examples of lineage domains:
+
+- Fire
+- Frost
+- Shadow
+- Lightning
+- Earth
+- Nature
+- Wind
+- Water
+- Light
+- Space
+- Time
+
+These are framework examples. They do not establish that every domain has already been encountered or that every dragon's exact type has been verified.
+
+Space and time affinities require special compatibility rules.
+
+Do not permit consuming abstract space, distance or time as unlimited free fuel.
+
+## Standard Dragon Slayer technique families
+
+Establish registry categories:
+
+- Dragon's Roar
+- Dragon's Claw
+- Dragon's Fang
+- Dragon's Wing
+- Dragon's Scale
+- Dragon's Fist
+- Dragon's Dominion
+
+Individual implementations must match the donor affinity and the disciple's specialization.
+
+A protective specialist may develop defensive variants.
+
+A healer may develop restorative or supportive variants.
+
+Do not award all seven techniques automatically at initiation.
+
+Record actual learned techniques, spell costs, mastery, range, effect, restrictions and donor relationship.
+
+## Elemental consumption
+
+A Dragon Slayer may consume compatible external elemental energy to replenish magical energy.
+
+| Mastery | Usable energy recovery efficiency |
+|---|---:|
+| 1/5 | 20% |
+| 2/5 | 40% |
+| 3/5 | 60% |
+| 4/5 | 80% |
+| 5/5 | 100% |
+
+Efficiency is applied to actual usable magical energy from the compatible external source.
+
+They cannot endlessly consume their own generated magic to create net new energy.
+
+Elemental resistance is enhanced, not automatically absolute.
+
+Attacks exceeding their tolerance may still cause damage.
+
+Elemental consumption does not replace ordinary food, water or nutritional recovery.
+
+Do not automatically assign 5/5 absorption to existing disciples.
+
+## Heightened senses
+
+Some effects remain active in normal humanoid form.
+
+Normal Dragon Slayer traits:
+
+- Enhanced smell.
+- Improved hearing.
+- Improved visual clarity.
+- Greater vibration awareness.
+- Enhanced taste and substance recognition.
+- Improved perception of familiar magical signatures.
+
+Advanced transformed traits:
+
+- Long-range scent tracking.
+- Detection of subtle movements.
+- Enhanced low-light perception and detail.
+- Increased environmental awareness.
+- Elemental compatibility recognition.
+- Improved sensitivity to magical disturbances.
+
+These are not omniscience, automatic detection of every enemy or future sight.
+
+Measure individual sensory capabilities and limitations through training.
+
+## Ultimate Dragon Arts
+
+Official term: Ultimate Dragon Arts.
+
+A lineage-specific ultimate ability is a high expression of the dragon's unique magical nature.
+
+It is not merely a more powerful ordinary attack.
+
+| Rank | Ultimate Art development |
+|---|---|
+| F–D | Foundational lineage understanding |
+| C | Initial affinity investigation |
+| B | Potential unique-property discovery |
+| A | Eligible for ultimate technique development |
+| S | Advanced ultimate technique mastery |
+| S+ | Potential perfect mastery |
+
+Ultimate Arts use independent mastery 1/5 through 5/5.
+
+Unlocking requires appropriate discoveries, compatibility, understanding and training.
+
+No automatic unlock solely because the individual reached A Rank.
+
+Disciples sharing a donor may develop different Ultimate Dragon Arts.
+
+Each ability requires:
+
+- Individual identity.
+- Donor lineage.
+- Unlock conditions.
+- Cost.
+- Effect.
+- Duration.
+- Cooldown where applicable.
+- Limitations.
+- Mastery progression.
+- Certification status.
+
+## Draconic metabolism and nutrition
+
+This is a core drawback and must be implemented.
+
+Dragon Form consumes substantial biological energy to sustain:
+
+- Stronger muscles.
+- Natural scales.
+- Reinforced internal structures.
+- Heightened senses.
+- Accelerated movement.
+- Elemental circulation.
+
+Metabolic multipliers are relative to ordinary exertion during the transformed period.
+
+Do not interpret the multiplier as an exact daily calorie prescription without a defined baseline and activity duration.
+
+Introduce individual nutritional reserve tracking.
+
+| Reserve | Condition |
+|---|---|
+| 76–100% | Well-fed |
+| 51–75% | Hungry |
+| 26–50% | Depleted |
+| 1–25% | Exhausted |
+| 0% | No usable reserve |
+
+Low reserve reduces endurance, recovery and form stability.
+
+Exhaustion can force the form to end.
+
+Eating, drinking and resting restore biological reserves.
+
+Mana recovery and elemental consumption do not automatically replenish biological calories.
+
+High mastery improves metabolic efficiency and enables longer transformations.
+
+Powerful Dragon Slayers may eventually sustain transformed combat for hours.
+
+They should still become hungry after prolonged use and require meaningful nutritional recovery.
+
+Create a consistent nutritional depletion model using transformation duration, form, exertion and individual endurance. Preserve the approved multipliers and duration benchmarks. Treat exact depletion rates as tunable mechanics requiring certification rather than arbitrary hidden penalties.
+
+## Individual Dragon Slayer mastery tracks
+
+Create the following independent 1/5–5/5 disciplines, with an unassessed or unlearned status where applicable:
+
+- Draconic Essence Control
+- Dragon Form Transformation
+- Elemental Magic
+- Elemental Consumption
+- Draconic Senses
+- Natural Scale Reinforcement
+- Dragon Breath
+- Draconic Martial Combat
+- Transformation Endurance
+- Metabolic Efficiency
+- Ultimate Dragon Art
+
+Do not fill every existing Dragon Slayer with identical mastery values.
+
+## Historical continuity
+
+Existing commencements, victories, defeats, ranks and levels remain canon.
+
+Do not retroactively invent transformations during historical battles that did not describe them.
+
+Use the new framework in future combat after appropriate individual assessment.
+
+Historical tournament records retain their previously played results.
+
+---
+
+# 12. Current Dragon Slayer registry
+
+All thirteen initiated DSI disciples received essence from Vaeltharion.
+
+Verify Vaeltharion's canonical elemental domain, physical coloration and demonstrated abilities against his original entity before assigning the disciples' lineage spells and transformation artwork.
+
+Do not infer his elemental type solely from Theron's black armor or another dragon's characteristics.
+
+| Disciple | Rank | DS level | Role |
+|---|---|---:|---|
+| Elias | A | 28 | Adaptive leadership |
+| Kaela | A | 28 | Precision ranged combat |
+| Gorren | A | 28 | Defensive protection |
+| Nessa | A | 28 | Magical support |
+| Talia | A | 26 | Mobility |
+| Rowan | A | 26 | Interception |
+| Garran | C | 18 | Martial combat |
+| Marielle | C | 18 | Ranged support |
+| Aren | C | 17 | Essence control |
+| Riven Ashford | E | 8 | Spear defense |
+| Selene Brookward | E | 8 | Protective magic |
+| Darian Mossvale | F | 1 | Polearm combat |
+| Elira Dawnfield | F | 1 | Restorative and protective magic |
+
+Total initiated DSI disciples: 13.
+
+A Rank disciples: 6.
+
+## Additional Dragon Slayer: Maeryn Sol
+
+Maeryn is a separate established Dragon Slayer and senior instructor.
+
+Guild rank: S.
+
+General level: 7.
+
+Dragon Slayer rank: S.
+
+Dragon Slayer level: 33.
+
+Normal maximum HP: 108.
+
+Personal MP: 120.
+
+Equipment reserve: 120 MP.
+
+Permanent DEF: 35.
+
+Equipped DEF: 46.
+
+| STR | DEX | CON | INT | WIS | CHA |
+|---:|---:|---:|---:|---:|---:|
+| 20 | 18 | 19 | 14 | 18 | 16 |
+
+Her actual donor must be verified independently.
+
+Do not assume Vaeltharion initiated her.
+
+Her draconic essence capacity remains unquantified.
+
+Projected fully controlled True Dragon Force:
+
+- HP: 216.
+- STR: 30.
+- DEX: 28.
+- CON: 29.
+- INT: 14.
+- WIS: 18.
+- CHA: 16.
+- Equipped DEF reference: 46, subject to gear compatibility.
+- Natural damage reduction: 65%.
+- Duration benchmark: three hours.
+- Metabolic multiplier: 2×.
+
+These transformed statistics are stage eligibility projections pending her individual certification.
+
+Do not register them as already tested combat capabilities.
+
+## Newer disciples
+
+Riven Ashford:
+
+- Human male.
+- Age 24 at registration.
+- Spear defense.
+- Initiated Y856 D265.
+- Initial examination 25/30, DC 24.
+- Vaeltharion donor.
+
+Selene Brookward:
+
+- Half-elf female.
+- Age 22 at registration.
+- Protective magic.
+- Initiated Y856 D265.
+- Initial examination 27/30, DC 24.
+- Vaeltharion donor.
+
+Darian Mossvale:
+
+- Human male.
+- Age 27.
+- Polearm specialization.
+- Initiated Y857 D155.
+- Examination 26/30, DC 24.
+- Vaeltharion donor.
+
+Elira Dawnfield:
+
+- Half-elf female.
+- Age 24.
+- Restorative and protective magic.
+- Initiated Y857 D155.
+- Examination 28/30, DC 24.
+- Vaeltharion donor.
+
+Register their actual character cards after individual measurements.
+
+Do not fabricate complete HP, MP, attributes or learned abilities.
+
+Mira Thorne remains a minor day student. No adult combat missions, Guild advancement or Dragon Slayer initiation.
+
+---
+
+# 13. Dragon Slayer equipment compatibility
+
+Register this as a necessary future development project.
+
+No construction or expenditure is recorded merely because the rules overhaul was approved.
+
+Required compatibility improvements:
+
+- Adaptive armor around emerging scales.
+- Masks accommodating horns, fangs and facial changes.
+- Retractable glove protection allowing claws.
+- Boots accommodating transformed feet.
+- Weapon grips and structures compatible with increased strength.
+- Mana and essence network fault isolation.
+- Healing magic compatible with draconic physiology.
+- Guardian Link transformation and nutritional monitoring.
+
+DSI should develop:
+
+- Transformation training facilities.
+- Elemental practice facilities.
+- Controlled scale endurance tests.
+- Nutritional preparation.
+- Appropriate recovery meals.
+- Healing support.
+- Individual lineage instruction.
+- Specialized Dragon Slayer examinations.
+
+Maeryn's equipment is the first priority for full True Dragon Force compatibility assessment.
+
+Theron's regalia may be designed for future adaptability, but he is still uninitiated.
+
+---
+
+# 14. Night Menagerie equipment registry
+
+Preserve original mask identities.
+
+| Member | Identity | Mask |
+|---|---|---|
+| Theron | Blackscale | Black dragon |
+| Lyanna | Ashwing | Phoenix |
+| Garrick | Blackhart | Stag |
+| Nyx | Nightowl | Owl |
+| Lyra | Moonmoth | Moth |
+| Maeryn | Dreadwyrm | Black drake |
+| Bren | Ironhorn | Ram |
+
+Dreadwyrm was newly accepted by Maeryn during the equipment development operation.
+
+Raze's silver featureless visage is a mental construct appearance, not physical equipment.
+
+Aric and Theron's mother have no newly assigned mask identities.
+
+All equipment designs share a dark, eerie faction appearance while retaining each member's individual creature motif.
+
+## Lyanna Ashvale — Ashwing
+
+Current Guild rank S, general level 6.
+
+Last registered pre-Level-6 resource references: 72 HP, 110 personal MP.
+
+Level 6 rewards require individual registration.
+
+Current equipment:
+
+- Ashwing phoenix mask.
+- Ashen Phoenix Armor.
+- Cinderfeather Mantle.
+- Emberguard Bracers.
+- Ashstep Boots.
+- Dawnbreaker's Promise II.
+- Phoenix Heart Amulet.
+- Dawn Signet.
+
+Equipped DEF: 39.
+
+Weapon damage: 1d8+4.
+
+Accessible equipment reserve: 80 MP.
+
+Ashwing's Reversal: 18 MP, adds 2d6 fire damage to a successful sword counterattack.
+
+Cinder Ward: 20 MP, absorbs up to 25 damage.
+
+Ashstep: 10 MP, +3 movement check through obstructed terrain.
+
+Guardian Sword Formation: 5/5.
+
+Preserve her independent sword technique development.
+
+Equipment appearance: blackened silver, dark crimson feathers, restrained ember glow and phoenix motif.
+
+## Garrick Vale — Blackhart
+
+Guild rank S, general level 6.
+
+Last registered pre-Level-6 resources: 94 HP, 80 personal MP.
+
+Current equipped DEF: 46.
+
+Equipment reserve: 100 MP.
+
+Equipment:
+
+- Blackhart stag mask.
+- Blackhart Bastion Armor.
+- Ironwood Oathblade, 1d8+3.
+- Crown of Thorns Shield.
+- Stagguard Bracers.
+- Earthbound Treads.
+- Hollowwood Mantle.
+- Guardian's Heart.
+
+Blackhart Interposition: 22 MP, absorbs up to 35 damage from one intercepted attack.
+
+Rooted Guardian: 10 MP, +4 forced-movement resistance check.
+
+Antler Ward: 18 MP, protects an adjacent ally against up to 20 damage.
+
+Bulwark Formation: 5/5.
+
+Appearance: heavy black armor, stag antlers, bronze and deep forest-green runes.
+
+## Nyx Thorne — Nightowl
+
+Guild rank S, general level 6.
+
+Last registered pre-Level-6 resources: 70 HP, 160 personal MP.
+
+Equipped DEF: 36.
+
+Equipment reserve: 80 MP.
+
+Equipment:
+
+- Nightowl mask.
+- Nocturnal Hunter Armor.
+- Silent Feather Cloak.
+- Hollowmoon Longbow, 1d8+3.
+- Twin Nighttalon Daggers, 1d4+2 each.
+- Whisperstep Boots.
+- Precision Hunter Gloves.
+- Guardian Link paired with Ember.
+
+Owl's Vigil: 10 MP, five-minute enhanced low-light perception.
+
+Silent Passage: 12 MP, +3 stealth check.
+
+Nighttalon Mark: 14 MP, +2 ranged attack check against visible target.
+
+Giant-Foe Evasion: 5/5.
+
+Appearance: charcoal lightweight armor, owl mask, dark silver feather patterns and restrained violet details.
+
+## Lyra Moonvale — Moonmoth
+
+Guild rank S, general level 6.
+
+Last registered pre-Level-6 resources: 68 HP, 190 personal MP.
+
+Equipped DEF: 35.
+
+Astral Conduit II: 600 MP capacity, 30 MP/hour recovery.
+
+Equipment:
+
+- Moonmoth mask.
+- Lunar Veil Robes.
+- Mothwing Mantle.
+- Astral Conduit II.
+- Lunar Heart Amulet.
+- Moonthread Bracelets.
+- Runic Healer Gloves.
+- Expanded medical and diagnostic kit.
+
+Lunar Sanctuary: 24 MP, absorbs up to 30 damage around patient.
+
+Mothwing Focus: 12 MP, +3 concentration-maintenance check.
+
+Astral Diagnostic: 8 MP, examines accessible magical instability.
+
+Coordinated Barrier Casting: 5/5.
+
+Appearance: midnight robes, dark violet textiles, silver moth-wing embroidery.
+
+Do not assign Theron's staff discount to Lyra.
+
+## Maeryn Sol — Dreadwyrm
+
+Equipment:
+
+- Dreadwyrm black drake mask.
+- Draconic War Armor.
+- Dreadfang, 1d10+3.
+- Wyrmclaw Gauntlets.
+- Dragonstep Boots.
+- Crimson Abyss Mantle.
+- Essence Stabilizer.
+
+Equipment DEF contribution: +11.
+
+Equipment reserve: 120 MP.
+
+Wyrmguard: 24 MP, absorbs up to 30 damage.
+
+Essence Stabilizer: 15 MP, +3 draconic channel-control check.
+
+The stabilizer does not create essence.
+
+Appearance: dark scale armor, restrained crimson channels and short mask horns.
+
+Her natural transformed scale coloration must follow her actual donor, not the color of her armor.
+
+## Bren — Ironhorn
+
+Black ram mask, charcoal work armor, reinforced bronze gauntlets, engineering cloak and insulated runecrafting tools.
+
+Equipment DEF contribution: +4.
+
+Equipment reserve: 40 MP.
+
+Emergency Workshop Ward: 12 MP, absorbs 15 damage.
+
+## Aric Ashvale
+
+Guild rank A.
+
+General level and complete attributes require verification.
+
+Dark steel armor, silver Ashvale embroidery, black cloak, reinforced bracers and masterwork sword.
+
+Equipment DEF contribution: +7.
+
+Weapon damage: 1d10+3.
+
+Equipment reserve: 60 MP.
+
+Guardian Edge: 12 MP, +3 sword parry check.
+
+## Mother
+
+Rare sacred healer.
+
+Dark forest-green Sacred Nightbloom robes, silver embroidery, protective mantle, sacred healing focus and portable medical ward.
+
+Equipment DEF contribution: +6.
+
+Healing focus: 300 MP, 20 MP/hour recovery.
+
+Patient Sanctuary: 20 MP, absorbs up to 25 damage around one patient.
+
+Do not invent resurrection or unlimited healing.
+
+## Companion advancement
+
+Lyra, Garrick and Nyx achieved S Rank and general Level 6 during Y857 D66 assessments.
+
+Lyanna achieved general Level 6 and retained S Rank.
+
+Maeryn remained S Rank, Level 7.
+
+Individual level-up resource rewards and attributes must be registered separately. Do not silently use Theron's personal reward pattern for every companion unless the repository defines it as a universal rule.
+
+---
+
+# 15. DSI Academy
+
+Location: Greyhaven Valley.
+
+DSI is NOT located on Theron's Commercial Estate.
+
+Travel is required.
+
+Leadership:
+
+- Master Beren.
+- Vaeltharion, independent dragon mentor.
+- Maeryn, advanced combat instructor.
+- Existing senior instructors and qualified disciples.
+
+Latest enrollment:
+
+| Registry | Count |
+|---|---:|
+| Students | 104 |
+| Confirmed Guild adventurers | 78 |
+| Initiated Dragon Slayers | 13 |
+| A Rank Dragon Slayers | 6 |
+
+Newer unnamed adult recruits and Guild qualifiers require individual registration.
+
+Do not assign arbitrary names and biographies to historical recruits as though previously established.
+
+## Financial policy
+
+Students receive their eligible net mission proceeds after Guild deductions.
+
+DSI receives a 25% tithe.
+
+Students retain the remaining 75%.
+
+The academy is intended to be self-sustaining.
+
+Students should actively invest in appropriate equipment, skills, travel resources and professional development.
+
+Current independent academy treasury: **35,892.5 GP**.
+
+Current aggregate student savings: **103,040.5 GP**.
+
+Neither belongs to Theron's personal treasury.
+
+## DSI equipment certification
+
+Y857 D73 development program:
+
+- Total 13,000 GP.
+- Theron grant: 8,000 GP.
+- DSI contribution: 5,000 GP.
+- Materials: 11 A-grade intact scales and 33 fragments.
+
+Certified improvements:
+
+| Disciple | Equipment improvement |
+|---|---|
+| Elias | +2 equipped DEF |
+| Kaela | +1 ranged attack |
+| Gorren | +4 equipped DEF |
+| Nessa | +3 protective casting checks |
+| Talia | +2 equipped DEF |
+| Rowan | +3 equipped DEF |
+| Garran | +1 weapon damage |
+| Marielle | +1 ranged attack |
+| Aren | +2 essence control checks |
+| Riven | +2 equipped DEF |
+| Selene | +2 protective casting checks |
+
+Do not stack these against already updated equipment totals twice.
+
+Darian and Elira possess foundational equipment; numerical bonuses unassessed.
+
+## Independent mission record
+
+Windscar Crossing:
+
+- Senior team: Elias, Kaela, Gorren, Nessa.
+- Seven surveyors rescued.
+- No fatalities.
+- No direct Theron intervention required.
+- Gross reward 16,000 GP.
+- Deductions and mission expenses 2,000 GP.
+- Eligible student net proceeds 14,000 GP.
+- Included in the DSI financial period totaling 24,000 GP eligible net student proceeds.
+
+This mission does not belong in Theron's main expedition treasury.
+
+---
+
+# 16. Dragon friendship registry
+
+Current established friendly relationships and acquaintances: 16.
+
+1. Vaeltharion
+2. Aurelith
+3. Tharosyn
+4. Rhavoryx
+5. Sylmerath
+6. Veyrathion
+7. Iskalyth
+8. Ignivar
+9. Somnerys
+10. Eryndra
+11. Nerathys
+12. Caerunth
+13. Thundrakar
+14. Terragorn
+15. Vaeloria
+16. Nocthyr
+
+Preserve distinct identities. Do not merge similarly named dragons.
+
+Aurelith and Aurelyth are not automatically the same dragon.
+
+## New encounter records
+
+Caerunth:
+
+- Male.
+- Pale bronze and ivory scales.
+- Cloudcrest Mountains.
+- Atmospheric sensing.
+- Peaceful and curious.
+
+Thundrakar:
+
+- Male.
+- Stormspire Peaks.
+- Dark cobalt and silver scales.
+- Atmospheric electrical manipulation demonstrated.
+- Met Y856 D350.
+- Friendship established after ward stabilization D351.
+- Attended Year 857 festival.
+
+Terragorn:
+
+- Male.
+- Deepstone Sanctuary.
+- Weathered stone-like scales, dark green mineral patterns.
+- Existing stone shaping and terrain manipulation demonstrated.
+- Met Y857 D49.
+- Friendly acquaintance and invited retreat guest.
+
+Vaeloria:
+
+- Female.
+- Aereth's high plateaus.
+- Pale silver and muted gold scales.
+- Local wind-current manipulation demonstrated.
+- Met Y857 D95.
+- Friendly acquaintance and invited retreat guest.
+
+Nocthyr:
+
+- Male.
+- Umbral Hollow.
+- Deep violet and black scales.
+- Shadow manipulation demonstrated.
+- Met Y857 D146.
+- Friendly acquaintance.
+- Collection of discarded scales offered, not yet received.
+
+Do not award any essence gift or Dragon Slayer initiation from these friendships unless explicitly played.
+
+## Dragon friendship policy
+
+Dragons are independent individuals.
+
+They may visit the estate, share meals, tell stories, participate in tournaments and maintain their own interests.
+
+Theron does not own them.
+
+They retain authority over their own scales, homes, essence, magic and knowledge.
+
+---
+
+# 17. Sovereign Dragon Vault
+
+The player authorized seeking naturally discarded scales from every willing dragon friend, rather than limiting requests to a few donors.
+
+The dragons generally regard naturally shed scales as discarded material. Their value to mortal artisans does not mean dragons attach equivalent monetary value to them.
+
+Maintain voluntary collection arrangements.
+
+No forced removal of scales or harm to dragons.
+
+Collect during existing permitted routes and visits where practical.
+
+Grade materials by actual condition, structural integrity, magical conductivity and intended compatibility.
+
+Material grades:
+
+- S+: Exceptional.
+- S: Excellent.
+- A: Reliable crafting quality.
+- B: Minor deterioration or research suitability.
+
+Material grade does not automatically equal donor rank.
+
+## Original acquisition ledger
+
+| Dragon | Intact received | Fragments received | Intact used | Fragments used |
+|---|---:|---:|---:|---:|
+| Vaeltharion | 48 | 120 | 10 | 24 |
+| Aurelith | 32 | 76 | 4 | 8 |
+| Tharosyn | 36 | 90 | 3 | 8 |
+| Rhavoryx | 44 | 105 | 4 | 10 |
+| Sylmerath | 30 | 82 | 3 | 6 |
+| Veyrathion | 42 | 96 | 6 | 12 |
+| Iskalyth | 38 | 88 | 5 | 10 |
+| Ignivar | 45 | 110 | 3 | 8 |
+| Somnerys | 28 | 64 | 2 | 4 |
+| Eryndra | 40 | 92 | 6 | 12 |
+| Nerathys | 34 | 85 | 2 | 6 |
+| Caerunth | 26 | 61 | 2 | 4 |
+| Total | 443 | 1,069 | 50 | 112 |
+
+Original remaining inventory: 393 intact, 957 fragments.
+
+These donor-level totals have been arithmetically verified.
+
+Initial S+ stock remaining: 22 intact.
+
+Initial material allocation to recipients:
+
+- Theron 20 intact scales.
+- Lyanna 5.
+- Garrick 6.
+- Nyx 4.
+- Lyra 4.
+- Maeryn 5.
+- Bren 1.
+- Aric 2.
+- Mother 1.
+- Animal companions 2.
+
+All 50 initial consumed intact scales were S+ specimens.
+
+## Subsequent receipts
+
+Y857 D29–65:
+
+- Thundrakar: 46 intact, 103 fragments.
+- Rhavoryx: 31 intact, 74 fragments.
+- Vaeltharion: 24 intact, 60 fragments.
+- Nerathys: 18 intact, 45 fragments.
+
+Total: 119 intact, 282 fragments.
+
+New S+ specimens: 19.
+
+Y857 D68–124:
+
+- Terragorn: 38 intact, 94 fragments.
+- Thundrakar: 20 intact, 48 fragments.
+- Sylmerath: 25 intact, 62 fragments.
+- Iskalyth: 16 intact, 40 fragments.
+- Ignivar: 27 intact, 71 fragments.
+
+Total: 126 intact, 315 fragments.
+
+DSI equipment consumed 11 A-grade intact scales and 33 fragments.
+
+Y857 D126–173:
+
+- Terragorn: 25 intact, 58 fragments.
+- Vaeloria: 30 intact, 67 fragments.
+- Vaeltharion: 20 intact, 42 fragments.
+- Eryndra: 15 intact, 33 fragments.
+
+Total: 90 intact, 200 fragments.
+
+Latest equipment development consumed:
+
+- Staff: 4 intact, 12 fragments.
+- Runeblades: 4 intact, 8 fragments.
+- Armor and accessories: 6 intact, 22 fragments.
+- Guardian Links: 2 intact, 6 fragments.
+
+Total: 16 intact, 48 fragments.
+
+All 16 were S+ intact specimens.
+
+Newly graded S+ specimens in latest period: 14.
+
+## Current material inventory
+
+| Material | Quantity |
+|---|---:|
+| Intact scales | 701 |
+| Scale fragments | 1,673 |
+| S+ intact reserve | 39 |
+
+Nocthyr's offered future contribution is not included.
+
+Do not invent the exact donor allocation for later crafting withdrawals when it was not recorded.
+
+Keep those withdrawals in the aggregate ledger with donor allocation pending.
+
+Update material reservations without exceeding actual stock.
+
+All designated internal allocations remain Theron's property unless expressly transferred.
+
+---
+
+# 18. Commercial empire and naval operations
+
+Current estate structure:
+
+- Theron's Commercial Estate: 280 acres.
+- Crownway property: 60 acres.
+- Westwind coastal estate: 120 acres.
+- Total commercial land: 460 acres.
+
+Preserve the distinction between Theron's Estate and the separate Ashvale family estate.
+
+Commercial management:
+
+- Tomas: Chief Commercial Steward.
+- Aldric Fairborne: Main estate.
+- Marianne Goldmere: Crownway.
+- Darius Seabrook: Westwind and maritime coordination.
+- Existing professional managers retain their positions.
+
+## Standing operating budget
+
+| Division | GP per 30 days |
+|---|---:|
+| Main estate | 2,750 |
+| Crownway | 2,050 |
+| Westwind | 3,250 |
+| Existing merchant and expedition fleet | 4,000 |
+| Freight | 400 |
+| Central administration | 520 |
+| Sovereign Fellowship | 1,140 |
+| Naval division | 13,200 |
+| Combat instructors | 750 |
+| Research personnel | 365 |
+| Total | 28,425 |
+
+Reserve policy:
+
+- Three months normal operations: 85,275 GP.
+- Cargo procurement reserve: 19,500 GP.
+- Emergency reserve: 6,000 GP.
+- Total earmarked reserve: 110,775 GP.
+
+These are internal allocations, not additional expenditures.
+
+## Ashvale Sovereign Navy
+
+Admiral Cassian Stormward.
+
+Six operational warships:
+
+| Ship | Class | Captain | Crew |
+|---|---|---|---:|
+| Sovereign Aegis | Iron Leviathan battle galleon | Valerius Ironwake | 110 |
+| Arcane Dominion | Aetherguard cruiser | Elara Mooncrest | 80 |
+| Stormbreaker | Escort frigate | Kaelen Stormtide | 56 |
+| Black Tidal | Escort frigate | Roderick Blackwater | 56 |
+| Sea Sentinel | Tidehunter corvette | Mira Seawind | 30 |
+| Iron Current | Tidehunter corvette | Darian Saltblade | 30 |
+
+Afloat naval personnel: 362.
+
+Naval headquarters personnel: 12.
+
+Total naval positions: 374.
+
+Combined commercial and naval positions: 633.
+
+Four combat instructors are separate.
+
+Total naval monthly funding: 13,200 GP.
+
+Original fleet acquisition and establishment: 146,000 GP, already paid.
+
+Do not charge acquisition again.
+
+## Merchant and expedition fleet
+
+Sovereign Leviathan:
+
+- Flagship.
+- Captain Alistair Blacktide.
+- 220-tonne cargo capacity.
+- 42 crew.
+- 16 passenger berths.
+- Separate from dedicated warship fleet.
+
+Emerald Horizon:
+
+- Captain Elric Windborne.
+- 140-tonne cargo capacity.
+- 24 crew.
+
+Azure Vanguard:
+
+- Captain Helena Saltmere.
+- 140-tonne cargo capacity.
+- 24 crew.
+
+Six fishing boats remain operational.
+
+Four freight wagons remain in service.
+
+Do not create additional vessels merely because the treasury can afford them.
+
+## International commercial development
+
+Maintain individual contract registers with exports, imports, procurement, handling, gross receipts, net contribution, delivery and payment status.
+
+Existing routes:
+
+- Azure Isles.
+- Shattered Isles.
+- Lumeris.
+- Tiravel.
+- Aereth.
+
+Recent completed agreement progression:
+
+- Azure Isles AZ-008.
+- Shattered Isles SH-008.
+- Lumeris LU-009.
+- Tiravel TI-006.
+- Aereth AE-001.
+
+Aereth AE-001:
+
+- Export receipts 3,800 GP.
+- Import sales 4,700 GP.
+- Procurement 6,000 GP.
+- Freight and handling 1,000 GP.
+- Net contribution 1,500 GP.
+- Delivered and paid.
+
+Aereth industries: precision instruments, wind-powered machinery and enchanted textiles.
+
+Nareth has peaceful initial contact only. No completed commercial agreement yet.
+
+Maintain external paid naval protection customers and agreements, including Rennic Valewater, Isera Dawnreef and Sera Windweft.
+
+Latest protection contribution: 6,500 GP in the D126–173 reporting operation.
+
+No new ships or land purchased.
+
+---
+
+# 19. Sovereign Fellowship
+
+Maintain seven distinct ventures:
+
+1. Aric — Ashvale Sword Academy.
+2. Mother — Sacred Healing Academy.
+3. Lyanna — Dawnbreaker Expedition Unit.
+4. Maeryn — Dragon Combat Institute.
+5. Lyra — Grand Magical Library.
+6. Garrick — Expedition Survival Institute.
+7. Nyx — Exploration and Cartography Bureau.
+
+Independent management is a standing rule.
+
+Monthly operating budget: 1,140 GP.
+
+Ninety-day budget: 3,420 GP.
+
+Historical net results:
+
+- First period: -1,110 GP.
+- Second: -570 GP.
+- Third: -180 GP.
+- Fourth: +180 GP.
+- Fifth: +510 GP.
+- Sixth: +600 GP.
+- Seventh: +990 GP.
+
+Latest full review: Y857 D95.
+
+Next review: Y857 D185.
+
+Latest venture contributions:
+
+| Venture | Net GP |
+|---|---:|
+| Sword Academy | +720 |
+| Healing Academy | -60 |
+| Dawnbreaker support | -300 |
+| Dragon Combat Institute | +150 |
+| Grand Magical Library | -300 |
+| Survival Institute | +540 |
+| Cartography Bureau | +240 |
+| Total | +990 |
+
+Charitable healing and research may operate legitimately at a subsidy.
+
+Do not treat every unprofitable period as a mandatory shutdown.
+
+---
+
+# 20. Research consortium
+
+Current research team includes:
+
+- Halvek.
+- Gareth Vaelwright.
+- Maelis Starweave.
+- Ormund Rootbinder.
+- Ilyr.
+- Seren.
+- Theron's mother, medical expertise.
+
+Retain original payroll and individual responsibilities.
+
+## Time Chamber
+
+Current certified acceleration:
+
+| Mode | Rate | Internal trial duration |
+|---|---:|---|
+| Unmanned | 20,000× | 30 minutes |
+| Occupied | 150× | 20 minutes |
+
+25,000× unmanned prototype remains unstable.
+
+Chronal Theory: 4/5.
+
+Long-term aspirational target: 525,600×.
+
+Do not treat the long-term target as an achieved ability.
+
+Time Chamber acceleration does not automatically provide experience, immunity to aging, unlimited food, physical recovery or unrestricted temporal manipulation.
+
+Actual occupied endurance and safe operating conditions remain necessary.
+
+Preserve distinct unmanned and occupied certification records.
+
+## Vital Continuity
+
+Current iteration: Prototype XVIII.
+
+Demonstrated improvements concern controlled biological sample preservation.
+
+Permanent age stabilization and immortality remain unachieved.
+
+Continue independent research during Theron's expeditions.
+
+Do not grant permanent lifespan extension merely because another prototype is completed.
+
+---
+
+# 21. Historical investigation — Seven Horizons
+
+Current status: **7/7 authenticated waymarks**.
+
+All seven sections are authenticated by the final checkpoint.
+
+Maintain their individual provenance rather than replacing them with a single generic quest completion.
+
+Recent discovery chain:
+
+- Northern archival station and Orien Valewick.
+- Complete authorization register.
+- Tiravel supporting inscription.
+- Three Pillars Valley crossing.
+- Fourth authenticated waymark.
+- Deepstone Traveler's Terrace.
+- Fifth authenticated waymark.
+- Aereth Suspended Sanctuary.
+- Sixth authenticated waymark.
+- Nareth, Lake Veyl Island Sanctuary.
+- Seventh authenticated waymark.
+
+## Confluence
+
+The complete network identifies a neutral meeting ground connecting independent custodians, distant territories and protected travel routes.
+
+The Confluence is not established as a treasure vault or unlimited power source.
+
+Three recognition requirements:
+
+1. Independent witness.
+2. Recognized custodian.
+3. Voluntary passage.
+
+Knowledge of the records does not establish authority.
+
+The party has located a protected crossing, but passage authorization remains incomplete.
+
+New active quest:
+
+**The Recognition of the Confluence**
+
+Do not automatically satisfy these requirements using unrelated historical titles or previously earned Guardian recognition.
+
+Existing authorities may be investigated for compatibility, but recognition must be legitimate.
+
+## Preserve other outstanding investigations
+
+- V-9 controller remains unresolved.
+- Crescent investigation and legal proceedings remain open where not formally resolved.
+- White Hunger remains unresolved.
+- Remaining white Runeblade ownership title questions.
+- Historical Guardian and First Hour protections.
+- Return Custodian Seven.
+- Seven Bells evidence.
+- Expedition 47B and its independent duties.
+
+Preserve previously established resolutions.
+
+Do not reopen closed conspiracies solely to create new content.
+
+---
+
+# 22. New locations and NPCs
+
+Register and cross-reference:
+
+## Tiravel
+
+Previously visited island territory.
+
+Contacts:
+
+- Ilyana Merrowind.
+- Professor Elian Crestwater.
+- Sera Windweft.
+
+Commercial activity: maritime textiles, equipment and preserved goods.
+
+## Northern Highlands
+
+- Orien Valewick, hereditary archive custodian.
+- Northern archival station.
+- Three Pillars Valley.
+- Protected crossing.
+- Stormspire ward station.
+
+## Rootward and Deepstone
+
+- Rootward Settlement.
+- Mereth Willowmere.
+- Ancient Rootward Observatory.
+- Elderwood Basin.
+- Ancient Traveler's Terrace.
+- Terragorn.
+
+## Aereth
+
+Kingdom characterized by wind-powered machinery, elevated transport platforms, precision instruments and textiles.
+
+- Vaelcrest.
+- Professor Sereneth Windmere.
+- Windscar Crossing.
+- Suspended Sanctuary.
+- Highwind Plateau.
+- Vaeloria.
+
+## Nareth
+
+Newly visited kingdom.
+
+- Lake Veyl.
+- Velshore.
+- Archivist Elowen Vareth.
+- Island Sanctuary.
+- Northern shore and Umbral Hollow approach.
+- Nocthyr.
+
+Maintain Elowen Vareth as distinct from estate hospitality manager Elowen Whitestone.
+
+No unplayed exclusive rights, land purchases, treaties or political authority.
+
+---
+
+# 23. Festival and tournament history
+
+## Year 856 Grand Festival
+
+Preserve the existing detailed festival record.
+
+Nine Dragon Slayers fought Blackscale.
+
+Theron won with 12/120 HP remaining.
+
+## Year 857 Grand Festival
+
+Dates: Days 21–25.
+
+Settlement: Day 26.
+
+Established capacity: 1,800 admissions per session.
+
+Total cumulative session admissions: 52,200.
+
+Ticket tiers:
+
+- General 5 GP, dragon 10 GP.
+- Reserved 10 GP, dragon 20 GP.
+- Premium 20 GP, dragon 30 GP.
+- Designated finals surcharge 5 GP.
+
+Ordinary sessions: 20.
+
+Dragon sessions: 6.
+
+Ordinary finals: 2.
+
+Dragon final: 1.
+
+Ticket receipts: 502,500 GP.
+
+Other receipts: 40,000 GP.
+
+Total receipts: 542,500 GP.
+
+Total expenses including preparation: 43,220 GP.
+
+Net profit: 499,280 GP.
+
+Preserve medical supervision, wards, childcare, staff, guards, theatre, vendor shares, campsites and separate outdoor dragon grounds.
+
+## Tournament champions
+
+- Jousting: Sir Edric Hawthorne.
+- Gladiatorial combat: Maeryn.
+- Swordsmanship: Aric.
+- Precision archery: Nyx.
+- Defensive endurance: Garrick.
+- Arcane precision: Seraphine.
+- Adventurer championship: Blackscale.
+- Team championship: Night Menagerie.
+- Arcane championship: Blackscale.
+- Guild championship: Caelthorne team.
+- Mercenary championship: Iron Banner.
+- DSI individual: Kaela.
+- DSI defensive: Gorren.
+- DSI support: Nessa.
+- Ancient strategy: Aurelith.
+
+Grand Dragon Championship:
+
+Blackscale defeated Vaeltharion 3–2 in controlled objective competition.
+
+This does not establish superiority in unrestricted ancient-dragon combat.
+
+## Year 857 annual founder battle
+
+Blackscale fought eleven DSI Dragon Slayers.
+
+Result: Blackscale victory.
+
+Remaining HP: 24/120.
+
+Actual HP damage sustained: 96.
+
+No fatalities or outside combat assistance.
+
+Damage attribution:
+
+- Elias 17.
+- Kaela 21.
+- Gorren 16.
+- Nessa 0.
+- Talia 11.
+- Rowan 10.
+- Garran 7.
+- Marielle 6.
+- Aren 4.
+- Riven 4.
+- Selene 0.
+
+Support roles are not measured solely by direct damage.
+
+The newly approved Dragon Form system was not active in this historical narrated battle. Preserve the result without retroactively inventing transformation usage.
+
+Future annual battles must account for certified Dragon Forms, natural defenses, lineage abilities, metabolic costs and upgraded equipment.
+
+No bards or external combat assistance.
+
+---
+
+# 24. Recent campaign chronology
+
+Register the events below without duplicating older implemented records.
+
+## Y856 D195–228 — Sovereign War Mage
+
+- Tiravel expedition.
+- Additional grimoire acquisitions.
+- Glacial Bulwark and Rimebrand.
+- Maritime rescue, observatory and coastal ward contracts.
+- Paid merchant protection.
+- Advanced Cryomancy reaches mastery.
+- Party combat development.
+- DSI enrollment and advancement.
+- Treasury endpoint reported as 1,306,248 GP.
+
+## Y856 D229–280 — Sovereign Legacy
+
+- Family combat exhibition.
+- Four specialist master examinations.
+- Maeryn loses to nine disciples.
+- Winterglass Aegis, Boreal Crescent and White Citadel developed.
+- Mountain rescue and sanctuary containment.
+- Orien Valewick and northern archive discovered.
+- Riven and Selene initiated.
+- Sovereign Nexus X installed.
+- Dual-Runeblade Swordsmanship mastered.
+- Tiravel trial commerce.
+- Treasury 1,362,478 GP.
+
+## Y856 D281–325 — Sovereign Arsenal
+
+- Complete gear assessment.
+- Approved equipment development ceiling: 130,000 GP.
+- Actual expenditure: 110,000 GP.
+- Night Menagerie themed equipment.
+- All twelve then-established dragon friends contribute discarded scales.
+- Sovereign Dragon Vault established.
+- Sovereign Nexus XI.
+- Complete personal Regalia.
+- Party and family equipment improvements.
+- Maeryn adopts Dreadwyrm identity.
+- Maeryn loses rematch against eleven disciples.
+- Independent quarry rescue and ward mission.
+- Treasury 1,277,823 GP.
+
+## Y856 D326–Y857 D26 — Night Sovereign Ascension
+
+- Blackscale defeats four S+ masters in controlled exhibition, remaining HP 9/120.
+- Hollow Caravan rescue.
+- Fourteen captives rescued.
+- Northern protected crossing located.
+- Thundrakar friendship.
+- Fourth waymark authentication.
+- Year 857 Grand Festival.
+- Eleven-disciple battle.
+- Dragon objective championship.
+- Advanced Defensive Combat, Combat Countermagic, Blackscale Sovereign Combat Method and Regalia Integration reach mastery.
+- Treasury 1,823,833 GP.
+
+## Y857 D27–67 — Sovereign Ascendancy
+
+- Caelrix autonomous defense and healing certified.
+- Staff-to-personal Mana Siphoning connection certified.
+- Four senior disciples advance to A Rank.
+- Maeryn formal DS Level 33 and general Level 7 assessment.
+- Glacial Sovereignty and Blackscale's Winterfang.
+- Rootward Observatory guardian stabilized.
+- Terragorn friendship.
+- Fifth waymark authenticated.
+- Theron achieves general Level 11.
+- Lyra, Garrick, Nyx and Lyanna advance to Level 6.
+- Theron allocates INT +2.
+- Treasury 1,872,903 GP.
+
+## Y857 D68–125 — Sovereign Horizon
+
+- DSI equipment development.
+- Dragon Vanguard expedition.
+- Sovereign Frost Arsenal and Severance Field.
+- Aereth and Vaelcrest discovered.
+- Windscar rescue.
+- Suspended Sanctuary guardian stabilized.
+- Sixth waymark authenticated.
+- Vaeloria friendship.
+- Sovereign Nexus XI-B.
+- Improved collection and transfer rates.
+- Sovereign Heart increases to 100 MP.
+- Treasury 1,902,573 GP.
+
+## Y857 D126–173 — Sovereign Confluence
+
+- Passive mana assimilation developed to 54 MP/sec.
+- Nareth and Lake Veyl discovered.
+- Nine fishermen rescued.
+- Aquatic guardian stabilized.
+- Seventh waymark authenticated.
+- Confluence recognition requirements discovered.
+- Nocthyr friendship.
+- Parallel Arcane Preparation mastered.
+- Autonomous Casting Coordination mastered.
+- Sovereign Glacial Dominion and Blackscale's Final Intercession.
+- Talia and Rowan advance to A Rank.
+- Darian and Elira initiated.
+- Sovereign Nexus XII.
+- Regalia Mark II.
+- Bidirectional mana circuit.
+- Guardian Links V.
+- Time Chamber 20,000× unmanned, 150× occupied.
+- Vital Continuity XVIII.
+- First completed Aereth commercial agreement.
+- Treasury 1,915,643 GP.
+
+## Frozen checkpoint rules revision
+
+Comprehensive Dragon Slayer system overhaul adopted.
+
+No time advanced.
+
+No additional purchases, research experiments, transformation certifications or commencements performed as part of the pause.
+
+---
+
+# 25. Financial reconciliation and final balances
+
+## Current reported controlled treasury
+
+**1,915,643 GP**
+
+Earmarked reserves: 110,775 GP.
+
+Unreserved reported cash: **1,804,868 GP**.
+
+Latest D126–173 transactions:
+
+| Transaction | GP |
+|---|---:|
+| Opening reported balance | 1,902,573 |
+| Ordinary commercial net profit | +19,300 |
+| International trade and protection | +27,000 |
+| Guild gross rewards | +27,000 |
+| Guild commission | -2,700 |
+| Expedition expenses | -1,300 |
+| Naval operations | -13,200 |
+| Instructor program | -1,500 |
+| Research salaries | -730 |
+| Equipment development | -36,000 |
+| Research and assimilation development | -4,000 |
+| Material collection | -800 |
+| Closing reported balance | 1,915,643 |
+
+This transaction list sums correctly.
+
+## Equipment development expenditure
+
+Initial complete arsenal: 110,000 GP, paid.
+
+Latest upgrade:
+
+| Project | GP |
+|---|---:|
+| Sovereign Nexus XII | 12,000 |
+| Bidirectional mana circuit | 3,500 |
+| Twin Runeblades | 6,500 |
+| Dragonplate II | 4,000 |
+| Mask and bracers | 3,500 |
+| Treads, gauntlets and mantle | 2,000 |
+| Sovereign Heart and signets | 1,500 |
+| Dimensional belt | 1,200 |
+| Guardian Links V and wagon maintenance | 1,800 |
+| Total | 36,000 |
+
+Do not duplicate these expenses.
+
+## Latest payment coverage
+
+- Naval operations paid through Y857 D185.
+- Instructor program paid through D195.
+- Artificer salaries D132 and D162 paid.
+- Archival salaries D142 and D172 paid.
+- Next artificer payment D192.
+- Next archival payment D202.
+- Fellowship review D185.
+
+Ordinary commercial operations settled through D155.
+
+Do not claim unsettled periods as additional completed income.
+
+## Audit policy
+
+The current reported treasury is carried forward from prior reported balances.
+
+Reconstruct older historical periods against actual source transactions and existing repository state.
+
+Do not silently replace the current reported balance with a guessed adjustment.
+
+If older financial obligations, duplicated coverage periods or arithmetic issues are discovered:
+
+- Identify the exact source.
+- Determine whether it represents a reporting error, unpaid obligation or actual incorrect payment.
+- Record an explicit reconciliation entry or unresolved audit item.
+- Avoid fabricated balancing transactions.
+
+Preserve prior legitimate resolutions of the historical 317 GP expansion commitment and 20 GP food-loss adjustment where already implemented.
+
+Do not reopen them without contradictory source evidence.
+
+---
+
+# 26. Private GM material omitted
+
+# 27. Artwork and character design implementation
+
+Update the repository's artwork specification records.
+
+Preserve original character appearance descriptions and approved image references.
+
+Generate or request new artwork only through the established artwork workflow.
+
+Do not claim image files were created unless they actually exist.
+
+Required artwork specification updates:
+
+- Theron in Blackscale Sovereign Regalia Mark II.
+- Sovereign Nexus XII.
+- Upgraded black and white Runeblades.
+- Night Sovereign III.
+- Night Menagerie individual equipment sets.
+- Group Night Menagerie visual identity.
+- Dragon Slayer normal forms.
+- Dragon Slayer eligible humanoid transformed forms.
+- Donor-specific scale coloration.
+- New dragon entities and their observed physical descriptions.
+- DSI dark ceremonial equipment and transformation-compatible gear.
+
+For each Dragon Slayer, create separate appearance records for:
+
+- Normal humanoid form.
+- Eligible partial transformation.
+- Advanced eligible transformation.
+- Future hypothetical forms clearly labeled as conceptual.
+
+Do not depict uncertified future forms as existing canonical achievements.
+
+Do not assign Maeryn's natural scale color until her donor is verified.
+
+---
+
+# 28. Validation requirements
+
+Update the repository's validation and tests to enforce the new mechanics.
+
+Minimum checks:
+
+- Theron and Blackscale reference one entity.
+- Current campaign checkpoint is Y857 D173 8:15 PM.
+- No additional campaign time advanced.
+- INT equals 24.
+- General Level 11, unspent attributes 0.
+- HP maximum 124.
+- Personal MP maximum 460.
+- Staff capacity 6,000.
+- Auxiliary blade reservoirs 150 each.
+- Heart capacity 250.
+- Combined storage 7,010.
+- Base DEF 46.
+- Unmasked equipped DEF 64.
+- Masked equipped DEF 68.
+- Exactly nine installed staff modules.
+- Exactly fourteen certified autonomous spells.
+- Passive mana assimilation rate 54 MP/sec.
+- Recovery cannot exceed actual missing mana.
+- Mana transfers conserve energy.
+- Caelrix retains finite active actions.
+- No second ordinary discount applied to final spell tariffs.
+- No duplicate equipment DEF bonuses.
+- No duplicate damage absorption.
+- No elemental damage stacking where prohibited.
+- No free healing through repeated transformation.
+- Dragon Slayer ranks map correctly to levels and form stages.
+- Temporary Dragon Form bonuses do not permanently modify character statistics.
+- Nutritional expenditure remains distinct from mana.
+- Donor affinity governs lineage magic.
+- Theron remains uninitiated.
+- Chronos Eye remains locked and hidden.
+- Thirteen DSI disciples plus Maeryn equals fourteen established Dragon Slayers.
+- Six A Rank DSI disciples.
+- DSI enrollment 104.
+- DSI Guild membership 78.
+- DSI finances separate from Theron.
+- Dragon Vault 701 intact and 1,673 fragments.
+- S+ stock 39.
+- No duplicate material consumption.
+- Six dedicated warships.
+- Three ocean-going merchant and expedition ships.
+- Six fishing boats.
+- Commercial land 460 acres.
+- Seven Fellowship ventures.
+- Seven authenticated waymarks.
+- Confluence access remains unauthorized.
+- Current monthly operating budget 28,425 GP.
+- Latest reported treasury 1,915,643 GP.
+- Reserve total 110,775 GP.
+- Unreserved reported balance 1,804,868 GP.
+
+Run existing tests as well as any necessary new tests.
+
+Do not weaken existing validation merely to make the new state pass.
+
+---
+
+# 29. Final implementation deliverables
+
+Upon completing the repository update, provide:
+
+1. List of files created.
+2. List of files updated.
+3. Description of schema and mechanics changes.
+4. Canonical state reconciliation report.
+5. Financial and inventory reconciliation report.
+6. Newly registered entities and relationships.
+7. Validation and test results.
+8. Remaining genuinely unresolved lore or mechanics.
+9. Updated GPT next-session handoff.
+10. Updated canonical checkpoint.
+
+Do not include unrelated ChatGPT interface discussions, assistant formatting problems or discarded drafting processes in the story chronology.
+
+Keep implementation findings separate from in-world historical events.
+
+If required information is genuinely missing, register it as unknown, unassessed or pending rather than fabricating a historical value.
+
+The final repository state must support resuming the campaign immediately from the approved checkpoint with the new Dragon Slayer rules and all recent developments.
+
+No campaign time advance.
+
+END OF CODEX IMPLEMENTATION HANDOFF.

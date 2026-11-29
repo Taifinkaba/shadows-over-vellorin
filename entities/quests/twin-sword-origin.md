@@ -4,6 +4,7 @@ type: quests
 status: active
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
   - changes/chronicles/year853-end-session.md
@@ -14,6 +15,68 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 857 Day 173 current record
+
+Preserve the entire established historical provenance of both swords.
+
+Black sword:
+
+- Legendary dragon-scale shortsword.
+- Crafted by Gareth.
+- Guardian principle.
+- Associated with Veyrathion.
+- Current damage 1d8+5.
+- Independent 150 MP reservoir.
+
+White sword:
+
+- Matching reflective frost blade.
+- Crafted by Gareth.
+- Reflection principle.
+- Associated with Iskalyth.
+- Current certified damage 1d8+3.
+- Independent 150 MP reservoir.
+- Historical ownership title remains unresolved.
+- All newly installed enhancements remain reversible.
+
+Preserve the original inscriptions:
+
+“WHEN WINTER GUARDS THE THRESHOLD...”
+
+“...ITS REFLECTION SHALL REMEMBER THE WAY.”
+
+## Current weapon enchantments
+
+Guardian's Fang II:
+
+- 15 MP.
+- Adds 2d6 cold damage to one successful melee strike within ten seconds.
+
+Reflection's Edge II:
+
+- 18 MP.
+- +5 to one opposed defensive check against incoming magic.
+
+Reflective Return:
+
+- 30 MP.
+- Following successful opposed magical defense, redirects a compatible single-target magical projectile.
+- Requires a second successful control check.
+- Does not reflect arbitrary area magic, permanent enchantments or every ancient magical effect.
+
+Twin Eclipse II:
+
+- 20 MP from each blade.
+- Stable resonance for up to 30 minutes.
+- Certified continuous combat window: five minutes.
+- +3 to one paired-blade coordination check per exchange during that combat window.
+
+No actual fusion of the two original legendary blades.
+
+Do not overwrite dormant original properties with newly installed craftsmanship.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

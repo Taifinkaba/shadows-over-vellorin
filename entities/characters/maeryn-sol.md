@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -11,6 +12,40 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Equipment:
+
+- Dreadwyrm black drake mask.
+- Draconic War Armor.
+- Dreadfang, 1d10+3.
+- Wyrmclaw Gauntlets.
+- Dragonstep Boots.
+- Crimson Abyss Mantle.
+- Essence Stabilizer.
+
+Equipment DEF contribution: +11.
+
+Equipment reserve: 120 MP.
+
+Wyrmguard: 24 MP, absorbs up to 30 damage.
+
+Essence Stabilizer: 15 MP, +3 draconic channel-control check.
+
+The stabilizer does not create essence.
+
+Appearance: dark scale armor, restrained crimson channels and short mask horns.
+
+Her natural transformed scale coloration must follow her actual donor, not the color of her armor.
+
+## Earlier and standing records
+
+## Year 857 Day 173 current record
+
+Dragon Slayer S Rank Level 33. Donor unverified. Senior instructor. Rank establishes form eligibility; individual certification, mastery, and nutrition measurements are unassessed.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -46,20 +81,20 @@ character_sheet:
   sex: null
   age: null
   role: Historical swordswoman
-  rank: null
-  level: null
+  rank: S
+  level: 7
   hp: null
-  hp_max: null
+  hp_max: 108
   mp: null
-  mp_max: null
-  defense: null
-  equipped_defense: null
-  str: null
-  dex: null
-  con: null
-  int: null
-  wis: null
-  cha: null
+  mp_max: 120
+  defense: 35
+  equipped_defense: 46
+  str: 20
+  dex: 18
+  con: 19
+  int: 14
+  wis: 18
+  cha: 16
   unspent_attributes: null
   skills:
   - Controlled swordsmanship instruction
@@ -88,6 +123,7 @@ character_sheet:
     - Precision dueling
     - Protective interception
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year852-day1-end-session.md
   character_design_profile:
@@ -119,9 +155,19 @@ character_sheet:
       cha: 12
       mp_max: 0
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Maeryn Sol, feminine-presenting,
-    humanoid. Age presentation: 31. Appearance: athletic shoulders, sun-brown complexion and short black hair.
-    Clothing and posed props: fitted russet dueling jacket and a practical sword. Three-quarter stance, unobstructed
-    face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props
-    are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location
-    clues.'
+    humanoid. Age presentation: 31. Appearance: athletic shoulders, sun-brown complexion and short black
+    hair. Clothing and posed props: fitted russet dueling jacket and a practical sword. Three-quarter
+    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
+    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
+    props: Dreadwyrm kit: dark scale armor, restrained crimson channels and short black-drake mask horns.
+    Her natural transformed scale coloration is unverified. Preserve the established face and physique.'
+  dragon_slayer:
+    rank: S
+    level: 33
+    donor: null
+    role: Senior instructor
+    individual_form_certification: null
+    mastery: null
+    nutritional_reserve_percent: null
 ```

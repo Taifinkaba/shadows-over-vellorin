@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -17,6 +18,12 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - changes/chronicles/year848-day137-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Chief Commercial Steward. Aldric Fairborne manages the main estate, Marianne Goldmere Crownway, and Darius Seabrook Westwind and maritime coordination.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

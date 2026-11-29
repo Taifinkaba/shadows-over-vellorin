@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
@@ -12,6 +13,36 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Preserve all previously established mastered disciplines.
+
+New or recently developed mastery states:
+
+| Discipline | Mastery |
+|---|---|
+| Sovereign Passive Mana Assimilation | 5/5 |
+| Mana Siphoning | 5/5 |
+| Parallel Arcane Preparation | 5/5 |
+| Autonomous Casting Coordination | 5/5 |
+| Advanced Cryomancy | 5/5 |
+| Dual-Runeblade Swordsmanship | 5/5 |
+| Advanced Defensive Combat | 5/5 |
+| Combat Countermagic | 5/5 |
+| Blackscale Sovereign Combat Method | 5/5 |
+| Sovereign Regalia Integration | 5/5 |
+| Sovereign Thought Acceleration | 5/5 |
+| Draconic Resonance | 5/5 |
+| Caelrix Bond | 5/5 |
+| Defensive Synchronization | 5/5 |
+| Chronal Theory | 4/5 |
+
+Preserve original mastery tracks, including Independent Dual-Mind 3/3, Mental Magic 5/5, Advanced Runecrafting 5/5, Guardian Interposition 3/3, Dual-casting 5/5, Sacred Healing Theory 3/3 and Mana Efficiency 5/5.
+
+The upgraded Sovereign Regalia introduces new individual enchantments. Do not automatically assume every newly installed enchantment is individually mastered merely because integration of the equipment system is mastered.
+
+## Earlier and standing records
 
 ## Year 848, Suncrest 262 update
 

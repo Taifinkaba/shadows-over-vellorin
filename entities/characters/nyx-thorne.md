@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -18,6 +19,39 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Guild rank S, general level 6.
+
+Last registered pre-Level-6 resources: 70 HP, 160 personal MP.
+
+Equipped DEF: 36.
+
+Equipment reserve: 80 MP.
+
+Equipment:
+
+- Nightowl mask.
+- Nocturnal Hunter Armor.
+- Silent Feather Cloak.
+- Hollowmoon Longbow, 1d8+3.
+- Twin Nighttalon Daggers, 1d4+2 each.
+- Whisperstep Boots.
+- Precision Hunter Gloves.
+- Guardian Link paired with Ember.
+
+Owl's Vigil: 10 MP, five-minute enhanced low-light perception.
+
+Silent Passage: 12 MP, +3 stealth check.
+
+Nighttalon Mark: 14 MP, +2 ranged attack check against visible target.
+
+Giant-Foe Evasion: 5/5.
+
+Appearance: charcoal lightweight armor, owl mask, dark silver feather patterns and restrained violet details.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -82,14 +116,14 @@ character_sheet:
   sex: null
   age: null
   role: Scout, infiltrator, negotiator and companion caretaker
-  rank: A+
-  level: 5
+  rank: S
+  level: 6
   hp: null
   hp_max: 70
   mp: null
   mp_max: 160
   defense: 28
-  equipped_defense: null
+  equipped_defense: 36
   str: 12
   dex: 20
   con: 15
@@ -105,7 +139,8 @@ character_sheet:
   personal_cash: null
   relationships:
     bonded_wolf: ember
-  assessment: Day 458 guild measurements; current HP and MP unverified
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
+    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Independent scout; Ember is her wolf
   historical_pools:
     date: Day 10
@@ -125,6 +160,7 @@ character_sheet:
     - Route reconnaissance
     - Animal handling
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - entities/characters/nyx-thorne.md
   - archive/legacy-modules/people/02-i-character-registry-party-family-wolves.md
@@ -150,10 +186,12 @@ character_sheet:
     - 'Route reconnaissance: practical proficiency for roleplay and assessment.'
     portrait_reference: artwork/player-cards/nyx-thorne.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Nyx Thorne, feminine-presenting,
-    humanoid. Age presentation: 30. Appearance: lithe scout with a sharp gaze and weather-ready posture. Clothing
-    and posed props: layered travel leathers and trail clothing. Match the established face, build, colors and
-    costume in artwork/player-cards/nyx-thorne.png if supplied as a reference image. Three-quarter stance, unobstructed
-    face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props
-    are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location
-    clues.'
+    humanoid. Age presentation: 30. Appearance: lithe scout with a sharp gaze and weather-ready posture.
+    Clothing and posed props: layered travel leathers and trail clothing. Match the established face,
+    build, colors and costume in artwork/player-cards/nyx-thorne.png if supplied as a reference image.
+    Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic
+    fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects,
+    hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe
+    and props: Nightowl kit: lightweight charcoal armor, owl mask, dark silver feather patterns, restrained
+    violet accents and a Hollowmoon Longbow. Preserve the established face and physique.'
 ```

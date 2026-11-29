@@ -122,6 +122,11 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "ancient-dragon-temple",
       "source_ref": "entities/quests/ancient-dragon-temple.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "recognition-of-the-confluence",
+      "source_ref": "entities/quests/recognition-of-the-confluence.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

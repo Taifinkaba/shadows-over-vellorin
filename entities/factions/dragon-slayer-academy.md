@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -15,6 +16,108 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Location: Greyhaven Valley.
+
+DSI is NOT located on Theron's Commercial Estate.
+
+Travel is required.
+
+Leadership:
+
+- Master Beren.
+- Vaeltharion, independent dragon mentor.
+- Maeryn, advanced combat instructor.
+- Existing senior instructors and qualified disciples.
+
+Latest enrollment:
+
+| Registry | Count |
+|---|---:|
+| Students | 104 |
+| Confirmed Guild adventurers | 78 |
+| Initiated Dragon Slayers | 13 |
+| A Rank Dragon Slayers | 6 |
+
+Newer unnamed adult recruits and Guild qualifiers require individual registration.
+
+Do not assign arbitrary names and biographies to historical recruits as though previously established.
+
+## Financial policy
+
+Students receive their eligible net mission proceeds after Guild deductions.
+
+DSI receives a 25% tithe.
+
+Students retain the remaining 75%.
+
+The academy is intended to be self-sustaining.
+
+Students should actively invest in appropriate equipment, skills, travel resources and professional development.
+
+Current independent academy treasury: **35,892.5 GP**.
+
+Current aggregate student savings: **103,040.5 GP**.
+
+Neither belongs to Theron's personal treasury.
+
+## DSI equipment certification
+
+Y857 D73 development program:
+
+- Total 13,000 GP.
+- Theron grant: 8,000 GP.
+- DSI contribution: 5,000 GP.
+- Materials: 11 A-grade intact scales and 33 fragments.
+
+Certified improvements:
+
+| Disciple | Equipment improvement |
+|---|---|
+| Elias | +2 equipped DEF |
+| Kaela | +1 ranged attack |
+| Gorren | +4 equipped DEF |
+| Nessa | +3 protective casting checks |
+| Talia | +2 equipped DEF |
+| Rowan | +3 equipped DEF |
+| Garran | +1 weapon damage |
+| Marielle | +1 ranged attack |
+| Aren | +2 essence control checks |
+| Riven | +2 equipped DEF |
+| Selene | +2 protective casting checks |
+
+Do not stack these against already updated equipment totals twice.
+
+Darian and Elira possess foundational equipment; numerical bonuses unassessed.
+
+## Independent mission record
+
+Windscar Crossing:
+
+- Senior team: Elias, Kaela, Gorren, Nessa.
+- Seven surveyors rescued.
+- No fatalities.
+- No direct Theron intervention required.
+- Gross reward 16,000 GP.
+- Deductions and mission expenses 2,000 GP.
+- Eligible student net proceeds 14,000 GP.
+- Included in the DSI financial period totaling 24,000 GP eligible net student proceeds.
+
+This mission does not belong in Theron's main expedition treasury.
+
+```dsi-current-counts
+{
+  "enrollment": 104,
+  "confirmed_guild": 78,
+  "initiated_dsi": 13,
+  "a_rank": 6,
+  "individual_roster_complete": false
+}
+```
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -292,7 +395,7 @@ The independent academy is at [Greyhaven Valley](../locations/greyhaven-valley.m
 
 Six of 16 applicants were admitted, five waitlisted, and five withdrew or were not accepted. Current roster follows. Guild rank, general level, academy membership and Dragon Slayer progression are distinct.
 
-```dsi-roster
+```dsi-roster-day145
 {
   "elias-renn": {
     "guild_rank": "E",

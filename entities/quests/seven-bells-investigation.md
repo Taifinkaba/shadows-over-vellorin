@@ -4,11 +4,18 @@ type: quests
 status: active
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day137-end-session.md
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Existing Seven Bells evidence and safeguards remain separate from the authenticated Seven Horizons waymarks and Confluence authorization.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

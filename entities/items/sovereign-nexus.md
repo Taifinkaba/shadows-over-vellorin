@@ -4,11 +4,156 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Latest certified staff configuration.
+
+Earlier development sequence:
+
+- Mark IX: 3,500 MP, 120 MP/hour.
+- Mark X: 4,000 MP, 140 MP/hour.
+- Mark XI: 4,500 MP, 160 MP/hour, seven modules.
+- Mark XI-B: 4,500 MP, 200 MP/hour.
+- Mark XII: 6,000 MP, 400 MP/hour, nine modules.
+
+Preserve earlier versions as historical equipment configurations, not separate simultaneous staffs.
+
+## Current specifications
+
+| Property | Value |
+|---|---|
+| Capacity | 6,000 MP |
+| Direct ambient collection | 400 MP/hour |
+| Enchantment modules | 9 |
+| Ordinary established spell efficiency | 40% discount |
+| Caelrix bond | 5/5 |
+| Defensive Synchronization | 5/5 |
+| Autonomous active actions | One per exchange |
+| Independent concentration | One effect |
+
+### Installed modules
+
+1. Reservoir
+2. Chronal Conduit
+3. Draconic Conduit
+4. Vitality Conduit
+5. Cognitive Conduit
+6. Combat Conduit
+7. Distribution Conduit
+8. Autonomous Regulation
+9. Assimilation Interface
+
+Preserve existing staff identity, construction history and Caelrix's independent residence.
+
+## Bidirectional Sovereign Mana Circuit
+
+| Transfer | Current certified rate |
+|---|---:|
+| Ambient to personal | 54 MP/sec |
+| Ambient directly to staff | 400 MP/hour |
+| Personal to staff | 600 MP/min |
+| Staff to personal, ordinary | 60 MP/min |
+| Staff to personal, emergency combat | 60 MP/exchange |
+| Staff to auxiliary equipment | 60 MP/min combined |
+
+Personal-to-staff charging is available in safe charging conditions during travel and rest.
+
+It is not yet certified during active exchanges of blows.
+
+All transfers are 1:1 energy transfers. Subtract from the sending reservoir and add to the receiving reservoir.
+
+Do not count transfers as newly generated mana.
+
+Automatically stop when the receiving reservoir is full, the source is depleted or a configured safety threshold is reached.
+
+Direct staff ambient collection and Theron's personal ambient collection may operate simultaneously if environmental supply supports both.
+
+A fully depleted staff can recover in approximately ten minutes through Theron's personal-to-staff charging pathway alone.
+
+## Caelrix's autonomous spell permissions
+
+| Spell | Staff MP |
+|---|---:|
+| Frost Lance | 5 |
+| Rune Barrier | 8 |
+| Minor Restoration | 11 |
+| Deep Mend | 17 |
+| Frost Bastion | 18 |
+| Kinetic Aegis | 20 |
+| Greater Healing | 21 |
+| Greater Rune Barrier | 24 |
+| Arcane Severance | 24 |
+| Regenerative Weave | 32 |
+| Deep Restoration | 36 |
+| Master Restoration Weave | 48 |
+| Winterglass Aegis | 38 |
+| Blackscale's Final Intercession | 60 |
+
+Total: 14 certified autonomous spells.
+
+Greater Healing restores up to 45 HP, capped at actual missing health.
+
+Use original registered effects for restoration spells.
+
+Do not invent additional healing values for spells whose existing effects require verification.
+
+Caelrix prioritizes immediate protection, appropriate restoration, emergency replenishment, interruption and authorized offense.
+
+He is a companion with agency, not an unlimited automatic casting machine.
+
+```nexus-specification
+{
+  "mark": "XII",
+  "capacity_mp": 6000,
+  "direct_collection_mp_hour": 400,
+  "ordinary_discount_percent": 40,
+  "modules": [
+    "Reservoir",
+    "Chronal Conduit",
+    "Draconic Conduit",
+    "Vitality Conduit",
+    "Cognitive Conduit",
+    "Combat Conduit",
+    "Distribution Conduit",
+    "Autonomous Regulation",
+    "Assimilation Interface"
+  ],
+  "circuits": {
+    "personal_to_staff_mp_min": 600,
+    "staff_to_personal_mp_min": 60,
+    "staff_to_personal_combat_mp_exchange": 60,
+    "staff_to_aux_combined_mp_min": 60,
+    "transfer_ratio": 1
+  },
+  "autonomous_spells_final_staff_mp": {
+    "Frost Lance": 5,
+    "Rune Barrier": 8,
+    "Minor Restoration": 11,
+    "Deep Mend": 17,
+    "Frost Bastion": 18,
+    "Kinetic Aegis": 20,
+    "Greater Healing": 21,
+    "Greater Rune Barrier": 24,
+    "Arcane Severance": 24,
+    "Regenerative Weave": 32,
+    "Deep Restoration": 36,
+    "Master Restoration Weave": 48,
+    "Winterglass Aegis": 38,
+    "Blackscale's Final Intercession": 60
+  },
+  "active_actions_per_exchange": 1,
+  "separate_concentration_slots": 1
+}
+```
+
+## Earlier and standing records
 
 ## Year 848, Suncrest 262 update
 

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - archive/legacy-modules/codex/02-system-2-character-inventory-mechanics-ledger.md
@@ -12,6 +13,178 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Preserve the entire original spellbook.
+
+Register the following newer spells with their individual costs, limitations and mastery.
+
+All listed staff tariffs are final.
+
+Do not apply another 40% discount to an already established staff tariff.
+
+Where a personal-only tariff has not been certified, do not reverse-engineer one automatically.
+
+## Previously acquired advanced spells
+
+| Spell | Staff MP | Latest established mastery |
+|---|---:|---|
+| Frost Bastion | 18 | 3/5 |
+| Shatter Lance | 22 | 3/5 |
+| Winter Dominion | 26 | 3/5 |
+| Runic Parry | 16 | 5/5 |
+| Kinetic Aegis | 20 | 3/5 |
+| Arcane Severance | 24 | 5/5 |
+| Glacial Bulwark | 34 | 3/5 |
+| Rimebrand | 28 | 3/5 |
+| Winterglass Aegis | 38 | 5/5 |
+| Boreal Crescent | 30 | 3/5 |
+| White Citadel | 42 | 4/5 |
+| Glacial Sovereignty | 52 | 4/5 |
+| Blackscale's Winterfang | 44 | 4/5 |
+| Sovereign Frost Arsenal | 60 | 4/5 |
+| Severance Field | 56 | 3/5 |
+| Sovereign Glacial Dominion | 54 | 1/5 |
+| Blackscale's Final Intercession | 60 | 1/5 |
+
+Retain higher verified mastery if already present in the repository.
+
+## Spell mechanics
+
+Frost Bastion: 18 staff MP; self or nearby protected location within 20 feet; up to 30 seconds, concentration; absorbs 20 damage.
+
+Shatter Lance: 22 staff MP; range 60 feet; 3d8 cold damage on successful hit.
+
+Winter Dominion: 26 staff MP; 20-foot-radius area within 60 feet; 30 seconds, concentration; DC 18 mobility resistance.
+
+Runic Parry: 16 staff MP; +4 to one opposed physical parry exchange.
+
+Kinetic Aegis: 20 staff MP; absorbs up to 25 damage from one physical impact.
+
+Arcane Severance: 24 staff MP; range 40 feet; opposed magical check to interrupt one ongoing hostile spell. Does not automatically destroy permanent enchantments or ancient artifacts.
+
+Glacial Bulwark: 34 staff MP; controlled crystalline obstruction. Preserve the established detailed spell definition if available.
+
+Rimebrand: 28 staff MP; weapon frost channeling. Preserve established damage and duration records. Do not fabricate missing details.
+
+Winterglass Aegis: 38 staff MP; self or adjacent ally; directional layered crystalline defense; absorbs up to 40 damage; 45 seconds, concentration.
+
+Boreal Crescent: 30 staff MP; 30-foot forward cone; 3d8 cold damage, halved on successful DC 19 mobility save; requires wielded blade and free movement.
+
+White Citadel: 42 staff MP; centered within 20 feet; 10-foot-radius enclosure; 45 shared absorption; 60 seconds, concentration.
+
+Glacial Sovereignty: 52 staff MP; range 60 feet; 25-foot-radius controlled crystalline terrain; 60 seconds, concentration; DC 20 mobility resistance; up to three temporary ice obstacles with 15 absorption each.
+
+Blackscale's Winterfang: 44 staff MP; adds 4d6 cold damage to one successful Runeblade strike within ten seconds.
+
+Sovereign Frost Arsenal: 60 staff MP; three suspended crystalline projectiles; 2d8 cold damage each; range 60 feet; 30 seconds, concentration; one projectile release per casting action.
+
+Severance Field: 56 staff MP; 15-foot-radius area; 30 seconds, concentration; maximum three interruption attempts; each requires a separate reaction and opposed magical check.
+
+Sovereign Glacial Dominion: 90 personal MP or 54 staff MP; 30-foot-radius area within 90 feet; 60 seconds, concentration; DC 22 mobility resistance; up to four crystalline obstacles with 20 absorption each.
+
+Blackscale's Final Intercession: 100 personal MP or 60 staff MP; self or one ally within 30 feet; absorbs up to 65 damage from one incoming physical or magical impact; one reaction.
+
+## Combat limitations
+
+- Rimebrand, Guardian's Fang and Blackscale's Winterfang do not stack elemental damage on the same strike.
+- Different protective layers cannot absorb the same damage more than once.
+- Concentration rules remain applicable.
+- Caelrix's concentration is independent of Theron's.
+- Raze and Aegis do not provide unlimited extra casting actions.
+
+```advanced-spells
+{
+  "Frost Bastion": {
+    "staff_mp": 18,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Shatter Lance": {
+    "staff_mp": 22,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Winter Dominion": {
+    "staff_mp": 26,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Runic Parry": {
+    "staff_mp": 16,
+    "mastery": 5,
+    "personal_mp": null
+  },
+  "Kinetic Aegis": {
+    "staff_mp": 20,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Arcane Severance": {
+    "staff_mp": 24,
+    "mastery": 5,
+    "personal_mp": null
+  },
+  "Glacial Bulwark": {
+    "staff_mp": 34,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Rimebrand": {
+    "staff_mp": 28,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Winterglass Aegis": {
+    "staff_mp": 38,
+    "mastery": 5,
+    "personal_mp": null
+  },
+  "Boreal Crescent": {
+    "staff_mp": 30,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "White Citadel": {
+    "staff_mp": 42,
+    "mastery": 4,
+    "personal_mp": null
+  },
+  "Glacial Sovereignty": {
+    "staff_mp": 52,
+    "mastery": 4,
+    "personal_mp": null
+  },
+  "Blackscale's Winterfang": {
+    "staff_mp": 44,
+    "mastery": 4,
+    "personal_mp": null
+  },
+  "Sovereign Frost Arsenal": {
+    "staff_mp": 60,
+    "mastery": 4,
+    "personal_mp": null
+  },
+  "Severance Field": {
+    "staff_mp": 56,
+    "mastery": 3,
+    "personal_mp": null
+  },
+  "Sovereign Glacial Dominion": {
+    "staff_mp": 54,
+    "mastery": 1,
+    "personal_mp": 90
+  },
+  "Blackscale's Final Intercession": {
+    "staff_mp": 60,
+    "mastery": 1,
+    "personal_mp": 100
+  }
+}
+```
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

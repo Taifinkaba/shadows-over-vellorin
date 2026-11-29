@@ -4,9 +4,40 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Current established friendly relationships and acquaintances: 16.
+
+1. Vaeltharion
+2. Aurelith
+3. Tharosyn
+4. Rhavoryx
+5. Sylmerath
+6. Veyrathion
+7. Iskalyth
+8. Ignivar
+9. Somnerys
+10. Eryndra
+11. Nerathys
+12. Caerunth
+13. Thundrakar
+14. Terragorn
+15. Vaeloria
+16. Nocthyr
+
+Preserve distinct identities. Do not merge similarly named dragons.
+
+Aurelith and Aurelyth are not automatically the same dragon.
+
+
+Retain voluntary independent friendships and all prior dragon records.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

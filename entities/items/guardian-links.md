@@ -4,9 +4,41 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Current version: Guardian Links Mark V.
+
+| Property | Current |
+|---|---|
+| Ordinary unobstructed communication | 5 km |
+| Tracking | 10 km |
+| Shade equipment reserve | 120 MP |
+| Ember equipment reserve | 120 MP |
+| Automatic emergency ward | 20 MP cost, 25 absorption |
+| Emergency ward recovery interval | 60 seconds |
+
+Preserve vital warnings and paired communication.
+
+Automatic healing and emergency teleportation remain unverified unless supported by an earlier distinct certified mechanism.
+
+No resurrection.
+
+Shade: bond 3/5.
+
+Ember: bond 5/5; associated with Nyx.
+
+Alpha: unbound; voluntarily accepts removable protective harness.
+
+Aurelion: last established bond 4/5; current equipment requires assessment.
+
+Do not invent missing animal locations, new bonds or companion ownership changes.
+
+## Earlier and standing records
 
 # Guardian Links collars and bracelets
 

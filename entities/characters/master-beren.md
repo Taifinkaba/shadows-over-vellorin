@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -11,6 +12,12 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/character-reference-design-approval.md
 ---
+
+## Year 857 Day 173 current record
+
+Independent DSI management in Greyhaven Valley. The current reported counts are 104 enrolled and 78 confirmed Guild adventurers. Complete individual records remain pending.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

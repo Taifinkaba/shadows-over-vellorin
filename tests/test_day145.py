@@ -1,6 +1,5 @@
 """Regression coverage for the player-approved Sovereign Legacy endpoint."""
 from copy import deepcopy
-import json
 from pathlib import Path
 import re
 import unittest
@@ -11,12 +10,15 @@ from scripts.validate import ValidationError, read_json, validate, validate_stat
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+session_day145_archive = 'archive/checkpoints/year853-day145'
 
 
 class Day145Tests(unittest.TestCase):
     def setUp(self):
-        self.state = read_json(ROOT / 'state/checkpoint.json')
-        self.ledger = read_json(ROOT / 'state/finance-ledger.json')
+        self.state = read_json(ROOT / (session_day145_archive + '.json'))
+        self.ledger = read_json(ROOT / (session_day145_archive + '-finance-ledger.json'))
+        self.academy = read_json(ROOT / (session_day145_archive + '-dsi-finance-ledger.json'))
+        self.registries = read_json(ROOT / (session_day145_archive + '-dsi-registries.json'))
 
     def test_endpoint_and_structured_owners_agree(self):
         self.assertIn('checkpoint valid', validate(ROOT))
@@ -48,11 +50,11 @@ class Day145Tests(unittest.TestCase):
             ledger = deepcopy(self.ledger)
             mutation(ledger)
             with self.assertRaises(ValidationError):
-                session_day145.validate_finances(ROOT, self.state, ledger)
+                session_day145.validate_finances(ROOT, self.state, ledger, academy=self.academy, live_registries=self.registries)
 
     def test_academy_balances_and_eligibility(self):
         path = ROOT / 'state/dsi-finance-ledger.json'
-        ledger = read_json(path)
+        ledger = deepcopy(self.academy)
         reconciliation = ledger['sovereign_legacy_reconciliation']
         self.assertEqual(sum(reconciliation['individual_balances_cp'].values()), 223050)
         self.assertEqual(reconciliation['settlements'][-1]['closing_cp'], 154750)
@@ -82,8 +84,7 @@ class Day145Tests(unittest.TestCase):
             self.assertIsNone(mira[key])
         self.assertNotIn('dragon_slayer', mira)
         self.assertNotIn('unassessed_stat_proposal', mira['character_design_profile'])
-        text = (ROOT / 'entities/mechanics/way-of-the-dragon.md').read_text()
-        registry = json.loads(re.search(r'```dragon-slayer-registry\n(.*?)\n```', text, re.S)[1])
+        registry = self.registries['disciples']
         self.assertEqual(len(registry), 6)
         self.assertTrue(all(row['rank'] == 'F' and 1 <= row['level'] <= 5 for row in registry.values()))
-        session_day145.validate_registries(ROOT)
+        session_day145.validate_registries(ROOT, archived=self.registries)

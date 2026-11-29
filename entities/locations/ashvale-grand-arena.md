@@ -4,11 +4,119 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day365-end-session.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+## Year 856 Grand Festival
+
+Preserve the existing detailed festival record.
+
+Nine Dragon Slayers fought Blackscale.
+
+Theron won with 12/120 HP remaining.
+
+## Year 857 Grand Festival
+
+Dates: Days 21–25.
+
+Settlement: Day 26.
+
+Established capacity: 1,800 admissions per session.
+
+Total cumulative session admissions: 52,200.
+
+Ticket tiers:
+
+- General 5 GP, dragon 10 GP.
+- Reserved 10 GP, dragon 20 GP.
+- Premium 20 GP, dragon 30 GP.
+- Designated finals surcharge 5 GP.
+
+Ordinary sessions: 20.
+
+Dragon sessions: 6.
+
+Ordinary finals: 2.
+
+Dragon final: 1.
+
+Ticket receipts: 502,500 GP.
+
+Other receipts: 40,000 GP.
+
+Total receipts: 542,500 GP.
+
+Total expenses including preparation: 43,220 GP.
+
+Net profit: 499,280 GP.
+
+Preserve medical supervision, wards, childcare, staff, guards, theatre, vendor shares, campsites and separate outdoor dragon grounds.
+
+## Tournament champions
+
+- Jousting: Sir Edric Hawthorne.
+- Gladiatorial combat: Maeryn.
+- Swordsmanship: Aric.
+- Precision archery: Nyx.
+- Defensive endurance: Garrick.
+- Arcane precision: Seraphine.
+- Adventurer championship: Blackscale.
+- Team championship: Night Menagerie.
+- Arcane championship: Blackscale.
+- Guild championship: Caelthorne team.
+- Mercenary championship: Iron Banner.
+- DSI individual: Kaela.
+- DSI defensive: Gorren.
+- DSI support: Nessa.
+- Ancient strategy: Aurelith.
+
+Grand Dragon Championship:
+
+Blackscale defeated Vaeltharion 3–2 in controlled objective competition.
+
+This does not establish superiority in unrestricted ancient-dragon combat.
+
+## Year 857 annual founder battle
+
+Blackscale fought eleven DSI Dragon Slayers.
+
+Result: Blackscale victory.
+
+Remaining HP: 24/120.
+
+Actual HP damage sustained: 96.
+
+No fatalities or outside combat assistance.
+
+Damage attribution:
+
+- Elias 17.
+- Kaela 21.
+- Gorren 16.
+- Nessa 0.
+- Talia 11.
+- Rowan 10.
+- Garran 7.
+- Marielle 6.
+- Aren 4.
+- Riven 4.
+- Selene 0.
+
+Support roles are not measured solely by direct damage.
+
+The newly approved Dragon Form system was not active in this historical narrated battle. Preserve the result without retroactively inventing transformation usage.
+
+Future annual battles must account for certified Dragon Forms, natural defenses, lineage abilities, metabolic costs and upgraded equipment.
+
+No bards or external combat assistance.
+
+## Earlier and standing records
 
 # Ashvale Grand Arena
 
