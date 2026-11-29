@@ -4,6 +4,7 @@ type: quests
 status: completed
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/legacy-modules/codex/03-system-3-quests-consequences-faction-clocks.md
 - archive/legacy-modules/codex/11-v1-5-final-cross-session-verification-audit-out-of-world-no-gamep.md
@@ -11,6 +12,12 @@ source_refs:
 - changes/chronicles/year848-day137-end-session.md
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+V-9 controller remains unresolved. The voluntarily authenticated testimony and Lyanna’s completed restoration remain established.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

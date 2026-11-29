@@ -7,6 +7,7 @@ checkpoint_values:
   world.vaeltharion_chains_attached: 0
   world.protective_anchors_retained: 7
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -22,6 +23,12 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Voluntary donor to thirteen registered DSI disciples. Retains independent agency. Original entity establishes black-steel/silver-frost scales and amber eyes. Individual lineage spell certification remains separate from donor appearance.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

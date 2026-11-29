@@ -1,0 +1,177 @@
+{
+  "schema_version": 6,
+  "date": "Year 853 Day 145",
+  "time": "20:05",
+  "location": "Theron's Commercial Estate",
+  "theron": {
+    "hp": 108,
+    "hp_max": 108,
+    "mp": 420,
+    "mp_max": 420,
+    "defense": 46,
+    "rank": "S+",
+    "level": 7,
+    "str": 14,
+    "dex": 20,
+    "con": 19,
+    "int": 21,
+    "wis": 20,
+    "cha": 20,
+    "unspent_attributes": 2
+  },
+  "money": {
+    "total_gp_sp": "288928gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Controlled treasury reconciled through Day 145. Purse and account allocations unverified.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "PAUSED",
+  "source": "changes/chronicles/year853-day145-reconciliation.md",
+  "context": {
+    "safety": "Paused after Operation Sovereign Legacy in the Grand Council Hall. Expedition, family and participating leadership reunion recorded; individual attendance unverified.",
+    "companions_present": [],
+    "party_roles": {
+      "maeryn-sol": "Close combat and field partner",
+      "aric-ashvale": "Swordsmanship and investigation",
+      "lyra-moonvale": "Research, evidence and archives",
+      "garrick-vale": "Security, logistics and recovery",
+      "nyx-thorne": "Tracking and animal coordination"
+    },
+    "projects": {
+      "nexus_mana": "180/180 MP closing reading; intermediate movement and Day 28 recharge provenance unverified.",
+      "wagon_mana": "Original Sovereign Expedition Wagon 60/60 MP is historical. Current pool unknown.",
+      "equipped_defense": "Base 46; normal 49; conditional 51 with Frostguard Bracers and Night Sovereign. Actual closing wearing configuration unknown.",
+      "chronos_eye": "Approximately 19%, LOCKED.",
+      "dragon_slayer": "Theron remains uninitiated and locked. Six disciples are independently initiated.",
+      "accord": "Last verified before adoption; see Day156 historical checkpoint: Peaceful recognition and limited communication only",
+      "custody": "Last verified before adoption; see Day156 historical checkpoint: Day137 Greyvein aggregate below is historical, separate from V-9 cases; Thane/Sorn subject to independent legal review",
+      "guardian_channels": "Damaged channels remain open. E-R-7 is installed; new recognition inscription and removed VII/R evidence are distinct. Return Custodian Seven is independent and mobile; exact station unknown.",
+      "halden": "Last verified before adoption; see Day156 historical checkpoint: Rescued, free and voluntarily protected at Ashvale Estate",
+      "independent_assignments": "Current assignments in entities/mechanics/independent-assignments.md.",
+      "vanguard": "120/120 MP at the Year 852 close. Current pool unknown.",
+      "night_sovereign": "Last verified before adoption; see Day156 historical checkpoint: Completed, tested, paid515gp; reserved scale consumed once",
+      "maternal_healing": "Last verified before adoption; see Day156 historical checkpoint: Mastery5/5; Deep Restoration36MP, Regenerative Weave32MP, Master Restoration Weave48MP; prior limits/no resurrection",
+      "healing_springs": "4/5 research assessment. Clinical efficacy and final mastery unverified.",
+      "briarstone_repairs": "Player-confirmed completed by Year848 Suncrest45 Day165;26gp already reconciled in endpoint, not lodge expansion.",
+      "lodge_supply_wagon": "80/80 MP at the Year 852 close. Current pool unknown.",
+      "witness": "Original testimony recovered; Valeth captured alive; Ashvale inquiry reopened; Darian Kestrel unresolved.",
+      "forgotten_watchpost": "Isolated, shutter closed and concealed arch unopened; outer passage repaired for 54 gp. Defensive witnessing protocol active.",
+      "ashvale_lodge": "Sovereign Vault constructed; Night Menagerie five minor masks certified v1.1; existing operations continue.",
+      "commercial_estate": "Six additional shield obelisks completed and tested by Day 15. Observed dragon tournament handled within documented conditions.",
+      "recurring_events": "Year 853 Grand Festival completed. Future events require play.",
+      "festival": "Year 853 Grand Festival of Dragons complete. Theron won the adventurer tournament and Vaeltharion won the dragon tournament.",
+      "time_chamber": "Occupied limits unchanged. Day 121 unmanned: 25× stable for up to four internal hours; 30× trial aborted for instability.",
+      "vital_continuity": "Prototypes I and II explored selective treatment. Age prevention, rejuvenation and years-long living treatment unproven.",
+      "emberpear_nursery": "Planting stock acquired and protected nursery established; no maturity, harvest or revenue.",
+      "draconic_resonance": "3/5.",
+      "personal_mp": "Day 145 narrated 108/108 HP and 420/420 personal MP. Intermediate resource bridge incomplete.",
+      "healing_wing": "Six supervised beds and twelve calibrated cartridges; four concurrent patients with qualified staffing.",
+      "white_runeblade": "HC-17 through Mirror Repository documented; downstream physical custody unresolved. Gareth supplied commission diagrams.",
+      "next_playable": "Paused at Theron’s Commercial Estate Grand Council Hall, Year 853 Day 145, 8:05 PM. Next chapter awaits player choice.",
+      "sovereign_thought_acceleration": "Ten-minute throughput 12 ordinary, 21 parallel, 28 assisted. Subjective time acceleration unproven.",
+      "twin_blades": "Controlled alignment: 18s Day 65, 74s Day 78, 186s Day 124. Removable external regulator documented on Day 78; development remains experimental."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "1547gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Year 853 Day 129 corrected accounted cash, independently held. Deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Last verified before adoption: Foreign layer and FB-5 unresolved; Ashvale resonance theory unproven",
+      "Last verified before adoption: Northern Witness Index and E-R-7 unresolved",
+      "The 125 gp Day 137 to pre-arc bridge lacks itemized transactions. The separate 128 gp discrepancy was closed by player ruling without receipts.",
+      "Current supply wagon identity confirmed distinct. Historical movements and earlier wagon attribution remain unverified.",
+      "The Westbridge closing treasury reconciles. Older ordinary receipts, outstanding commitments without later confirmation, and current account allocations remain unverified.",
+      "Historical custody counts do not include the latest Ashvale inquiry or establish present placements.",
+      "Festival opening cash differs from the Suncrest 262 close; no itemized bridge.",
+      "Alaric Voss’s identity with Crown-related A. Voss is unproven; stolen covenant index remains unresolved.",
+      "Seven Horizons Waymark Register, other dragon leads and separate Crown/Witness investigations remain open.",
+      "Intervening ordinary receipts and costs, Day 264 working-funds bridge and present account allocations are unverified. Historical 20 gp provisions and 317 gp expansion treated as resolved by player ruling.",
+      "Earlier travel intervals and routes, Day 28 Nexus recharge provenance, current wagon charges and locations, and exact sword configuration remain open. See state/open-verifications.md.",
+      "Dene, Kestrel and Veyrath apprehended alive and officially transferred; later placements and legal outcomes unknown. LW-04 appendix recovered; V-9 package authenticated voluntarily. Remaining threads in state/open-verifications.md."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 49,
+    "bracers_defense_bonus": 3,
+    "staff_mp": 180,
+    "staff_mp_max": 180,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": true,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    }
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 145,
+    "historical_label": "Player-approved Day 145 endpoint. Seasonal label unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYER-APPROVED PLAYED SESSION",
+    "adoption_source_ref": "changes/chronicles/year853-day145-reconciliation.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year853-day52.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "UNKNOWN",
+      "evidence_ref": null
+    },
+    "current_equipment": {
+      "status": "UNKNOWN",
+      "evidence_ref": null,
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": "Grand Council Hall",
+    "conditional_defense": 51,
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 410,
+      "to_mp": 420,
+      "difference_mp": 10,
+      "classification": "NARRATED ENDPOINTS — INTERMEDIATE BRIDGE INCOMPLETE",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    }
+  }
+}

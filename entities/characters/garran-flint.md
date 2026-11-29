@@ -4,9 +4,16 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/session-handoffs/year853-day145-player-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Dragon Slayer C Rank Level 18. Vaeltharion lineage. Martial combat. Rank establishes form eligibility; individual certification, mastery, and nutrition measurements are unassessed.
+
+## Earlier and standing records
 
 # Garran Flint
 
@@ -48,6 +55,7 @@ character_sheet:
   recorded_context: Admitted to DSI in the Day 52–129 reconciliation window. Former
     caravan guard. Exact individual admission day and combat assessments are unverified.
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - archive/session-handoffs/year853-day145-player-handoff.txt
   image_generator_prompt: Medieval high fantasy full-body character reference for
@@ -64,4 +72,12 @@ character_sheet:
     practice_and_professional_skills:
     - Former caravan guard experience
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  dragon_slayer:
+    rank: C
+    level: 18
+    donor: vaeltharion
+    role: Martial combat
+    individual_form_certification: null
+    mastery: null
+    nutritional_reserve_percent: null
 ```

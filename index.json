@@ -3903,6 +3903,894 @@
         "year853",
         "sovereign-legacy"
       ]
+    },
+    {
+      "id": "blackscale-sovereign-regalia",
+      "type": "items",
+      "title": "Blackscale Sovereign Regalia",
+      "path": "entities/items/blackscale-sovereign-regalia.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sovereign-heart-ii",
+      "type": "items",
+      "title": "Sovereign Heart II",
+      "path": "entities/items/sovereign-heart-ii.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sovereign-commercial-and-naval-register",
+      "type": "mechanics",
+      "title": "Sovereign commercial and naval register",
+      "path": "entities/mechanics/sovereign-commercial-and-naval-register.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sovereign-fellowship",
+      "type": "factions",
+      "title": "Sovereign Fellowship",
+      "path": "entities/factions/sovereign-fellowship.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sovereign-dragon-vault",
+      "type": "items",
+      "title": "Sovereign Dragon Vault",
+      "path": "entities/items/sovereign-dragon-vault.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "recognition-of-the-confluence",
+      "type": "quests",
+      "title": "The Recognition of the Confluence",
+      "path": "entities/quests/recognition-of-the-confluence.md",
+      "status": "active",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sovereign-research-consortium",
+      "type": "factions",
+      "title": "Sovereign Research Consortium",
+      "path": "entities/factions/sovereign-research-consortium.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "night-menagerie-equipment",
+      "type": "mechanics",
+      "title": "Night Menagerie equipment",
+      "path": "entities/mechanics/night-menagerie-equipment.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "riven-ashford",
+      "type": "characters",
+      "title": "Riven Ashford",
+      "path": "entities/characters/riven-ashford.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "selene-brookward",
+      "type": "characters",
+      "title": "Selene Brookward",
+      "path": "entities/characters/selene-brookward.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "darian-mossvale",
+      "type": "characters",
+      "title": "Darian Mossvale",
+      "path": "entities/characters/darian-mossvale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elira-dawnfield",
+      "type": "characters",
+      "title": "Elira Dawnfield",
+      "path": "entities/characters/elira-dawnfield.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "tiravel",
+      "type": "locations",
+      "title": "Tiravel",
+      "path": "entities/locations/tiravel.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "northern-highlands",
+      "type": "locations",
+      "title": "Northern Highlands",
+      "path": "entities/locations/northern-highlands.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "northern-archival-station",
+      "type": "locations",
+      "title": "Northern archival station",
+      "path": "entities/locations/northern-archival-station.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "three-pillars-valley",
+      "type": "locations",
+      "title": "Three Pillars Valley",
+      "path": "entities/locations/three-pillars-valley.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "northern-protected-crossing",
+      "type": "locations",
+      "title": "Northern protected crossing",
+      "path": "entities/locations/northern-protected-crossing.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "stormspire-peaks",
+      "type": "locations",
+      "title": "Stormspire Peaks",
+      "path": "entities/locations/stormspire-peaks.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "stormspire-ward-station",
+      "type": "locations",
+      "title": "Stormspire ward station",
+      "path": "entities/locations/stormspire-ward-station.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "rootward-settlement",
+      "type": "locations",
+      "title": "Rootward Settlement",
+      "path": "entities/locations/rootward-settlement.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "ancient-rootward-observatory",
+      "type": "locations",
+      "title": "Ancient Rootward Observatory",
+      "path": "entities/locations/ancient-rootward-observatory.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elderwood-basin",
+      "type": "locations",
+      "title": "Elderwood Basin",
+      "path": "entities/locations/elderwood-basin.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "deepstone-sanctuary",
+      "type": "locations",
+      "title": "Deepstone Sanctuary",
+      "path": "entities/locations/deepstone-sanctuary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "ancient-travelers-terrace",
+      "type": "locations",
+      "title": "Ancient Traveler’s Terrace",
+      "path": "entities/locations/ancient-travelers-terrace.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "aereth",
+      "type": "locations",
+      "title": "Aereth",
+      "path": "entities/locations/aereth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "vaelcrest",
+      "type": "locations",
+      "title": "Vaelcrest",
+      "path": "entities/locations/vaelcrest.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "windscar-crossing",
+      "type": "locations",
+      "title": "Windscar Crossing",
+      "path": "entities/locations/windscar-crossing.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "suspended-sanctuary",
+      "type": "locations",
+      "title": "Suspended Sanctuary",
+      "path": "entities/locations/suspended-sanctuary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "highwind-plateau",
+      "type": "locations",
+      "title": "Highwind Plateau",
+      "path": "entities/locations/highwind-plateau.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "nareth",
+      "type": "locations",
+      "title": "Nareth",
+      "path": "entities/locations/nareth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "lake-veyl",
+      "type": "locations",
+      "title": "Lake Veyl",
+      "path": "entities/locations/lake-veyl.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "velshore",
+      "type": "locations",
+      "title": "Velshore",
+      "path": "entities/locations/velshore.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "lake-veyl-island-sanctuary",
+      "type": "locations",
+      "title": "Lake Veyl Island Sanctuary",
+      "path": "entities/locations/lake-veyl-island-sanctuary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "umbral-hollow",
+      "type": "locations",
+      "title": "Umbral Hollow",
+      "path": "entities/locations/umbral-hollow.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "crownway-property",
+      "type": "locations",
+      "title": "Crownway property",
+      "path": "entities/locations/crownway-property.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "westwind-coastal-estate",
+      "type": "locations",
+      "title": "Westwind coastal estate",
+      "path": "entities/locations/westwind-coastal-estate.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "ilyana-merrowind",
+      "type": "characters",
+      "title": "Ilyana Merrowind",
+      "path": "entities/characters/ilyana-merrowind.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elian-crestwater",
+      "type": "characters",
+      "title": "Elian Crestwater",
+      "path": "entities/characters/elian-crestwater.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sera-windweft",
+      "type": "characters",
+      "title": "Sera Windweft",
+      "path": "entities/characters/sera-windweft.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "orien-valewick",
+      "type": "characters",
+      "title": "Orien Valewick",
+      "path": "entities/characters/orien-valewick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "mereth-willowmere",
+      "type": "characters",
+      "title": "Mereth Willowmere",
+      "path": "entities/characters/mereth-willowmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "sereneth-windmere",
+      "type": "characters",
+      "title": "Sereneth Windmere",
+      "path": "entities/characters/sereneth-windmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elowen-vareth",
+      "type": "characters",
+      "title": "Elowen Vareth",
+      "path": "entities/characters/elowen-vareth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elowen-whitestone",
+      "type": "characters",
+      "title": "Elowen Whitestone",
+      "path": "entities/characters/elowen-whitestone.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "aldric-fairborne",
+      "type": "characters",
+      "title": "Aldric Fairborne",
+      "path": "entities/characters/aldric-fairborne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "marianne-goldmere",
+      "type": "characters",
+      "title": "Marianne Goldmere",
+      "path": "entities/characters/marianne-goldmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "darius-seabrook",
+      "type": "characters",
+      "title": "Darius Seabrook",
+      "path": "entities/characters/darius-seabrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "cassian-stormward",
+      "type": "characters",
+      "title": "Cassian Stormward",
+      "path": "entities/characters/cassian-stormward.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "valerius-ironwake",
+      "type": "characters",
+      "title": "Valerius Ironwake",
+      "path": "entities/characters/valerius-ironwake.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elara-mooncrest",
+      "type": "characters",
+      "title": "Elara Mooncrest",
+      "path": "entities/characters/elara-mooncrest.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "kaelen-stormtide",
+      "type": "characters",
+      "title": "Kaelen Stormtide",
+      "path": "entities/characters/kaelen-stormtide.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "roderick-blackwater",
+      "type": "characters",
+      "title": "Roderick Blackwater",
+      "path": "entities/characters/roderick-blackwater.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "mira-seawind",
+      "type": "characters",
+      "title": "Mira Seawind",
+      "path": "entities/characters/mira-seawind.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "darian-saltblade",
+      "type": "characters",
+      "title": "Darian Saltblade",
+      "path": "entities/characters/darian-saltblade.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "alistair-blacktide",
+      "type": "characters",
+      "title": "Alistair Blacktide",
+      "path": "entities/characters/alistair-blacktide.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "elric-windborne",
+      "type": "characters",
+      "title": "Elric Windborne",
+      "path": "entities/characters/elric-windborne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "helena-saltmere",
+      "type": "characters",
+      "title": "Helena Saltmere",
+      "path": "entities/characters/helena-saltmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "rennic-valewater",
+      "type": "characters",
+      "title": "Rennic Valewater",
+      "path": "entities/characters/rennic-valewater.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "isera-dawnreef",
+      "type": "characters",
+      "title": "Isera Dawnreef",
+      "path": "entities/characters/isera-dawnreef.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "maelis-starweave",
+      "type": "characters",
+      "title": "Maelis Starweave",
+      "path": "entities/characters/maelis-starweave.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "ormund-rootbinder",
+      "type": "characters",
+      "title": "Ormund Rootbinder",
+      "path": "entities/characters/ormund-rootbinder.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "edric-hawthorne",
+      "type": "characters",
+      "title": "Edric Hawthorne",
+      "path": "entities/characters/edric-hawthorne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "seraphine",
+      "type": "characters",
+      "title": "Seraphine",
+      "path": "entities/characters/seraphine.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "veyrathion",
+      "type": "creatures",
+      "title": "Veyrathion",
+      "path": "entities/creatures/veyrathion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "iskalyth",
+      "type": "creatures",
+      "title": "Iskalyth",
+      "path": "entities/creatures/iskalyth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "ignivar",
+      "type": "creatures",
+      "title": "Ignivar",
+      "path": "entities/creatures/ignivar.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "somnerys",
+      "type": "creatures",
+      "title": "Somnerys",
+      "path": "entities/creatures/somnerys.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "eryndra",
+      "type": "creatures",
+      "title": "Eryndra",
+      "path": "entities/creatures/eryndra.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "nerathys",
+      "type": "creatures",
+      "title": "Nerathys",
+      "path": "entities/creatures/nerathys.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "caerunth",
+      "type": "creatures",
+      "title": "Caerunth",
+      "path": "entities/creatures/caerunth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "thundrakar",
+      "type": "creatures",
+      "title": "Thundrakar",
+      "path": "entities/creatures/thundrakar.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "terragorn",
+      "type": "creatures",
+      "title": "Terragorn",
+      "path": "entities/creatures/terragorn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "vaeloria",
+      "type": "creatures",
+      "title": "Vaeloria",
+      "path": "entities/creatures/vaeloria.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
+    },
+    {
+      "id": "nocthyr",
+      "type": "creatures",
+      "title": "Nocthyr",
+      "path": "entities/creatures/nocthyr.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year857",
+        "sovereign-confluence"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

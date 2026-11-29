@@ -4,11 +4,18 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Independent spirit residing within the Nexus, bond 5/5. Mark XII authorizes the fourteen registered staff spells, one active magical action per exchange, one separate concentration effect, and finite certified transfer functions. Diagnostics do not consume the active action. See the [staff owner](../items/sovereign-nexus.md).
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

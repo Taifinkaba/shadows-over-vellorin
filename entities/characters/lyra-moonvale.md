@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -17,6 +18,41 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day137-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Guild rank S, general level 6.
+
+Last registered pre-Level-6 resources: 68 HP, 190 personal MP.
+
+Equipped DEF: 35.
+
+Astral Conduit II: 600 MP capacity, 30 MP/hour recovery.
+
+Equipment:
+
+- Moonmoth mask.
+- Lunar Veil Robes.
+- Mothwing Mantle.
+- Astral Conduit II.
+- Lunar Heart Amulet.
+- Moonthread Bracelets.
+- Runic Healer Gloves.
+- Expanded medical and diagnostic kit.
+
+Lunar Sanctuary: 24 MP, absorbs up to 30 damage around patient.
+
+Mothwing Focus: 12 MP, +3 concentration-maintenance check.
+
+Astral Diagnostic: 8 MP, examines accessible magical instability.
+
+Coordinated Barrier Casting: 5/5.
+
+Appearance: midnight robes, dark violet textiles, silver moth-wing embroidery.
+
+Do not assign Theron's staff discount to Lyra.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -74,14 +110,14 @@ character_sheet:
   sex: null
   age: null
   role: Healer and expedition companion
-  rank: A+
-  level: 5
+  rank: S
+  level: 6
   hp: null
   hp_max: 68
   mp: null
   mp_max: 190
   defense: 27
-  equipped_defense: null
+  equipped_defense: 35
   str: 10
   dex: 15
   con: 14
@@ -98,7 +134,8 @@ character_sheet:
   mount: null
   personal_cash: null
   relationships: null
-  assessment: Day 458 guild measurements; current HP and MP unverified
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
+    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Halden’s care and Healing Springs research
   historical_pools:
     date: Day 10
@@ -120,6 +157,7 @@ character_sheet:
     ability_boundary: Barrier casting training and conduit operation are recorded. No individual new
       spell or automatic healing is granted.
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - entities/characters/lyra-moonvale.md
   - archive/legacy-modules/people/02-i-character-registry-party-family-wolves.md
@@ -144,10 +182,12 @@ character_sheet:
     - 'Coordinated Barrier Casting: use the recorded training and existing spell limits.'
     portrait_reference: artwork/player-cards/lyra-moonvale.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Lyra Moonvale, feminine-presenting,
-    humanoid. Age presentation: 33. Appearance: calm, attentive healer with practical expedition posture. Clothing
-    and posed props: healer’s traveling layers and organized field supplies. Match the established face, build,
-    colors and costume in artwork/player-cards/lyra-moonvale.png if supplied as a reference image. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
-    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 33. Appearance: calm, attentive healer with practical expedition posture.
+    Clothing and posed props: healer’s traveling layers and organized field supplies. Match the established
+    face, build, colors and costume in artwork/player-cards/lyra-moonvale.png if supplied as a reference
+    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop,
+    realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
+    spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant
+    use this wardrobe and props: Moonmoth kit: midnight robes, dark-violet fabric, silver moth-wing embroidery
+    and Astral Conduit II. Preserve the established face and physique.'
 ```

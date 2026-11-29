@@ -1,15 +1,15 @@
 {
-  "schema_version": 10,
+  "schema_version": 11,
   "as_of": {
-    "date": "Year 853 Day 145",
-    "annual_day": 145,
+    "date": "Year 857 Day 173",
+    "annual_day": 173,
     "season": null,
-    "time": "20:05",
-    "location": "Theron's Commercial Estate",
+    "time": "20:15",
+    "location": "Ashvale Lodge, Theron’s Commercial Estate",
     "session_status": "PAUSED"
   },
-  "source": "changes/chronicles/year853-day145-reconciliation.md",
-  "qualification": "Player-approved Day 145 reconciliation. Earlier periods and independent accounts remain separate.",
+  "source": "changes/chronicles/year857-day173-sovereign-confluence.md",
+  "qualification": "Reported Day 173 cash. Latest transaction window reconciles to the supplied opening. Older unitemized history stays open.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,30 +18,23 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 853 Day 145",
-      "annual_day": 145,
+      "date": "Year 857 Day 173",
+      "annual_day": 173,
       "season": null,
-      "time": "20:05",
-      "location": "Theron's Commercial Estate",
+      "time": "20:15",
+      "location": "Ashvale Lodge, Theron’s Commercial Estate",
       "session_status": "PAUSED"
     },
-    "total_cp": 28892800,
-    "source_ref": "changes/chronicles/year853-day145-reconciliation.md",
-    "classification": "RECONCILED CONTROLLED TREASURY"
+    "total_cp": 191564300,
+    "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+    "classification": "REPORTED PLAYED ENDPOINT"
   },
   "bridge": {
-    "opening_cp": 27571800,
-    "settlement_balances_cp": {
-      "71": 27867300,
-      "100": 28304300,
-      "145": 28892800
-    },
-    "gross_guild_cp": 1225000,
-    "guild_commissions_cp": 122500,
-    "expedition_expenses_cp": 59000,
-    "estate_net_transfers_cp": 458000,
-    "net_gain_cp": 1321000,
-    "closing_cp": 28892800
+    "opening_cp": 190257300,
+    "closing_cp": 191564300,
+    "net_gain_cp": 1307000,
+    "prior_implemented_total_cp": 28892800,
+    "prior_bridge_verified": false
   },
   "account_verifications": [],
   "transactions": [
@@ -3516,12 +3509,221 @@
       "source_ref": "changes/chronicles/year853-day145-reconciliation.md",
       "advance": false,
       "settlement_day": 145
+    },
+    {
+      "id": "year857-day173-commercial-net",
+      "name": "Commercial net",
+      "event": "year857-days126–173",
+      "category": "commercial-net",
+      "amount_cp": 1930000,
+      "cash_effect_cp": 1930000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-trade-and-protection",
+      "name": "Trade and protection",
+      "event": "year857-days126–173",
+      "category": "trade-and-protection",
+      "amount_cp": 2700000,
+      "cash_effect_cp": 2700000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-guild-gross",
+      "name": "Guild gross",
+      "event": "year857-days126–173",
+      "category": "guild-gross",
+      "amount_cp": 2700000,
+      "cash_effect_cp": 2700000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-guild-commission",
+      "name": "Guild commission",
+      "event": "year857-days126–173",
+      "category": "guild-commission",
+      "amount_cp": 270000,
+      "cash_effect_cp": -270000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-expedition-expenses",
+      "name": "Expedition expenses",
+      "event": "year857-days126–173",
+      "category": "expedition-expenses",
+      "amount_cp": 130000,
+      "cash_effect_cp": -130000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-naval-operations",
+      "name": "Naval operations",
+      "event": "year857-days126–173",
+      "category": "naval-operations",
+      "amount_cp": 1320000,
+      "cash_effect_cp": -1320000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-instructor-program",
+      "name": "Instructor program",
+      "event": "year857-days126–173",
+      "category": "instructor-program",
+      "amount_cp": 150000,
+      "cash_effect_cp": -150000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-research-salaries",
+      "name": "Research salaries",
+      "event": "year857-days126–173",
+      "category": "research-salaries",
+      "amount_cp": 73000,
+      "cash_effect_cp": -73000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-equipment-development",
+      "name": "Equipment development",
+      "event": "year857-days126–173",
+      "category": "equipment-development",
+      "amount_cp": 3600000,
+      "cash_effect_cp": -3600000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-research-and-assimilation",
+      "name": "Research and assimilation",
+      "event": "year857-days126–173",
+      "category": "research-and-assimilation",
+      "amount_cp": 400000,
+      "cash_effect_cp": -400000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
+    },
+    {
+      "id": "year857-day173-material-collection",
+      "name": "Material collection",
+      "event": "year857-days126–173",
+      "category": "material-collection",
+      "amount_cp": 80000,
+      "cash_effect_cp": -80000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+      "advance": false,
+      "reported_days": [
+        126,
+        173
+      ]
     }
   ],
   "controlled_cash": {
-    "total_cp": 28892800,
+    "total_cp": 191564300,
     "accounts": [],
-    "allocation_status": "Controlled treasury reconciled through Day 145. Purse and account allocations unverified."
+    "allocation_status": "Reported controlled treasury; reserves designated, treasury subaccounts unverified. Historical bridge incomplete."
   },
   "commitments": {
     "expansion_committed_cp": null,
@@ -3685,7 +3887,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year853-day52-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year853-day145-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -3726,5 +3928,33 @@
       "expenses_cp": 110000,
       "net_transferred_cp": 210000
     }
-  ]
+  ],
+  "earmarked_reserves_cp": {
+    "three_month_operations": 8527500,
+    "cargo_procurement": 1950000,
+    "emergency": 600000
+  },
+  "unreserved_reported_cp": 180486800,
+  "reported_payment_coverage": {
+    "naval_paid_through": 185,
+    "instructors_paid_through": 195,
+    "artificer_paid_days": [
+      132,
+      162
+    ],
+    "archive_paid_days": [
+      142,
+      172
+    ],
+    "next_artificer": 192,
+    "next_archive": 202,
+    "fellowship_review": 185,
+    "commercial_settled_through": 155,
+    "prior_research_obligation_review": "Historical coverage retained; do not add it to latest paid amounts."
+  },
+  "reported_equipment_expenditures_cp": {
+    "initial_arsenal_paid": 11000000,
+    "latest_paid": 3600000,
+    "latest_posting": "year857-day173-equipment-development"
+  }
 }

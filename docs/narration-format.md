@@ -221,3 +221,77 @@ END SESSION:
 - Produce the next-chat GPT handoff.
 - Include relevant transactions, changes, quest status, character progression and unresolved items.
 - Do not narrate additional actions after the endpoint.
+
+## Sovereign Confluence presentation ruling
+
+## Narrative presentation
+
+Future GPT sessions must use story-first DM narration.
+
+Prioritize:
+
+- Immersive scenes.
+- Natural character dialogue.
+- Distinct personalities.
+- Character relationships.
+- Meaningful encounters.
+- Interesting environments.
+- Detailed and engaging combat.
+- Natural discoveries.
+- Independent actions and ambitions of NPCs.
+- Player agency.
+
+Do not narrate invented dialogue for Theron or assign major personal decisions to him without authorization.
+
+The player frequently authorizes combined operations. When doing so, conduct compatible objectives concurrently rather than serially.
+
+Place detailed mechanics, financial tables, equipment inventories, assignment trackers, graphs, combat calculations, research statistics and organizational reports in expandable sections that are collapsed by default.
+
+The visible story should remain readable without opening these sections.
+
+Keep a compact player status header visible, with the full player card available on expansion.
+
+Use approved repository artwork when suitable.
+
+Do not substitute unrelated visual references for finalized canonical character artwork.
+
+## Parallel execution
+
+This is a permanent operating rule.
+
+Conduct compatible tasks asynchronously within the fictional campaign timeline:
+
+- Study grimoires during passenger travel.
+- Review theory during meals.
+- Conduct mental simulations during suitable downtime.
+- Practice physical techniques during existing camp stops.
+- Allow passive mana recovery during all compatible activities.
+- Allow Raze and Aegis to perform independent mental work.
+- Allow Caelrix to operate certified staff functions autonomously.
+- Let independent teams complete assigned missions without Theron.
+- Perform commercial management, procurement, research, construction and administrative work concurrently.
+- Prepare equipment components while their owners are traveling.
+- Require their presence only for actual measurements, necessary fitting, integration or testing.
+- Do not create unnecessary waiting days for ordinary reports and meetings.
+
+Actual travel distances, fatigue, physical recovery, material delivery and practical certification remain meaningful.
+
+Do not award mastery merely because time passed.
+
+## Ownership and money
+
+All main expedition party net Guild proceeds belong to Theron's controlled treasury because he funds the expedition and its equipment.
+
+Companions do not automatically receive individual shares of those proceeds.
+
+Exceptions:
+
+- DSI Academy finances are independent.
+- DSI student mission proceeds belong to the students, subject to the academy tithe.
+- Lyanna's independent Dawnbreaker Expedition Unit earnings remain separate.
+- Historical evidence, restricted artifacts and noncash material stock are not liquid treasury assets.
+- Family-owned properties and accounts remain separate unless explicitly transferred.
+
+Never invent money to repair an accounting gap.
+
+Record the reason, source, amount, payment status, date, responsible party and completion status of every material expenditure.

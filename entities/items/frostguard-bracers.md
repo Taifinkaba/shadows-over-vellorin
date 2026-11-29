@@ -4,8 +4,15 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Mark III contributes +5 equipped DEF once. Earlier versions remain historical.
+
+## Earlier and standing records
 
 # Frostguard Bracers
 

@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -20,6 +21,24 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Guild rank A.
+
+General level and complete attributes require verification.
+
+Dark steel armor, silver Ashvale embroidery, black cloak, reinforced bracers and masterwork sword.
+
+Equipment DEF contribution: +7.
+
+Weapon damage: 1d10+3.
+
+Equipment reserve: 60 MP.
+
+Guardian Edge: 12 MP, +3 sword parry check.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

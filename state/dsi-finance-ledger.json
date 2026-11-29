@@ -66,7 +66,7 @@
   "reversed_proposed_theron_grant_cp": 2400,
   "included_in_party_total": false,
   "automatic_future_income": false,
-  "previous_ledger_ref": "archive/checkpoints/year853-day52-dsi-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year853-day145-dsi-finance-ledger.json",
   "prospective_tithe_percent": 25,
   "year853": {
     "source_ref": "changes/chronicles/year853-end-session.md",
@@ -497,5 +497,27 @@
     ],
     "separate_deposit_cp": 1500,
     "deposit_disposition": null
+  },
+  "year857_day173_report": {
+    "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+    "academy_cp": 3589250,
+    "aggregate_student_savings_cp": 10304050,
+    "eligible_net_tithe_percent": 25,
+    "enrollment": 104,
+    "confirmed_guild": 78,
+    "prior_bridge_verified": false,
+    "equipment_program": {
+      "day": 73,
+      "total_cp": 1300000,
+      "theron_grant_cp": 800000,
+      "academy_contribution_cp": 500000,
+      "posted_in_latest_main_window": false
+    },
+    "windscar": {
+      "gross_cp": 1600000,
+      "expenses_cp": 200000,
+      "student_net_cp": 1400000,
+      "included_in_period_cp": 2400000
+    }
   }
 }

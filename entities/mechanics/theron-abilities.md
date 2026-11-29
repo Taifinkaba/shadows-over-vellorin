@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year852-day1-end-session.md
@@ -17,6 +18,167 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 857 Day 173 current record
+
+Preserve all previously established mastered disciplines.
+
+New or recently developed mastery states:
+
+| Discipline | Mastery |
+|---|---|
+| Sovereign Passive Mana Assimilation | 5/5 |
+| Mana Siphoning | 5/5 |
+| Parallel Arcane Preparation | 5/5 |
+| Autonomous Casting Coordination | 5/5 |
+| Advanced Cryomancy | 5/5 |
+| Dual-Runeblade Swordsmanship | 5/5 |
+| Advanced Defensive Combat | 5/5 |
+| Combat Countermagic | 5/5 |
+| Blackscale Sovereign Combat Method | 5/5 |
+| Sovereign Regalia Integration | 5/5 |
+| Sovereign Thought Acceleration | 5/5 |
+| Draconic Resonance | 5/5 |
+| Caelrix Bond | 5/5 |
+| Defensive Synchronization | 5/5 |
+| Chronal Theory | 4/5 |
+
+Preserve original mastery tracks, including Independent Dual-Mind 3/3, Mental Magic 5/5, Advanced Runecrafting 5/5, Guardian Interposition 3/3, Dual-casting 5/5, Sacred Healing Theory 3/3 and Mana Efficiency 5/5.
+
+The upgraded Sovereign Regalia introduces new individual enchantments. Do not automatically assume every newly installed enchantment is individually mastered merely because integration of the equipment system is mastered.
+
+## Independent magical companions
+
+Raze:
+
+- Independent mental construct residing within Theron's mind.
+- Analysis, simulation, theoretical study, pattern recognition and spell preparation.
+- Does not create free magical energy.
+- Does not grant unrestricted future knowledge.
+
+Aegis:
+
+- Independent mental construct residing within Theron's mind.
+- Threat detection, defensive coordination, stability monitoring and equipment warnings.
+- Supports passive assimilation safety.
+- Does not automatically negate attacks.
+
+Caelrix:
+
+- Independent spirit residing within the Sovereign Nexus.
+- Bond 5/5.
+- Independent personality and magical decision-making.
+- Can cast authorized spells from the staff's reservoir.
+- Can independently heal Theron.
+- Can independently protect Theron.
+- Can operate mana transfers and compatible equipment.
+- Can maintain one separate concentration effect.
+- Retains one independent active magical action per combat exchange.
+
+Routine diagnostics, regulation and equipment monitoring do not consume Caelrix's active magical action following the Mark XII upgrade.
+
+Active healing, protection, offense, interruption and emergency combat transfers compete for that action.
+
+No unlimited autonomous actions.
+
+Implement this as the evolved form of Spirit Mana Assimilation II.
+
+Former recovery: 24 personal MP per uninterrupted ten-minute interval.
+
+New mastered recovery: **54 personal MP per actual elapsed second** under sufficient ambient mana conditions.
+
+This replaces, rather than stacks with, the previous assimilation rate.
+
+## Progression
+
+| Mastery | Recovery | Capability |
+|---|---:|---|
+| 1/5 | 1 MP/sec | Stationary conscious assimilation |
+| 2/5 | 6 MP/sec | Continuous ordinary activity |
+| 3/5 | 18 MP/sec | Subconscious movement and rest |
+| 4/5 | 36 MP/sec | Active combat assimilation |
+| 5/5 | 54 MP/sec | Fully integrated passive operation |
+
+Development chronology:
+
+- Y857 D126: development begins.
+- D128: stable 1 MP/sec.
+- D133: stable 6 MP/sec.
+- D139: stable 18 MP/sec.
+- D143: first successful combat integration, 36 MP/sec.
+- D158: 54 MP/sec mastery certified.
+
+## Operating rules
+
+- Always active by default.
+- No conscious activation required.
+- No concentration slot required.
+- Continues during combat.
+- Continues during spellcasting.
+- Continues during travel, meals, rest and sleep.
+- Continues while Theron maintains a separate concentration spell.
+- Stops intake when personal mana is full.
+- Resumes when personal mana is spent.
+- Subject to actual environmental mana availability.
+- Anti-magic environments may suppress it.
+- Does not directly restore HP.
+- Does not directly satisfy hunger, thirst or physical fatigue.
+- Does not directly refill the staff or equipment.
+- Can indirectly charge equipment through the certified bidirectional circuit.
+
+Recovery must be calculated from actual elapsed time.
+
+Recommended calculation:
+
+`recovered = min(personal_max - personal_current, 54 × eligible_elapsed_seconds, available_ambient_mana)`
+
+Do not add 54 MP merely because an action or exchange occurred without determining elapsed time.
+
+Do not calculate an entire encounter's recovery as a single unrestricted pool that retroactively funds spells which could not have been cast at their actual activation time.
+
+At current maximum of 460 personal MP, complete recovery from empty takes approximately 8.52 seconds under suitable conditions.
+
+Maximum theoretical throughput:
+
+- 54 MP/sec
+- 3,240 MP/min
+- 194,400 MP/hour
+
+These are throughput figures, not stored mana capacity.
+
+## Sovereign Thought Acceleration
+
+Preserve established mastery 5/5.
+
+Established mechanics:
+
+- 6× subjective thought acceleration.
+- 40 personal MP per activation.
+- 10-minute recovery requirement.
+- Previously established subjective and external duration constraints.
+
+Passive mana assimilation replenishes mana spent on the ability but does not remove its recovery interval.
+
+Do not confuse accelerated thought with physical time manipulation or Chronos Eye.
+
+```passive-assimilation
+{
+  "rates_mp_second": [
+    1,
+    6,
+    18,
+    36,
+    54
+  ],
+  "mastery": 5,
+  "personal_only": true,
+  "uses_concentration": false,
+  "actual_elapsed_required": true,
+  "hp_recovery": false
+}
+```
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

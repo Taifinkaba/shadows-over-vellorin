@@ -1,0 +1,140 @@
+{
+  "roster": {
+    "elias-renn": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "kaela": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "gorren": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "nessa": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "talia-fen": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "rowan-hale": {
+      "guild_rank": "E",
+      "general_level": 3
+    },
+    "dalen-reed": {
+      "guild_rank": "F",
+      "general_level": 2
+    },
+    "sera-willow": {
+      "guild_rank": "F",
+      "general_level": 2
+    },
+    "tobin-marsh": {
+      "guild_rank": "F",
+      "general_level": 2
+    },
+    "elowen-briar": {
+      "guild_rank": "F",
+      "general_level": 2
+    },
+    "mira-thorne": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "perrin-oak": {
+      "guild_rank": null,
+      "general_level": null,
+      "conditional_registration": "Entry assessment played; age and Guild eligibility awaiting verification"
+    },
+    "faye-linden": {
+      "guild_rank": null,
+      "general_level": null,
+      "conditional_registration": "Entry assessment played; age and Guild eligibility awaiting verification"
+    },
+    "cedric-vale": {
+      "guild_rank": "F",
+      "general_level": 1
+    },
+    "lethara-mossveil": {
+      "guild_rank": "F",
+      "general_level": 1
+    },
+    "brom-ironroot": {
+      "guild_rank": "F",
+      "general_level": 1
+    },
+    "marielle-fenwick": {
+      "guild_rank": "F",
+      "general_level": 1
+    },
+    "aren-duskwell": {
+      "guild_rank": "F",
+      "general_level": 1
+    },
+    "rhea-thornfield": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "alden-brook": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "selene-voss": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "kieran-holt": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "iris-stone": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "fenrick-ashwood": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "garran-flint": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "elara-wren": {
+      "guild_rank": null,
+      "general_level": null
+    },
+    "soren-ashford": {
+      "guild_rank": null,
+      "general_level": null
+    }
+  },
+  "disciples": {
+    "elias-renn": {
+      "rank": "F",
+      "level": 5
+    },
+    "kaela": {
+      "rank": "F",
+      "level": 5
+    },
+    "gorren": {
+      "rank": "F",
+      "level": 5
+    },
+    "nessa": {
+      "rank": "F",
+      "level": 5
+    },
+    "talia-fen": {
+      "rank": "F",
+      "level": 2
+    },
+    "rowan-hale": {
+      "rank": "F",
+      "level": 2
+    }
+  }
+}

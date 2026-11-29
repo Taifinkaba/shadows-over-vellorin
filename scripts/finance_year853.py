@@ -178,7 +178,7 @@ def validate_academy(root, state, transfer, *, ledger=None, disciple_level=1, re
 
     academy = (root / 'entities/factions/dragon-slayer-academy.md').read_text()
     match = re.search(r'```dsi-roster\n(.*?)\n```', academy, re.S)
-    require(match is not None, 'DSI: roster missing')
+    require(registries is not None or match is not None, 'DSI: roster missing')
     roster = registries["roster"] if registries is not None else json.loads(match[1], object_pairs_hook=unique_json)
     known = {row['id'] for row in read_json(root / 'index.json')['entries'] if row['type'] == 'characters'}
     registered = {person for person, row in roster.items() if row['guild_rank'] is not None}

@@ -4,10 +4,28 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Windscar Crossing:
+
+- Senior team: Elias, Kaela, Gorren, Nessa.
+- Seven surveyors rescued.
+- No fatalities.
+- No direct Theron intervention required.
+- Gross reward 16,000 GP.
+- Deductions and mission expenses 2,000 GP.
+- Eligible student net proceeds 14,000 GP.
+- Included in the DSI financial period totaling 24,000 GP eligible net student proceeds.
+
+This mission does not belong in Theron's main expedition treasury.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

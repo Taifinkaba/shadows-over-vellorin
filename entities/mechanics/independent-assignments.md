@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -46,6 +47,34 @@ source_refs:
 - entities/factions/dragon-slayer-academy.md
 - entities/mechanics/guild-animal-registry.md
 ---
+
+## Year 857 Day 173 current record
+
+This is a permanent operating rule.
+
+Conduct compatible tasks asynchronously within the fictional campaign timeline:
+
+- Study grimoires during passenger travel.
+- Review theory during meals.
+- Conduct mental simulations during suitable downtime.
+- Practice physical techniques during existing camp stops.
+- Allow passive mana recovery during all compatible activities.
+- Allow Raze and Aegis to perform independent mental work.
+- Allow Caelrix to operate certified staff functions autonomously.
+- Let independent teams complete assigned missions without Theron.
+- Perform commercial management, procurement, research, construction and administrative work concurrently.
+- Prepare equipment components while their owners are traveling.
+- Require their presence only for actual measurements, necessary fitting, integration or testing.
+- Do not create unnecessary waiting days for ordinary reports and meetings.
+
+Actual travel distances, fatigue, physical recovery, material delivery and practical certification remain meaningful.
+
+Do not award mastery merely because time passed.
+
+
+Raze and Aegis retain separate finite support roles. Caelrix’s authorized actions route to Sovereign Nexus XII. Independent commercial and academy teams remain active during elapsed play.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

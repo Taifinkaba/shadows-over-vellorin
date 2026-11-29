@@ -4,11 +4,36 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Current estate structure:
+
+- Theron's Commercial Estate: 280 acres.
+- Crownway property: 60 acres.
+- Westwind coastal estate: 120 acres.
+- Total commercial land: 460 acres.
+
+Preserve the distinction between Theron's Estate and the separate Ashvale family estate.
+
+Commercial management:
+
+- Tomas: Chief Commercial Steward.
+- Aldric Fairborne: Main estate.
+- Marianne Goldmere: Crownway.
+- Darius Seabrook: Westwind and maritime coordination.
+- Existing professional managers retain their positions.
+
+
+The [commercial and naval register](../mechanics/sovereign-commercial-and-naval-register.md) owns the latest operating and fleet details.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

@@ -4,12 +4,38 @@ type: mechanics
 status: research
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Current certified acceleration:
+
+| Mode | Rate | Internal trial duration |
+|---|---:|---|
+| Unmanned | 20,000× | 30 minutes |
+| Occupied | 150× | 20 minutes |
+
+25,000× unmanned prototype remains unstable.
+
+Chronal Theory: 4/5.
+
+Long-term aspirational target: 525,600×.
+
+Do not treat the long-term target as an achieved ability.
+
+Time Chamber acceleration does not automatically provide experience, immunity to aging, unlimited food, physical recovery or unrestricted temporal manipulation.
+
+Actual occupied endurance and safe operating conditions remain necessary.
+
+Preserve distinct unmanned and occupied certification records.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

@@ -64,7 +64,7 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 ## Current checkpoint
 
-The campaign is paused at **Year 853 Day 145, 8:05 PM** at Theron’s Commercial Estate, Grand Council Hall. Controlled treasury is **288,928 gp**. [Checkpoint](state/checkpoint.json) · [Controlled ledger](state/finance-ledger.json) · [Independent DSI ledger](state/dsi-finance-ledger.json) · [Chronicle](changes/chronicles/year853-day145-reconciliation.md) · [Handoff](state/next-chat-handoff.md) · [Verification queue](state/open-verifications.md).
+The campaign is paused at **Year 857 Day 173, 8:15 PM** at Ashvale Lodge on Theron’s Commercial Estate. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year857-day173-sovereign-confluence.md) · [Treasury](state/finance-ledger.json) · [Independent DSI ledger](state/dsi-finance-ledger.json).
 
 ## Caveat
 This is a **curated entity extraction**, not a verified transcription of every historical chat message. The entity set covers major named people, creatures, places, items, quests, factions and core rules. Secondary locations and NPCs remain discoverable in the archived registry and can be promoted into entities on demand, with evidence.

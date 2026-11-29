@@ -4,6 +4,7 @@ type: items
 status: gm-secret-locked
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
   - changes/chronicles/year853-end-session.md
@@ -14,6 +15,12 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 857 Day 173 current record
+
+Crafted by Gareth, preserves Reflection and original inscription. Associated with Iskalyth. Current 1d8+3, independent 150 MP. Ownership title unresolved. Enhancements reversible. See the [paired enchantments](../quests/twin-sword-origin.md).
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

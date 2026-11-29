@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -12,6 +13,87 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Register this as a necessary future development project.
+
+No construction or expenditure is recorded merely because the rules overhaul was approved.
+
+Required compatibility improvements:
+
+- Adaptive armor around emerging scales.
+- Masks accommodating horns, fangs and facial changes.
+- Retractable glove protection allowing claws.
+- Boots accommodating transformed feet.
+- Weapon grips and structures compatible with increased strength.
+- Mana and essence network fault isolation.
+- Healing magic compatible with draconic physiology.
+- Guardian Link transformation and nutritional monitoring.
+
+DSI should develop:
+
+- Transformation training facilities.
+- Elemental practice facilities.
+- Controlled scale endurance tests.
+- Nutritional preparation.
+- Appropriate recovery meals.
+- Healing support.
+- Individual lineage instruction.
+- Specialized Dragon Slayer examinations.
+
+Maeryn's equipment is the first priority for full True Dragon Force compatibility assessment.
+
+Theron's regalia may be designed for future adaptability, but he is still uninitiated.
+
+Current research team includes:
+
+- Halvek.
+- Gareth Vaelwright.
+- Maelis Starweave.
+- Ormund Rootbinder.
+- Ilyr.
+- Seren.
+- Theron's mother, medical expertise.
+
+Retain original payroll and individual responsibilities.
+
+## Time Chamber
+
+Current certified acceleration:
+
+| Mode | Rate | Internal trial duration |
+|---|---:|---|
+| Unmanned | 20,000× | 30 minutes |
+| Occupied | 150× | 20 minutes |
+
+25,000× unmanned prototype remains unstable.
+
+Chronal Theory: 4/5.
+
+Long-term aspirational target: 525,600×.
+
+Do not treat the long-term target as an achieved ability.
+
+Time Chamber acceleration does not automatically provide experience, immunity to aging, unlimited food, physical recovery or unrestricted temporal manipulation.
+
+Actual occupied endurance and safe operating conditions remain necessary.
+
+Preserve distinct unmanned and occupied certification records.
+
+## Vital Continuity
+
+Current iteration: Prototype XVIII.
+
+Demonstrated improvements concern controlled biological sample preservation.
+
+Permanent age stabilization and immortality remain unachieved.
+
+Continue independent research during Theron's expeditions.
+
+Do not grant permanent lifespan extension merely because another prototype is completed.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

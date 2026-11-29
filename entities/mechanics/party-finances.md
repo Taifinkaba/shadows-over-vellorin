@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -22,10 +23,96 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 checkpoint_values:
-  money.total_gp_sp: 288928gp
+  money.total_gp_sp: 1915643gp
   money.provisional_historic_gp_sp: 9gp 1sp 14cp
   money.office_petty_gp_sp: 6gp 4sp
 ---
+
+## Year 857 Day 173 current record
+
+## Current reported controlled treasury
+
+**1,915,643 GP**
+
+Earmarked reserves: 110,775 GP.
+
+Unreserved reported cash: **1,804,868 GP**.
+
+Latest D126–173 transactions:
+
+| Transaction | GP |
+|---|---:|
+| Opening reported balance | 1,902,573 |
+| Ordinary commercial net profit | +19,300 |
+| International trade and protection | +27,000 |
+| Guild gross rewards | +27,000 |
+| Guild commission | -2,700 |
+| Expedition expenses | -1,300 |
+| Naval operations | -13,200 |
+| Instructor program | -1,500 |
+| Research salaries | -730 |
+| Equipment development | -36,000 |
+| Research and assimilation development | -4,000 |
+| Material collection | -800 |
+| Closing reported balance | 1,915,643 |
+
+This transaction list sums correctly.
+
+## Equipment development expenditure
+
+Initial complete arsenal: 110,000 GP, paid.
+
+Latest upgrade:
+
+| Project | GP |
+|---|---:|
+| Sovereign Nexus XII | 12,000 |
+| Bidirectional mana circuit | 3,500 |
+| Twin Runeblades | 6,500 |
+| Dragonplate II | 4,000 |
+| Mask and bracers | 3,500 |
+| Treads, gauntlets and mantle | 2,000 |
+| Sovereign Heart and signets | 1,500 |
+| Dimensional belt | 1,200 |
+| Guardian Links V and wagon maintenance | 1,800 |
+| Total | 36,000 |
+
+Do not duplicate these expenses.
+
+## Latest payment coverage
+
+- Naval operations paid through Y857 D185.
+- Instructor program paid through D195.
+- Artificer salaries D132 and D162 paid.
+- Archival salaries D142 and D172 paid.
+- Next artificer payment D192.
+- Next archival payment D202.
+- Fellowship review D185.
+
+Ordinary commercial operations settled through D155.
+
+Do not claim unsettled periods as additional completed income.
+
+## Audit policy
+
+The current reported treasury is carried forward from prior reported balances.
+
+Reconstruct older historical periods against actual source transactions and existing repository state.
+
+Do not silently replace the current reported balance with a guessed adjustment.
+
+If older financial obligations, duplicated coverage periods or arithmetic issues are discovered:
+
+- Identify the exact source.
+- Determine whether it represents a reporting error, unpaid obligation or actual incorrect payment.
+- Record an explicit reconciliation entry or unresolved audit item.
+- Avoid fabricated balancing transactions.
+
+Preserve prior legitimate resolutions of the historical 317 GP expansion commitment and 20 GP food-loss adjustment where already implemented.
+
+Do not reopen them without contradictory source evidence.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

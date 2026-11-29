@@ -4,11 +4,18 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Dragon Slayer A Rank Level 26. Vaeltharion lineage. Interception. Rank establishes form eligibility; individual certification, mastery, and nutrition measurements are unassessed.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -124,10 +131,15 @@ character_sheet:
     specialties:
     - Supervised guard and escort assessment
   dragon_slayer:
-    rank: F
-    level: 2
-    certification: Voluntary Day 95 initiation and assessed progression
+    rank: A
+    level: 26
+    donor: vaeltharion
+    role: Interception
+    individual_form_certification: null
+    mastery: null
+    nutritional_reserve_percent: null
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
   - changes/chronicles/year853-end-session.md

@@ -1,3 +1,15 @@
+# Current verification queue — Year 857 Day 173
+
+- Earlier treasury and academy transaction bridges, original vouchers, individual students and registration details, updated companion resource maxima, current companion locations and unmeasured nutritional reserves remain open.
+- Confirm Maeryn’s donor, affinity and form certification. Verify individual capabilities, costs, scale penetration and metabolic depletion calibration. Full dragon transformation remains hypothetical.
+- Confluence passage requires independent witness, recognized custodian and voluntary passage. Earlier claims grant no automatic authority.
+- Later crafting donor allocation, future offered scales and individual material reservations are unverified.
+- V-9 controller, Crescent proceedings, White Hunger, white blade ownership, damaged Guardian channels and older investigations remain open where unsuperseded.
+- Aurelith and Aurelyth remain distinct pending evidence. Exact spell mechanics, older fiscal postings, and incomplete itemized commercial periods remain open.
+- Separate private GM storage remains unverified. The public handoff omits unrevealed GM material.
+
+## Earlier verification queues
+
 # Current verification queue — Year 853 Day 145
 
 The [Day 145 chronicle](../changes/chronicles/year853-day145-reconciliation.md) supersedes earlier open-state assertions for the LW-04 appendix, Dene and Kestrel’s apprehensions, V-9 package authentication, Gareth’s reply, and played progress. Their remaining evidence and legal questions are below.

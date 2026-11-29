@@ -4,10 +4,25 @@ type: mechanics
 status: research
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 857 Day 173 current record
+
+Current iteration: Prototype XVIII.
+
+Demonstrated improvements concern controlled biological sample preservation.
+
+Permanent age stabilization and immortality remain unachieved.
+
+Continue independent research during Theron's expeditions.
+
+Do not grant permanent lifespan extension merely because another prototype is completed.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

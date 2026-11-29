@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day365-end-session.md
@@ -13,6 +14,22 @@ source_refs:
 - changes/chronicles/character-reference-design-approval.md
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Rare sacred healer.
+
+Dark forest-green Sacred Nightbloom robes, silver embroidery, protective mantle, sacred healing focus and portable medical ward.
+
+Equipment DEF contribution: +6.
+
+Healing focus: 300 MP, 20 MP/hour recovery.
+
+Patient Sanctuary: 20 MP, absorbs up to 25 damage around one patient.
+
+Do not invent resurrection or unlimited healing.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

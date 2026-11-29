@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
@@ -18,6 +19,45 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 857 Day 173 current record
+
+Current Guild rank S, general level 6.
+
+Last registered pre-Level-6 resource references: 72 HP, 110 personal MP.
+
+Level 6 rewards require individual registration.
+
+Current equipment:
+
+- Ashwing phoenix mask.
+- Ashen Phoenix Armor.
+- Cinderfeather Mantle.
+- Emberguard Bracers.
+- Ashstep Boots.
+- Dawnbreaker's Promise II.
+- Phoenix Heart Amulet.
+- Dawn Signet.
+
+Equipped DEF: 39.
+
+Weapon damage: 1d8+4.
+
+Accessible equipment reserve: 80 MP.
+
+Ashwing's Reversal: 18 MP, adds 2d6 fire damage to a successful sword counterattack.
+
+Cinder Ward: 20 MP, absorbs up to 25 damage.
+
+Ashstep: 10 MP, +3 movement check through obstructed terrain.
+
+Guardian Sword Formation: 5/5.
+
+Preserve her independent sword technique development.
+
+Equipment appearance: blackened silver, dark crimson feathers, restrained ember glow and phoenix motif.
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 
@@ -84,14 +124,14 @@ character_sheet:
   sex: null
   age: null
   role: Independent Witness and survivor
-  rank: A+
-  level: 5
+  rank: S
+  level: 6
   hp: null
   hp_max: 72
   mp: null
   mp_max: 110
   defense: 29
-  equipped_defense: null
+  equipped_defense: 39
   str: 15
   dex: 19
   con: 15
@@ -111,7 +151,8 @@ character_sheet:
     brother: theron-ashvale
     father: aric-ashvale
     uncle: caelan-ashvale
-  assessment: Day 458 guild measurements; current HP and MP unverified
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
+    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Theron’s younger sister; owns Dawnbreaker’s Promise
   historical_pools:
     date: Day 10
@@ -123,6 +164,7 @@ character_sheet:
   capability_evidence:
     mana_evidence: Known personal maximum 110 MP. Current MP and individual ability costs are unverified.
   source_refs:
+  - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - entities/characters/lyanna-ashvale.md
   - archive/legacy-modules/people/02-i-character-registry-party-family-wolves.md
@@ -147,9 +189,11 @@ character_sheet:
     abilities_and_techniques:
     - 'Guardian Sword Formation: use the recorded training and established abilities.'
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Lyanna Ashvale, feminine-presenting,
-    humanoid. Age presentation: 25. Appearance: poised swordswoman with an independent gaze and careful stance.
-    Clothing and posed props: practical fine travel layers and Dawnbreaker’s Promise. Three-quarter stance,
-    unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture.
-    Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 25. Appearance: poised swordswoman with an independent gaze and careful
+    stance. Clothing and posed props: practical fine travel layers and Dawnbreaker’s Promise. Three-quarter
+    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
+    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
+    props: Ashwing phoenix kit: blackened silver, dark crimson feathers, restrained ember detail, practical
+    fitted armor and Dawnbreaker’s Promise II. Preserve the established face and physique.'
 ```

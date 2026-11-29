@@ -1,0 +1,91 @@
+---
+id: blackscale-sovereign-regalia
+type: items
+status: canon
+visibility: gm-reference
+source_refs:
+- changes/chronicles/year857-day173-sovereign-confluence.md
+- archive/session-handoffs/year857-day173-public-handoff.txt
+---
+
+# Blackscale Sovereign Regalia
+
+Preserve the established dark dragon-themed appearance.
+
+The armor is custom-fitted to Theron's heavyset, 5-foot-5-inch, approximately 400-pound physique.
+
+Do not depict him as conventionally thin or tall in new artwork.
+
+Visual identity:
+
+- Black dragon-scale plating.
+- Blackened silver detailing.
+- Dark crimson inner lining.
+- Frost-blue runes.
+- Hooded silhouette.
+- Black dragon mask.
+- Eerie and imposing appearance.
+- Functional construction rather than excessive decorative spikes.
+
+## Current equipment
+
+| Slot | Equipment | Passive contribution |
+|---|---|---|
+| Face | Night Sovereign III | +4 DEF |
+| Torso, shoulders, legs | Sovereign Dragonplate II | +9 DEF |
+| Forearms | Frostguard Bracers III | +5 DEF |
+| Feet | Sovereign Treads II | +2 DEF |
+| Back | Sovereign Mantle II | +2 DEF |
+| Hands | Runic Gauntlets II | +2 fine-control runecrafting checks |
+| Neck | Sovereign Heart II | 250 MP protective reserve |
+| Waist | Sovereign Utility Belt II | Dimensional storage |
+| Finger | Defensive Signet II | Reactive protective function |
+| Finger | Arcane Signet II | Magical diagnostics |
+| Wrist | Guardian Link V | Companion support |
+| Main hand | Black Dragon-Scale Runeblade | 1d8+5 |
+| Offhand | White matched Runeblade | 1d8+3 |
+| Casting focus | Sovereign Nexus XII | 6,000 MP |
+
+Total equipment DEF contribution: +22.
+
+Base 46 + equipment 22 = 68 equipped DEF.
+
+Without mask: 64.
+
+Earlier versions of the same equipment are replaced, not stacked.
+
+## Active equipment enchantments
+
+| Enchantment | MP | Effect |
+|---|---:|---|
+| Winter Shell II | 40 | Absorbs up to 50 damage |
+| Reactive Frost II | 20 | Absorbs up to 30 damage from one intercepted impact |
+| Anchor II | 12 | +5 forced-movement resistance check |
+| Froststride | 15 | +3 difficult movement check |
+| Spectral Sense II | 15 | Detect exposed magical signatures within 60 ft for two minutes |
+| Night Sovereign Veil | 12 | Concealment for up to three minutes |
+| Night Sovereign Reinforcement | 18 | Established reinforcement function |
+| Mantle Environmental Ward II | 18 | Cold, heat and severe-weather protection for 15 minutes |
+| Defensive Signet II | 20 | Absorbs up to 25 incoming damage |
+| Arcane Diagnostics II | 10 | +3 accessible enchantment diagnostic check |
+
+Spectral Sense operates independently of concentration and can coexist with either mask concealment or reinforcement.
+
+Mask concealment and reinforcement remain mutually exclusive.
+
+Defensive Signet II may respond to an authorized Aegis warning. Its actual mana cost must be deducted.
+
+Sovereign Heart's reserve remains restricted to protective equipment functions.
+
+## Dimensional utility belt
+
+Capacity:
+
+- 100 pounds of ordinary nonliving equipment.
+- 12 cubic feet of internal space.
+
+Restrictions:
+
+- No living creatures.
+- No unstable dimensional artifacts.
+- No nesting active dimensional containers.
