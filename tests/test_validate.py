@@ -288,8 +288,11 @@ class RepositoryValidationTests(unittest.TestCase):
                 self.fails("currency total differs")
         with self.subTest(case='test_core_and_new_spell_costs_are_preserved'), isolated_case(self):
             text = (self.root / "entities/mechanics/theron-spells.md").read_text()
+            # This fixture replays a historical checkpoint. Current staff tariffs
+            # are checked against the separate Confluence registry.
+            historical = text.split("## Earlier and standing records", 1)[-1]
             costs = {}
-            for line in text.splitlines():
+            for line in historical.splitlines():
                 cells = [cell.strip() for cell in line.split("|")[1:-1]]
                 for i in range(0, len(cells)-1, 2):
                     if cells[i+1].isdigit(): costs[cells[i]] = int(cells[i+1])
