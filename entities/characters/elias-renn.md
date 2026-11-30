@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -12,6 +13,12 @@ source_refs:
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - changes/chronicles/character-reference-design-approval.md
 ---
+
+## Year 859 Day 74 adoption
+
+Primary Frost A28 and secondary Cosmic E6. Gravity-assisted reinforcement potential remains uncertified.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -176,14 +183,32 @@ character_sheet:
     donor: vaeltharion
     role: Adaptive leadership
     individual_form_certification: null
-    mastery: null
+    mastery:
+      essence_control: null
+      form_transformation: null
+      elemental_magic: null
+      elemental_consumption: null
+      draconic_senses: null
+      scale_reinforcement: null
+      dragon_breath: null
+      martial_combat: null
+      transformation_endurance: null
+      metabolic_efficiency: null
+      ultimate_dragon_art: null
     nutritional_reserve_percent: null
+    certified_lineage_techniques: []
+    secondary_lineage:
+      affinity: Cosmic
+      rank: E
+      level: 6
+      technique_certification: null
   accounted_recent_earnings_cp: 22700
   proposed_assessment:
     status: Proposed; requires approval before play
     specialties:
     - Navigation and team leadership
   source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md

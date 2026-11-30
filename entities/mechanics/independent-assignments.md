@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -47,6 +48,35 @@ source_refs:
 - entities/factions/dragon-slayer-academy.md
 - entities/mechanics/guild-animal-registry.md
 ---
+
+## Year 859 Day 74 adoption
+
+Continue the following assignments without requiring Theron's supervision for routine decisions.
+
+| Person or department | Assignment |
+|---|---|
+| Tomas | Financial reconciliation, estate management, payroll and receipts |
+| Elowra | Recurring events and monthly fairs |
+| Beren | DSI research divisions and student assessments |
+| Dragon mentors | Monthly instruction and rare lineage development |
+| Gareth and Aric | Original Runeblade resonance and commission research |
+| Bren and Ormund | Godforge maintenance and completed equipment documentation |
+| Lyanna and Lyra | White blade custody and historical temple investigation |
+| Garrick and Nyx | Guild contracts and regional investigations |
+| Cassian | Maritime operations and fleet maintenance |
+| Skyfleet management | Commercial operations and interrealm certification |
+| Healing Springs team | Final construction certification and invoices |
+| Reserve caretakers | Habitat maintenance and preserved specimen monitoring |
+
+Teams should complete assigned work, record outcomes and expenses, and begin the next logical objective within their existing authority.
+
+They should not remain idle awaiting Theron.
+
+Major new investments, irreversible decisions and extraordinary risks require authorization.
+
+Independent operations occur through campaign time, not real-world background execution.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

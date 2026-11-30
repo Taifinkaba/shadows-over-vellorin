@@ -26,7 +26,7 @@ def owner_data(root, owner, tag):
     return json.loads(match[1], object_pairs_hook=unique_json)
 
 
-def validate_checkpoint(root, state):
+def validate_checkpoint(root, state, historical=False):
     old = read_json(root / (PRIOR + '.json'))
     require(tuple(state[k] for k in ('date','time','location','status')) ==
             ('Year 857 Day 173','20:15','Ashvale Lodge, Theron’s Commercial Estate','PAUSED'),
@@ -63,8 +63,9 @@ def validate_checkpoint(root, state):
                 classification='NARRATED ENDPOINTS — INTERMEDIATE BRIDGE INCOMPLETE',recovery_events=[])
             and state['context']['companions_present'] == [],
             'Confluence: endpoint provenance or masked defense differs')
-    validate_mechanics(root)
-    validate_world_registries(root)
+    if not historical:
+        validate_mechanics(root)
+        validate_world_registries(root)
 
 
 def validate_mechanics(root):
@@ -112,7 +113,7 @@ def validate_mechanics(root):
             'Confluence: academy counts differ')
 
 
-def validate_finances(root, state, ledger):
+def validate_finances(root, state, ledger, academy=None):
     old_state = read_json(root/(PRIOR+'.json'))
     old_ledger = read_json(root/(PRIOR+'-finance-ledger.json'))
     old_dsi = read_json(root/(PRIOR+'-dsi-finance-ledger.json'))
@@ -153,7 +154,7 @@ def validate_finances(root, state, ledger):
     require(ledger['as_of'] == scene and ledger['endpoint'] ==
             dict(old_ledger['endpoint'],as_of=scene,total_cp=closing,source_ref=CONFLUENCE_SOURCE,
                  classification='REPORTED PLAYED ENDPOINT'),'Confluence: financial endpoint differs')
-    dsi = read_json(root/'state/dsi-finance-ledger.json')
+    dsi = read_json(root/'state/dsi-finance-ledger.json') if academy is None else academy
     require(set(dsi) == set(old_dsi)|{'year857_day173_report'}
             and all(dsi[k] == old_dsi[k] for k in old_dsi if k!='previous_ledger_ref')
             and dsi['previous_ledger_ref'] == PRIOR+'-dsi-finance-ledger.json',

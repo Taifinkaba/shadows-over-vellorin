@@ -4,12 +4,19 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day365-end-session.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+The [Year 858 Grand Festival](../mechanics/grand-festival-of-dragons-year858.md) concluded with Blackscale winning the controlled dragon and adventurer tournaments. No fatalities. The original barrier remained intact during Blackscale’s Vanishing Abyss.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

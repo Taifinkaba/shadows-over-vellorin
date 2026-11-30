@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -19,6 +20,12 @@ source_refs:
 - entities/locations/hollow-veil.md
 - changes/chronicles/phase2-02-settlement-approval.md
 ---
+
+## Year 859 Day 74 adoption
+
+Hollow Veil Boundary is a played site at Mount Vaelspire.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -715,6 +722,20 @@ The following single JSON block owns directory membership and containment edges.
       "kind": "property",
       "classification": "CONFIRMED CANON",
       "parents": []
+    },
+    {
+      "id": "hollow-veil-boundary",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "hollow-veil",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year859-day74-beyond-the-veil.md"
+          ]
+        }
+      ]
     }
   ]
 }

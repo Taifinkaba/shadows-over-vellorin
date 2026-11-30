@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -13,6 +14,372 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+Training occurred during Days 31–52 using the Time Chamber, theoretical study and practical outdoor exercises.
+
+Mentor assistance:
+
+- Vaelastrion: Aerial movement and gravitational coordination.
+- Thundrakar: Atmospheric pressure and storm formations.
+- Raze: Analysis.
+- Aegis: Protective monitoring.
+- Caelrix: Temporal and spatial coordination.
+
+### Masteries
+
+| Skill | Mastery |
+|---|---:|
+| Basic Aeromancy | 5/5 |
+| Intermediate Aeromancy | 5/5 |
+| Advanced Aeromancy | 5/5 |
+| Air Pressure Manipulation | 5/5 |
+| Atmospheric Perception | 5/5 |
+| Wind Runecrafting | 5/5 |
+| Magical Flight | 5/5 |
+| Aerial Combat | 4/5 |
+| Cross-Discipline Air Integration | 4/5 |
+
+### Basic Air Magic — 9 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Air Sense | 5 | Detect currents and pressure changes |
+| Gust | 6 | Directed burst of wind |
+| Air Manipulation | 8 | Localized airflow control |
+| Wind Blade | 10 | Compressed cutting current |
+| Featherfall | 8 | Slow falling |
+| Air Cushion | 9 | Reduce impact |
+| Air Shield | 12 | Deflect light projectiles and debris |
+| Fresh Air | 7 | Circulate available breathable air |
+| Wind Step | 10 | Movement assistance |
+
+### Intermediate Air Magic — 11 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Wind Barrage | 22 | Multiple compressed wind strikes |
+| Air Pressure Control | 25 | Localized pressure manipulation |
+| Cyclone | 30 | Rotating wind formation |
+| Vacuum Blade | 28 | Pressure-differential strike |
+| Wind Barrier | 30 | Defensive circulating air wall |
+| Air Compression | 24 | Controlled air compression |
+| Wind Bind | 26 | Restrict movement |
+| Air Walk | 18 | Temporary aerial footholds |
+| Levitation | 20 | Controlled suspension |
+| Wind Flight | 25 | Independent sustained flight |
+| Wind Veil | 20 | Reduce noise and environmental traces |
+
+### Advanced Air Magic — 11 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Greater Cyclone | 55 | Powerful localized vortex |
+| Tempest Barrage | 65 | Coordinated high-pressure attacks |
+| Atmospheric Dominion | 90 | Prepared-area airflow control |
+| Vacuum Sphere | 60 | Limited air isolation |
+| Sovereign Wind Barrier | 75 | Reinforced distributed air defense |
+| Atmospheric Restoration | 55 | Restore safe circulation and pressure |
+| Supersonic Windblade | 80 | High-speed compressed wind strike |
+| Sky Sovereign Flight | 45 | High-speed aerial maneuvering |
+| Aerial Dominion Field | 85 | Distributed aerial coordination |
+| Tempest Armor | 65 | Adaptive defensive currents |
+| Grand Tempest | 120 | Large controlled windstorm |
+
+Total: 31 learned spells.
+
+These are established effective mana costs. Do not apply existing mana discounts again.
+
+Tier mastery does not automatically grant maximum individual spell proficiency.
+
+Damage dice, exact ranges, cooldowns and individual spell proficiency values were not established. Preserve these as undefined rather than inventing retrospective values.
+
+```air-magic-spells
+{
+  "Air Sense": {
+    "tier": "basic",
+    "effective_mp": 5,
+    "function": "Detect currents and pressure changes",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Gust": {
+    "tier": "basic",
+    "effective_mp": 6,
+    "function": "Directed burst of wind",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Manipulation": {
+    "tier": "basic",
+    "effective_mp": 8,
+    "function": "Localized airflow control",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Blade": {
+    "tier": "basic",
+    "effective_mp": 10,
+    "function": "Compressed cutting current",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Featherfall": {
+    "tier": "basic",
+    "effective_mp": 8,
+    "function": "Slow falling",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Cushion": {
+    "tier": "basic",
+    "effective_mp": 9,
+    "function": "Reduce impact",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Shield": {
+    "tier": "basic",
+    "effective_mp": 12,
+    "function": "Deflect light projectiles and debris",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Fresh Air": {
+    "tier": "basic",
+    "effective_mp": 7,
+    "function": "Circulate available breathable air",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Step": {
+    "tier": "basic",
+    "effective_mp": 10,
+    "function": "Movement assistance",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Barrage": {
+    "tier": "intermediate",
+    "effective_mp": 22,
+    "function": "Multiple compressed wind strikes",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Pressure Control": {
+    "tier": "intermediate",
+    "effective_mp": 25,
+    "function": "Localized pressure manipulation",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Cyclone": {
+    "tier": "intermediate",
+    "effective_mp": 30,
+    "function": "Rotating wind formation",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Vacuum Blade": {
+    "tier": "intermediate",
+    "effective_mp": 28,
+    "function": "Pressure-differential strike",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Barrier": {
+    "tier": "intermediate",
+    "effective_mp": 30,
+    "function": "Defensive circulating air wall",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Compression": {
+    "tier": "intermediate",
+    "effective_mp": 24,
+    "function": "Controlled air compression",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Bind": {
+    "tier": "intermediate",
+    "effective_mp": 26,
+    "function": "Restrict movement",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Air Walk": {
+    "tier": "intermediate",
+    "effective_mp": 18,
+    "function": "Temporary aerial footholds",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Levitation": {
+    "tier": "intermediate",
+    "effective_mp": 20,
+    "function": "Controlled suspension",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Flight": {
+    "tier": "intermediate",
+    "effective_mp": 25,
+    "function": "Independent sustained flight",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Wind Veil": {
+    "tier": "intermediate",
+    "effective_mp": 20,
+    "function": "Reduce noise and environmental traces",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Greater Cyclone": {
+    "tier": "advanced",
+    "effective_mp": 55,
+    "function": "Powerful localized vortex",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Tempest Barrage": {
+    "tier": "advanced",
+    "effective_mp": 65,
+    "function": "Coordinated high-pressure attacks",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Atmospheric Dominion": {
+    "tier": "advanced",
+    "effective_mp": 90,
+    "function": "Prepared-area airflow control",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Vacuum Sphere": {
+    "tier": "advanced",
+    "effective_mp": 60,
+    "function": "Limited air isolation",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Sovereign Wind Barrier": {
+    "tier": "advanced",
+    "effective_mp": 75,
+    "function": "Reinforced distributed air defense",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Atmospheric Restoration": {
+    "tier": "advanced",
+    "effective_mp": 55,
+    "function": "Restore safe circulation and pressure",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Supersonic Windblade": {
+    "tier": "advanced",
+    "effective_mp": 80,
+    "function": "High-speed compressed wind strike",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Sky Sovereign Flight": {
+    "tier": "advanced",
+    "effective_mp": 45,
+    "function": "High-speed aerial maneuvering",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Aerial Dominion Field": {
+    "tier": "advanced",
+    "effective_mp": 85,
+    "function": "Distributed aerial coordination",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Tempest Armor": {
+    "tier": "advanced",
+    "effective_mp": 65,
+    "function": "Adaptive defensive currents",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  },
+  "Grand Tempest": {
+    "tier": "advanced",
+    "effective_mp": 120,
+    "function": "Large controlled windstorm",
+    "damage_dice": null,
+    "range": null,
+    "cooldown": null,
+    "proficiency": null
+  }
+}
+```
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

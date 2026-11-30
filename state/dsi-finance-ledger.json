@@ -66,7 +66,7 @@
   "reversed_proposed_theron_grant_cp": 2400,
   "included_in_party_total": false,
   "automatic_future_income": false,
-  "previous_ledger_ref": "archive/checkpoints/year853-day145-dsi-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year857-day173-dsi-finance-ledger.json",
   "prospective_tithe_percent": 25,
   "year853": {
     "source_ref": "changes/chronicles/year853-end-session.md",
@@ -519,5 +519,12 @@
       "student_net_cp": 1400000,
       "included_in_period_cp": 2400000
     }
+  },
+  "year859_day74_report": {
+    "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+    "academy_cp": 5152250,
+    "student_funds_cp": 21063050,
+    "eligible_net_tithe_percent": 25,
+    "prior_bridge_verified": false
   }
 }

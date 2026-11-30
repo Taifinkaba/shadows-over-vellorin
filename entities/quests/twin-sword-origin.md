@@ -4,6 +4,7 @@ type: quests
 status: active
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
@@ -15,6 +16,36 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 859 Day 74 adoption
+
+- Original smith: Gareth Vaelwright.
+- Black blade commissioner: Aric Ashvale.
+- White blade commissioner: Lady Isolde Vaeren.
+- Black blade donor: Veyrathion.
+- White blade donor: Iskalyth.
+- Complementary inscription: Threshold Covenant.
+
+Black blade inscription:
+
+“WHEN WINTER GUARDS THE THRESHOLD…”
+
+White blade inscription:
+
+“…ITS REFLECTION SHALL REMEMBER THE WAY.”
+
+A repeatable but unidentified paired resonance was observed during controlled testing.
+
+Original cores remain intact.
+
+Dormant functions remain locked.
+
+White blade downstream custody and missing authorization appendix remain unresolved.
+
+Do not assume a proven connection between the swords and Hollow Veil.
+The prior recovered LW-04 appendix remains established. Which further authorization record is missing needs source reconciliation.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

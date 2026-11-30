@@ -64,7 +64,7 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 ## Current checkpoint
 
-The campaign is paused at **Year 857 Day 173, 8:15 PM** at Ashvale Lodge on Theron’s Commercial Estate. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year857-day173-sovereign-confluence.md) · [Treasury](state/finance-ledger.json) · [Independent DSI ledger](state/dsi-finance-ledger.json).
+The campaign ended at **Year 859 Day 74, 10:00 AM** on the original side of Hollow Veil Boundary, Mount Vaelspire. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year859-day74-beyond-the-veil.md).
 
 ## Caveat
 This is a **curated entity extraction**, not a verified transcription of every historical chat message. The entity set covers major named people, creatures, places, items, quests, factions and core rules. Secondary locations and NPCs remain discoverable in the archived registry and can be promoted into entities on demand, with evidence.

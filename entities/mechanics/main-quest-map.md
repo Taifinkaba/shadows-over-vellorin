@@ -127,6 +127,11 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "recognition-of-the-confluence",
       "source_ref": "entities/quests/recognition-of-the-confluence.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "operation-sovereign-unknown",
+      "source_ref": "entities/quests/operation-sovereign-unknown.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

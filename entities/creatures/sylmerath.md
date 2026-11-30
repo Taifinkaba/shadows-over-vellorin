@@ -4,10 +4,17 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+Lineage codex reports Nature. Ancient Forest Communion is proposed. Preserve prior certified abilities and individual mentorship availability. See [lineage codex](../mechanics/draconic-lineage-codex.md).
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

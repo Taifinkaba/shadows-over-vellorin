@@ -4791,6 +4791,222 @@
         "year857",
         "sovereign-confluence"
       ]
+    },
+    {
+      "id": "grand-festival-of-dragons-year858",
+      "type": "mechanics",
+      "title": "Year 858 Grand Festival of Dragons",
+      "path": "entities/mechanics/grand-festival-of-dragons-year858.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "elowra-fairmont",
+      "type": "characters",
+      "title": "Elowra Fairmont",
+      "path": "entities/characters/elowra-fairmont.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "aevythera",
+      "type": "creatures",
+      "title": "Aevythera",
+      "path": "entities/creatures/aevythera.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "vaelastrion",
+      "type": "creatures",
+      "title": "Vaelastrion",
+      "path": "entities/creatures/vaelastrion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "elarathys",
+      "type": "creatures",
+      "title": "Elarathys",
+      "path": "entities/creatures/elarathys.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "nihilvar",
+      "type": "creatures",
+      "title": "Nihilvar",
+      "path": "entities/creatures/nihilvar.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "arcanthys",
+      "type": "creatures",
+      "title": "Arcanthys",
+      "path": "entities/creatures/arcanthys.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "elyndraveth",
+      "type": "creatures",
+      "title": "Elyndraveth",
+      "path": "entities/creatures/elyndraveth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "draconic-lineage-codex",
+      "type": "mechanics",
+      "title": "Draconic Lineage Codex",
+      "path": "entities/mechanics/draconic-lineage-codex.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "independent-magical-flight",
+      "type": "mechanics",
+      "title": "Independent magical flight",
+      "path": "entities/mechanics/independent-magical-flight.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "sovereign-combat-combinations",
+      "type": "mechanics",
+      "title": "Sovereign combat combinations",
+      "path": "entities/mechanics/sovereign-combat-combinations.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "sovereign-infinite-vault-i",
+      "type": "items",
+      "title": "Sovereign Infinite Vault I",
+      "path": "entities/items/sovereign-infinite-vault-i.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "sovereign-godforge",
+      "type": "mechanics",
+      "title": "Sovereign Godforge",
+      "path": "entities/mechanics/sovereign-godforge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "astraea",
+      "type": "creatures",
+      "title": "Astraea",
+      "path": "entities/creatures/astraea.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "glaciera",
+      "type": "creatures",
+      "title": "Glaciera",
+      "path": "entities/creatures/glaciera.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "hollow-veil-boundary",
+      "type": "locations",
+      "title": "Hollow Veil Boundary",
+      "path": "entities/locations/hollow-veil-boundary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "operation-sovereign-unknown",
+      "type": "quests",
+      "title": "Operation Sovereign Unknown",
+      "path": "entities/quests/operation-sovereign-unknown.md",
+      "status": "active",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
+    },
+    {
+      "id": "year858-festival-memory-crystal",
+      "type": "items",
+      "title": "Year 858 festival memory crystal",
+      "path": "entities/items/year858-festival-memory-crystal.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year859",
+        "beyond-the-veil"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

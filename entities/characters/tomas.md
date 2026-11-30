@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -18,6 +19,12 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - changes/chronicles/year848-day137-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+Continues independent financial reconciliation, estate management, payroll and receipt review. Elowra Fairmont independently coordinates events within authorized budgets. Proposed assistants have no documented hire or payment.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

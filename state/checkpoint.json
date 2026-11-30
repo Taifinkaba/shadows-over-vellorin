@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
-  "date": "Year 857 Day 173",
-  "time": "20:15",
-  "location": "Ashvale Lodge, Theron’s Commercial Estate",
+  "date": "Year 859 Day 74",
+  "time": "10:00",
+  "location": "Hollow Veil Boundary, Mount Vaelspire",
   "theron": {
     "hp": 124,
     "hp_max": 124,
@@ -10,7 +10,7 @@
     "mp_max": 460,
     "defense": 46,
     "rank": "S+",
-    "level": 11,
+    "level": 13,
     "str": 20,
     "dex": 20,
     "con": 20,
@@ -20,10 +20,10 @@
     "unspent_attributes": 0
   },
   "money": {
-    "total_gp_sp": "1915643gp",
+    "total_gp_sp": "1379413gp",
     "provisional_historic_gp_sp": "9gp 1sp 14cp",
     "office_petty_gp_sp": "6gp 4sp",
-    "allocation_status": "Reported controlled treasury; reserves designated, treasury subaccounts unverified. Historical bridge incomplete.",
+    "allocation_status": "Domestic cash reconciled through this supplied window; earlier bridge and other subaccounts unverified. Purse is included.",
     "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
     "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
   },
@@ -31,10 +31,10 @@
     "vaeltharion_chains_attached": 0,
     "protective_anchors_retained": 7
   },
-  "status": "PAUSED",
-  "source": "changes/chronicles/year857-day173-sovereign-confluence.md",
+  "status": "ENDED",
+  "source": "changes/chronicles/year859-day74-beyond-the-veil.md",
   "context": {
-    "safety": "Paused at Ashvale Lodge after Sovereign Confluence and the approved system revision. No individual attendance register supplied.",
+    "safety": "Ended on the original side of the Hollow Veil boundary. An opening exists. Cross-boundary return is uncertified.",
     "companions_present": [],
     "party_roles": {
       "maeryn-sol": "Close combat and field partner",
@@ -44,34 +44,33 @@
       "nyx-thorne": "Tracking and animal coordination"
     },
     "projects": {
-      "next_playable": "Paused at Ashvale Lodge, Year 857 Day 173, 8:15 PM. Await player direction.",
-      "controlled_treasury": "Reported 1,915,643 GP; 110,775 GP earmarked, 1,804,868 GP unreserved.",
-      "equipped_defense": "Base 46; unmasked equipped 64; fully equipped masked 68.",
-      "passive_assimilation": "54 personal MP per eligible elapsed second, subject to missing MP and available ambient mana.",
-      "dragon_slayer": "Theron remains uninitiated. Thirteen DSI disciples and Maeryn are separately established.",
-      "confluence": "Seven authenticated waymarks. Protected crossing located; passage authorization incomplete.",
-      "time_chamber": "20,000× unmanned for 30 internal minutes; 150× occupied for 20 internal minutes; 25,000× prototype unstable.",
-      "vital_continuity": "Prototype XVIII, sample preservation only. Permanent age stabilization remains unachieved."
+      "next_playable": "At Hollow Veil Boundary, Mount Vaelspire. Operation Beyond the Veil ended; Operation Sovereign Unknown is available if authorized.",
+      "controlled_treasury": "1,379,413 GP domestic, including a 1,310 GP purse. Protected reserve 145,500 GP and Healing Springs commitment 20,000 GP.",
+      "equipped_defense": "Regalia V certified equipped DEF 90. Piece contributions and separate mask comparison unassessed.",
+      "air_magic": "Air Magic 5/5; 31 learned effective tariffs. Certified independent magical flight 5/5.",
+      "eternal_body": "5/5; no new numerical effects established by this handoff.",
+      "dragon_slayer": "Theron remains uninitiated. Senior lineage assessments are registered separately.",
+      "boundary": "Opening maintained from original side; local anchors assessed, return across boundary uncertified."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
-      "latest_reported_cash_gp_sp": "35892gp 5sp",
+      "latest_reported_cash_gp_sp": "51522gp 5sp",
       "refundable_lease_deposit_gp_sp": "15gp",
-      "balance_date": "Year 857 Day 173 reported independent academy balance; historical bridge incomplete and separate deposit disposition unverified.",
+      "balance_date": "Last approved independent academy cash; settlement bridge and deposit disposition unverified.",
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Confluence authorization remains incomplete.",
-      "Unverified historical bridges, individual resources and donor details remain open. See state/open-verifications.md."
+      "No crossing performed. Unknown-region inhabitants and original guardian covenant remain under investigation.",
+      "Level 13 rewards, vault inventory and financial gaps remain unassessed."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 64,
-    "bracers_defense_bonus": 5,
-    "staff_mp": 6000,
-    "staff_mp_max": 6000,
+    "equipped_defense": 90,
+    "bracers_defense_bonus": null,
+    "staff_mp": 16000,
+    "staff_mp_max": 16000,
     "wagon_mp": null,
     "wagon_mp_max": 60,
     "chronos_eye_locked": true,
@@ -88,29 +87,28 @@
     },
     "aux_mana": {
       "black-runeblade": {
-        "current": 150,
-        "max": 150
+        "current": 450,
+        "max": 450
       },
       "white-runeblade": {
-        "current": 150,
-        "max": 150
+        "current": 450,
+        "max": 450
       },
       "sovereign-heart-ii": {
-        "current": 250,
+        "current": null,
         "max": 250
+      },
+      "sovereign-infinite-vault-i": {
+        "current": 5000,
+        "max": 5000
       }
     },
-    "equipped_defense_contributions": {
-      "sovereign-dragonplate-ii": 9,
-      "frostguard-bracers": 5,
-      "sovereign-treads-ii": 2,
-      "sovereign-mantle-ii": 2
-    }
+    "equipped_defense_contributions": null
   },
   "calendar": {
     "season": null,
-    "annual_day": 173,
-    "historical_label": "Player-approved Sovereign Confluence endpoint; seasonal label unverified."
+    "annual_day": 74,
+    "historical_label": "Player-approved closing endpoint. Seasonal label unverified."
   },
   "custody": {
     "reviewed": 4,
@@ -123,8 +121,8 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year853-day145.json",
+    "adoption_source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year857-day173.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
       "status": "UNKNOWN",
@@ -136,13 +134,13 @@
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
-    "conditional_defense": 68,
+    "conditional_defense": null,
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
-      "from_mp": 420,
+      "from_mp": 460,
       "to_mp": 460,
-      "difference_mp": 40,
-      "classification": "NARRATED ENDPOINTS — INTERMEDIATE BRIDGE INCOMPLETE",
+      "difference_mp": 0,
+      "classification": "REPORTED ENDPOINTS — INTERMEDIATE RESOURCE HISTORY UNASSESSED",
       "recovery_events": []
     },
     "year853_readings": {
@@ -164,6 +162,19 @@
       "mp": 460,
       "nexus_mp": 6000,
       "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    },
+    "day74_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 16000,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
+    },
+    "boundary": {
+      "crossed": false,
+      "opening_established": true,
+      "local_return_anchor_tested": true,
+      "cross_boundary_return_certified": false,
+      "protective_anchors": 7
     }
   }
 }

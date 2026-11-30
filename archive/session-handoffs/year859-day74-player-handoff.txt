@@ -1,0 +1,983 @@
+# SHADOWS OVER VELLORIN — END SESSION REPOSITORY UPDATE
+
+## 1. Repository instructions
+
+Repository: `Taifinkaba/shadows-over-vellorin`
+
+Reconcile the newly played campaign events against the existing repository and update all relevant canonical records, state files, mechanics, entities, financial ledgers, inventories, quests, assignments, chronicles and session handoffs.
+
+Requirements:
+
+- Inspect the existing repository structure before creating files.
+- Update existing entities instead of creating duplicates.
+- Preserve established historical records.
+- Distinguish newly played discoveries from historical evidence.
+- Preserve GM-only information and locked abilities.
+- Do not invent additional gameplay, financial transactions, rewards or completed objectives.
+- Update schemas and validators where necessary to support newly introduced mechanics.
+- Run repository validation and tests.
+- Do not advance campaign time.
+
+## 2. Approved closing checkpoint
+
+- Year: 859
+- Day: 74
+- Time: 10:00 AM
+- Location: Hollow Veil Boundary, Mount Vaelspire
+- Session status: ENDED
+- Current operation: Operation Beyond the Veil
+- Next operation available: Operation Sovereign Unknown
+- Theron has not crossed the boundary.
+- An opening into the unknown region has been established.
+- Cross-boundary return capability remains uncertified.
+
+## 3. Player state
+
+Theron Ashvale and Blackscale are the same person.
+
+- Race: Elf
+- Class: Battlemage / Advanced Runecrafter
+- Rank: S+
+- Level: 13
+- HP: 124/124
+- MP: 460/460
+- Equipped DEF: 90
+- STR: 20
+- DEX: 20
+- CON: 20
+- INT: 24
+- WIS: 20
+- CHA: 20
+- Eternal Body: 5/5
+- Air Magic: 5/5
+- Independent magical flight: 5/5
+- Dragon Slayer status: None
+
+Mental constructs:
+
+- Raze: Analysis, simulation, inventory management and research.
+- Aegis: Protection, threat detection and defensive coordination.
+
+Staff spirit:
+
+- Caelrix: Independent temporal and magical support.
+- Preserve established bond, autonomous action restrictions and mana accounting.
+
+Level 13 outstanding rewards remain pending reconciliation. Level 14 has not been awarded.
+
+## 4. Year 858 Grand Festival
+
+### Event administration
+
+Elowra Fairmont is the permanent Estate Events Coordinator.
+
+Her responsibilities include:
+
+- Annual grand festivals.
+- Monthly fairs.
+- Arena competitions.
+- Dragon gatherings.
+- Private celebrations.
+- Public theatre.
+- Diplomatic receptions.
+- Vendor negotiations.
+- Ticketing and registration.
+- Accommodation and hospitality.
+- Food and refreshments.
+- Staffing, guards and medical coordination.
+- Childcare.
+- Event cleanup and financial reporting.
+
+She independently manages routine events within established rules and authorized budgets.
+
+Employment terms:
+
+- Elowra salary: 180 GP/month.
+- Proposed hospitality assistant: 70 GP/month.
+- Proposed logistics assistant: 70 GP/month.
+- Proposed administrative assistant: 60 GP/month.
+- Proposed combined payroll: 380 GP/month.
+- Administrative supplies: 40 GP/month.
+- Communications and transport: 60 GP/month.
+- Contingency: 70 GP/month.
+- Proposed departmental ceiling: 550 GP/month.
+
+Do not assume proposed assistants were separately hired or salaries paid without records. Avoid duplicate staffing costs.
+
+### Festival attendance
+
+- Unique public attendees: 4,860.
+- Visiting True Dragons: 22.
+- Dragon tournament competitors: 16.
+- Adventurer tournament competitors: 128.
+- No fatalities.
+
+### Dragon tournament
+
+Blackscale won four matches:
+
+1. Tharosyn — surrender.
+2. Ignivar — incapacitation.
+3. Arcanthys — surrender.
+4. Vaeltharion — surrender.
+
+All victories occurred under controlled tournament rules. Do not interpret these results as proof of unrestricted superiority over every dragon.
+
+### Sovereign Threefold Ambush
+
+Theron threw the black Runeblade toward Tharosyn.
+
+Tharosyn dodged.
+
+Theron used Spatial Step to intercept the first dodge with the white Runeblade.
+
+Tharosyn dodged again.
+
+Theron's prepared Umbral Bolt struck his exposed flank.
+
+Theron retrieved the black blade through another Spatial Step.
+
+Recorded mana expenditure:
+
+- Spatial Step: 9 MP × 2.
+- Umbral Bolt: 7 MP.
+- Total: 25 MP.
+
+### Vaeltharion final — definitive ending
+
+After conceding, Vaeltharion told Theron:
+
+“You have become something remarkable without ever becoming a Dragon Slayer.”
+
+Theron responded:
+
+“Almost like I'm a True Dragon.”
+
+Theron grinned and laughed menacingly.
+
+He enveloped the entire interior of the spectator barrier in Shadow magic, followed by controlled Void isolation.
+
+Under complete darkness, Theron used Spatial Step to disappear into the private healing chamber.
+
+He then terminated both magical formations.
+
+When light returned, Blackscale was absent from the arena.
+
+The spectator barrier remained intact. No spectators were harmed.
+
+Vaeltharion laughed at the performance, and the audience erupted into applause.
+
+Elowra announced the tournament result.
+
+This is the definitive narrative ending.
+
+### Registered combat combinations
+
+All initially at combination proficiency 1/5:
+
+- Sovereign Threefold Ambush.
+- Frostfire Constellation.
+- The War of a Thousand Runes.
+- Sovereign Eclipse.
+- Blackscale's Vanishing Abyss.
+
+The final combination uses existing Shadow, Void and Spatial Step abilities. Exact total mana expenditure was not established.
+
+These are combinations of existing abilities, not free spells or automatic statistical bonuses.
+
+### Adventurer tournament
+
+Blackscale won seven rounds in the 128-competitor bracket.
+
+Final opponent: Maeryn.
+
+Maeryn used True Dragon Force and recognized the thrown-blade ambush.
+
+Theron adapted using gravity manipulation, selective negation, swordsmanship and controlled magical attacks.
+
+Maeryn was incapacitated and subsequently treated.
+
+Theron concluded the tournament with a harmless dragon-shaped constellation above the arena.
+
+### Tournament prizes
+
+- Dragon championship: 100 GP.
+- Adventurer championship: 100 GP.
+
+Both prizes were internal transfers within Theron's controlled treasury.
+
+Personal purse increased from 1,110 GP to 1,310 GP.
+
+Do not deduct these prizes as external expenditure.
+
+### Festival revenue
+
+| Source | GP |
+|---|---:|
+| General standard tickets | 14,000 |
+| General premium tickets | 14,000 |
+| General VIP tickets | 13,200 |
+| Dragon standard tickets | 24,000 |
+| Dragon premium tickets | 24,000 |
+| Dragon VIP tickets | 18,000 |
+| Finals surcharges | 10,000 |
+| Adventurer registration | 640 |
+| Vendor profit share | 6,500 |
+| Stall and land rentals | 1,600 |
+| Total | 125,940 |
+
+### Festival external expenditure
+
+| Expense | GP |
+|---|---:|
+| Dragon hospitality | 11,400 |
+| Public food | 6,200 |
+| Accommodation | 2,000 |
+| Temporary staff | 4,800 |
+| Guards | 4,500 |
+| Medical services | 3,600 |
+| Arena preparation and repairs | 3,000 |
+| Shield operation | 3,800 |
+| Entertainment | 3,500 |
+| Transportation | 1,600 |
+| Grounds and sanitation | 2,200 |
+| Childcare | 800 |
+| External prizes | 1,400 |
+| Utilities | 1,400 |
+| Administration | 600 |
+| Incidentals | 1,000 |
+| Total | 51,800 |
+
+Festival authorization: 58,000 GP.
+
+Unused authorization: 6,200 GP.
+
+Net festival profit: 74,140 GP.
+
+Domestic treasury:
+
+1,476,623 + 74,140 = 1,550,763 GP.
+
+## 5. Draconic Lineage Codex
+
+Maintain individual profiles for all twenty-two friendly True Dragons.
+
+Each profile should include:
+
+- Identity and elemental affinity.
+- Personality.
+- Natural physical adaptations.
+- Environmental adaptations.
+- Sensory adaptations.
+- Natural resistances.
+- Known abilities.
+- Rare lineage traits.
+- Signature techniques.
+- Potential Dragon Slayer inheritance.
+- Individual Ultimate Arts.
+- Supreme abilities and disclosure status.
+- Mentorship availability.
+- Confirmed versus theoretical abilities.
+
+### Dragon roster and proposed rare lineage specializations
+
+| Dragon | Affinity | Rare specialization or proposed supreme designation |
+|---|---|---|
+| Vaeltharion | Frost | Sovereign Frost Dominion |
+| Aurelith | Silver/Radiant | Silver Mirror Dominion |
+| Tharosyn | Martial | Sovereign Battle Instinct |
+| Rhavoryx | Stone | Mountainheart Fortress |
+| Sylmerath | Nature | Ancient Forest Communion |
+| Veyrathion | Guardian Frost | Guardian Winter Sanctuary |
+| Iskalyth | Reflection Frost | Winterglass Reflection |
+| Ignivar | Fire | Primordial Inferno |
+| Somnerys | Dream | Sovereign Dreamscape |
+| Eryndra | Restoration | Sanctuary Renewal |
+| Nerathys | Water | Abyssal Ocean Dominion |
+| Caerunth | Protection | Sovereign Bastion |
+| Thundrakar | Lightning | Heaven Thunder Dominion |
+| Terragorn | Earth | Continental Foundation |
+| Vaeloria | Celestial | Celestial Crown |
+| Nocthyr | Shadow | Sovereign Umbral Dominion |
+| Aevythera | Time | Eternal Hour |
+| Vaelastrion | Cosmic/Space | Infinite Firmament |
+| Elarathys | Life | Eternal Spring |
+| Nihilvar | Void | Absolute Boundary |
+| Arcanthys | Arcane | Primordial Arcanum |
+| Elyndraveth | Soul | Eternal Echo |
+
+Preserve existing verified ability names and affinities where available. Proposed designations are not automatic ability certifications.
+
+### Rare inheritance progression
+
+1. Innate inheritance.
+2. Developed inheritance.
+3. Rare awakening.
+4. Personal evolution.
+5. Supreme evolution — theoretical.
+
+Rare traits are not guaranteed by accepting an essence.
+
+Compatibility, training, aptitude, cultivation and individual development determine inheritance outcomes.
+
+### Theoretical multiple-lineage combinations
+
+- Frost + Fire: Thermal manipulation.
+- Earth + Lightning: Thunderstone.
+- Shadow + Void: Silent Abyss.
+- Cosmic + Time: Chronal Firmament.
+- Life + Soul: Living Spirit.
+- Arcane + Void: Null Arcanum.
+- Protection + Reflection: Mirror Bastion.
+- Dream + Shadow: Midnight Dreamscape.
+
+No automatic fusion, essence transfer or statistical stacking occurred.
+
+Preserve the Dragon Mentorship Covenant requiring seven days of personal instruction per month from active donor dragons.
+
+## 6. Operation Sovereign Ascension
+
+Year 859, Days 1–26.
+
+Completed:
+
+- Initial Godforge engineering designs.
+- Annual Sovereign Council review.
+- Individual senior Dragon Slayer assessments.
+- Twin Runeblade resonance examination.
+- Personal advancement assessment.
+- Preliminary Hollow Veil expedition preparations.
+
+### DSI research divisions
+
+Established using existing instructors and facilities:
+
+1. Draconic Evolution Division.
+2. Multiple-Essence Division.
+3. Ancient Dragon Studies Division.
+
+No new payroll expenses were automatically incurred.
+
+### Senior Dragon Slayer assessments
+
+- Elias Renn: A28 primary Frost lineage, E6 secondary Cosmic lineage. Gravity-assisted reinforcement potential.
+- Kaela: A28 primary Frost lineage, E6 secondary Shadow lineage. Exceptional concealment potential.
+- Riven Ashford: E8 Earth lineage. Grounded defensive reinforcement.
+- Maeryn: S33. Original donor unresolved. True Dragon Force and advanced martial adaptation.
+
+Nihilvar, Arcanthys and Elyndraveth conducted candidate compatibility assessments.
+
+No new essence transfers or automatic Dragon Slayer promotions were awarded.
+
+Preserve the distinction between DSI Academy in Greyhaven Valley and Theron's Estate.
+
+### Twin Runeblade investigation
+
+- Original smith: Gareth Vaelwright.
+- Black blade commissioner: Aric Ashvale.
+- White blade commissioner: Lady Isolde Vaeren.
+- Black blade donor: Veyrathion.
+- White blade donor: Iskalyth.
+- Complementary inscription: Threshold Covenant.
+
+Black blade inscription:
+
+“WHEN WINTER GUARDS THE THRESHOLD…”
+
+White blade inscription:
+
+“…ITS REFLECTION SHALL REMEMBER THE WAY.”
+
+A repeatable but unidentified paired resonance was observed during controlled testing.
+
+Original cores remain intact.
+
+Dormant functions remain locked.
+
+White blade downstream custody and missing authorization appendix remain unresolved.
+
+Do not assume a proven connection between the swords and Hollow Veil.
+
+## 7. Air Magic grimoire acquisition
+
+Year 859, Days 27–30.
+
+| Grimoire | GP paid |
+|---|---:|
+| Foundations of Aeromancy | 350 |
+| The Art of Moving Air | 450 |
+| Pressure and Atmospheric Control | 650 |
+| The Windblade Compendium | 700 |
+| Principles of Magical Flight | 850 |
+| The Sovereign Winds | 1,200 |
+| Advanced Atmospheric Runecrafting | 1,400 |
+| The Grand Tempest Manuscript | 1,800 |
+| Aerial Combat and Spatial Coordination | 950 |
+| Total | 8,350 |
+
+All nine grimoires were acquired and paid for.
+
+They belong to the Sovereign Research Institute's permanent library.
+
+## 8. Air Magic mechanics
+
+Training occurred during Days 31–52 using the Time Chamber, theoretical study and practical outdoor exercises.
+
+Mentor assistance:
+
+- Vaelastrion: Aerial movement and gravitational coordination.
+- Thundrakar: Atmospheric pressure and storm formations.
+- Raze: Analysis.
+- Aegis: Protective monitoring.
+- Caelrix: Temporal and spatial coordination.
+
+### Masteries
+
+| Skill | Mastery |
+|---|---:|
+| Basic Aeromancy | 5/5 |
+| Intermediate Aeromancy | 5/5 |
+| Advanced Aeromancy | 5/5 |
+| Air Pressure Manipulation | 5/5 |
+| Atmospheric Perception | 5/5 |
+| Wind Runecrafting | 5/5 |
+| Magical Flight | 5/5 |
+| Aerial Combat | 4/5 |
+| Cross-Discipline Air Integration | 4/5 |
+
+### Basic Air Magic — 9 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Air Sense | 5 | Detect currents and pressure changes |
+| Gust | 6 | Directed burst of wind |
+| Air Manipulation | 8 | Localized airflow control |
+| Wind Blade | 10 | Compressed cutting current |
+| Featherfall | 8 | Slow falling |
+| Air Cushion | 9 | Reduce impact |
+| Air Shield | 12 | Deflect light projectiles and debris |
+| Fresh Air | 7 | Circulate available breathable air |
+| Wind Step | 10 | Movement assistance |
+
+### Intermediate Air Magic — 11 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Wind Barrage | 22 | Multiple compressed wind strikes |
+| Air Pressure Control | 25 | Localized pressure manipulation |
+| Cyclone | 30 | Rotating wind formation |
+| Vacuum Blade | 28 | Pressure-differential strike |
+| Wind Barrier | 30 | Defensive circulating air wall |
+| Air Compression | 24 | Controlled air compression |
+| Wind Bind | 26 | Restrict movement |
+| Air Walk | 18 | Temporary aerial footholds |
+| Levitation | 20 | Controlled suspension |
+| Wind Flight | 25 | Independent sustained flight |
+| Wind Veil | 20 | Reduce noise and environmental traces |
+
+### Advanced Air Magic — 11 spells
+
+| Spell | MP | Function |
+|---|---:|---|
+| Greater Cyclone | 55 | Powerful localized vortex |
+| Tempest Barrage | 65 | Coordinated high-pressure attacks |
+| Atmospheric Dominion | 90 | Prepared-area airflow control |
+| Vacuum Sphere | 60 | Limited air isolation |
+| Sovereign Wind Barrier | 75 | Reinforced distributed air defense |
+| Atmospheric Restoration | 55 | Restore safe circulation and pressure |
+| Supersonic Windblade | 80 | High-speed compressed wind strike |
+| Sky Sovereign Flight | 45 | High-speed aerial maneuvering |
+| Aerial Dominion Field | 85 | Distributed aerial coordination |
+| Tempest Armor | 65 | Adaptive defensive currents |
+| Grand Tempest | 120 | Large controlled windstorm |
+
+Total: 31 learned spells.
+
+These are established effective mana costs. Do not apply existing mana discounts again.
+
+Tier mastery does not automatically grant maximum individual spell proficiency.
+
+Damage dice, exact ranges, cooldowns and individual spell proficiency values were not established. Preserve these as undefined rather than inventing retrospective values.
+
+## 9. Independent magical flight
+
+Certified during Days 49–52.
+
+- Ordinary sustained speed: 120 mph.
+- Advanced sustained speed: 240 mph.
+- Maximum tested burst speed: 360 mph.
+- Maximum tested burst duration: 10 seconds.
+
+| Mode | Activation | Upkeep |
+|---|---:|---:|
+| Levitation | 20 MP | 2 MP/min |
+| Wind Flight | 25 MP | 4 MP/min |
+| Sky Sovereign Flight | 45 MP | 9 MP/min |
+| High-speed burst | 35 additional MP | Per burst |
+
+Flight requires sufficient mana, suitable atmosphere and active control.
+
+Spatial magic can supplement movement but does not automatically remove environmental restrictions.
+
+Theron can fly independently without a mount.
+
+Astraea remains his companion, long-distance mount and independent combat partner.
+
+### Aerial combat combinations
+
+All at initial proficiency 1/5:
+
+- Sovereign Skyblade: Twin Runeblade combat while airborne.
+- Phantom Tempest: Shadow concealment and high-speed flight.
+- Celestial Wind Dominion: Gravity and atmospheric manipulation.
+- Chronal Skybreaker: Temporal acceleration and aerial movement.
+- Abyssal Windblade: Wind strikes and selective Void disruption.
+
+## 10. Sovereign Infinite Vault I
+
+New legendary extradimensional bag.
+
+Construction period: Days 27–65.
+
+Status: Completed, paid and certified.
+
+### Artifact statistics
+
+- Internal volume: 100,000 cubic feet.
+- Maximum stored weight: 500 tons.
+- External weight: 5 lb.
+- Mana reserve: 5,000/5,000 MP.
+- Recharge: 500 MP/hour under compatible ambient conditions.
+- Maximum expanded aperture: 15 × 15 feet.
+- Ownership: Theron Ashvale.
+- Access: Authorized identity-based interface.
+
+Despite its name, the storage capacity is finite.
+
+### Internal compartments
+
+| Compartment | Capacity in cubic feet |
+|---|---:|
+| General inventory | 40,000 |
+| Salvage and construction materials | 25,000 |
+| Weapons and equipment | 10,000 |
+| Food and alchemical preservation | 10,000 |
+| Treasure and valuables | 5,000 |
+| Research materials and artifacts | 5,000 |
+| Quarantine | 5,000 |
+| Total | 100,000 |
+
+### Enchantments and functions
+
+1. Spatial Compression.
+2. Mental Inventory — Raze can index registered contents.
+3. Instant Retrieval — 5 MP per accessible item.
+4. Bulk Transfer — 25 MP per activation.
+5. Expanded Aperture.
+6. Chronal Preservation.
+7. Void Isolation.
+8. Soul Signature Lock.
+9. Adaptive Circuit Restoration.
+10. Emergency Closure.
+11. Prepared Anchor Recovery.
+
+Prepared Anchor Recovery was tested with a registered Godforge anchor under compatible conditions.
+
+Do not assume recovery across unknown dimensional barriers.
+
+Restrictions:
+
+- No safe living-creature storage.
+- No automatic storage of other extradimensional artifacts.
+- No unlimited capacity.
+- Quarantine is not an unrestricted prison.
+- Stored objects must remain compatible with compartment protections.
+- Preservation is not established as permanent stasis.
+- Track volume, weight, inventory and mana usage separately.
+
+### Construction expenditure
+
+| Expense | GP |
+|---|---:|
+| High-grade spatial crystals | 22,000 |
+| Dimensional stabilization cores | 18,000 |
+| Enchanted exterior materials | 4,500 |
+| Chronal preservation components | 8,500 |
+| Void isolation components | 9,000 |
+| Arcane circulation components | 7,500 |
+| Identity security components | 6,500 |
+| Expanded aperture framework | 8,000 |
+| Specialist labor | 7,000 |
+| Testing and certification | 5,000 |
+| Total paid | 96,000 |
+
+All required materials were purchased.
+
+No existing rare dragon-scale reserves were consumed.
+
+Expedition supplies and research equipment were loaded before departure, but exact quantities and occupied capacity were not recorded. Do not represent the bag as completely empty or invent an inventory.
+
+## 11. Sovereign Godforge upgrades
+
+Construction occurred in parallel during Days 27–68.
+
+Status: Completed and certified.
+
+### Sovereign Nexus XV
+
+- Previous capacity: 12,000 MP.
+- New capacity: 16,000 MP.
+- Current reserve: 16,000/16,000 MP.
+- Previous recharge: 800 MP/hour.
+- New recharge: 1,200 MP/hour.
+
+Improvements:
+
+- Adaptive mana circulation.
+- Void isolation.
+- Soul protection.
+- Autonomous circuit repair.
+- Improved magical coordination.
+
+Preserve existing transfer restrictions and Caelrix's autonomous action limits unless explicitly revised.
+
+### Sovereign Regalia V
+
+- Previous equipped DEF: 83.
+- New equipped DEF: 90.
+
+Improvements:
+
+- Adaptive restoration.
+- Distributed defenses.
+- Spiritual resistance.
+- Void-resistant isolated magical channels.
+- Self-regulating armor circuits.
+
+Exact individual armor-piece DEF contributions were not itemized. Preserve the certified total without inventing component values.
+
+### Black Runeblade V
+
+- Damage: 1d8+9.
+- Mana capacity: 450 MP.
+- Current reserve: 450/450 MP.
+- Guardian-aligned reinforcement.
+- Adaptive paired resonance.
+
+### White Runeblade V
+
+- Damage: 1d8+7.
+- Mana capacity: 450 MP.
+- Current reserve: 450/450 MP.
+- Reflection-aligned reinforcement.
+- Adaptive paired resonance.
+
+Original cores and established abilities preserved.
+
+Dormant functions remain locked.
+
+### Astraea's Astral Equipment III
+
+- Equipped DEF: 84.
+- Collar capacity: 750 MP.
+- Adaptive astral protection.
+- Gravitational stabilization.
+- Isolated magical channels.
+
+Preserve established base stats, identity, bond and abilities.
+
+### Glaciera's Glacial Equipment III
+
+- Equipped DEF: 67.
+- Collar capacity: 600 MP.
+- Living frost armor.
+- Regenerative support.
+- Reinforced crystalline defenses.
+
+Preserve established base stats, identity, bond and abilities.
+
+### Time Chamber improvements
+
+- Occupied acceleration: 150×.
+- Unmanned acceleration: 20,000×.
+
+Acceleration rates unchanged.
+
+Improved:
+
+- Identity monitoring.
+- Circuit isolation.
+- Emergency shutdown.
+
+### Estate protective network
+
+Improved:
+
+- Distributed monitoring.
+- Communications.
+- Suppression resistance.
+- Emergency coordination.
+
+### Godforge enchantment designs
+
+- Sovereign Circuit Restoration.
+- Void Isolation Matrix.
+- Soulbound Identity Ward.
+- Adaptive Mana Distribution.
+- Chronal Preservation Layer.
+- Living Scale Network.
+- Twin Sovereign Resonance.
+- Guardian Emergency Recall.
+
+General upgrade functions were certified. Do not assign unestablished activation costs or claim unrestricted emergency recall.
+
+### Godforge expenditure
+
+| Project | GP paid |
+|---|---:|
+| Nexus XV | 18,000 |
+| Regalia V | 14,000 |
+| Twin Runeblades V | 9,000 |
+| Astraea equipment III | 6,000 |
+| Glaciera equipment III | 5,000 |
+| Time Chamber | 8,000 |
+| Estate protective network | 7,000 |
+| Total paid | 67,000 |
+
+Original authorized ceiling: 70,000 GP.
+
+Unused contingency: 3,000 GP.
+
+Purchased components and compatible synthetic rune substrates were used to preserve irreplaceable dragon gifts.
+
+## 12. Financial reconciliation
+
+### Domestic treasury
+
+| Transaction | GP |
+|---|---:|
+| Pre-festival treasury | 1,476,623 |
+| Festival revenue | +125,940 |
+| Festival external expenditure | −51,800 |
+| Post-festival treasury | 1,550,763 |
+| Air Magic grimoires | −8,350 |
+| Sovereign Infinite Vault I | −96,000 |
+| Godforge upgrades | −67,000 |
+| Closing recorded treasury | 1,379,413 |
+
+Total new expenditure after the festival: 171,350 GP.
+
+### Closing allocations
+
+- Controlled domestic treasury: 1,379,413 GP.
+- Protected reserves: 145,500 GP.
+- Healing Springs commitment: 20,000 GP.
+- Uncommitted cash including purse: 1,213,913 GP.
+- Personal purse: 1,310 GP.
+- Uncommitted cash excluding purse: 1,212,603 GP.
+
+### Separate accounts
+
+Last approved balances:
+
+- Foreign treasury: 18,600 AC.
+- DSI treasury: 51,522.50 GP.
+- DSI student funds: 210,630.50 GP.
+
+Do not combine these accounts.
+
+### Monthly business reference
+
+- Gross revenue: 98,000 GP.
+- Ordinary operating expenses: 52,050 GP.
+- Ordinary operating profit: 45,950 GP.
+- Reference surplus after additional research and new facilities: 28,150 GP.
+
+These are reference figures, not newly collected revenue.
+
+Monthly settlements, event receipts, Guild proceeds, salaries, foreign trade and DSI finances during the elapsed period remain pending reconciliation.
+
+Preserve the Blackscale Financial Charter.
+
+All Guild proceeds from Theron's party belong to his controlled treasury. Companions do not receive automatic profit shares.
+
+DSI receives a 25% tithe on eligible student net earnings. Student funds remain separate.
+
+## 13. Vaeltharion and Hollow Veil
+
+### Established historical facts
+
+- Vaeltharion is the original voluntary guardian of Hollow Veil.
+- Location: Mount Vaelspire.
+- Seven coercive chains were removed historically.
+- Seven protective anchors were retained.
+- Current coercive chains: 0.
+- Current protective anchors: 7/7.
+- His guardianship remains voluntary.
+- The historical instruction grounds and unidentified Ancient Dragon Temple are distinct sites.
+
+### Newly revealed personal testimony
+
+Vaeltharion was present when the original protection became necessary.
+
+He personally encountered creatures beyond the original boundary.
+
+His historical encounters establish:
+
+- A region with unstable ordinary magical conditions.
+- Creatures adapted to those conditions.
+- Some entities consume external magical energy.
+- Some entities adapt to repeated attacks.
+- Some possess unusual resistance to conventional elemental magic.
+- His original responsibility was preventing dangerous entities from crossing into surrounding lands.
+
+This is newly revealed campaign lore based on Vaeltharion's testimony.
+
+His original knowledge does not establish the current population, deepest regions or strongest contemporary inhabitants.
+
+### Expedition
+
+Departure and travel: Days 69–73.
+
+Theron flew independently beside the dragons.
+
+Confirmed participation through narrated activities:
+
+- Theron.
+- Vaeltharion.
+- Nihilvar.
+- Aevythera.
+- Elyndraveth.
+- Arcanthys.
+- Raze.
+- Aegis.
+- Caelrix.
+
+Vaelastrion, Maeryn, Astraea and Glaciera were included in expedition preparations. Confirm exact arrival and participation before assigning individual actions beyond the recorded narrative.
+
+### Boundary assessment
+
+- All seven protective anchors intact.
+- Original guardian authorization recognized.
+- Local sanctuary stable.
+- Temporal reference established.
+- Spatial return anchor locally tested.
+- Spiritual identity reference established.
+- Cross-boundary return not certified.
+
+Vaeltharion guided Theron to the original patrol passage.
+
+An ancient circular formation responded to Vaeltharion's presence.
+
+A narrow opening appeared.
+
+### Observations beyond the opening
+
+- Fractured-looking sky.
+- Floating stone fragments.
+- Jagged unfamiliar landscape.
+- Strange luminous currents.
+- Multiple unidentified creature signatures.
+- Localized ambient mana consumption.
+- Some creatures resemble Vaeltharion's historical encounters.
+- Other creatures are unfamiliar even to him.
+- A distant roar was heard.
+
+No creature has been fought, captured, killed or identified.
+
+No treasure, experience, salvage or new ability has been awarded from the region.
+
+Theron remains on the original side of the boundary.
+
+## 14. Independent operations
+
+Continue the following assignments without requiring Theron's supervision for routine decisions.
+
+| Person or department | Assignment |
+|---|---|
+| Tomas | Financial reconciliation, estate management, payroll and receipts |
+| Elowra | Recurring events and monthly fairs |
+| Beren | DSI research divisions and student assessments |
+| Dragon mentors | Monthly instruction and rare lineage development |
+| Gareth and Aric | Original Runeblade resonance and commission research |
+| Bren and Ormund | Godforge maintenance and completed equipment documentation |
+| Lyanna and Lyra | White blade custody and historical temple investigation |
+| Garrick and Nyx | Guild contracts and regional investigations |
+| Cassian | Maritime operations and fleet maintenance |
+| Skyfleet management | Commercial operations and interrealm certification |
+| Healing Springs team | Final construction certification and invoices |
+| Reserve caretakers | Habitat maintenance and preserved specimen monitoring |
+
+Teams should complete assigned work, record outcomes and expenses, and begin the next logical objective within their existing authority.
+
+They should not remain idle awaiting Theron.
+
+Major new investments, irreversible decisions and extraordinary risks require authorization.
+
+Independent operations occur through campaign time, not real-world background execution.
+
+## 15. Memories
+
+Preserve the festival memory crystal and its recorded experiences:
+
+- The Assessment of Twenty-Two.
+- Tharosyn's Double Dodge.
+- The War of a Thousand Runes.
+- Vaeltharion's Recognition.
+- Almost Like a True Dragon.
+- The Vanishing Abyss.
+- The Champion of Both Tournaments.
+- Maeryn's Promise of a Rematch.
+- The Dragon Above the Arena.
+- Elowra's First Grand Festival.
+- The Last Night of Year 858.
+
+These memories were voluntarily shared and preserved.
+
+No soul extraction or identity duplication occurred.
+
+## 16. Outstanding objectives
+
+- Reconcile Level 13 advancement rewards.
+- Pursue legitimate Level 14 advancement.
+- Certify cross-boundary return.
+- Explore the unknown region.
+- Identify and assess unfamiliar creatures.
+- Investigate the original guardian covenant.
+- Continue original Runeblade research.
+- Resolve white blade custody and missing authorization records.
+- Reconcile monthly domestic, foreign and DSI finances.
+- Resolve historical salary obligations.
+- Confirm Healing Springs invoices and completion.
+- Record exact extradimensional vault inventory.
+- Continue Dragon Slayer rare-trait certification.
+- Continue theoretical multiple-essence research.
+- Continue interrealm skyfleet certification.
+
+## 17. Final repository deliverables
+
+Update the appropriate existing records for:
+
+- Current campaign state.
+- Player statistics.
+- Equipment and enchantments.
+- Air Magic spell registry.
+- Flight mechanics.
+- Combat combinations.
+- Extradimensional inventory mechanics.
+- Grimoire inventory.
+- Dragon lineage profiles.
+- DSI divisions.
+- Event administration.
+- Financial transactions.
+- Hollow Veil and its boundary.
+- Expedition quest.
+- Independent assignments.
+- Memories and chronicle.
+- Latest GPT session handoff.
+
+Run all relevant validation and regression tests.
+
+Report modified files, new records, test results and unresolved evidence requirements.
+
+Do not advance beyond Year 859, Day 74, 10:00 AM.

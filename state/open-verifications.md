@@ -1,3 +1,25 @@
+# Current verification queue — Year 859 Day 74
+
+- Reconcile Level 13 advancement rewards.
+- Pursue legitimate Level 14 advancement.
+- Certify cross-boundary return.
+- Explore the unknown region.
+- Identify and assess unfamiliar creatures.
+- Investigate the original guardian covenant.
+- Continue original Runeblade research.
+- Resolve white blade custody and missing authorization records.
+- Reconcile monthly domestic, foreign and DSI finances.
+- Resolve historical salary obligations.
+- Confirm Healing Springs invoices and completion.
+- Record exact extradimensional vault inventory.
+- Continue Dragon Slayer rare-trait certification.
+- Continue theoretical multiple-essence research.
+- Continue interrealm skyfleet certification.
+
+The earlier recovered LW-04 appendix remains established; identify the separate authorization record now described as missing. Riven’s Earth affinity assessment and historical donor record require targeted reconciliation. Exact closing attendance, unitemized armor contributions, past financial bridges and vault occupancy remain unverified.
+
+## Earlier verification queues
+
 # Current verification queue — Year 857 Day 173
 
 - Earlier treasury and academy transaction bridges, original vouchers, individual students and registration details, updated companion resource maxima, current companion locations and unmeasured nutritional reserves remain open.

@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -12,6 +13,12 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+S33, original donor unresolved. True Dragon Force demonstrated in the Year 858 final. Recognized the thrown-blade ambush. Later treated after incapacitation.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -123,6 +130,7 @@ character_sheet:
     - Precision dueling
     - Protective interception
   source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year852-day1-end-session.md
@@ -167,7 +175,19 @@ character_sheet:
     level: 33
     donor: null
     role: Senior instructor
-    individual_form_certification: null
-    mastery: null
+    individual_form_certification: True Dragon Force demonstrated
+    mastery:
+      essence_control: null
+      form_transformation: null
+      elemental_magic: null
+      elemental_consumption: null
+      draconic_senses: null
+      scale_reinforcement: null
+      dragon_breath: null
+      martial_combat: null
+      transformation_endurance: null
+      metabolic_efficiency: null
+      ultimate_dragon_art: null
     nutritional_reserve_percent: null
+    certified_lineage_techniques: []
 ```

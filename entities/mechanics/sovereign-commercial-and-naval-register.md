@@ -4,9 +4,30 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+- Gross revenue: 98,000 GP.
+- Ordinary operating expenses: 52,050 GP.
+- Ordinary operating profit: 45,950 GP.
+- Reference surplus after additional research and new facilities: 28,150 GP.
+
+These are reference figures, not newly collected revenue.
+
+Monthly settlements, event receipts, Guild proceeds, salaries, foreign trade and DSI finances during the elapsed period remain pending reconciliation.
+
+Preserve the Blackscale Financial Charter.
+
+All Guild proceeds from Theron's party belong to his controlled treasury. Companions do not receive automatic profit shares.
+
+DSI receives a 25% tithe on eligible student net earnings. Student funds remain separate.
+Skyfleet commercial administration and interrealm certification continue within existing authority.
+
+## Earlier and standing records
 
 # Sovereign commercial and naval register
 

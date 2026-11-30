@@ -4,11 +4,29 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+- Elias Renn: A28 primary Frost lineage, E6 secondary Cosmic lineage. Gravity-assisted reinforcement potential.
+- Kaela: A28 primary Frost lineage, E6 secondary Shadow lineage. Exceptional concealment potential.
+- Riven Ashford: E8 Earth lineage. Grounded defensive reinforcement.
+- Maeryn: S33. Original donor unresolved. True Dragon Force and advanced martial adaptation.
+
+Nihilvar, Arcanthys and Elyndraveth conducted candidate compatibility assessments.
+
+No new essence transfers or automatic Dragon Slayer promotions were awarded.
+
+Preserve the distinction between DSI Academy in Greyhaven Valley and Theron's Estate.
+
+See the [lineage codex](draconic-lineage-codex.md). Maeryn demonstrated True Dragon Force and advanced martial adaptation. Original donor unresolved. Riven’s new Earth assessment does not establish an undocumented change in the prior donor record.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -692,7 +710,13 @@ Theron's regalia may be designed for future adaptability, but he is still uninit
       "ultimate_dragon_art": null
     },
     "nutritional_reserve_percent": null,
-    "certified_lineage_techniques": []
+    "certified_lineage_techniques": [],
+    "secondary_lineage": {
+      "affinity": "Cosmic",
+      "rank": "E",
+      "level": 6,
+      "technique_certification": null
+    }
   },
   "kaela": {
     "rank": "A",
@@ -714,7 +738,13 @@ Theron's regalia may be designed for future adaptability, but he is still uninit
       "ultimate_dragon_art": null
     },
     "nutritional_reserve_percent": null,
-    "certified_lineage_techniques": []
+    "certified_lineage_techniques": [],
+    "secondary_lineage": {
+      "affinity": "Shadow",
+      "rank": "E",
+      "level": 6,
+      "technique_certification": null
+    }
   },
   "gorren": {
     "rank": "A",
@@ -890,7 +920,8 @@ Theron's regalia may be designed for future adaptability, but he is still uninit
       "ultimate_dragon_art": null
     },
     "nutritional_reserve_percent": null,
-    "certified_lineage_techniques": []
+    "certified_lineage_techniques": [],
+    "assessed_affinity": "Earth"
   },
   "selene-brookward": {
     "rank": "E",
@@ -963,7 +994,7 @@ Theron's regalia may be designed for future adaptability, but he is still uninit
     "level": 33,
     "donor": null,
     "role": "Senior instructor",
-    "individual_form_certification": null,
+    "individual_form_certification": "True Dragon Force demonstrated",
     "mastery": {
       "essence_control": null,
       "form_transformation": null,

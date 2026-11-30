@@ -4,9 +4,30 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+Sovereign Research Institute permanent library acquired and paid for nine aeromancy grimoires on Days 27–30. Their ownership is recorded under the named Institute library. No duplication of holdings or payment.
+
+```aeromancy-library-acquisitions
+{
+  "Foundations of Aeromancy": 35000,
+  "The Art of Moving Air": 45000,
+  "Pressure and Atmospheric Control": 65000,
+  "The Windblade Compendium": 70000,
+  "Principles of Magical Flight": 85000,
+  "The Sovereign Winds": 120000,
+  "Advanced Atmospheric Runecrafting": 140000,
+  "The Grand Tempest Manuscript": 180000,
+  "Aerial Combat and Spatial Coordination": 95000
+}
+```
+
+## Earlier and standing records
 
 # Sovereign Research Consortium
 

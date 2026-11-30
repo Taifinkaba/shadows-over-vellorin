@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+BEYOND_SOURCE = "changes/chronicles/year859-day74-beyond-the-veil.md"
 CONFLUENCE_SOURCE = "changes/chronicles/year857-day173-sovereign-confluence.md"
 DAY145_SOURCE = "changes/chronicles/year853-day145-reconciliation.md"
 WESTBRIDGE_SOURCE = "changes/chronicles/year853-day52.md"
@@ -150,7 +151,8 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE}
+    beyond = v6 and state.get("source") == BEYOND_SOURCE
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -192,7 +194,7 @@ def validate_state(state):
         resources = state["resources"]
         has_refits = v6 and "refitted_wagon_mana" in resources
         keys(resources, RESOURCES | ({"refitted_wagon_mana"} if has_refits else set())
-             | ({"aux_mana", "equipped_defense_contributions"} if confluence else set()), "checkpoint.resources")
+             | ({"aux_mana", "equipped_defense_contributions"} if confluence or beyond else set()), "checkpoint.resources")
         if has_refits:
             refits = resources["refitted_wagon_mana"]
             keys(refits, {"vanguard-wagon", "ashvale-wagon"}, "independent refitted wagon reservoirs")
@@ -206,16 +208,21 @@ def validate_state(state):
                 integer(pool["max"], f"{ident} maximum mana")
                 require(pool["max"] == capacity and (year853 or westbridge or pool["current"] <= pool["max"]), f"{ident}: independent reservoir capacity")
         unknown_pools = {"staff_mp", "wagon_mp"} if year853 else {"wagon_mp"} if westbridge else set()
-        for field in RESOURCES - {"chronos_eye_locked", "dragon_slayer_locked"} - unknown_pools:
+        unknown_defense = {"bracers_defense_bonus"} if beyond else set()
+        for field in RESOURCES - {"chronos_eye_locked", "dragon_slayer_locked"} - unknown_pools - unknown_defense:
             integer(resources[field], f"resources.{field}", 1 if field.endswith("_max") else 0)
         for pool in ("staff", "wagon"):
             if f"{pool}_mp" in unknown_pools:
                 require(resources[f"{pool}_mp"] is None, f"resources: {pool} closing charge unverified")
             else:
                 require(resources[f"{pool}_mp"] <= resources[f"{pool}_mp_max"], f"resources: {pool} mana exceeds maximum")
-        bonus = sum(resources["equipped_defense_contributions"].values()) if confluence else resources["bracers_defense_bonus"]
-        require(resources["equipped_defense"] == stats["defense"] + bonus,
-                "resources: equipped Defense must equal permanent base plus equipment bonus")
+        if beyond:
+            require(resources["equipped_defense"] >= stats["defense"],
+                    "resources: equipped Defense cannot be below permanent base")
+        else:
+            bonus = sum(resources["equipped_defense_contributions"].values()) if confluence else resources["bracers_defense_bonus"]
+            require(resources["equipped_defense"] == stats["defense"] + bonus,
+                    "resources: equipped Defense must equal permanent base plus equipment bonus")
         for field in ("chronos_eye_locked", "dragon_slayer_locked"):
             require(resources[field] is True, f"resources: {field} must remain locked by player ruling")
     else:
@@ -314,6 +321,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state['source'] == BEYOND_SOURCE:
+        if __package__:
+            from .session_beyond import validate_finances
+        else:
+            from session_beyond import validate_finances
+        return validate_finances(root, state, ledger)
     if state['source'] == CONFLUENCE_SOURCE:
         if __package__:
             from .session_confluence import validate_finances

@@ -4,9 +4,27 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+- Previous equipped DEF: 83.
+- New equipped DEF: 90.
+
+Improvements:
+
+- Adaptive restoration.
+- Distributed defenses.
+- Spiritual resistance.
+- Void-resistant isolated magical channels.
+- Self-regulating armor circuits.
+
+Exact individual armor-piece DEF contributions were not itemized. Preserve the certified total without inventing component values.
+
+## Earlier and standing records
 
 # Blackscale Sovereign Regalia
 

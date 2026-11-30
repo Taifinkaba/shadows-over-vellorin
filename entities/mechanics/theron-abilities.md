@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -18,6 +19,12 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 859 Day 74 adoption
+
+Eternal Body 5/5 and independent magical flight 5/5. No new numerical effect for Eternal Body supplied. Existing finite action and resource limits stand.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

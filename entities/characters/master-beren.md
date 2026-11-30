@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -12,6 +13,12 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/character-reference-design-approval.md
 ---
+
+## Year 859 Day 74 adoption
+
+Oversees the Draconic Evolution, Multiple-Essence and Ancient Dragon Studies divisions and student assessments using existing resources.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
