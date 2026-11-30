@@ -4,12 +4,33 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+- Previous capacity: 12,000 MP.
+- New capacity: 16,000 MP.
+- Current reserve: 16,000/16,000 MP.
+- Previous recharge: 800 MP/hour.
+- New recharge: 1,200 MP/hour.
+
+Improvements:
+
+- Adaptive mana circulation.
+- Void isolation.
+- Soul protection.
+- Autonomous circuit repair.
+- Improved magical coordination.
+
+Preserve existing transfer restrictions and Caelrix's autonomous action limits unless explicitly revised.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

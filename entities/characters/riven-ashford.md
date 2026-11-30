@@ -4,9 +4,16 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+E8 Earth lineage assessment and grounded defensive reinforcement. Preserve the recorded donor separately pending affinity reconciliation.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -55,6 +62,7 @@ character_sheet:
   recorded_context: Spear defense; initiated Y856 D265, examination 25/30 vs DC 24.
     Vaeltharion donor. Further individual details unassessed.
   source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - archive/session-handoffs/year857-day173-public-handoff.txt
   character_design_profile:
@@ -77,6 +85,19 @@ character_sheet:
     donor: vaeltharion
     role: Spear defense
     individual_form_certification: null
-    mastery: null
+    mastery:
+      essence_control: null
+      form_transformation: null
+      elemental_magic: null
+      elemental_consumption: null
+      draconic_senses: null
+      scale_reinforcement: null
+      dragon_breath: null
+      martial_combat: null
+      transformation_endurance: null
+      metabolic_efficiency: null
+      ultimate_dragon_art: null
     nutritional_reserve_percent: null
+    certified_lineage_techniques: []
+    assessed_affinity: Earth
 ```

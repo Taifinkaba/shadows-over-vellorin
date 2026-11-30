@@ -4,17 +4,17 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: Year 857 Day 173
-  time: "20:15"
-  location: Ashvale Lodge, Theron’s Commercial Estate
-  status: PAUSED
+  date: "Year 859 Day 74"
+  time: "10:00"
+  location: "Hollow Veil Boundary, Mount Vaelspire"
+  status: "ENDED"
   theron.hp: 124
   theron.hp_max: 124
   theron.mp: 460
   theron.mp_max: 460
   theron.defense: 46
-  theron.rank: S+
-  theron.level: 11
+  theron.rank: "S+"
+  theron.level: 13
   theron.str: 20
   theron.dex: 20
   theron.con: 20
@@ -22,15 +22,16 @@ checkpoint_values:
   theron.wis: 20
   theron.cha: 20
   theron.unspent_attributes: 0
-  resources.equipped_defense: 64
-  resources.bracers_defense_bonus: 5
-  resources.staff_mp: 6000
-  resources.staff_mp_max: 6000
+  resources.equipped_defense: 90
+  resources.bracers_defense_bonus: null
+  resources.staff_mp: 16000
+  resources.staff_mp_max: 16000
   resources.wagon_mp: null
   resources.wagon_mp_max: 60
   resources.chronos_eye_locked: true
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -52,6 +53,44 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 859 Day 74 adoption
+
+Theron Ashvale and Blackscale are the same person.
+
+- Race: Elf
+- Class: Battlemage / Advanced Runecrafter
+- Rank: S+
+- Level: 13
+- HP: 124/124
+- MP: 460/460
+- Equipped DEF: 90
+- STR: 20
+- DEX: 20
+- CON: 20
+- INT: 24
+- WIS: 20
+- CHA: 20
+- Eternal Body: 5/5
+- Air Magic: 5/5
+- Independent magical flight: 5/5
+- Dragon Slayer status: None
+
+Mental constructs:
+
+- Raze: Analysis, simulation, inventory management and research.
+- Aegis: Protection, threat detection and defensive coordination.
+
+Staff spirit:
+
+- Caelrix: Independent temporal and magical support.
+- Preserve established bond, autonomous action restrictions and mana accounting.
+
+Level 13 outstanding rewards remain pending reconciliation. Level 14 has not been awarded.
+
+Closing at Hollow Veil Boundary, 10:00 AM. No crossing occurred.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
@@ -348,13 +387,13 @@ character_sheet:
   age: 25
   role: Battlemage, runecrafter and Eighth Witness
   rank: S+
-  level: 11
+  level: 13
   hp: 124
   hp_max: 124
   mp: 460
   mp_max: 460
   defense: 46
-  equipped_defense: 64
+  equipped_defense: 90
   str: 20
   dex: 20
   con: 20
@@ -381,12 +420,11 @@ character_sheet:
   - Chronos Eye approximately 19%, locked
   - Dragon Slayer locked
   equipment:
-  - Blackscale Sovereign Regalia Mark II
-  - Sovereign Nexus XII
-  - Black Dragon-Scale Runeblade
-  - White matched Runeblade
-  - Sovereign Heart II
-  - Guardian Links V
+  - Sovereign Nexus XV
+  - Sovereign Regalia V
+  - Black Runeblade V
+  - White Runeblade V
+  - Sovereign Infinite Vault I
   mount: null
   personal_cash: null
   relationships:
@@ -395,21 +433,22 @@ character_sheet:
     uncle: caelan-ashvale
     bonded_wolf: shade
     mother: therons-mother
-  assessment: Y857 D66 Level 11 assessment and Y857 D173 closing measurements.
-  recorded_context: Paused at Ashvale Lodge at 8:15 PM. The unmasked DEF reference is
-    64 and fully equipped masked DEF is 68.
+  assessment: Level 13 held at closing. Outstanding rewards under reconciliation. Level
+    14 unawarded.
+  recorded_context: Year 859 Day 74 at 10:00 AM. Ended at Hollow Veil Boundary, original
+    side. Cross-boundary return uncertified.
   conditional_defense:
-    with_frostguard_bracers_and_night_sovereign: 68
+    with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
   equipment_refs:
   - frostguard-bracers
   - night-sovereign
   - sovereign-nexus
   resources:
-    equipped_defense: 64
-    bracers_defense_bonus: 5
-    staff_mp: 6000
-    staff_mp_max: 6000
+    equipped_defense: 90
+    bracers_defense_bonus: null
+    staff_mp: 16000
+    staff_mp_max: 16000
     wagon_mp: null
     wagon_mp_max: 60
     chronos_eye_locked: true
@@ -427,6 +466,7 @@ character_sheet:
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md

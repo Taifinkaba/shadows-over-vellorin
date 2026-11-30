@@ -4,6 +4,7 @@ type: items
 status: gm-secret-locked
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year853-day52.md
@@ -15,6 +16,20 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 859 Day 74 adoption
+
+- Damage: 1d8+7.
+- Mana capacity: 450 MP.
+- Current reserve: 450/450 MP.
+- Reflection-aligned reinforcement.
+- Adaptive paired resonance.
+
+Original cores and established abilities preserved.
+
+Dormant functions remain locked.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

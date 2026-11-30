@@ -1,3 +1,7 @@
+# Year 859 Day 74 — Beyond the Veil
+
+Adopted the ended boundary checkpoint, festival results, lineage assessments, Air Magic and flight, Infinite Vault and Godforge, and documented domestic accounting. [Chronicle](chronicles/year859-day74-beyond-the-veil.md)
+
 # Year 857 Day 173 — Sovereign Confluence
 
 Adopted the paused endpoint, updated current spell, reservoir, equipment, Dragon Slayer, expedition, research, material and commercial owners, and preserved the prior state. [Chronicle](chronicles/year857-day173-sovereign-confluence.md)

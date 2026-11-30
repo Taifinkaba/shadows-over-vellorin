@@ -8,12 +8,13 @@ from scripts import session_confluence
 from scripts.validate import ValidationError, read_json, validate
 
 ROOT = Path(__file__).resolve().parents[1]
+PRIOR = ROOT / 'archive/checkpoints'
 
 
 class ConfluenceTests(unittest.TestCase):
     def test_checkpoint_finances_and_current_registries(self):
         self.assertIn('checkpoint valid', validate(ROOT))
-        state = read_json(ROOT/'state/checkpoint.json')
+        state = read_json(PRIOR/'year857-day173.json')
         for mutation in (
             lambda s: s.update(time='20:16'),
             lambda s: s['theron'].update(int=22),
@@ -24,11 +25,11 @@ class ConfluenceTests(unittest.TestCase):
             invalid = deepcopy(state)
             mutation(invalid)
             with self.assertRaises(ValidationError):
-                session_confluence.validate_checkpoint(ROOT, invalid)
-        ledger = read_json(ROOT/'state/finance-ledger.json')
+                session_confluence.validate_checkpoint(ROOT, invalid, historical=True)
+        ledger = read_json(PRIOR/'year857-day173-finance-ledger.json')
         ledger['transactions'].append(ledger['transactions'][-1])
         with self.assertRaisesRegex(ValidationError, 'duplicate transaction'):
-            session_confluence.validate_finances(ROOT,state,ledger)
+            session_confluence.validate_finances(ROOT, state, ledger, academy=read_json(PRIOR/'year857-day173-dsi-finance-ledger.json'))
 
     def test_recovery_requires_elapsed_time_and_ambient_supply(self):
         self.assertEqual(mechanics.elapsed_mana(0,460,0,1000), 0)

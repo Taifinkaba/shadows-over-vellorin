@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -16,6 +17,31 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+Established using existing instructors and facilities:
+
+1. Draconic Evolution Division.
+2. Multiple-Essence Division.
+3. Ancient Dragon Studies Division.
+
+No new payroll expenses were automatically incurred.
+
+- Elias Renn: A28 primary Frost lineage, E6 secondary Cosmic lineage. Gravity-assisted reinforcement potential.
+- Kaela: A28 primary Frost lineage, E6 secondary Shadow lineage. Exceptional concealment potential.
+- Riven Ashford: E8 Earth lineage. Grounded defensive reinforcement.
+- Maeryn: S33. Original donor unresolved. True Dragon Force and advanced martial adaptation.
+
+Nihilvar, Arcanthys and Elyndraveth conducted candidate compatibility assessments.
+
+No new essence transfers or automatic Dragon Slayer promotions were awarded.
+
+Preserve the distinction between DSI Academy in Greyhaven Valley and Theron's Estate.
+
+Last approved cash 51,522.50 GP; student funds 210,630.50 GP, separately held. Tithe remains 25% of eligible student net earnings.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

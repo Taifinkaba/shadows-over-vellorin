@@ -7,6 +7,7 @@ checkpoint_values:
   world.vaeltharion_chains_attached: 0
   world.protective_anchors_retained: 7
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -23,6 +24,42 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+- Vaeltharion is the original voluntary guardian of Hollow Veil.
+- Location: Mount Vaelspire.
+- Seven coercive chains were removed historically.
+- Seven protective anchors were retained.
+- Current coercive chains: 0.
+- Current protective anchors: 7/7.
+- His guardianship remains voluntary.
+- The historical instruction grounds and unidentified Ancient Dragon Temple are distinct sites.
+
+Vaeltharion was present when the original protection became necessary.
+
+He personally encountered creatures beyond the original boundary.
+
+His historical encounters establish:
+
+- A region with unstable ordinary magical conditions.
+- Creatures adapted to those conditions.
+- Some entities consume external magical energy.
+- Some entities adapt to repeated attacks.
+- Some possess unusual resistance to conventional elemental magic.
+- His original responsibility was preventing dangerous entities from crossing into surrounding lands.
+
+This is newly revealed campaign lore based on Vaeltharion's testimony.
+
+His original knowledge does not establish the current population, deepest regions or strongest contemporary inhabitants.
+
+## Earlier and standing records
+
+## Year 859 Day 74 adoption
+
+Lineage codex reports Frost. Sovereign Frost Dominion is proposed. Preserve prior certified abilities and individual mentorship availability. See [lineage codex](../mechanics/draconic-lineage-codex.md).
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

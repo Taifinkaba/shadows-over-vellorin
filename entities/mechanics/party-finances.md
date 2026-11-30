@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -23,10 +24,65 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 checkpoint_values:
-  money.total_gp_sp: 1915643gp
+  money.total_gp_sp: "1379413gp"
   money.provisional_historic_gp_sp: 9gp 1sp 14cp
   money.office_petty_gp_sp: 6gp 4sp
 ---
+
+## Year 859 Day 74 adoption
+
+### Domestic treasury
+
+| Transaction | GP |
+|---|---:|
+| Pre-festival treasury | 1,476,623 |
+| Festival revenue | +125,940 |
+| Festival external expenditure | −51,800 |
+| Post-festival treasury | 1,550,763 |
+| Air Magic grimoires | −8,350 |
+| Sovereign Infinite Vault I | −96,000 |
+| Godforge upgrades | −67,000 |
+| Closing recorded treasury | 1,379,413 |
+
+Total new expenditure after the festival: 171,350 GP.
+
+### Closing allocations
+
+- Controlled domestic treasury: 1,379,413 GP.
+- Protected reserves: 145,500 GP.
+- Healing Springs commitment: 20,000 GP.
+- Uncommitted cash including purse: 1,213,913 GP.
+- Personal purse: 1,310 GP.
+- Uncommitted cash excluding purse: 1,212,603 GP.
+
+### Separate accounts
+
+Last approved balances:
+
+- Foreign treasury: 18,600 AC.
+- DSI treasury: 51,522.50 GP.
+- DSI student funds: 210,630.50 GP.
+
+Do not combine these accounts.
+
+### Monthly business reference
+
+- Gross revenue: 98,000 GP.
+- Ordinary operating expenses: 52,050 GP.
+- Ordinary operating profit: 45,950 GP.
+- Reference surplus after additional research and new facilities: 28,150 GP.
+
+These are reference figures, not newly collected revenue.
+
+Monthly settlements, event receipts, Guild proceeds, salaries, foreign trade and DSI finances during the elapsed period remain pending reconciliation.
+
+Preserve the Blackscale Financial Charter.
+
+All Guild proceeds from Theron's party belong to his controlled treasury. Companions do not receive automatic profit shares.
+
+DSI receives a 25% tithe on eligible student net earnings. Student funds remain separate.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

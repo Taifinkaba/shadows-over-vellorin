@@ -4,12 +4,25 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+Improved:
+
+- Distributed monitoring.
+- Communications.
+- Suppression resistance.
+- Emergency coordination.
+Event coordination is held by Elowra Fairmont. No automatic new payroll charges.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

@@ -4,12 +4,19 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-end-session.md
 - archive/design-proposals/ancient-dragon-humanoid-forms.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 859 Day 74 adoption
+
+Lineage codex reports Martial. Sovereign Battle Instinct is proposed. Preserve prior certified abilities and individual mentorship availability. See [lineage codex](../mechanics/draconic-lineage-codex.md).
+
+## Earlier and standing records
 
 ## Year 853 Day 145 reconciliation
 

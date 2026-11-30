@@ -1,6 +1,18 @@
+# Next-chat handoff — Year 859 Day 74
+
+**ENDED · 10:00 AM | Hollow Veil Boundary, Mount Vaelspire.** Operation Beyond the Veil concluded on the original side. Operation Sovereign Unknown is available with player authorization. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year859-day74-beyond-the-veil.md) · [Verification queue](open-verifications.md)
+
+- Theron is S+ Level 13, HP 124/124, personal MP 460/460, equipped DEF 90. Level 13 rewards remain pending and Level 14 is unawarded.
+- Nexus XV 16,000/16,000; Runeblades V 450/450 each; Infinite Vault I 5,000/5,000; each reservoir is separate. Actual bag contents and occupancy are unverified.
+- Air Magic 5/5 and independent flight 5/5. Use effective spell tariffs and actual upkeep. Spells and combinations do not grant free actions.
+- Domestic treasury 1,379,413 GP, including the 1,310 GP purse. Foreign and academy/student balances are separate.
+- Seven anchors intact. Local return anchor tested; return across the boundary uncertified. Unidentified creatures were observed or sensed only.
+
+## Archived Year 857 handoff
+
 # Next-chat handoff — Year 857 Day 173
 
-**PAUSED · 8:15 PM | Ashvale Lodge, Theron’s Commercial Estate.** Await player direction. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year857-day173-sovereign-confluence.md) · [Verification queue](open-verifications.md)
+**PAUSED · 8:15 PM | Ashvale Lodge, Theron’s Commercial Estate.** Await player direction. [Checkpoint](../archive/checkpoints/year857-day173.json) · [Chronicle](../changes/chronicles/year857-day173-sovereign-confluence.md) · [Verification queue](open-verifications.md)
 
 - Theron is S+ general Level 11, 124/124 HP and 460/460 personal MP. Nexus XII 6,000/6,000; both blades 150/150 each; Heart II 250/250 protective only. DEF 46 base, 64 unmasked equipped and 68 masked.
 - Passive assimilation is 54 personal MP per actual eligible second, capped by missing mana and ambient supply. Caelrix has one active magical action per exchange and one independent concentration effect.

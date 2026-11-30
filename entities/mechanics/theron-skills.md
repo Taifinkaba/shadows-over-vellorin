@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year852-day1-end-session.md
@@ -13,6 +14,24 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+| Skill | Mastery |
+|---|---:|
+| Basic Aeromancy | 5/5 |
+| Intermediate Aeromancy | 5/5 |
+| Advanced Aeromancy | 5/5 |
+| Air Pressure Manipulation | 5/5 |
+| Atmospheric Perception | 5/5 |
+| Wind Runecrafting | 5/5 |
+| Magical Flight | 5/5 |
+| Aerial Combat | 4/5 |
+| Cross-Discipline Air Integration | 4/5 |
+
+Eternal Body 5/5. Independent magical flight 5/5.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

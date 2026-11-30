@@ -1,0 +1,169 @@
+{
+  "schema_version": 6,
+  "date": "Year 857 Day 173",
+  "time": "20:15",
+  "location": "Ashvale Lodge, Theron’s Commercial Estate",
+  "theron": {
+    "hp": 124,
+    "hp_max": 124,
+    "mp": 460,
+    "mp_max": 460,
+    "defense": 46,
+    "rank": "S+",
+    "level": 11,
+    "str": 20,
+    "dex": 20,
+    "con": 20,
+    "int": 24,
+    "wis": 20,
+    "cha": 20,
+    "unspent_attributes": 0
+  },
+  "money": {
+    "total_gp_sp": "1915643gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Reported controlled treasury; reserves designated, treasury subaccounts unverified. Historical bridge incomplete.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "PAUSED",
+  "source": "changes/chronicles/year857-day173-sovereign-confluence.md",
+  "context": {
+    "safety": "Paused at Ashvale Lodge after Sovereign Confluence and the approved system revision. No individual attendance register supplied.",
+    "companions_present": [],
+    "party_roles": {
+      "maeryn-sol": "Close combat and field partner",
+      "aric-ashvale": "Swordsmanship and investigation",
+      "lyra-moonvale": "Research, evidence and archives",
+      "garrick-vale": "Security, logistics and recovery",
+      "nyx-thorne": "Tracking and animal coordination"
+    },
+    "projects": {
+      "next_playable": "Paused at Ashvale Lodge, Year 857 Day 173, 8:15 PM. Await player direction.",
+      "controlled_treasury": "Reported 1,915,643 GP; 110,775 GP earmarked, 1,804,868 GP unreserved.",
+      "equipped_defense": "Base 46; unmasked equipped 64; fully equipped masked 68.",
+      "passive_assimilation": "54 personal MP per eligible elapsed second, subject to missing MP and available ambient mana.",
+      "dragon_slayer": "Theron remains uninitiated. Thirteen DSI disciples and Maeryn are separately established.",
+      "confluence": "Seven authenticated waymarks. Protected crossing located; passage authorization incomplete.",
+      "time_chamber": "20,000× unmanned for 30 internal minutes; 150× occupied for 20 internal minutes; 25,000× prototype unstable.",
+      "vital_continuity": "Prototype XVIII, sample preservation only. Permanent age stabilization remains unachieved."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "35892gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Year 857 Day 173 reported independent academy balance; historical bridge incomplete and separate deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Confluence authorization remains incomplete.",
+      "Unverified historical bridges, individual resources and donor details remain open. See state/open-verifications.md."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 64,
+    "bracers_defense_bonus": 5,
+    "staff_mp": 6000,
+    "staff_mp_max": 6000,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": true,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    },
+    "aux_mana": {
+      "black-runeblade": {
+        "current": 150,
+        "max": 150
+      },
+      "white-runeblade": {
+        "current": 150,
+        "max": 150
+      },
+      "sovereign-heart-ii": {
+        "current": 250,
+        "max": 250
+      }
+    },
+    "equipped_defense_contributions": {
+      "sovereign-dragonplate-ii": 9,
+      "frostguard-bracers": 5,
+      "sovereign-treads-ii": 2,
+      "sovereign-mantle-ii": 2
+    }
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 173,
+    "historical_label": "Player-approved Sovereign Confluence endpoint; seasonal label unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYER-APPROVED PLAYED SESSION",
+    "adoption_source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year853-day145.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "UNKNOWN",
+      "evidence_ref": null
+    },
+    "current_equipment": {
+      "status": "UNKNOWN",
+      "evidence_ref": null,
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": null,
+    "conditional_defense": 68,
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 420,
+      "to_mp": 460,
+      "difference_mp": 40,
+      "classification": "NARRATED ENDPOINTS — INTERMEDIATE BRIDGE INCOMPLETE",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    },
+    "day173_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 6000,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    }
+  }
+}

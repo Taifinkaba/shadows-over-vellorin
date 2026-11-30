@@ -1,15 +1,15 @@
 {
-  "schema_version": 11,
+  "schema_version": 12,
   "as_of": {
-    "date": "Year 857 Day 173",
-    "annual_day": 173,
+    "date": "Year 859 Day 74",
+    "annual_day": 74,
     "season": null,
-    "time": "20:15",
-    "location": "Ashvale Lodge, Theron’s Commercial Estate",
-    "session_status": "PAUSED"
+    "time": "10:00",
+    "location": "Hollow Veil Boundary, Mount Vaelspire",
+    "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year857-day173-sovereign-confluence.md",
-  "qualification": "Reported Day 173 cash. Latest transaction window reconciles to the supplied opening. Older unitemized history stays open.",
+  "source": "changes/chronicles/year859-day74-beyond-the-veil.md",
+  "qualification": "Documented domestic window reconciles to the supplied pre-festival balance. No fabricated bridge to Day 173.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,22 +18,23 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 857 Day 173",
-      "annual_day": 173,
+      "date": "Year 859 Day 74",
+      "annual_day": 74,
       "season": null,
-      "time": "20:15",
-      "location": "Ashvale Lodge, Theron’s Commercial Estate",
-      "session_status": "PAUSED"
+      "time": "10:00",
+      "location": "Hollow Veil Boundary, Mount Vaelspire",
+      "session_status": "ENDED"
     },
-    "total_cp": 191564300,
-    "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md",
+    "total_cp": 137941300,
+    "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
     "classification": "REPORTED PLAYED ENDPOINT"
   },
   "bridge": {
-    "opening_cp": 190257300,
-    "closing_cp": 191564300,
-    "net_gain_cp": 1307000,
-    "prior_implemented_total_cp": 28892800,
+    "opening_cp": 147662300,
+    "post_festival_cp": 155076300,
+    "closing_cp": 137941300,
+    "net_change_cp": -9721000,
+    "prior_implemented_total_cp": 191564300,
     "prior_bridge_verified": false
   },
   "account_verifications": [],
@@ -3718,12 +3719,87 @@
         126,
         173
       ]
+    },
+    {
+      "id": "year859-day74-festival-revenue",
+      "name": "Festival revenue",
+      "event": "year858–859-end-session",
+      "category": "festival-revenue",
+      "amount_cp": 12594000,
+      "cash_effect_cp": 12594000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+      "advance": false
+    },
+    {
+      "id": "year859-day74-festival-external-expenses",
+      "name": "Festival external expenses",
+      "event": "year858–859-end-session",
+      "category": "festival-external-expenses",
+      "amount_cp": 5180000,
+      "cash_effect_cp": -5180000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+      "advance": false
+    },
+    {
+      "id": "year859-day74-aeromancy-grimoires",
+      "name": "Aeromancy grimoires",
+      "event": "year858–859-end-session",
+      "category": "aeromancy-grimoires",
+      "amount_cp": 835000,
+      "cash_effect_cp": -835000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+      "advance": false
+    },
+    {
+      "id": "year859-day74-infinite-vault-i",
+      "name": "Infinite vault i",
+      "event": "year858–859-end-session",
+      "category": "infinite-vault-i",
+      "amount_cp": 9600000,
+      "cash_effect_cp": -9600000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+      "advance": false
+    },
+    {
+      "id": "year859-day74-godforge",
+      "name": "Godforge",
+      "event": "year858–859-end-session",
+      "category": "godforge",
+      "amount_cp": 6700000,
+      "cash_effect_cp": -6700000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+      "advance": false
     }
   ],
   "controlled_cash": {
-    "total_cp": 191564300,
+    "total_cp": 137941300,
     "accounts": [],
-    "allocation_status": "Reported controlled treasury; reserves designated, treasury subaccounts unverified. Historical bridge incomplete."
+    "allocation_status": "Domestic cash reconciled through this supplied window; earlier bridge and other subaccounts unverified. Purse is included."
   },
   "commitments": {
     "expansion_committed_cp": null,
@@ -3887,7 +3963,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year853-day145-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year857-day173-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -3956,5 +4032,36 @@
     "initial_arsenal_paid": 11000000,
     "latest_paid": 3600000,
     "latest_posting": "year857-day173-equipment-development"
+  },
+  "year859_domestic_allocations_cp": {
+    "protected_reserves": 14550000,
+    "healing_springs_commitment": 2000000,
+    "uncommitted_including_purse": 121391300,
+    "personal_purse": 131000,
+    "uncommitted_excluding_purse": 121260300
+  },
+  "year859_internal_transfers": [
+    {
+      "id": "year858-dragon-champion-prize",
+      "amount_cp": 10000,
+      "cash_effect_cp": 0
+    },
+    {
+      "id": "year858-adventurer-champion-prize",
+      "amount_cp": 10000,
+      "cash_effect_cp": 0
+    }
+  ],
+  "year859_foreign_account": {
+    "currency": "AC",
+    "last_approved_amount": 18600,
+    "combined_with_domestic": false
+  },
+  "year859_business_reference_gp": {
+    "gross": 98000,
+    "ordinary_expenses": 52050,
+    "ordinary_profit": 45950,
+    "reference_surplus": 28150,
+    "posted": false
   }
 }

@@ -4,6 +4,7 @@ type: mechanics
 status: research
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -11,6 +12,21 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 859 Day 74 adoption
+
+- Occupied acceleration: 150×.
+- Unmanned acceleration: 20,000×.
+
+Acceleration rates unchanged.
+
+Improved:
+
+- Identity monitoring.
+- Circuit isolation.
+- Emergency shutdown.
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 
