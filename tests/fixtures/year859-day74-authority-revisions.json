@@ -187,7 +187,7 @@
     },
     "scripts/economy.py": {
       "before_sha256": "120615f2468a6d5c62447ff293e506cb03181782fc362bc95bea2cb47260cee1",
-      "after_sha256": "501bb38fb4d1243d7dd1d89b57a63c916c42b2e2266c9199e98463129972f475"
+      "after_sha256": "1792d41707b2a701f271d588085599bc8243ab663a595d4ec22f1e12c973b1d5"
     },
     "scripts/finance_v3.py": {
       "before_sha256": "b86b59b8faa435079c254f906b90f6ff8d3486717bc031eae834744087aa9100",
@@ -195,7 +195,7 @@
     },
     "scripts/gm_dashboard.py": {
       "before_sha256": "79436fbc9562dda3a77e95bb6436c1598b92aee1b0e1c34fcb3b14b26fb83d74",
-      "after_sha256": "e87ee7a54d3a197df7320ee11a278492e6e7f71c2dadaf43734ea6a561d45547"
+      "after_sha256": "6752bfe3044358a3b24740e4d5b9ab7a2827baa632c2dd20a46383cbde705566"
     },
     "scripts/magic_combat.py": {
       "before_sha256": "1742029637bcba6dc50ea0f2d79648c9a4def940e9b6295432301e220bed4802",

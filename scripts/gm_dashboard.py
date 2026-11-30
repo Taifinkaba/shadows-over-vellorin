@@ -153,6 +153,14 @@ def build_dashboard(root):
         ('committed_unpaid_cp',unpaid,'/commitments','Included in controlled cash until paid'),
         ('uncommitted_cp',commit['uncommitted_cp'],'/commitments/uncommitted_cp','Available under existing ownership/authority restrictions'),
         ('construction_started',commit['construction_started'],'/commitments/construction_started','Commitment is not construction') ]}
+    if beyond:
+        allocations = ledger['year859_domestic_allocations_cp']
+        for field, key, qualification in (
+            ('committed_unpaid_cp', 'healing_springs_commitment', 'Included in controlled cash; invoices pending'),
+            ('uncommitted_cp', 'uncommitted_including_purse', 'After reserves and commitment; purse included'),
+        ):
+            finances[field] = value(allocations[key], ledgerref+'#/year859_domestic_allocations_cp/'+key,
+                                    date, qualification)
     finances['currency']=value({k:ledger['currency'][k] for k in ('unit','cp_per_gp','cp_per_sp')},ledgerref+'#/currency',date)
     for key in ('controlled_cp','committed_unpaid_cp','uncommitted_cp'):
         copper=finances[key]['value']

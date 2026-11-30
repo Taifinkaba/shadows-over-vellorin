@@ -155,6 +155,9 @@ class GuildTests(unittest.TestCase):
                 prefix = re.sub(r'\n## Year 853 Day 145 reconciliation\n.*?\n## Earlier and standing records\n',
                                 '', prefix, count=1, flags=re.S)
                 prefix = re.sub(r'\n## Year 853 Day 52\n\n[^\n]+\n', '', prefix, count=1)
+                prefix = prefix.replace('- changes/chronicles/year859-day74-beyond-the-veil.md\n', '', 1)
+                prefix = re.sub(r'\n## Year 859 Day 74 adoption\n.*?\n## Earlier and standing records\n',
+                                '', prefix, count=1, flags=re.S)
                 prefix = prefix.replace('- changes/chronicles/year857-day173-sovereign-confluence.md\n', '', 1)
                 prefix = re.sub(r'\n## Year 857 Day 173 current record\n.*?\n## Earlier and standing records\n',
                                 '', prefix, count=1, flags=re.S)

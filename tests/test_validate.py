@@ -290,7 +290,7 @@ class RepositoryValidationTests(unittest.TestCase):
             text = (self.root / "entities/mechanics/theron-spells.md").read_text()
             # This fixture replays a historical checkpoint. Current staff tariffs
             # are checked against the separate Confluence registry.
-            historical = text.split("## Earlier and standing records", 1)[-1]
+            historical = text.rsplit("## Earlier and standing records", 1)[-1]
             costs = {}
             for line in historical.splitlines():
                 cells = [cell.strip() for cell in line.split("|")[1:-1]]

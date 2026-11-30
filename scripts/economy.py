@@ -257,6 +257,13 @@ def financial_report(root):
         if ledger['schema_version'] == 12:
             result['reconciliation']['year859_domestic_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
             result['reconciliation']['qualification'] = ledger['qualification']
+            allocations = ledger['year859_domestic_allocations_cp']
+            result['cash_position']['committed_unpaid'] = current(
+                allocations['healing_springs_commitment'], '/year859_domestic_allocations_cp/healing_springs_commitment',
+                'Healing Springs commitment included in controlled cash; invoices pending')
+            result['cash_position']['uncommitted'] = current(
+                allocations['uncommitted_including_purse'], '/year859_domestic_allocations_cp/uncommitted_including_purse',
+                'After protected reserves and the Healing Springs commitment; purse included')
             for field in ('year859_domestic_allocations_cp', 'year859_internal_transfers', 'year859_foreign_account'):
                 result['cash_position'][field] = ledger[field]
         elif ledger['schema_version'] == 11:
