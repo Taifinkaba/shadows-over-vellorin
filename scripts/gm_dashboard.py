@@ -148,7 +148,8 @@ def build_dashboard(root):
     if ledger['schema_version'] == 13:
         hero['equipped_item_refs'] = value([owner(ident) for ident in (
             'blackscale-sovereign-regalia', 'sovereign-nexus', 'sovereign-eclipse',
-            'black-runeblade', 'white-runeblade', 'sovereign-infinite-vault-i')], checkpoint+'#/resources', date)
+            'sovereign-infinite-vault-i')], checkpoint+'#/resources', date,
+            'Reviewed equipment references; blade pools are shown separately')
         state_fields = ('physical_condition', 'mental_condition', 'transformed', 'suppression_active')
         hero['closing_conditions'] = value({key:c['provenance']['worldroot'][key] for key in state_fields},
                                            checkpoint+'#/provenance/worldroot', date)

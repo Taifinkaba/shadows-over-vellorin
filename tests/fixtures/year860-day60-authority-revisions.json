@@ -155,7 +155,7 @@
     },
     "scripts/gm_dashboard.py": {
       "before_sha256": "6752bfe3044358a3b24740e4d5b9ab7a2827baa632c2dd20a46383cbde705566",
-      "after_sha256": "4094a649a345d0683a545b11d530957b10c0db3aaec69af9044906370122ac89"
+      "after_sha256": "67988243f4fead6c77000df872587041fb1d42acac33e9d67bfd9a7bce06c588"
     },
     "scripts/magic_combat.py": {
       "before_sha256": "abc12f6721b1f3c95b20b0a8131544d4582f7f30a9cddf2231f89d6242fe8efa",
