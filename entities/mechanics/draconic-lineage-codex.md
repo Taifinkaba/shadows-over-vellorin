@@ -266,3 +266,7 @@ Preserve the Dragon Mentorship Covenant requiring seven days of personal instruc
   }
 }
 ```
+
+## Expanded individual design profiles
+
+See [expanded person-form directory](../creatures/dragon-humanoid-forms.md) and [shared design rules](../../archive/design-proposals/dragon-registry-overhaul.md). Each individual file now contains six named prospective spell effects, proposed statistics, biology, recovery, and inheritance potential. The existing 22-member roster and certified null fields remain unchanged. Ilyssara, Aethren, Vharos, Vaelkorath, Aelithyra and Seyrath are separate records; no automatic friendship or lineage certification.

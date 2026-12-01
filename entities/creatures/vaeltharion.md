@@ -162,3 +162,29 @@ Use the [copy-ready Vaeltharion prompt](../mechanics/dragon-image-reference-prom
 ## Year 853 session
 
 Won the [dragon tournament](../mechanics/grand-festival-of-dragons-year853.md). Voluntarily offered limited essence to four consenting candidates in individually supervised initiations and guides their continuing instruction through [The Way of the Dragon](../mechanics/way-of-the-dragon.md). He personally guided the expedition to [Hollow Veil](../locations/hollow-veil.md). Seven protective anchors remain. He remains free with no coercive chains.
+
+## Standardized dragon profile — design supplement
+
+**Prospective design, not a new encounter or certified ability.** Historical canon above takes precedence. See [shared design rules](../../archive/design-proposals/dragon-registry-overhaul.md). Actual age, current resources, rank and unrecorded history remain unknown. No new donations or mentorship obligations.
+
+Vaeltharion — Frost
+Evidence: Ancient guardian; black-steel/silver-frost scales, amber eyes; Mount Vaelspire, seven anchors, zero chains; DSI cofounder and 13 historical disciples; proposed prior humanoid preserved.
+Proposed natural dimensions: 320/490/180 (length/wingspan/tons); coloration as established above or affinity-matched illustrative scales if absent. Proposed person-form: Dark elf male 40; 6'5, 255 lb; 50/36/42/22/36/9.5; muscular; slate skin, black silver-streaked tied hair, silver eyes, short beard, fur mantle; resonant low voice.
+Personality, residence and preferences: Protective, independent, patient; prefers quiet vigilance; guardian role remains voluntary.
+Proposed STR/DEX/CON/INT/WIS/CHA: 35/22/35/30/32/28; HP/MP/DEF: 5400/13000/390; ground/flight mph and HP/MP per safe rest hour: 24/130; 180/950.
+Biology, resistance, weakness, sense and breath: Cold, pressure; sustained heat disrupts frost formations; thermal and ward sensing; Silver-Frost Breath slows on failed check.
+Spell tiers B/I/A/S/U/X: Frostbrand Spear; Steelhide Ward; Cold-Star Prison; Silver Bastion; Winter's Last Sanctuary; Sovereign Frost Dominion. Use tier costs, range, caps and cooldowns above; effect follows named domain and must be specified before consequential use. No automatic certification.
+Rare inheritance and mentorship: Frost reinforcement and protective ice; existing DSI lineage, no new initiation. Current whereabouts/condition, material balances, exact natural age and disciple list remain unknown unless cited. Image prompts use the shared template and this profile's features; missing natural-form visual details are proposed, not recovered. No new donations.
+
+### Proposed spell mechanics
+
+| Technique | MP | Maximum range | Maximum duration | Effect |
+|---|---:|---|---|---|
+| Frostbrand Spear | 20 | 60 ft | instant | Launch a frost spear at one target |
+| Steelhide Ward | 80 | 120 ft | up to 3 exchanges | Absorb up to 100 damage on self |
+| Cold-Star Prison | 200 | 180 ft | up to 1 minute | Restrain one target in breakable ice; 250 HP enclosure |
+| Silver Bastion | 350 | 240 ft | up to 1 minute | Protect allies with a 400-point shared frost ward |
+| Winter's Last Sanctuary | 600 | 300 ft | up to 1 minute | Shelter allies with a 700-point shared ward |
+| Sovereign Frost Dominion | 1200 | 400 ft | up to 2 minutes | Create a 1200-point shared frost sanctuary; hostile movement resisted |
+
+One action per cast; sustained effects require concentration; opposed checks apply to hostile effects. Damage, where indicated without an explicit number, uses the tier dice in shared rules. Instant effects end immediately. Ultimate cooldown ten minutes; Supreme once per eligible eight-hour rest. These are design mechanics, not player-known or automatically learned magic.

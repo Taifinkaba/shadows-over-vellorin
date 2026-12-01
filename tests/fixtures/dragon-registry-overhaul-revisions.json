@@ -1,0 +1,109 @@
+{
+  "source_ref": "archive/design-proposals/dragon-registry-overhaul.md",
+  "revisions": {
+    "entities/creatures/vaeltharion.md": {
+      "before_sha256": "bc692980eab4aea35d581042f7c87517b4e1c86ccf096a21ef18eb8e658e7903",
+      "after_sha256": "15626bfbda57e84c3730020f0bd6d70d92bef4b070bd8b39f2991fc86d60235c"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "db91096352678f6df484b3955213fe0e6d88d6951324078dab55b54ec8a94a8b",
+      "after_sha256": "3d251bc72b61af8810a831f98788aa7b6e8da9d6d0135917e64331ae7bf9a4e9"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "a567c6404c5d82dc99e9ea47811ea921e8a84d16c94e96c7ffd6cab0b92dccd1",
+      "after_sha256": "6b8407978aed851bba917d75bc80cdea5c763c0b3a7e709d91c1427cfe6505c6"
+    },
+    "index.json": {
+      "before_sha256": "a416d85a4d09b42cabd57b17c46c8d69587b573188c46edec44aa2ae38937802",
+      "after_sha256": "f1eec6609f6c4e5ba1a9964c3006a494b9c21b760c2be7b0b6bfd7a1c7c37774"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "bf6e102554d47733aaa04eceb1cd840874b7e8f20bd6c08fc81422c5aafe57ea",
+      "after_sha256": "eff6f17c1a3bddea579a4ea82cdfed74b6045686a84c06739f59281579324c34"
+    },
+    "entities/creatures/aurelith.md": {
+      "before_sha256": "c41d4c0269bbe734dedf2d1e71234027e6b65c56a371bc59c74a57b77b507e1d",
+      "after_sha256": "dcfae91445c28dd2335d3138d54294efcb1527bfca5240b7043c7a97086f6b5a"
+    },
+    "entities/creatures/tharosyn.md": {
+      "before_sha256": "1875f942324434126cd5436f93403676a0261ba9937e01a8b74bf13759983a4f",
+      "after_sha256": "5192b52c0328148c7976561e16740a0056c7daef06058d7fe4e987256b2e00d1"
+    },
+    "artwork/dragons/README.md": {
+      "before_sha256": "09598cdb23c63d8c507088cb3d97ceea9975a48f991aaa980d68d30b61d6b0a7",
+      "after_sha256": "fb269b2697ebdc160391db27c55fbe8dada86d1c91c0bbac172f786ae5718162"
+    },
+    "entities/creatures/ilyssara.md": {
+      "before_sha256": "73cfb36b420451a9f8b9efb0902d5fc433a74e8a5c2cfe6ded2a0b761c827e0c",
+      "after_sha256": "7e30275e56d093a20f7a77d308ce503f40342cae9c947bffb16d1b46a0357887"
+    },
+    "entities/creatures/rhavoryx.md": {
+      "before_sha256": "9d6fb524052e114d0f81baa38bd7949f3029dd2ce56e742bff496e212d121a9d",
+      "after_sha256": "dbff2429ee7354fb8f5fdfacf59029c11430f68bfb6ef1f67d8e29186a59c56f"
+    },
+    "entities/creatures/sylmerath.md": {
+      "before_sha256": "2cfe9ce80f1ead285be0f6a1eddfd24804066a8cce4ca2dbfab413d1bb0d410b",
+      "after_sha256": "95e9a605aedb1d165857cfcf0ecf66c89139fbdd99f8e455552a58416be86202"
+    },
+    "entities/creatures/caerunth.md": {
+      "before_sha256": "bfebf445116b603e44b3f99e80f51f652c0cf3f69dbdf0e36026edf562f6f655",
+      "after_sha256": "d03ccec218c2318962084589eb69384c6af648b6a99a29fd14176045387f14e8"
+    },
+    "entities/creatures/eryndra.md": {
+      "before_sha256": "12918093b130936242b0e887c815f51d8ed6057bda2957e70e814a4658568331",
+      "after_sha256": "04cb67488879d8d44c07289762db83f893f2db4171ba756e24d21c4fde9b2e22"
+    },
+    "entities/creatures/ignivar.md": {
+      "before_sha256": "5143e9ee387e2e8abfb37d2a7e415b06fa5ea364fc68a549da5de133cc9dffb8",
+      "after_sha256": "b97456cf11635ba5c0c8983866336965f51c47e2cd41729d56d0c5fafce65d05"
+    },
+    "entities/creatures/iskalyth.md": {
+      "before_sha256": "47c87c0fc7fd49b6aa73ea763514b34cb1e13f2c33c2b7fd2b2fd4f5756299f9",
+      "after_sha256": "0f038242239e352513062bdb519ab8e1d3e83f6e332a3b17d7f949e9bb14e3c8"
+    },
+    "entities/creatures/nerathys.md": {
+      "before_sha256": "3d1c90ef0f59c19be2ad31fab0c90278b9ecbdd1f8b9ab5940102199e8173a4a",
+      "after_sha256": "c5b64f626061405fc040899b4675fd4d287e0e02aead1cc60276f905b79e9cdd"
+    },
+    "entities/creatures/nocthyr.md": {
+      "before_sha256": "3a57754b7fbc48951560688a58a9438a04e4316087544d07d223e21469db74dc",
+      "after_sha256": "661c5fdc6da2b79544b015c255cea749d334cf75979c3e725ed3317d766d2004"
+    },
+    "entities/creatures/somnerys.md": {
+      "before_sha256": "7d2483e8eb9f02f04c1563a057fe275bdd22c287ce1dc7fe947825f0ba37bf54",
+      "after_sha256": "2f22ea1ee07341366355f2092e5bd66f5c80df48598b18ed30a4cfffa61808e2"
+    },
+    "entities/creatures/terragorn.md": {
+      "before_sha256": "db0c9a2891f61fb6b1cb57fab35c67baef23a06e983611a1ca9ce94a9fcf682e",
+      "after_sha256": "fd6bb0fdad030096a8aa05458de7ba7b228e622f417cf749753a3166fc4af837"
+    },
+    "entities/creatures/thundrakar.md": {
+      "before_sha256": "fae5975d6bde846eda7f55119644e3c9ade01fc134cf79e38b729b8171eff6f3",
+      "after_sha256": "02c7fbd01f8752489afbb8c721a65a30df9db227c92ebd727f61ce956129caf5"
+    },
+    "entities/creatures/vaeloria.md": {
+      "before_sha256": "4b51b0c92118df853202e4249d142414ca0e7b8ffe42da0159b10a955b24b5f7",
+      "after_sha256": "a3c551a33dbee9d5b2304d7e6747a710b127e9de2035c1d25cdade1cce50648a"
+    },
+    "entities/creatures/veyrathion.md": {
+      "before_sha256": "32da29607e3a543c5180753561560c652437d0aea0bc9c3a50fdab4b135ec687",
+      "after_sha256": "5e5e115980a08b94a6b49bd22a04c0a657f0972cc3a5424934d659416c5f199b"
+    },
+    "entities/mechanics/draconic-lineage-codex.md": {
+      "before_sha256": "3147604582c2e2e1f0971ded9f56b72aed88cdf28378c2a219cea1fb5ad32977",
+      "after_sha256": "42aabf3118310cdef27a1a2476b9ceff2b031432f6173096575ad4e8bbbfaf49"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "cb9a2c13495e047f1a91344bed9fae9f23bd1b99970949bf73d378b0e01c35d0",
+      "after_sha256": "b26e59843c50bb71da7d8d0ff04423816bf78f03044d2b0b1942640122fd4431"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "c11bdcde7817b348a250340cd17e8103dce5805cf2528e3ba7fee17feed83061",
+      "after_sha256": "8951ed68290e9dcfc8bb12ab173cb89f874647f658d04a47bf9730326505b9d9"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "ef50c88871bc30db9f73f56d8bde906a05b3872d2ff202c8d8e6de9c88d14271",
+      "after_sha256": "14c07093a0bd05d7903c96d1a9e364e6d91aeef91d0fcb2d796b05900021e3d6"
+    }
+  }
+}

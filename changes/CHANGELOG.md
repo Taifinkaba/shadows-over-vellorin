@@ -289,3 +289,7 @@ Adopted the paused session, approved chronology, separate treasury bridges, capp
 ## Year848 Suncrest36 Day156 END SESSION
 
 Applied explicit final player checkpoint and later scene corrections; preserved Day137 checkpoint/owners/ledger fixtures and verbatim Day156 source. Updated relevant characters, bounty factions, quests, items, Brackenford/Briarstone residents, finance ledger schema2, handoff, verification queue and index. Added compatible ledger validation and mutation coverage; historical rules remain tested. No gameplay or settings change.
+
+## Dragon registry maintenance — no campaign time advanced
+
+Expanded 28 individual creature records with prospective adult person-form designs, varied peoples and physiques, biological statistics, six spell tiers per dragon, historical evidence qualifications and common rules. Added research entities Vaelkorath, Aelithyra and Seyrath, index entries, directory and artwork prompts. Existing roster, certified lineage fields, checkpoint and historic records unchanged. Design mechanics are not observed abilities. Historical donation totals are not current stock.
