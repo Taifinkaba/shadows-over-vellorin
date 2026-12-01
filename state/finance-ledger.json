@@ -1,15 +1,15 @@
 {
-  "schema_version": 13,
+  "schema_version": 14,
   "as_of": {
-    "date": "Year 860 Day 60",
-    "annual_day": 60,
+    "date": "Year 860 Day 365",
+    "annual_day": 365,
     "season": null,
-    "time": "16:45",
-    "location": "Worldroot — Equilibrium Sanctuary",
+    "time": "23:58",
+    "location": "Ashvale Grand Arena, Theron's Commercial Estate",
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
-  "qualification": "Approved controlled cash window reconciles to the Year 859 Day 74 opening. Older settlements and cash gaps remain unverified.",
+  "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+  "qualification": "Authorized milestones do not establish transaction-level evidence for the unitemized remainder.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,21 +18,21 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 860 Day 60",
-      "annual_day": 60,
+      "date": "Year 860 Day 365",
+      "annual_day": 365,
       "season": null,
-      "time": "16:45",
-      "location": "Worldroot — Equilibrium Sanctuary",
+      "time": "23:58",
+      "location": "Ashvale Grand Arena, Theron's Commercial Estate",
       "session_status": "ENDED"
     },
-    "total_cp": 65505300,
-    "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
-    "classification": "REPORTED PLAYED ENDPOINT"
+    "total_cp": 55868800,
+    "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
+    "classification": "PLAYER-APPROVED PLAYED ENDPOINT"
   },
   "bridge": {
-    "opening_cp": 137941300,
-    "closing_cp": 65505300,
-    "net_change_cp": -72436000
+    "opening_cp": 65505300,
+    "closing_cp": 55868800,
+    "net_change_cp": -9636500
   },
   "account_verifications": [],
   "transactions": [
@@ -3911,20 +3911,163 @@
       "account_id": null,
       "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
       "advance": false
+    },
+    {
+      "id": "year860-homecoming-feast",
+      "category": "homecoming-feast",
+      "date": "Year 860 Day 167",
+      "amount_cp": 31500,
+      "cash_effect_cp": -31500,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-approved-operating-reconstruction",
+      "category": "approved-operating-reconstruction",
+      "date": "Year 860 Day 168",
+      "amount_cp": 2865000,
+      "cash_effect_cp": 2865000,
+      "kind": "revenue",
+      "status": "received",
+      "direction": "inflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-grand-banquet",
+      "category": "grand-banquet",
+      "date": "Year 860 Day 176",
+      "amount_cp": 95000,
+      "cash_effect_cp": -95000,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-guild-contract-net",
+      "category": "guild-contract-net",
+      "date": null,
+      "amount_cp": 4600000,
+      "cash_effect_cp": 4600000,
+      "kind": "revenue",
+      "status": "received",
+      "direction": "inflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-ordinary-operating-surplus",
+      "category": "ordinary-operating-surplus",
+      "date": null,
+      "amount_cp": 1240000,
+      "cash_effect_cp": 1240000,
+      "kind": "revenue",
+      "status": "received",
+      "direction": "inflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-botanical-surplus",
+      "category": "botanical-surplus",
+      "date": null,
+      "amount_cp": 580000,
+      "cash_effect_cp": 580000,
+      "kind": "revenue",
+      "status": "received",
+      "direction": "inflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-corrected-festival-profit",
+      "category": "corrected-festival-profit",
+      "date": "Year 860 Day 365",
+      "amount_cp": 19320000,
+      "cash_effect_cp": 19320000,
+      "kind": "revenue",
+      "status": "received",
+      "direction": "inflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-arena-modernization",
+      "category": "arena-modernization",
+      "date": null,
+      "amount_cp": 2800000,
+      "cash_effect_cp": -2800000,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-companion-equipment",
+      "category": "companion-equipment",
+      "date": null,
+      "amount_cp": 240000,
+      "cash_effect_cp": -240000,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-celestial-ark-final-payment",
+      "category": "celestial-ark-final-payment",
+      "date": null,
+      "amount_cp": 400000,
+      "cash_effect_cp": -400000,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year860-farewell-supplies",
+      "category": "farewell-supplies",
+      "date": null,
+      "amount_cp": 60000,
+      "cash_effect_cp": -60000,
+      "kind": "expense",
+      "status": "paid",
+      "direction": "outflow",
+      "account_id": null,
+      "advance": false,
+      "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
     }
   ],
   "controlled_cash": {
-    "total_cp": 65505300,
+    "total_cp": 55868800,
     "accounts": [],
-    "allocation_status": "Controlled treasury reconciled through the supplied window, including the purse; older subaccounts unverified."
+    "allocation_status": "Player-approved closing allocation; earlier subaccounts unverified."
   },
   "commitments": {
-    "expansion_committed_cp": null,
-    "expansion_paid_cp": null,
-    "expansion_outstanding_cp": null,
-    "uncommitted_cp": null,
-    "construction_started": null,
-    "progress_ref": null,
+    "expansion_committed_cp": 37700000,
+    "expansion_paid_cp": 37700000,
+    "expansion_outstanding_cp": 0,
+    "uncommitted_cp": 39318800,
+    "construction_started": true,
+    "progress_ref": "entities/locations/therons-commercial-estate.md",
     "research_salary_review": {
       "potential_outstanding_cp": 7500,
       "paid": false,
@@ -4080,7 +4223,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year859-day74-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year860-day60-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -4184,9 +4327,9 @@
   "year860_domestic_allocations_cp": {
     "protected_reserves": 14550000,
     "healing_springs_commitment": 2000000,
-    "uncommitted_including_purse": 48955300,
+    "uncommitted_including_purse": 39318800,
     "personal_purse": 151000,
-    "uncommitted_excluding_purse": 48804300
+    "uncommitted_excluding_purse": 39167800
   },
   "year860_internal_transfers": [
     {
@@ -4204,7 +4347,8 @@
     "currency": "AC",
     "last_approved_amount": 18600,
     "combined_with_domestic": false,
-    "latest_settlement_verified": false
+    "latest_settlement_verified": false,
+    "year860_closing_report_ac": 18600
   },
   "year860_cost_breakdowns_cp": {
     "eclipse-i-construction": {
@@ -4241,5 +4385,66 @@
       "cargo-systems": 1200000,
       "logistics-infrastructure": 800000
     }
-  }
+  },
+  "year860_development_close_cp": {
+    "committed": 37700000,
+    "disbursed": 37700000,
+    "outstanding": 0,
+    "protected_draw": 0
+  },
+  "year860_milestones_cp": {
+    "60": 65505300,
+    "167": 65473800,
+    "168": 68338800,
+    "175": 63638800,
+    "176": 63543800,
+    "208": 50593800,
+    "234": 50243800,
+    "280": 41703800,
+    "326": 38228800,
+    "365": 55868800
+  },
+  "year860_operating_reconstruction_cp": {
+    "gross": 11280000,
+    "direct_costs": 6135000,
+    "central_expenses": 2280000,
+    "net": 2865000
+  },
+  "year860_festival_cp": {
+    "admissions_by_class": [
+      15000,
+      6400,
+      2500,
+      3000,
+      1200,
+      500
+    ],
+    "prices_cp": [
+      500,
+      1000,
+      2000,
+      1000,
+      2000,
+      3000
+    ],
+    "finals_supplements": 1800,
+    "finals_price_cp": 500,
+    "merchant_share_cp": 1840000,
+    "hospitality_cp": 1260000,
+    "concessions_cp": 1620000,
+    "receipts_cp": 31420000,
+    "expenses_cp": 12100000,
+    "net_cp": 19320000,
+    "correction_already_included_cp": 5600000
+  },
+  "year860_closing_settlement_ids": [
+    "year860-ordinary-operating-surplus",
+    "year860-botanical-surplus",
+    "year860-corrected-festival-profit",
+    "year860-arena-modernization",
+    "year860-companion-equipment",
+    "year860-celestial-ark-final-payment",
+    "year860-farewell-supplies"
+  ],
+  "year860_unitemized_pre_settlement_change_cp": -34615000
 }

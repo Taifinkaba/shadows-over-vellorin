@@ -61,9 +61,10 @@ def validate_checkpoint(root, state):
         for school in spells.values()), 'Worldroot: ancient magic registry differs')
 
 
-def validate_finances(root, state, ledger):
+def validate_finances(root, state, ledger, *, academy=None):
     prior = read_json(root / (PRIOR + '-finance-ledger.json'))
-    session_beyond.validate_finances(root, read_json(root / (PRIOR + '.json')), prior)
+    prior_academy = read_json(root / (PRIOR + '-dsi-finance-ledger.json'))
+    session_beyond.validate_finances(root, read_json(root / (PRIOR + '.json')), prior, academy=prior_academy)
     rows = ledger['transactions']
     historical = prior['transactions']
     recent = rows[len(historical):]
@@ -97,7 +98,7 @@ def validate_finances(root, state, ledger):
                 for winner in ('dragon', 'adventurer')]
             and ledger['year860_foreign_account'] == dict(prior['year859_foreign_account'], latest_settlement_verified=False)
             and state['context']['academy'] == read_json(root / (PRIOR + '.json'))['context']['academy']
-            and read_json(root / 'state/dsi-finance-ledger.json') == read_json(root / (PRIOR + '-dsi-finance-ledger.json')),
+            and (read_json(root / 'state/dsi-finance-ledger.json') if academy is None else academy) == read_json(root / (PRIOR + '-dsi-finance-ledger.json')),
             'Worldroot: earmarks, prize transfers or independent holdings differ')
     costs = ledger['year860_cost_breakdowns_cp']
     require(set(costs) == {'eclipse-i-construction', 'apex-godforge', 'ascension-program', 'gravity-skyfleet'}

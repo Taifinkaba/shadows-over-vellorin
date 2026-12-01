@@ -4,10 +4,18 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Infinite Vault V holds 40,000 MP, full at close. Capacity is 1,000,000 cubic feet or 5,000 tons. Indexed storage and retrieval certified. Living-creature storage prohibited. Actual occupied volume and weight are unverified.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

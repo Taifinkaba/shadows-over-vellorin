@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -12,6 +13,13 @@ source_refs:
 - changes/chronicles/year848-suncrest262-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Sovereign Nexus XIX holds 100,000 MP, full at close. Certified ambient recharge up to 7,500 MP/hour. Emergency transfer up to 400 MP per authorized exchange. Caelrix bond 5/5.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

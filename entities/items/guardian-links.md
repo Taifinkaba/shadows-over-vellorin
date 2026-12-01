@@ -4,10 +4,18 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Mark V retains ordinary communication at 5 km, tracking at 10 km and an emergency ward costing 20 equipment MP for 25 absorption with sixty-second recovery. Shade and Ember each have their own 120 MP equipment reserve. Homeward Resonance is a separate system.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

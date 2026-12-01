@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -13,6 +14,37 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - archive/session-handoffs/year852-day1-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Grand Adventurer Champion. Dragon Slayer rank S and level 34 are separate from general advancement. Current general numerical readings and original dragon donor remain unverified.
+
+### Restored historical sheet
+
+General rank S, general level 7.
+
+HP108, MP120, natural DEF35, equipped DEF46.
+
+STR20, DEX18, CON19, INT14, WIS18, CHA16.
+
+Equipment:
+
+- Dreadfang, 1d10+3.
+- Dreadwyrm mask.
+- Draconic War Armor.
+- Wyrmclaw Gauntlets.
+- Dragonstep Boots.
+- Crimson Abyss Mantle.
+- Essence Stabilizer: 15 MP, +3 control check.
+- Equipment reserve 120 MP.
+- Wyrmguard: 24 MP, 30 absorption.
+
+True Dragon Force demonstrated. Donor-linked scale color unresolved.
+
+Do not assign unverified transformed HP, damage reduction, attribute multipliers or metabolic expenditure.
+
+## Earlier and standing records
+
 
 ## Year 859 Day 74 adoption
 
@@ -111,13 +143,14 @@ character_sheet:
   mount: null
   personal_cash: null
   relationships: null
-  assessment: null
+  assessment: Current general numerical readings unverified; see restored historical
+    sheet above.
   recorded_context: Trained Theron in controlled swordsmanship, accompanied him to
     the Gardens of Ilyssara and won the Year 851 Day 365 tournament. She received
     the 100 gp champion prize.
   capability_evidence:
-    mana_evidence: Swordsmanship and tournament results establish martial skill. Personal mana remains
-      unassessed.
+    mana_evidence: Swordsmanship and tournament results establish martial skill. Personal
+      mana remains unassessed.
   proposed_assessment:
     status: Proposed; requires approval before play
     hp_max_range:
@@ -130,18 +163,21 @@ character_sheet:
     - Precision dueling
     - Protective interception
   source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
   - changes/chronicles/year852-day1-end-session.md
   character_design_profile:
-    classification: Prospective character design; use recorded facts wherever they exist
+    classification: Prospective character design; use recorded facts wherever they
+      exist
     apparent_age_for_art: '31'
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
     appearance: athletic shoulders, sun-brown complexion and short black hair
     wardrobe_and_props: fitted russet dueling jacket and a practical sword
-    character_motivation: Wants disciplined sword instruction and reliable expedition security.
+    character_motivation: Wants disciplined sword instruction and reliable expedition
+      security.
     practice_and_professional_skills:
     - precision dueling
     - protective interception
@@ -162,17 +198,19 @@ character_sheet:
       wis: 13
       cha: 12
       mp_max: 0
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Maeryn Sol, feminine-presenting,
-    humanoid. Age presentation: 31. Appearance: athletic shoulders, sun-brown complexion and short black
-    hair. Clothing and posed props: fitted russet dueling jacket and a practical sword. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
-    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
-    symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
-    props: Dreadwyrm kit: dark scale armor, restrained crimson channels and short black-drake mask horns.
-    Her natural transformed scale coloration is unverified. Preserve the established face and physique.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Maeryn
+    Sol, feminine-presenting, humanoid. Age presentation: 31. Appearance: athletic
+    shoulders, sun-brown complexion and short black hair. Clothing and posed props:
+    fitted russet dueling jacket and a practical sword. Three-quarter stance, unobstructed
+    face and hands, even natural light, muted neutral backdrop, realistic fabric and
+    material texture. Props are illustrative. No lettering, extra people, active spell
+    effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment
+    variant use this wardrobe and props: Dreadwyrm kit: dark scale armor, restrained
+    crimson channels and short black-drake mask horns. Her natural transformed scale
+    coloration is unverified. Preserve the established face and physique.'
   dragon_slayer:
     rank: S
-    level: 33
+    level: 34
     donor: null
     role: Senior instructor
     individual_form_certification: True Dragon Force demonstrated
@@ -190,4 +228,5 @@ character_sheet:
       ultimate_dragon_art: null
     nutritional_reserve_percent: null
     certified_lineage_techniques: []
+  championship: Year 860 Grand Adventurer Champion
 ```

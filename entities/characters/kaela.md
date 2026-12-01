@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -12,6 +13,13 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+Dragon Slayer rank A, level 29. Frost primary lineage and Shadow E6 secondary lineage. General adventurer progression is tracked separately.
+
+## Earlier and standing records
+
 
 ## Year 859 Day 74 adoption
 
@@ -145,7 +153,7 @@ character_sheet:
   guild_status: Guild E, supervised contracts
   dragon_slayer:
     rank: A
-    level: 28
+    level: 29
     donor: vaeltharion
     role: Precision ranged combat
     individual_form_certification: null
@@ -168,12 +176,14 @@ character_sheet:
       rank: E
       level: 6
       technique_certification: null
+    assessed_affinity: Frost
   accounted_recent_earnings_cp: 21550
   proposed_assessment:
     status: Proposed; requires approval before play
     specialties:
     - Archery and tracking
   source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
@@ -184,7 +194,8 @@ character_sheet:
   - entities/factions/dragon-slayer-academy.md
   - entities/creatures/cinder.md
   character_design_profile:
-    classification: Prospective character design; use recorded facts wherever they exist
+    classification: Prospective character design; use recorded facts wherever they
+      exist
     apparent_age_for_art: '27'
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
@@ -194,13 +205,15 @@ character_sheet:
     practice_and_professional_skills:
     - archery
     - tracking and controlled Dragon Essence
-    magic_and_healing: Personal mana pool recorded at 12 MP maximum. Use the recorded spells and certifications
-      where listed.
+    magic_and_healing: Personal mana pool recorded at 12 MP maximum. Use the recorded
+      spells and certifications where listed.
     abilities_and_techniques:
     - Controlled Dragon Essence, F Rank Level 3. Other individual spells remain unassessed.
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Kaela, feminine-presenting,
-    humanoid. Age presentation: 27. Appearance: athletic build, alert gaze and practical tied-back hair. Clothing
-    and posed props: academy field clothing and a training bow. Three-quarter stance, unobstructed face and
-    hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative.
-    No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Kaela,
+    feminine-presenting, humanoid. Age presentation: 27. Appearance: athletic build,
+    alert gaze and practical tied-back hair. Clothing and posed props: academy field
+    clothing and a training bow. Three-quarter stance, unobstructed face and hands,
+    even natural light, muted neutral backdrop, realistic fabric and material texture.
+    Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues.'
 ```

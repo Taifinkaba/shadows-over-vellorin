@@ -1,3 +1,36 @@
+## Year 860 characterization and interface
+
+Restore Theron's original personality throughout campaign instructions and future session guidance.
+
+Theron is reserved, observant, calculating, confident and sarcastic. His humor is generally dry and understated.
+
+Blackscale's combat persona is eerie, theatrical, intimidating and strategically deceptive.
+
+Theron can be affectionate toward family and companions without constantly behaving like comic relief.
+
+Preserve player agency over significant decisions, declarations, relationships and permanent moral choices.
+
+The Year 860 championship villain performance was intentional theatrical characterization. It does not establish actual corruption, greed-driven alignment change or permanent personality deterioration.
+
+Retain the original campaign interface:
+
+- Compact player card.
+- HP and MP bars.
+- Six attribute boxes.
+- Natural and equipped DEF.
+- Independent equipment reservoirs.
+- Treasury and available funds.
+- Date, time and location.
+- Active effects and transformations.
+- Collapsible skill, inventory, quest, financial and relationship trackers.
+- Clickable action choices where supported.
+- Combined E option for compatible operations.
+- Approved repository artwork.
+
+Selecting an option does not advance time. Actual actions, travel, training, construction and rest do.
+
+Independent teams continue their assigned work without requiring Theron's constant personal supervision.
+
 # Permanent campaign narration format
 
 Player-approved in [Day472 handoff](../archive/session-handoffs/year847-day472-user-handoff.txt). These rules govern future campaign responses; entity files remain ordinary Markdown.

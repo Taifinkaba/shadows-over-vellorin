@@ -1,3 +1,45 @@
+# Open verifications — Year 860 close
+
+Preserve these as open, without inventing resolutions:
+
+- Level 13 historical rewards.
+- Level 16 numerical rewards.
+- Exact original companion acquisition dates.
+- Aurelion and wyvern personal statistics.
+- Other animal registry identities where unresolved.
+- Maeryn's original dragon donor.
+- Current Maeryn numerical general statistics.
+- Individual DSI character sheets.
+- Complete year-end DSI accounts after Day 326.
+- Exact full tournament mana and damage ledgers.
+- Infrastructure material consumption.
+- Full Infinite Vault occupied volume and weight.
+- Historical 75 GP salary evidence.
+- Original Time Chamber long-duration operating economics.
+- Long-range Homeward Resonance communication.
+- New equipment integration mastery.
+- Verdant Refuge diplomatic exchange.
+- Ivory Expanse preservation sanctuary and consciousness repositories.
+- Sevenfold Haven authentication, currently 4/7.
+- Living Dimensional Anchors, currently 3/5.
+- Outer Silence and Unmaking Presence.
+- Aionthar historical identity.
+- White Runeblade historical title and downstream custody.
+- Fifth Bell and Seven Bindings investigations.
+- Aetherion independent report.
+- Elaris independent report.
+
+Preserve all earlier repository investigations not explicitly resolved during this session.
+
+- Reconcile the unitemized pre-settlement domestic cash difference to historical transaction evidence. The closing treasury is authoritative.
+- Confirm post-farewell locations individually. Verify Ark dimensions, independent power and named crew.
+- Confirm additional orchard seed processing and Dawnforge technical catalog.
+- Resolved at the Year 860 close: Ember and Frostmoon are one wolf, Chronos Eye is mastered, the original cores reached Stage III, and Maeryn won the Grand Adventurer Championship. Earlier contrary entries below describe historical verification status.
+
+## Earlier verification queue
+
+Later Year 860 rulings above govern overlapping entries. Earlier evidence and other open items remain available below.
+
 # Current verification queue — Year 860 Day 60
 
 Retain these unresolved issues:

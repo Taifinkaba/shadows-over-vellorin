@@ -4,11 +4,29 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+Retain existing canonical mechanics:
+
+- Mastery 5/5.
+- Subjective cognition 6×.
+- Activation 40 personal MP.
+- Recovery ten minutes.
+- No automatic physical acceleration.
+
+Chronos Eye and Thought Acceleration remain separate abilities.
+
+Used once during the Year 860 Free-for-All final confrontation.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

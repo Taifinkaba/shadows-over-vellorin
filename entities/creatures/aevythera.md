@@ -4,9 +4,17 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Friendly True Dragon of Time. Voluntarily mentored Theron in Chronos Eye, awakened Day 266 and mastered Days 283–291. Aeloryn is a separate independent guardian.
+
+## Earlier and standing records
+
 
 ## Year 859 Day 74 adoption
 

@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -18,6 +19,54 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+DSI is located separately in Greyhaven Valley. Do not place it on Theron's estate.
+
+Leadership: Beren and Maeryn, with established independent dragon mentorship.
+
+Latest detailed institutional report: Day 326.
+
+- Students: 144.
+- Guild adventurers: 109.
+- Initiated Dragon Slayers: 13.
+- Academy treasury: 78,522 GP 5 SP.
+- Aggregate student-owned funds: 374,630 GP 5 SP.
+
+Students pay 25% tithe after receiving eligible net mission earnings.
+
+DSI and student funds remain independent of Theron's treasury.
+
+### Earned advancement
+
+| Student | DS rank | DS level |
+|---|---|---:|
+| Maeryn | S | 34 |
+| Elias Renn | A | 29 |
+| Kaela | A | 29 |
+| Riven Ashford | E | 9 |
+
+Elias retains Frost primary lineage and Cosmic E6 secondary lineage.
+
+Kaela retains Frost primary lineage and Shadow E6 secondary lineage.
+
+Riven retains Earth lineage with unresolved original donor.
+
+Maeryn's original donor remains unresolved.
+
+General adventurer progression and Dragon Slayer progression are separate.
+
+### Additional assessments
+
+Gorren, Nessa, Talia Fen, Rowan Hale, Garran Flint, Marielle Fenwick, Aren Duskwell and Selene Voss completed practical assessments.
+
+Retrieve their canonical profiles before changing numerical statistics.
+
+Mira Thorne remains a minor day student. No automatic Guild combatant status.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

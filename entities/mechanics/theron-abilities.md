@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -20,6 +21,78 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 860 Day 365 adoption
+
+Sovereign Passive Mana Assimilation 5/5 restores up to 54 personal MP per actual eligible second, limited by missing capacity and usable environmental mana.
+
+Maintain separate temporary recovery and permanent cultivation mechanics.
+
+Celestial Physiology, Cosmic Mana Assimilation, Astral Sense, Cosmic Resistance, Celestial Magic, Celestial Energy Suppression and Celestial Cartography are mastered.
+
+Theron can survive tested cosmic vacuum, radiation, pressure and temperature conditions without transforming.
+
+Celestial Blessing Stage V is a voluntary magical blessing, not racial conversion or infinite power.
+
+### Transformations
+
+All transformations mastered 5/5.
+
+| Form | Activation | Upkeep/min |
+|---|---:|---:|
+| False Dragon | 90 MP | 15 MP |
+| False Dragon Ascendant | 180 MP | 45 MP |
+| Celestial Force | 240 MP | 60 MP |
+| Celestial Ascendant | 400 MP | 90 MP |
+| Celestial Dragon Force | 600 MP | 120 MP |
+| Primordial Celestial Dragon Force | 900 MP | 150 MP |
+
+### Temporary bonuses
+
+False Dragon Ascendant:
+
+- STR +8, DEX +6, CON +8.
+- DEF +25.
+- Physical output 1.5×.
+- Magical output 1.25×.
+- Aerial acceleration +30%.
+
+Celestial Force:
+
+- STR +4, DEX +6, CON +8, INT +8, WIS +8, CHA +4.
+- DEF +30.
+- Physical 1.25×, magical 1.5×.
+
+Celestial Ascendant:
+
+- STR +6, DEX +9, CON +12, INT +12, WIS +12, CHA +6.
+- DEF +45.
+- Physical 1.40×, magical 1.75×.
+
+Celestial Dragon Force:
+
+- STR +12, DEX +10, CON +14, INT +12, WIS +10, CHA +6.
+- DEF +60.
+- Physical 1.65×, magical 1.80×.
+
+Primordial Celestial Dragon Force:
+
+- STR +16, DEX +14, CON +18, INT +16, WIS +14, CHA +8.
+- DEF +85.
+- Physical 1.85×, magical 2.10×.
+
+Current Primordial Celestial Dragon Force resulting attributes:
+
+STR49, DEX47, CON56, INT49, WIS44, CHA29, equipped DEF322.
+
+Forms are mutually exclusive. No stacking. No permanent resource bonuses.
+
+Silent and released manifestations are available. Glow, luminous markings and star particles are optional.
+
+Use the [original False Dragon functions](false-dragon-transformation.md#false-dragon). The ordinary form has no documented attribute bonuses.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

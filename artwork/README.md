@@ -6,7 +6,7 @@
 
 This collection contains AI-generated artistic interpretations based on the linked campaign records. Unspecified faces, family resemblance, ancestry details, clothing, animal markings, building layouts, furnishings and symbols are visual proposals, not additions to canon. Portrait backgrounds do not establish new travel, custody, whereabouts or events. No campaign state is advanced.
 
-Theron’s mother remains unnamed. Frostmoon is not depicted separately because its identity relative to Ember remains unverified.
+Theron’s mother remains unnamed. Frostmoon is the historical name of Ember and uses the existing Ember portrait.
 
 ## Family and Tomas
 
@@ -36,3 +36,8 @@ Theron’s mother remains unnamed. Frostmoon is not depicted separately because 
 - [Wayfarers’ Guild](places/wayfarers-guild.png)
 
 - [Sovereign Confluence specifications](sovereign-confluence-specifications.md) — updated equipment and Dragon Slayer form concepts.
+
+
+## Year 860 artwork requests
+
+Pending approval: Vaelzoryn, Oruneth, Aelunara, Asterion, Elaranth Vaeloren, Solmira, Vaelora, and the completed Sovereign Celestial Ark. Use their canonical owners as visual references. Existing approved portraits remain in use.

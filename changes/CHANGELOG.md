@@ -1,3 +1,7 @@
+# Year 860 Day 365 — The Eternal Legacy
+
+Adopted the approved year-end checkpoint, independent academy report, finance reconciliation, chronicles, equipment and progression. Campaign time is frozen at 23:58. [Chronicle](/changes/chronicles/year860-day365-eternal-legacy.md).
+
 # Year 860 Day 60 — Worldroot Equilibrium
 
 Adopted the approved Worldroot checkpoint, intervening expeditions, cultivation and equipped resources, Year 859 festival and domestic reconciliation. [Chronicle](chronicles/year860-day60-worldroot-equilibrium.md)

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -15,6 +16,37 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Register the following completed training at 5/5:
+
+- Heaven Thousand Spells.
+- Sovereign Supreme Sovereignty.
+- Multiple Dragon Combat.
+- Anti-Formation Combat.
+- Anti-Reflection Combat.
+- Elemental Energy Assimilation.
+- Unassisted Battlemage Combat.
+- Blackscale Humiliation.
+- Gravitational Threefold Ambush.
+- Sovereign Friendly-Fire Manipulation.
+- Shatter Mirror.
+- Fear Incarnate.
+- Lightning Devourer.
+- Even Mountains Bow.
+- Sovereign of Nothingness.
+- Sovereign Abyssal Tempest.
+- Celestial Eclipse developmental combination.
+- Magic Trick.
+- Chronal Theory.
+
+Preserve existing spell costs and distinct combination identities.
+
+Raze continues internal analysis, research and simulation. Aegis handles protection and defensive coordination.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

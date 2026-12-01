@@ -1,29 +1,29 @@
 {
   "schema_version": 6,
-  "date": "Year 860 Day 60",
-  "time": "16:45",
-  "location": "Worldroot — Equilibrium Sanctuary",
+  "date": "Year 860 Day 365",
+  "time": "23:58",
+  "location": "Ashvale Grand Arena, Theron's Commercial Estate",
   "theron": {
-    "hp": 148,
-    "hp_max": 148,
-    "mp": 1200,
-    "mp_max": 1200,
+    "hp": 5426,
+    "hp_max": 5426,
+    "mp": 7180,
+    "mp_max": 7180,
     "defense": 52,
     "rank": "S+",
-    "level": 15,
-    "str": 20,
-    "dex": 20,
-    "con": 22,
-    "int": 26,
-    "wis": 20,
-    "cha": 20,
+    "level": 16,
+    "str": 33,
+    "dex": 33,
+    "con": 38,
+    "int": 33,
+    "wis": 30,
+    "cha": 21,
     "unspent_attributes": 0
   },
   "money": {
-    "total_gp_sp": "655053gp",
+    "total_gp_sp": "558688gp",
     "provisional_historic_gp_sp": "9gp 1sp 14cp",
     "office_petty_gp_sp": "6gp 4sp",
-    "allocation_status": "Controlled treasury reconciled through the supplied window, including the purse; older subaccounts unverified.",
+    "allocation_status": "Player-approved closing allocation; earlier subaccounts unverified.",
     "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
     "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
   },
@@ -32,9 +32,9 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+  "source": "changes/chronicles/year860-day365-eternal-legacy.md",
   "context": {
-    "safety": "Ended at the Equilibrium Sanctuary. Transformation inactive and mana suppression active.",
+    "safety": "Theron alone in the empty arena with Nexus and Eclipse. Final lantern extinguished. Await player initiation.",
     "companions_present": [],
     "party_roles": {
       "maeryn-sol": "Close combat and field partner",
@@ -44,35 +44,34 @@
       "nyx-thorne": "Tracking and animal coordination"
     },
     "projects": {
-      "next_playable": "All three trials complete. No next operation selected.",
-      "controlled_treasury": "655,053 GP domestic including purse of 1,510 GP. Reserves and commitments remain inside the treasury.",
-      "worldroot": "Twelve grimoires copied. Four destinations discovered and unexplored.",
-      "guardian-reflection": "Original blade cores at Stage I; further functions locked.",
-      "equipment": "Separate Nexus XVIII, Eclipse III, paired blade VIII and Vault IV pools.",
-      "advancement": "Level 15 confirmed. Level 13 reward provenance unresolved."
+      "next_playable": "Session ended; no next operation selected.",
+      "controlled_treasury": "558,688 GP domestic including 1,510 GP purse.",
+      "equipment": "Nexus XIX, Eclipse IV, paired IX blades, Vault V, Regalia IX. Integration mastery 3/5.",
+      "advancement": "General Level 16; Level 13 and 16 reward reconciliations pending.",
+      "worldroot": "Original paired cores at Stage III. Sevenfold authentication 4/7.",
+      "estate": "Original consolidated development portfolio completed. Healing Springs remains committed."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
-      "latest_reported_cash_gp_sp": "51522gp 5sp",
+      "latest_reported_cash_gp_sp": "78522gp 5sp",
       "refundable_lease_deposit_gp_sp": "15gp",
-      "balance_date": "Last approved independent academy cash; settlement bridge and deposit disposition unverified.",
+      "balance_date": "Year 860 Day 326 independent report; later settlement and legacy deposit disposition unverified.",
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Four Worldroot destinations await exploration. No next operation authorized.",
-      "White blade title, historical covenant questions and material inventory remain open."
+      "See state/open-verifications.md. No next operation authorized."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 186,
+    "equipped_defense": 237,
     "bracers_defense_bonus": null,
-    "staff_mp": 60000,
-    "staff_mp_max": 60000,
+    "staff_mp": 100000,
+    "staff_mp_max": 100000,
     "wagon_mp": null,
     "wagon_mp_max": 60,
-    "chronos_eye_locked": true,
+    "chronos_eye_locked": false,
     "dragon_slayer_locked": true,
     "refitted_wagon_mana": {
       "vanguard-wagon": {
@@ -86,20 +85,20 @@
     },
     "aux_mana": {
       "sovereign-eclipse": {
-        "current": 60000,
-        "max": 60000
+        "current": 100000,
+        "max": 100000
       },
       "black-runeblade": {
-        "current": 3000,
-        "max": 3000
+        "current": 8000,
+        "max": 8000
       },
       "white-runeblade": {
-        "current": 3000,
-        "max": 3000
+        "current": 8000,
+        "max": 8000
       },
       "sovereign-infinite-vault-i": {
-        "current": 20000,
-        "max": 20000
+        "current": 40000,
+        "max": 40000
       },
       "sovereign-heart-ii": {
         "current": null,
@@ -107,12 +106,12 @@
       }
     },
     "equipped_defense_contributions": {
-      "sovereign-regalia-viii": 134
+      "blackscale-sovereign-regalia": 185
     }
   },
   "calendar": {
     "season": null,
-    "annual_day": 60,
+    "annual_day": 365,
     "historical_label": "Player-approved closing endpoint. Seasonal label unverified."
   },
   "custody": {
@@ -126,16 +125,16 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year859-day74.json",
+    "adoption_source_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year860-day60.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "UNKNOWN",
-      "evidence_ref": null
+      "status": "VERIFIED CLOSING SCENE",
+      "evidence_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
     },
     "current_equipment": {
       "status": "CERTIFIED LISTED CONFIGURATION",
-      "evidence_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "evidence_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
@@ -193,6 +192,17 @@
       "next_operation": null,
       "physical_condition": "Excellent",
       "mental_condition": "Excellent"
+    },
+    "year860_close": {
+      "armor_buffer": 2500,
+      "armor_buffer_max": 2500,
+      "transformed": false,
+      "suppression_active": true,
+      "chronos_eye_active": false,
+      "celestial_blessing_stage": 5,
+      "original_runeblade_stage": 3,
+      "equipment_integration_mastery": 3,
+      "next_operation": null
     }
   }
 }

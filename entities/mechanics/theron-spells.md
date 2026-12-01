@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -15,6 +16,13 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+See the [Year 860 Astral and Celestial Magic registry](astral-and-celestial-magic.md) for new disciplines and tariffs. Existing spell tariffs and independently paid combination components remain in force.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

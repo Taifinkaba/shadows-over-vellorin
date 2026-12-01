@@ -212,8 +212,14 @@ def validate_finance_v3(root,state,l):
 
 
 def validate_checkpoint6(root,s):
-    if __package__:from .validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE
-    else:from validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE
+    if __package__:from .validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE
+    else:from validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE
+    if s['source'] == ETERNAL_LEGACY_SOURCE:
+        if __package__:
+            from .session_eternal_legacy import validate_checkpoint
+        else:
+            from session_eternal_legacy import validate_checkpoint
+        return validate_checkpoint(root, s)
     if s['source'] == WORLDROOT_SOURCE:
         if __package__:
             from .session_worldroot import validate_checkpoint
