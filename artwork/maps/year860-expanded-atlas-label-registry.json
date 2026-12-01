@@ -1,0 +1,1719 @@
+{
+  "era": "Year 860",
+  "checkpoint": {
+    "date": "Year 860 Day 365",
+    "time": "23:58",
+    "status": "ENDED",
+    "location_id": "ashvale-grand-arena",
+    "source": "state/checkpoint.json"
+  },
+  "notice": "Conceptual atlas • Not to scale • Exact unsurveyed geography remains unresolved.",
+  "sheets": {
+    "I": "The Mortal World of Vellorin",
+    "II": "Theron’s Sovereign Holdings",
+    "III": "The Realm Network",
+    "IV": "The Celestial Frontier"
+  },
+  "labels": [
+    {
+      "id": "vellorin",
+      "label": "Vellorin",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/vellorin.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "valedorn",
+      "label": "Valedorn",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/valedorn.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "elyndor",
+      "label": "Elyndor",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/elyndor.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "frostmarch",
+      "label": "Frostmarch",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/frostmarch.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "ironhollow-holds",
+      "label": "Ironhollow Holds",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/ironhollow-holds.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "rivermere-league",
+      "label": "Rivermere League",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/rivermere-league.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "tiravel",
+      "label": "Tiravel",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/tiravel.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "northern-marches",
+      "label": "Northern Marches",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/northern-marches.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "northern-highlands",
+      "label": "Northern Highlands",
+      "sheet": "I",
+      "group": "Regions",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/northern-highlands.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "caelthorne",
+      "label": "Caelthorne",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/caelthorne.md"
+      ],
+      "symbol": "capital",
+      "note": "Valedorn capital per approved Phase 2 design."
+    },
+    {
+      "id": "eastrun",
+      "label": "Eastrun",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/eastrun.md"
+      ],
+      "symbol": "city"
+    },
+    {
+      "id": "briarfall-crossing",
+      "label": "Briarfall Crossing",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/briarfall-crossing.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "brackenford",
+      "label": "Brackenford",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/brackenford.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "westbridge",
+      "label": "Westbridge",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/westbridge.md"
+      ],
+      "symbol": "city"
+    },
+    {
+      "id": "ironhollow-hold",
+      "label": "Ironhollow Hold",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ironhollow-hold.md"
+      ],
+      "symbol": "city"
+    },
+    {
+      "id": "rivermere",
+      "label": "Rivermere",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/rivermere.md"
+      ],
+      "symbol": "city"
+    },
+    {
+      "id": "greyhaven-valley",
+      "label": "Greyhaven Valley",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/greyhaven-valley.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "silverbrook",
+      "label": "Silverbrook",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/silverbrook.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "stoneford",
+      "label": "Stoneford",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/stoneford.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "southbank-landing",
+      "label": "Southbank Landing",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/southbank-landing.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "windmere",
+      "label": "Windmere",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "approved-design",
+      "sources": [
+        "entities/locations/windmere.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "aereth",
+      "label": "Aereth",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/aereth.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "vaelcrest",
+      "label": "Vaelcrest",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/vaelcrest.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "nareth",
+      "label": "Nareth",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/nareth.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "velshore",
+      "label": "Velshore",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/velshore.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "greyhaven-mill",
+      "label": "Greyhaven Mill",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/greyhaven-mill.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "northwatch-crossing",
+      "label": "Northwatch Crossing",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/northwatch-crossing.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "rootward-settlement",
+      "label": "Rootward Settlement",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/rootward-settlement.md"
+      ],
+      "symbol": "settlement"
+    },
+    {
+      "id": "frostspire-peaks",
+      "label": "Frostspire Peaks",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/frostspire-peaks.md"
+      ],
+      "symbol": "mountain"
+    },
+    {
+      "id": "mount-vaelspire",
+      "label": "Mount Vaelspire",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/mount-vaelspire.md"
+      ],
+      "symbol": "mountain"
+    },
+    {
+      "id": "mount-elarion",
+      "label": "Mount Elarion",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/mount-elarion.md"
+      ],
+      "symbol": "mountain"
+    },
+    {
+      "id": "stormspire-peaks",
+      "label": "Stormspire Peaks",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/stormspire-peaks.md"
+      ],
+      "symbol": "mountain"
+    },
+    {
+      "id": "lake-veyl",
+      "label": "Lake Veyl",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/lake-veyl.md"
+      ],
+      "symbol": "lake"
+    },
+    {
+      "id": "elderwood-basin",
+      "label": "Elderwood Basin",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/elderwood-basin.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "three-pillars-valley",
+      "label": "Three Pillars Valley",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/three-pillars-valley.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "highwind-plateau",
+      "label": "Highwind Plateau",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/highwind-plateau.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "hollow-veil",
+      "label": "Hollow Veil sanctuary",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/hollow-veil.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "hollow-first-hour",
+      "label": "Hollow of the First Hour",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/hollow-first-hour.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "ninth-vault",
+      "label": "Ninth Vault",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ninth-vault.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "blackthorn-watch",
+      "label": "Blackthorn Watch",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/blackthorn-watch.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "blackthorn-north-waystation",
+      "label": "Blackthorn North Waystation",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/blackthorn-north-waystation.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "forgotten-watchpost",
+      "label": "Forgotten Watchpost",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/forgotten-watchpost.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "mirror-foundation",
+      "label": "Mirror Foundation",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/mirror-foundation.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "mirror-repository",
+      "label": "Mirror Repository",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/mirror-repository.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "greywatch-relay-station",
+      "label": "Greywatch Relay Station",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/greywatch-relay-station.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "northern-custodial-annex",
+      "label": "Northern Custodial Annex",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/northern-custodial-annex.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "northern-archival-station",
+      "label": "Northern archival station",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/northern-archival-station.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "ancient-rootward-observatory",
+      "label": "Ancient Rootward Observatory",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ancient-rootward-observatory.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "stormspire-ward-station",
+      "label": "Stormspire ward station",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/stormspire-ward-station.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "ancient-dragon-instruction-grounds",
+      "label": "Ancient Dragon Instruction Grounds",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ancient-dragon-instruction-grounds.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "lake-veyl-island-sanctuary",
+      "label": "Lake Veyl Island Sanctuary",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/lake-veyl-island-sanctuary.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "seven-bells-witness-entry",
+      "label": "Seven Bells independent Witness entry",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/seven-bells-witness-entry.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "north-return-house",
+      "label": "North Return House",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/north-return-house.md"
+      ],
+      "symbol": "ruin"
+    },
+    {
+      "id": "aethoria",
+      "label": "Aethoria",
+      "sheet": "I",
+      "group": "Unplaced and historical labels",
+      "priority": "registry",
+      "status": "proposed",
+      "sources": [
+        "entities/locations/aethoria.md"
+      ],
+      "note": "Proposed continent framework; no enclosing coastline or confirmed continent membership.",
+      "symbol": "label"
+    },
+    {
+      "id": "elderwood-forest",
+      "label": "Elderwood Forest",
+      "sheet": "I",
+      "group": "Unplaced and historical labels",
+      "priority": "registry",
+      "status": "historical",
+      "sources": [
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ],
+      "note": "Historical named woodland. No current polygon or relation to Elderwood Basin is asserted.",
+      "symbol": "forest"
+    },
+    {
+      "id": "briarfall-woods",
+      "label": "Briarfall Woods",
+      "sheet": "I",
+      "group": "Unplaced and historical labels",
+      "priority": "registry",
+      "status": "unverified",
+      "sources": [
+        "entities/locations/route-eastrun-briarfall.md"
+      ],
+      "note": "Brief-supplied label. The route owner records a woodland path but does not establish the woodland’s proper name or extent.",
+      "symbol": "forest"
+    },
+    {
+      "id": "western-sea",
+      "label": "The Western Sea",
+      "sheet": "I",
+      "group": "Unplaced and historical labels",
+      "priority": "registry",
+      "status": "historical",
+      "sources": [
+        "archive/Shadows_Over_Vellorin_NPC_Settlement_Registry_v1.md"
+      ],
+      "note": "Historical named destination. Coastline and terrestrial placement unresolved.",
+      "symbol": "label"
+    },
+    {
+      "id": "graylands",
+      "label": "The Graylands",
+      "sheet": "I",
+      "group": "Unplaced and historical labels",
+      "priority": "registry",
+      "status": "unverified",
+      "sources": [
+        "docs/phase2-geography-map-spec.md"
+      ],
+      "note": "Requested conditional label. No supporting geography owner or checked-in Year 848 illustration was found. Omit from painted geography pending evidence.",
+      "symbol": "label"
+    },
+    {
+      "id": "bracken-river",
+      "label": "Bracken River",
+      "sheet": "I",
+      "group": "Terrain and waters",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/briarstone-cottage.md"
+      ],
+      "note": "River documented at Brackenford. Source and downstream course unplaced.",
+      "symbol": "river"
+    },
+    {
+      "id": "northern-vault-district",
+      "label": "Northern Vault District",
+      "sheet": "I",
+      "group": "Expedition and archival sites",
+      "priority": "registry",
+      "status": "historical",
+      "sources": [
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ],
+      "note": "Archival district heading associated with Ninth Vault. Extent and access remain unverified.",
+      "symbol": "ruin"
+    },
+    {
+      "id": "dsi-in-greyhaven",
+      "label": "DSI Academy",
+      "sheet": "I",
+      "group": "Cities and settlements",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/greyhaven-valley.md"
+      ],
+      "note": "Independent school in Greyhaven Valley. Greyhaven Mill and the Commercial Estate are separate.",
+      "symbol": "settlement"
+    },
+    {
+      "id": "ashvale-estate",
+      "label": "Ashvale Estate",
+      "sheet": "II",
+      "group": "Separate properties",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ashvale-estate.md"
+      ],
+      "note": "Aric Ashvale’s ancestral family home.",
+      "symbol": "property"
+    },
+    {
+      "id": "ashvale-lodge",
+      "label": "Ashvale Lodge",
+      "sheet": "II",
+      "group": "Separate properties",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ashvale-lodge.md"
+      ],
+      "note": "Theron’s earlier lodge and commercial grounds.",
+      "symbol": "property"
+    },
+    {
+      "id": "therons-commercial-estate",
+      "label": "Theron’s Commercial Estate",
+      "sheet": "II",
+      "group": "Separate properties",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Separate later sovereign complex.",
+      "symbol": "property"
+    },
+    {
+      "id": "ashvale-grand-arena",
+      "label": "Ashvale Grand Arena",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ashvale-grand-arena.md"
+      ],
+      "symbol": "current",
+      "note": "Year 860 Day 365 at 23:58. The only current-location star."
+    },
+    {
+      "id": "sovereign-celestial-ark",
+      "label": "Sovereign Celestial Ark",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/items/sovereign-celestial-ark.md"
+      ],
+      "note": "Completed vessel. Hangar, access alignment and current berth lack survey evidence.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "worldroot-grove",
+      "label": "Worldroot Grove",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "eternal-orchard",
+      "label": "Eternal Orchard",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "evergreen-trail",
+      "label": "Evergreen Trail",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "celestial-observatory",
+      "label": "Celestial Observatory",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "godforge",
+      "label": "Godforge",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "industrial-district",
+      "label": "Industrial district",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "celestial-guest-sanctuary",
+      "label": "Celestial guest sanctuary",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "estate-utilities",
+      "label": "Estate utilities and artisan facilities",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Facility or program association only. Exact site plan unverified.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "healing-springs",
+      "label": "Healing Springs",
+      "sheet": "II",
+      "group": "Commercial Estate inset",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "note": "Separate retained commitment and commercial springs references. Do not infer a new completed project or merge with the lodge’s historical facility.",
+      "symbol": "arcane"
+    },
+    {
+      "id": "briarstone-cottage",
+      "label": "Briarstone Cottage",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/briarstone-cottage.md"
+      ],
+      "note": "House Ashvale ownership. “Briarstone Guesthouse” in the brief is an unverified alternative name, not a second pin.",
+      "symbol": "property"
+    },
+    {
+      "id": "crownway-property",
+      "label": "Crownway property",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/crownway-property.md"
+      ],
+      "symbol": "property"
+    },
+    {
+      "id": "westwind-coastal-estate",
+      "label": "Westwind coastal estate",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/westwind-coastal-estate.md"
+      ],
+      "symbol": "property"
+    },
+    {
+      "id": "dragon-friendship-retreat",
+      "label": "Dragon Friendship Retreat",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/dragon-friendship-retreat.md"
+      ],
+      "note": "Retreat association per owner; exact footprint and approach unverified.",
+      "symbol": "property"
+    },
+    {
+      "id": "observatory-of-first-light",
+      "label": "Observatory of First Light",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/observatory-of-first-light.md"
+      ],
+      "note": "Separate research facility; do not alias to the Celestial Observatory.",
+      "symbol": "property"
+    },
+    {
+      "id": "sovereign-vault",
+      "label": "Sovereign Vault",
+      "sheet": "II",
+      "group": "Other properties and sites",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/sovereign-vault.md"
+      ],
+      "symbol": "property"
+    },
+    {
+      "id": "hollow-veil-boundary",
+      "label": "Hollow Veil Boundary",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/hollow-veil-boundary.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "sovereign-frontier",
+      "label": "Sovereign Frontier",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/sovereign-frontier.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "aetherion",
+      "label": "Aetherion",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/aetherion.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "aetherion-grand-transit-city",
+      "label": "Aetherion Grand Transit City",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/aetherion-grand-transit-city.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "aetherion-institute",
+      "label": "Aetherion Institute",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/aetherion-institute.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "elaris",
+      "label": "Elaris",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/elaris.md"
+      ],
+      "symbol": "gateway"
+    },
+    {
+      "id": "elarian-enclave",
+      "label": "Elarian Enclave",
+      "sheet": "III",
+      "group": "Gateway and far-side sites",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/elaris.md"
+      ],
+      "note": "Independent Aetherborn civilization; no surveyed city pin.",
+      "symbol": "gateway"
+    },
+    {
+      "id": "worldroot",
+      "label": "Worldroot",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/worldroot.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "equilibrium-sanctuary",
+      "label": "Equilibrium Sanctuary",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/equilibrium-sanctuary.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "first-citadel",
+      "label": "The First Citadel",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/first-citadel.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "primordial-forge",
+      "label": "The Primordial Forge",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/primordial-forge.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "ancestral-dragon-grounds",
+      "label": "The Ancestral Dragon Grounds",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ancestral-dragon-grounds.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "forbidden-canopy",
+      "label": "The Forbidden Canopy",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/forbidden-canopy.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "crystalroot-basin",
+      "label": "Crystalroot Basin",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/crystalroot-basin.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "everlasting-gardens",
+      "label": "Everlasting Gardens",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/everlasting-gardens.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "citadel-departure-station",
+      "label": "Citadel Departure Station",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/citadel-departure-station.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "primordial-wildlands",
+      "label": "Primordial Wildlands",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/primordial-wildlands.md"
+      ],
+      "symbol": "realm"
+    },
+    {
+      "id": "apex-base",
+      "label": "Apex Base",
+      "sheet": "III",
+      "group": "Worldroot",
+      "priority": "registry",
+      "status": "recorded",
+      "sources": [
+        "changes/chronicles/year860-day365-eternal-legacy.md"
+      ],
+      "note": "Temporary expedition base. Present activity and exact position unverified.",
+      "symbol": "realm"
+    },
+    {
+      "id": "verdant-refuge",
+      "label": "Verdant Refuge",
+      "sheet": "III",
+      "group": "Diaspora and civilization leads",
+      "priority": "primary",
+      "status": "incomplete",
+      "sources": [
+        "entities/quests/year860-continuing-investigations.md"
+      ],
+      "note": "Peaceful contact established; diplomatic exchange pending.",
+      "symbol": "unresolved"
+    },
+    {
+      "id": "ivory-expanse",
+      "label": "Ivory Expanse",
+      "sheet": "III",
+      "group": "Diaspora and civilization leads",
+      "priority": "primary",
+      "status": "incomplete",
+      "sources": [
+        "entities/quests/year860-continuing-investigations.md"
+      ],
+      "note": "Partially explored preservation sanctuary; repositories still under investigation.",
+      "symbol": "unresolved"
+    },
+    {
+      "id": "sevenfold-haven",
+      "label": "Sevenfold Haven",
+      "sheet": "III",
+      "group": "Diaspora and civilization leads",
+      "priority": "primary",
+      "status": "incomplete",
+      "sources": [
+        "entities/quests/year860-continuing-investigations.md"
+      ],
+      "note": "Authentication incomplete, 4/7. No verified gateway or surveyed position.",
+      "symbol": "unresolved"
+    },
+    {
+      "id": "crystal-ring-system",
+      "label": "Crystal Ring System",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/crystal-ring-system.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "maternal-resonance-current",
+      "label": "Maternal Resonance Current",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/maternal-resonance-current.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "empty-expanse",
+      "label": "Empty Expanse",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/empty-expanse.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "silent-convergence",
+      "label": "Silent Convergence",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/silent-convergence.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "eternal-barrier",
+      "label": "Eternal Barrier",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/eternal-barrier.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "shattered-crown",
+      "label": "Shattered Crown",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/shattered-crown.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "starbloom-gardens",
+      "label": "Starbloom Gardens",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/starbloom-gardens.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "dawnforge",
+      "label": "Dawnforge",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/dawnforge.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "veiled-observatory",
+      "label": "Veiled Observatory",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/veiled-observatory.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "celestial-fauna-migration",
+      "label": "Celestial Fauna Migration",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/mechanics/celestial-fauna-migration.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "ancient-celestial-structure",
+      "label": "Ancient Celestial Structure",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/locations/ancient-celestial-structure.md"
+      ],
+      "symbol": "celestial"
+    },
+    {
+      "id": "astral-archive",
+      "label": "Astral Archive",
+      "sheet": "IV",
+      "group": "Celestial landmarks",
+      "priority": "primary",
+      "status": "recorded",
+      "sources": [
+        "entities/characters/asterion.md"
+      ],
+      "note": "Asterari archive; Asterion is custodian. No equivalence with CF-003 established.",
+      "symbol": "celestial"
+    },
+    {
+      "id": "outer-silence",
+      "label": "Outer Silence",
+      "sheet": "IV",
+      "group": "Unresolved frontier",
+      "priority": "primary",
+      "status": "unresolved",
+      "sources": [
+        "entities/mechanics/worldroot-celestial-exploration.md"
+      ],
+      "note": "Dangerous extracosmic region or associated phenomena. Boundary and relation to Hollow Veil unverified.",
+      "symbol": "unresolved"
+    },
+    {
+      "id": "unmaking-presence",
+      "label": "Unmaking Presence",
+      "sheet": "IV",
+      "group": "Unresolved frontier",
+      "priority": "registry",
+      "status": "unresolved",
+      "sources": [
+        "entities/mechanics/worldroot-celestial-exploration.md"
+      ],
+      "note": "Side annotation only. Identity and position unresolved; no confirmed unrestricted encounter.",
+      "symbol": "unresolved"
+    },
+    {
+      "id": "oruneth",
+      "label": "Oruneth",
+      "sheet": "IV",
+      "group": "People and custodians",
+      "priority": "registry",
+      "status": "context",
+      "sources": [
+        "entities/characters/oruneth.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "aelunara",
+      "label": "Aelunara",
+      "sheet": "IV",
+      "group": "People and custodians",
+      "priority": "registry",
+      "status": "context",
+      "sources": [
+        "entities/characters/aelunara.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "solmira",
+      "label": "Solmira",
+      "sheet": "IV",
+      "group": "People and custodians",
+      "priority": "registry",
+      "status": "context",
+      "sources": [
+        "entities/characters/solmira.md"
+      ],
+      "symbol": "label"
+    },
+    {
+      "id": "asterion",
+      "label": "Asterion",
+      "sheet": "IV",
+      "group": "People and custodians",
+      "priority": "registry",
+      "status": "context",
+      "sources": [
+        "entities/characters/asterion.md"
+      ],
+      "symbol": "label"
+    }
+  ],
+  "connections": [
+    {
+      "sheet": "I",
+      "endpoints": [
+        "ashvale-estate",
+        "eastrun"
+      ],
+      "style": "dashed",
+      "status": "historical",
+      "source": "entities/locations/route-ashvale-eastrun.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "ashvale-estate",
+        "ashvale-lodge"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-ashvale-estate-ashvale-lodge.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "blackthorn-watch",
+        "blackthorn-north-waystation"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-blackthorn-watch-blackthorn-north-waystation.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "brackenford",
+        "briarstone-cottage"
+      ],
+      "style": "dashed",
+      "status": "historical",
+      "source": "entities/locations/route-brackenford-cottage.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "ashvale-estate"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-ashvale-estate.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "blackthorn-watch"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-blackthorn-watch.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "briarfall-crossing"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-briarfall-crossing.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "eastrun"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-eastrun.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "elyndor"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-elyndor.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "frostmarch"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-frostmarch.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "frostspire-peaks"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-frostspire-peaks.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "ironhollow-hold"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-ironhollow-hold.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "mount-vaelspire"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-mount-vaelspire.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "caelthorne",
+        "rivermere"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-caelthorne-rivermere.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "eastrun",
+        "briarfall-crossing"
+      ],
+      "style": "dashed",
+      "status": "historical",
+      "source": "entities/locations/route-eastrun-briarfall.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "eastrun",
+        "greyhaven-mill"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-eastrun-greyhaven-mill.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "eastrun",
+        "greyhaven-valley"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-eastrun-greyhaven-valley.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "elyndor",
+        "vellorin"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-elyndor-woodland-passage.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "northern-marches",
+        "frostmarch"
+      ],
+      "style": "dashed",
+      "status": "proposed",
+      "source": "entities/locations/route-northern-marches-frostmarch.md"
+    },
+    {
+      "sheet": "I",
+      "endpoints": [
+        "blackthorn-north-waystation",
+        "brackenford"
+      ],
+      "style": "dashed",
+      "status": "historical",
+      "source": "entities/locations/route-waystation-brackenford.md"
+    },
+    {
+      "sheet": "III",
+      "endpoints": [
+        "aetherion",
+        "elaris"
+      ],
+      "style": "solid-luminous",
+      "status": "verified",
+      "direction": "bidirectional",
+      "source": "entities/locations/elaris.md",
+      "note": "Authenticated living gateway. Luminous stroke with gateway endpoints; no road."
+    },
+    {
+      "sheet": "III",
+      "endpoints": [
+        "hollow-veil-boundary",
+        "worldroot"
+      ],
+      "style": "dotted-glowing",
+      "status": "verified",
+      "direction": "tested outward leg",
+      "source": "entities/mechanics/worldroot-transit.md",
+      "note": "Via established Hollow Veil infrastructure. Unconditional return and other routes unverified."
+    }
+  ]
+}
