@@ -1,17 +1,17 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
+import { once } from "node:events";
 import { chromium } from "playwright";
 
-const port=43183;
-const base=`http://127.0.0.1:${port}`;
-const server=spawn("python",["server.py","--port",String(port)],{stdio:"ignore"});
+const server=spawn("python",["server.py","--port","0"],{stdio:["ignore","pipe","inherit"]});
 let browser;
 try {
-  for(let attempt=0;attempt<40;attempt++){
-    if(await fetch(`${base}/api/atlas`).then(async r=>{await r.arrayBuffer();return r.ok;}).catch(()=>false))break;
-    await new Promise(resolve=>setTimeout(resolve,125));
-  }
+  const [address]=await Promise.race([
+    once(server.stdout,"data"),
+    once(server,"exit").then(([code])=>{throw new Error(`Server exited with code ${code}`);}),
+  ]);
+  const base=String(address).trim().replace("Worldforge: ","");
   browser=await chromium.launch({
     executablePath:process.env.CHROMIUM_PATH || (existsSync("/usr/bin/chromium") ? "/usr/bin/chromium" : undefined),
     args:["--no-sandbox"],
@@ -54,6 +54,10 @@ try {
   await page.waitForFunction(()=>document.querySelector("#historical").naturalWidth>0);
   await page.locator("#edition").selectOption("current");
   await page.getByText("Design review",{exact:true}).click();
+  await page.locator("#group").selectOption("celestial");
+  await page.locator("#inspect-group").click();
+  await page.waitForFunction(()=>document.querySelector("#map-select").value==="celestial-frontier");
+  assert.match(await page.locator("#annotations").textContent(),/Unmaking Presence/);
   const [approval]=await Promise.all([page.waitForEvent("download"),page.locator("#approval").click()]);
   assert.equal(approval.suggestedFilename(),"worldforge-approval-request.json");
   const [atlas]=await Promise.all([page.waitForEvent("download"),page.locator("#export").click()]);

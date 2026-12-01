@@ -141,7 +141,8 @@ def load_atlas(draft=False, *, private_catalog=None):
     current=next((ident for ident,f in data["features"].items()
                   if checkpoint["location"].split(",")[0].strip()==f["properties"]["name"]),None)
     data.update(checkpoint={**{key:checkpoint[key] for key in ("date","time","location","status")},"featureId":current},
-                revision=revision(),proposalId=proposal["id"],groups=list(groups),draft=draft)
+                revision=revision(),proposalId=proposal["id"],groups=list(groups),
+                groupMaps={name:list(entries) for name,entries in groups.items()},draft=draft)
     return data
 
 
@@ -168,6 +169,8 @@ def player_export(data):
                 p.pop(key,None)
         if p.get("localMapId") not in clean["maps"]:
             p.pop("localMapId",None)
+    clean["groupMaps"]={group:[map_id for map_id in ids if map_id in clean["maps"]]
+                        for group,ids in clean["groupMaps"].items()}
     clean["annotations"]=[a for a in clean["annotations"] if a["visibility"]=="player"
                           and a["mapId"] in clean["maps"]]
     if clean["checkpoint"]["featureId"] not in clean["features"]:

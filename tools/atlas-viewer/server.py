@@ -56,5 +56,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port",type=int,default=4173)
     opts=parser.parse_args()
-    print(f"Worldforge: http://127.0.0.1:{opts.port}",flush=True)
-    ThreadingHTTPServer(("127.0.0.1",opts.port),Handler).serve_forever()
+    with ThreadingHTTPServer(("127.0.0.1",opts.port),Handler) as server:
+        print(f"Worldforge: http://127.0.0.1:{server.server_port}",flush=True)
+        server.serve_forever()

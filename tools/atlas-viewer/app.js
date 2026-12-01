@@ -76,10 +76,20 @@ function draw(fit){
   if(isHistoric()){
     $("historical").src=`/history/${$("map-select").value}.png`;
     $("breadcrumb").textContent="Archived illustrated edition";
+    $("annotations").hidden=true;
     $("notice").textContent="Year 860 conceptual illustration retained as a historical presentation edition.";
     return;
   }
   const meta=frame(), h=height(meta);
+  const annotations=state.data.annotations.filter(row=>row.mapId===state.id);
+  $("annotations").hidden=!annotations.length;
+  $("annotations").replaceChildren(...annotations.flatMap(row=>{
+    const anchor=element("a",row.name);
+    anchor.href=`https://github.com/Taifinkaba/shadows-over-vellorin/blob/main/${row.sources[0]}`;
+    anchor.rel="noopener noreferrer";
+    anchor.target="_blank";
+    return [anchor,element("span",row.note ? ` — ${row.note} ` : " · ")];
+  }));
   $("notice").textContent=[$("draft").checked?"Draft geometry preview":"Approved and historical data",
     meta.scale ? `${meta.scale.metersPerUnit} m per unit · ${meta.scale.status}` : "No calibrated physical scale",
     meta.coordinateSystem==="schematic"?"Schematic relationships":null].filter(Boolean).join(" · ");
@@ -205,7 +215,16 @@ document.addEventListener("fullscreenchange",()=>map.invalidateSize());
 $("measure").addEventListener("click",()=>plan("distance"));
 $("route").addEventListener("click",()=>plan("route"));
 $("export").addEventListener("click",()=>download("worldforge-player.json",state.data));
-$("inspect-group").addEventListener("click",()=>{state.highlight=$("group").value;draw(false);});
+$("inspect-group").addEventListener("click",async()=>{
+  const group=$("group").value;
+  state.highlight=group;
+  const targets=state.data.groupMaps[group] || [];
+  if(!targets.includes(state.id) && targets[0])state.id=targets[0];
+  $("edition").value="current";
+  $("draft").checked=true;
+  await refresh().catch(showError);
+  $("group").value=group;
+});
 $("approval").addEventListener("click",()=>{
   const {featureId,...checkpoint}=state.data.checkpoint;
   download("worldforge-approval-request.json",{proposalId:state.data.proposalId,revision:state.data.revision,
