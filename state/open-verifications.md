@@ -31,7 +31,7 @@ Preserve these as open, without inventing resolutions:
 
 Preserve all earlier repository investigations not explicitly resolved during this session.
 
-- Reconcile the unitemized pre-settlement domestic cash difference to historical transaction evidence. The closing treasury is authoritative.
+- Reconcile the 346,150 GP net unitemized decrease between the Day 60 opening and Day 326 after the identified cash movements. The approved Day 326 and Day 365 balances stand. Match milestone spending to underlying receipts before adding any separate transaction.
 - Confirm post-farewell locations individually. Verify Ark dimensions, independent power and named crew.
 - Confirm additional orchard seed processing and Dawnforge technical catalog.
 - Resolved at the Year 860 close: Ember and Frostmoon are one wolf, Chronos Eye is mastered, the original cores reached Stage III, and Maeryn won the Grand Adventurer Championship. Earlier contrary entries below describe historical verification status.

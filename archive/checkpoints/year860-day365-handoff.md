@@ -26,4 +26,4 @@ Tomas and Elowra administer the estate. Cassian commands the completed Ark. The 
 
 Open leads include the Fifth Bell and Seven Bindings; Verdant Refuge exchange; Ivory Expanse repositories; Sevenfold Haven (4/7); Living Dimensional Anchors (3/5); Outer Silence and Unmaking Presence; Aetherion and Elaris reports; and outstanding historical and numerical reconciliations. Use the verification queue for exact boundaries.
 
-[Checkpoint](/state/checkpoint.json) · [Chronicle](/changes/chronicles/year860-day365-eternal-legacy.md) · [Finance ledger](/state/finance-ledger.json) · [Independent academy ledger](/state/dsi-finance-ledger.json) · [Verification queue](/state/open-verifications.md) · [Narration rules](/docs/narration-format.md).
+[Checkpoint](year860-day365.json) · [Chronicle](/changes/chronicles/year860-day365-eternal-legacy.md) · [Finance ledger](year860-day365-finance-ledger.json) · [Independent academy ledger](year860-day365-dsi-finance-ledger.json) · [Verification queue](/state/open-verifications.md) · [Narration rules](/docs/narration-format.md).
