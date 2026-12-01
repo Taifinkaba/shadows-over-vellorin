@@ -295,3 +295,43 @@ Exceptions:
 Never invent money to repair an accounting gap.
 
 Record the reason, source, amount, payment status, date, responsible party and completion status of every material expenditure.
+
+## Year 860 Day 60 operating rulings
+
+### Narrative presentation
+
+Use story-first DM narration with meaningful dialogue, character personalities, exploration, discoveries and detailed combat encounters.
+
+Do not automatically summarize important battles when the player wishes to participate.
+
+Use approved repository artwork wherever available. Preserve Theron's established heavyset physique.
+
+Keep detailed statistics, financial ledgers, spellbooks, equipment inventories, research records and assignment trackers collapsed by default.
+
+Maintain a compact visible player card and expandable detailed registries.
+
+Use selectable campaign choices with a combined-operation option when appropriate.
+
+Avoid unnecessary repetition and excessive administrative narration.
+
+### Parallel operations
+
+When Theron authorizes combined objectives, compatible activities occur asynchronously within the fictional campaign timeline.
+
+Independent companions, researchers, construction teams, businesses, DSI students and expedition teams must demonstrate meaningful independent activity.
+
+Research, construction, travel, training, commerce, recovery and administration may overlap when practical.
+
+Do not award automatic mastery merely because time elapsed.
+
+Independent entities retain their personalities, ambitions, consent and autonomy.
+
+### Financial ownership
+
+All net proceeds from Theron's funded expedition party belong to Theron's controlled treasury.
+
+Companions do not receive automatic individual shares.
+
+DSI Academy, DSI student balances, Lyanna's independent expedition earnings, foreign currency and family-owned accounts remain separate.
+
+Record expenditures with reason, amount, source, date, responsible party, payment status and project completion status.

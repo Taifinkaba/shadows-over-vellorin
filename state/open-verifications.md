@@ -1,3 +1,39 @@
+# Current verification queue — Year 860 Day 60
+
+Retain these unresolved issues:
+
+- Level13 advancement reward provenance.
+- Numerical attribute-to-resource conversion rules.
+- Exact Godforge material consumption and residual stock.
+- Infinite Vault occupancy.
+- Sovereign Heart II disposition.
+- Historical per-exchange combat accounting.
+- Personal-only restoration tariffs where not established.
+- Deep Mend exact healing amount.
+- Ancient trial resource expenditure chronology.
+- Unique festival attendance and registration reconciliation.
+- Outstanding commercial and Guild settlements.
+- Historical salary obligations.
+- Healing Springs invoices and completion.
+- Historical dragon-owned spa identification and recovery statistics.
+- Complete DSI student assessments and individual finances.
+- Maeryn's original donor.
+- Riven's original donor.
+- White blade rightful ownership.
+- White blade downstream custody.
+- Distinct missing authorization documentation.
+- Fifth Bell investigation.
+- Seven Bindings investigation.
+- Direct ancestral dragon bloodline connections.
+- Remaining dormant blade functions.
+- Chronos Eye.
+
+Preserve existing historical investigation records, including the already recovered LW-04 appendix. Do not conflate that appendix with a distinct missing authorization record.
+
+Preserve Return Custodian Seven, the seven anchors, E-R-7, the established Ashvale investigation and unrelated historical entities.
+
+## Earlier verification queues
+
 # Current verification queue — Year 859 Day 74
 
 - Reconcile Level 13 advancement rewards.

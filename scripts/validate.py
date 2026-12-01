@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+WORLDROOT_SOURCE = "changes/chronicles/year860-day60-worldroot-equilibrium.md"
 BEYOND_SOURCE = "changes/chronicles/year859-day74-beyond-the-veil.md"
 CONFLUENCE_SOURCE = "changes/chronicles/year857-day173-sovereign-confluence.md"
 DAY145_SOURCE = "changes/chronicles/year853-day145-reconciliation.md"
@@ -151,8 +152,8 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    beyond = v6 and state.get("source") == BEYOND_SOURCE
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -321,6 +322,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state['source'] == WORLDROOT_SOURCE:
+        if __package__:
+            from .session_worldroot import validate_finances
+        else:
+            from session_worldroot import validate_finances
+        return validate_finances(root, state, ledger)
     if state['source'] == BEYOND_SOURCE:
         if __package__:
             from .session_beyond import validate_finances

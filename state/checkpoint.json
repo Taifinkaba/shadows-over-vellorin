@@ -1,29 +1,29 @@
 {
   "schema_version": 6,
-  "date": "Year 859 Day 74",
-  "time": "10:00",
-  "location": "Hollow Veil Boundary, Mount Vaelspire",
+  "date": "Year 860 Day 60",
+  "time": "16:45",
+  "location": "Worldroot — Equilibrium Sanctuary",
   "theron": {
-    "hp": 124,
-    "hp_max": 124,
-    "mp": 460,
-    "mp_max": 460,
-    "defense": 46,
+    "hp": 148,
+    "hp_max": 148,
+    "mp": 1200,
+    "mp_max": 1200,
+    "defense": 52,
     "rank": "S+",
-    "level": 13,
+    "level": 15,
     "str": 20,
     "dex": 20,
-    "con": 20,
-    "int": 24,
+    "con": 22,
+    "int": 26,
     "wis": 20,
     "cha": 20,
     "unspent_attributes": 0
   },
   "money": {
-    "total_gp_sp": "1379413gp",
+    "total_gp_sp": "655053gp",
     "provisional_historic_gp_sp": "9gp 1sp 14cp",
     "office_petty_gp_sp": "6gp 4sp",
-    "allocation_status": "Domestic cash reconciled through this supplied window; earlier bridge and other subaccounts unverified. Purse is included.",
+    "allocation_status": "Controlled treasury reconciled through the supplied window, including the purse; older subaccounts unverified.",
     "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
     "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
   },
@@ -32,9 +32,9 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year859-day74-beyond-the-veil.md",
+  "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
   "context": {
-    "safety": "Ended on the original side of the Hollow Veil boundary. An opening exists. Cross-boundary return is uncertified.",
+    "safety": "Ended at the Equilibrium Sanctuary. Transformation inactive and mana suppression active.",
     "companions_present": [],
     "party_roles": {
       "maeryn-sol": "Close combat and field partner",
@@ -44,13 +44,12 @@
       "nyx-thorne": "Tracking and animal coordination"
     },
     "projects": {
-      "next_playable": "At Hollow Veil Boundary, Mount Vaelspire. Operation Beyond the Veil ended; Operation Sovereign Unknown is available if authorized.",
-      "controlled_treasury": "1,379,413 GP domestic, including a 1,310 GP purse. Protected reserve 145,500 GP and Healing Springs commitment 20,000 GP.",
-      "equipped_defense": "Regalia V certified equipped DEF 90. Piece contributions and separate mask comparison unassessed.",
-      "air_magic": "Air Magic 5/5; 31 learned effective tariffs. Certified independent magical flight 5/5.",
-      "eternal_body": "5/5; no new numerical effects established by this handoff.",
-      "dragon_slayer": "Theron remains uninitiated. Senior lineage assessments are registered separately.",
-      "boundary": "Opening maintained from original side; local anchors assessed, return across boundary uncertified."
+      "next_playable": "All three trials complete. No next operation selected.",
+      "controlled_treasury": "655,053 GP domestic including purse of 1,510 GP. Reserves and commitments remain inside the treasury.",
+      "worldroot": "Twelve grimoires copied. Four destinations discovered and unexplored.",
+      "guardian-reflection": "Original blade cores at Stage I; further functions locked.",
+      "equipment": "Separate Nexus XVIII, Eclipse III, paired blade VIII and Vault IV pools.",
+      "advancement": "Level 15 confirmed. Level 13 reward provenance unresolved."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -60,17 +59,17 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "No crossing performed. Unknown-region inhabitants and original guardian covenant remain under investigation.",
-      "Level 13 rewards, vault inventory and financial gaps remain unassessed."
+      "Four Worldroot destinations await exploration. No next operation authorized.",
+      "White blade title, historical covenant questions and material inventory remain open."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 90,
+    "equipped_defense": 186,
     "bracers_defense_bonus": null,
-    "staff_mp": 16000,
-    "staff_mp_max": 16000,
+    "staff_mp": 60000,
+    "staff_mp_max": 60000,
     "wagon_mp": null,
     "wagon_mp_max": 60,
     "chronos_eye_locked": true,
@@ -86,28 +85,34 @@
       }
     },
     "aux_mana": {
+      "sovereign-eclipse": {
+        "current": 60000,
+        "max": 60000
+      },
       "black-runeblade": {
-        "current": 450,
-        "max": 450
+        "current": 3000,
+        "max": 3000
       },
       "white-runeblade": {
-        "current": 450,
-        "max": 450
+        "current": 3000,
+        "max": 3000
+      },
+      "sovereign-infinite-vault-i": {
+        "current": 20000,
+        "max": 20000
       },
       "sovereign-heart-ii": {
         "current": null,
         "max": 250
-      },
-      "sovereign-infinite-vault-i": {
-        "current": 5000,
-        "max": 5000
       }
     },
-    "equipped_defense_contributions": null
+    "equipped_defense_contributions": {
+      "sovereign-regalia-viii": 134
+    }
   },
   "calendar": {
     "season": null,
-    "annual_day": 74,
+    "annual_day": 60,
     "historical_label": "Player-approved closing endpoint. Seasonal label unverified."
   },
   "custody": {
@@ -121,16 +126,16 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year857-day173.json",
+    "adoption_source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year859-day74.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
       "status": "UNKNOWN",
       "evidence_ref": null
     },
     "current_equipment": {
-      "status": "UNKNOWN",
-      "evidence_ref": null,
+      "status": "CERTIFIED LISTED CONFIGURATION",
+      "evidence_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
@@ -138,9 +143,9 @@
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
-      "to_mp": 460,
-      "difference_mp": 0,
-      "classification": "REPORTED ENDPOINTS — INTERMEDIATE RESOURCE HISTORY UNASSESSED",
+      "to_mp": 1200,
+      "difference_mp": 740,
+      "classification": "APPROVED CAPACITY PROGRESSION; detailed expenditure chronology incomplete",
       "recovery_events": []
     },
     "year853_readings": {
@@ -170,11 +175,24 @@
       "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
     },
     "boundary": {
-      "crossed": false,
-      "opening_established": true,
-      "local_return_anchor_tested": true,
-      "cross_boundary_return_certified": false,
+      "crossed": true,
+      "original_side_return_completed": true,
       "protective_anchors": 7
+    },
+    "worldroot": {
+      "living_transit_completed": true,
+      "trials_completed": [
+        "guardian",
+        "reflection",
+        "equilibrium"
+      ],
+      "grimoires_copied": 12,
+      "stage_one_awakened": true,
+      "transformed": false,
+      "suppression_active": true,
+      "next_operation": null,
+      "physical_condition": "Excellent",
+      "mental_condition": "Excellent"
     }
   }
 }

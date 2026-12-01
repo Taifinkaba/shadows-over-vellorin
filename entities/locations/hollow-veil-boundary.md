@@ -4,9 +4,16 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Theron crossed on Year 859 Day 74 and completed original-side return on Day 253. Vaeltharion remains responsible for the seven protective anchors. Year 860 Worldroot living transit succeeded by the tested route.
+
+## Earlier and standing records
 
 # Hollow Veil Boundary
 

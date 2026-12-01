@@ -7,6 +7,7 @@ checkpoint_values:
   world.vaeltharion_chains_attached: 0
   world.protective_anchors_retained: 7
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -24,6 +25,12 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Maintains the seven Hollow Veil protective anchors as voluntary guardian. Historical knowledge helped identify Aetherion Institute. His participation and that of other dragons remain voluntary.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

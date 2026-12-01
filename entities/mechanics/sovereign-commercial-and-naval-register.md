@@ -4,10 +4,36 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+### Gravity Skyfleet
+
+Three cargo vessels completed.
+
+- Sovereign Skyfreighter I: Commercial cargo.
+- Sovereign Skyfreighter II: Expedition logistics.
+- Sovereign Skyfreighter III: Frontier resupply.
+
+| Expense | GP |
+|---|---:|
+| Vessel construction | 54,000 |
+| Cargo systems | 12,000 |
+| Logistics infrastructure | 8,000 |
+| Total | 74,000 |
+
+Paid once.
+
+Cassian oversees operations.
+
+Interworld transit requires suitable authenticated gateways.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

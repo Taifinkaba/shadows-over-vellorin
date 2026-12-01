@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -14,6 +15,12 @@ source_refs:
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day156-end-session.md
 ---
+
+## Year 860 Day 60 adoption
+
+See the [staff spell tariffs](sovereign-staff-spell-registry.md), [personal Air and Gravity Magic](personal-air-gravity-magic.md), and [Guardian and Reflection Magic](guardian-reflection-magic.md). Keep personal and staff tariffs separate.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

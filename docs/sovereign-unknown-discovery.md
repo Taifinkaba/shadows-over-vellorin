@@ -1,6 +1,6 @@
 # Operation Sovereign Unknown discovery guide
 
-[Theron's last played scene](../changes/chronicles/year859-day74-beyond-the-veil.md) ended at the [Hollow Veil Boundary](../entities/locations/hollow-veil-boundary.md). The [quest owner](../entities/quests/operation-sovereign-unknown.md) records the state of the opening and the return test. The threshold observations and Vaeltharion's testimony are the starting evidence for the expedition.
+[The original threshold scene](../changes/chronicles/year859-day74-beyond-the-veil.md) established the opening at the [Hollow Veil Boundary](../entities/locations/hollow-veil-boundary.md). The [quest owner](../entities/quests/operation-sovereign-unknown.md) records the state of the opening and the return test. The threshold observations and Vaeltharion's testimony are the historical starting evidence. The [expedition register](../entities/mechanics/hollow-veil-expedition-register.md) records subsequent crossing, exploration and return. Use the [current checkpoint](../state/checkpoint.json) to resume play.
 
 The separate GM reference follows the campaign's [World Bible ownership plan](world-bible-integration-plan.md). Reveal far-side facts as Theron encounters evidence in play. Record the date and time, observer, location, source, and reliability. A historical account can establish what a witness remembers. A present observation can establish what happened under the observed conditions. Retain conflicting accounts with attribution until further evidence resolves them.
 

@@ -178,7 +178,8 @@ def audit(root):
                          'complete-character-design-revisions.json',
                          'year853-day145-authority-revisions.json',
                          'year857-day173-authority-revisions.json',
-                         'year859-day74-authority-revisions.json'):
+                         'year859-day74-authority-revisions.json',
+                         'year860-day60-authority-revisions.json'):
             session_manifest = manifest.with_name(filename)
             revisions = json.loads(session_manifest.read_text())['revisions'] if session_manifest.is_file() else {}
             for path in set(expected) & set(revisions):

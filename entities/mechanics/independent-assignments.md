@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -48,6 +49,33 @@ source_refs:
 - entities/factions/dragon-slayer-academy.md
 - entities/mechanics/guild-animal-registry.md
 ---
+
+## Year 860 Day 60 adoption
+
+| Person or team | Assignment |
+|---|---|
+| Raze | Ancient knowledge archive and magical analysis |
+| Aegis | Internal defense, suppression and cultivation stability |
+| Caelrix | Autonomous restoration and White Runeblade coordination |
+| Nyxara | Void-Gravity disruption and Black Runeblade coordination |
+| Veyrathion | Guardian Frost ancestral research |
+| Iskalyth | Reflection Frost ancestral research |
+| Serathiel | Worldroot survey and historical research |
+| Gareth, Bren, Ormund | Godforge integration and material reconciliation |
+| Beren, Maeryn | DSI administration, assessments, missions and training |
+| Tomas, Elowra | Estate, festival and Guild accounting |
+| Cassian | Skyfleet operations |
+| Eryndra, Sylmerath | Restoration and medicinal research |
+| Vaessara, Aelith | Independent Aetherion restoration |
+| Vaelor, Elyssandra | Elaris engineering and trade cooperation |
+| Vaeltharion | Maintain seven Hollow Veil anchors |
+| Aric, Lyanna, Lyra | Existing Ashvale and blade investigations |
+
+All assignments remain ongoing or pending appropriate reports.
+
+No additional developments occur during session closure.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

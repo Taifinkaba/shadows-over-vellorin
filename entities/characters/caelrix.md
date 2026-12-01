@@ -4,12 +4,19 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Independent time spirit housed in Sovereign Nexus XVIII, bond 5/5. Prioritizes autonomous restoration when Theron is wounded and coordinates the White Runeblade. Healing and other active magical effects share the one-action-per-exchange limit. See the [staff tariffs](../mechanics/sovereign-staff-spell-registry.md).
+
+## Earlier and standing records
 
 ## Year 857 Day 173 current record
 

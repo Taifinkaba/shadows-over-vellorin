@@ -4,9 +4,32 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Preserve the 22-member established friendly dragon roster:
+
+Vaeltharion, Aurelith, Tharosyn, Rhavoryx, Sylmerath, Veyrathion, Iskalyth, Ignivar, Somnerys, Eryndra, Nerathys, Caerunth, Thundrakar, Terragorn, Vaeloria, Nocthyr, Aevythera, Vaelastrion, Elarathys, Nihilvar, Arcanthys and Elyndraveth.
+
+Preserve other established dragon entities outside this roster.
+
+Theron is a founding mortal member and host of dragon cooperation, not the sovereign owner of independent dragons.
+
+Dragon participation is voluntary.
+
+Established mentorship arrangements remain in force.
+
+Do not automatically grant dragon biological powers, compulsory service, scales or new friendships.
+
+Preserve complete canonical lineage affinities, especially Guardian Frost and Reflection Frost.
+
+Veyrathion: Guardian Frost tradition. Iskalyth: Reflection Frost tradition. Preserve each previously recorded affinity and avoid inferring direct ancestry.
+
+## Earlier and standing records
 
 # Draconic Lineage Codex
 

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -19,6 +20,93 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 860 Day 60 adoption
+
+Preserve Sovereign Passive Mana Assimilation at mastery 5/5.
+
+Established recovery: 54 personal MP per actual eligible second, limited by missing mana and available ambient energy.
+
+This recovery does not automatically increase maximum capacity, heal HP or refill independent equipment.
+
+### Sovereign Mana Cultivation
+
+New discipline, mastered 5/5.
+
+Permanent capacity expansion through controlled internal circulation, biological adaptation, meditation, restorative support and existing mana assimilation.
+
+| Mastery | Function |
+|---|---|
+| 1/5 | Stationary meditative expansion |
+| 2/5 | Sustained internal circulation |
+| 3/5 | Subconscious cultivation during rest |
+| 4/5 | Cultivation during compatible ordinary activity |
+| 5/5 | Integrated subconscious cultivation |
+
+Actual adaptation, recovery and suitable environmental conditions remain necessary.
+
+No unlimited instantaneous permanent mana generation.
+
+### Authoritative capacity progression
+
+| Checkpoint | Maximum MP |
+|---|---:|
+| Year859 Day74 repository | 460 |
+| Level14 | 470 |
+| Level15 | 480 |
+| Year860 Day3 first cultivation | 520 |
+| Day3 second cultivation | 580 |
+| Day7 | 680 |
+| Day14 | 820 |
+| Day24 | 1,000 |
+| Day35 | 1,120 |
+| Day60 | 1,200 |
+
+The final progression supersedes earlier provisional 600, 640 and 700 MP endpoints.
+
+The previously played +120 MP internal training reward is included in the 1,120 MP reading. Do not award it twice.
+
+Final personal mana capacity is 1,200 MP.
+
+### Sovereign Mana Suppression
+
+Mastered 5/5.
+
+Inspired by continuous mana concealment.
+
+| Mastery | Function |
+|---|---|
+| 1/5 | Stationary suppression |
+| 2/5 | Appear almost mundane |
+| 3/5 | Suppression during movement and conversation |
+| 4/5 | Subconscious suppression during travel and sleep |
+| 5/5 | Continuous suppression with minimal leakage during compatible casting |
+
+### The Empty Presence
+
+Mastered 5/5.
+
+Conceals ordinary personal mana emissions and compatible equipment signatures.
+
+Features:
+
+- Subconscious operation.
+- No separately established passive MP upkeep.
+- Compatible with passive assimilation.
+- Compatible with sleep, rest and travel.
+- Immediate deliberate release.
+- Immediate return to concealment following compatible actions.
+- Equipment concealment through regulated isolation formations.
+
+Ordinary magical perception may detect no personal mana.
+
+Specialized examination, hostile interference, ancient perception and external spell effects can reveal the concealment.
+
+Physical invisibility is not automatically granted.
+
+Default to suppressed mana unless Theron deliberately releases his presence.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

@@ -1,6 +1,18 @@
+# Next-chat handoff — Year 860 Day 60
+
+**ENDED · 16:45 | Worldroot — Equilibrium Sanctuary.** [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year860-day60-worldroot-equilibrium.md) · [Verification queue](open-verifications.md)
+
+- Theron is S+ Level 15, HP 148/148, personal MP 1,200/1,200, equipped DEF 186. Transformation inactive and suppression active. Chronos Eye locked; Dragon Slayer uninitiated.
+- Nexus XVIII and Eclipse III have separate 60,000 MP pools. Each Runeblade VIII holds 3,000 MP and Vault IV holds 20,000 MP.
+- All three trials completed. Twelve grimoires copied. Both original cores awakened to Stage I. Further dormant functions remain locked.
+- Domestic treasury 655,053 GP including 1,510 GP purse. Foreign, DSI and student funds remain separate.
+- No next operation selected. The Primordial Hunt, Ancestral Forge, Draconic Ancestors, Forgotten Civilization and combined Operation Apex Worldroot remain available with player authorization.
+
+## Archived Year 859 handoff
+
 # Next-chat handoff — Year 859 Day 74
 
-**ENDED · 10:00 AM | Hollow Veil Boundary, Mount Vaelspire.** Operation Beyond the Veil concluded on the original side. Operation Sovereign Unknown is available with player authorization. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year859-day74-beyond-the-veil.md) · [Verification queue](open-verifications.md)
+**ENDED · 10:00 AM | Hollow Veil Boundary, Mount Vaelspire.** Operation Beyond the Veil concluded on the original side. Operation Sovereign Unknown is available with player authorization. [Checkpoint](../archive/checkpoints/year859-day74.json) · [Chronicle](../changes/chronicles/year859-day74-beyond-the-veil.md) · [Verification queue](open-verifications.md)
 
 - Theron is S+ Level 13, HP 124/124, personal MP 460/460, equipped DEF 90. Level 13 rewards remain pending and Level 14 is unawarded.
 - Nexus XV 16,000/16,000; Runeblades V 450/450 each; Infinite Vault I 5,000/5,000; each reservoir is separate. Actual bag contents and occupancy are unverified.

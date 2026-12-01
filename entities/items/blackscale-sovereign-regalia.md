@@ -4,10 +4,38 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+| Specification | Value |
+|---|---:|
+| Equipment DEF contribution | +134 |
+| Total normal equipped DEF | 186 |
+| Absorption buffer capacity | 1,000 |
+| Maximum adaptive resistance | 40% |
+| Regeneration rate | 8 HP/min |
+| Regeneration cost | 8 MP/HP |
+
+Functions:
+
+- Kinetic redistribution.
+- Anti-reflection protection.
+- Void isolation.
+- Compatible elemental energy assimilation.
+- Hostile siphoning isolation.
+- Adaptive reinforcement.
+- Existing approved enchantments retained.
+
+Workshop and controlled trial functionality established. Full unrestricted field performance remains to be tested.
+
+Do not treat the absorption buffer as a freely spendable casting reservoir.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

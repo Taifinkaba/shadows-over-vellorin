@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -24,10 +25,84 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 checkpoint_values:
-  money.total_gp_sp: "1379413gp"
+  money.total_gp_sp: "655053gp"
   money.provisional_historic_gp_sp: 9gp 1sp 14cp
   money.office_petty_gp_sp: 6gp 4sp
 ---
+
+## Year 860 Day 60 adoption
+
+### Domestic controlled treasury
+
+| Transaction | GP | Balance |
+|---|---:|---:|
+| Repository opening | — | 1,379,413 |
+| Frontier development | -48,000 | 1,331,413 |
+| Godforge development | -126,000 | 1,205,413 |
+| Eclipse I construction | -72,000 | 1,133,413 |
+| Apex Godforge | -200,000 | 933,413 |
+| Festival profit | +89,640 | 1,023,053 |
+| Ascension program | -294,000 | 729,053 |
+| Gravity Skyfleet | -74,000 | 655,053 |
+
+Closing balance: 655,053 GP.
+
+### Allocations
+
+Protected reserves: 145,500 GP.
+
+Healing Springs commitment: 20,000 GP.
+
+Uncommitted funds: 489,553 GP.
+
+Personal purse: 1,510 GP, included in total treasury.
+
+### Eclipse I historical expenditure
+
+| Item | GP |
+|---|---:|
+| Construction | 42,000 |
+| Spirit housing | 12,000 |
+| Levitation | 6,000 |
+| Harness | 2,000 |
+| Anti-Void systems | 6,000 |
+| Supplies | 4,000 |
+| Total | 72,000 |
+
+### Apex Godforge historical expenditure
+
+| Item | GP |
+|---|---:|
+| Black blade | 24,000 |
+| White blade | 24,000 |
+| Nexus | 32,000 |
+| Eclipse | 30,000 |
+| Regalia | 38,000 |
+| Vault | 22,000 |
+| Astraea | 12,000 |
+| Glaciera | 10,000 |
+| Coordination systems | 8,000 |
+| Total | 200,000 |
+
+Paid once.
+
+Earlier air grimoire, vault and Godforge expenditures already included in historical opening balances must not be deducted again.
+
+### Separate balances
+
+Last reported values:
+
+- DSI treasury: 51,522 GP 5 SP.
+- DSI students: 210,630 GP 5 SP.
+- Foreign currency: 18,600 AC.
+
+These balances require updated independent settlements.
+
+Outstanding commercial operations, Guild earnings, historical salary obligations, older financial bridges and Healing Springs invoices remain under reconciliation.
+
+Do not invent income to complete a ledger.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 
