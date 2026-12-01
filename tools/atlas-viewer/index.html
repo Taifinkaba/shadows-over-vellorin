@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worldforge · Shadows Over Vellorin</title>
+<link rel="stylesheet" href="/leaflet.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/leaflet.js" defer></script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div><p class="eyebrow">SHADOWS OVER VELLORIN</p><h1>Worldforge Atlas</h1></div>
+  <p id="checkpoint" role="status">Loading checkpoint</p>
+</header>
+<main>
+  <aside class="tools">
+    <label for="edition">Edition</label>
+    <select id="edition"><option value="current">Worldforge spatial atlas</option><option value="historical">Year 860 illustrated atlas</option></select>
+    <label for="map-select">Map</label><select id="map-select"></select>
+    <label class="draft"><input id="draft" type="checkbox"> Preview proposed geography</label>
+    <label for="search">Find a location</label><input id="search" type="search" placeholder="Name, region, or ID">
+    <div id="results" aria-label="Search results"></div>
+    <details open><summary>Map layers</summary><div id="layers"></div></details>
+    <details><summary>Plan a route</summary>
+      <label for="origin">Origin</label><input id="origin" list="location-options"><label for="destination">Destination</label>
+      <input id="destination" list="location-options"><datalist id="location-options"></datalist>
+      <label for="mode">Transport</label><select id="mode"></select>
+      <label for="optimize">Optimize for</label><select id="optimize"><option>distance</option><option>time</option><option>mana</option><option>cost</option></select>
+      <div class="actions"><button id="measure">Measure</button><button id="route">Plan route</button></div>
+      <div id="route-result" role="status"></div>
+    </details>
+    <details><summary>Design review</summary>
+      <label for="group">Approval group</label><select id="group"></select>
+      <button id="inspect-group">Highlight group</button>
+      <button id="approval">Export approval request</button>
+    </details>
+    <button id="export">Export player atlas</button>
+  </aside>
+  <section class="map-region" aria-label="Atlas map">
+    <div class="map-toolbar"><nav id="breadcrumb" aria-label="Map hierarchy"></nav><button id="reset">Fit map</button><button id="fullscreen">Full screen</button></div>
+    <div id="map" aria-label="Interactive map"></div>
+    <img id="historical" alt="Original illustrated atlas plate" hidden>
+    <p id="notice"></p>
+    <section id="annotations" aria-label="Contextual map notes" hidden></section>
+  </section>
+  <aside class="inspection" aria-label="Location details">
+    <h2 id="title">Location details</h2>
+    <div id="detail"><p>Search or select a map marker to inspect its sources and placement status.</p></div>
+  </aside>
+</main>
+</body>
+</html>

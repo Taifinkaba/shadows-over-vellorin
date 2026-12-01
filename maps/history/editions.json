@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "editions": [
+    {
+      "id": "year860-illustrated",
+      "date": "Year 860 Day 365",
+      "kind": "conceptual",
+      "source": "artwork/maps/year860-expanded-atlas-label-registry.json",
+      "assets": [
+        "artwork/maps/year860-expanded-atlas-sheet-i.png",
+        "artwork/maps/year860-expanded-atlas-sheet-ii.png",
+        "artwork/maps/year860-expanded-atlas-sheet-iii.png",
+        "artwork/maps/year860-expanded-atlas-sheet-iv.png"
+      ]
+    },
+    {
+      "id": "year860-worldforge-v1",
+      "date": "Year 860 Day 365",
+      "kind": "draft",
+      "source": "maps/proposals/year860-worldforge-v1.json"
+    }
+  ]
+}

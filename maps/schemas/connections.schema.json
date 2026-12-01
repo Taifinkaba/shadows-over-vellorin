@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "origin",
+    "destination",
+    "bidirectional",
+    "status",
+    "available",
+    "visibility",
+    "sources",
+    "requirements",
+    "distanceMeters",
+    "seconds",
+    "mana",
+    "cost"
+  ],
+  "properties": {
+    "bidirectional": {
+      "type": "boolean"
+    },
+    "available": {
+      "type": "boolean"
+    },
+    "distanceMeters": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "mana": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "cost": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    }
+  }
+}
