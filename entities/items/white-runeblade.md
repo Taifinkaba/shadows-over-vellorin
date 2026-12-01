@@ -4,6 +4,7 @@ type: items
 status: gm-secret-locked
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year860-day60-worldroot-equilibrium.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -17,6 +18,15 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 860 Day 365 adoption
+
+White Runeblade IX holds 8,000 MP, full at close. Damage 3d8+26. Remote control range 500 m. Physical refit preserved the Stage III original core. Caelrix can control the blade when authorized, subject to Theron’s priority. Formal historical title and downstream custody are unresolved.
+
+See [Original Runeblade Awakening](../mechanics/original-runeblade-awakening.md) for the nine certified techniques.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

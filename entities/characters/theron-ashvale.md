@@ -4,33 +4,34 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 860 Day 60"
-  time: "16:45"
-  location: "Worldroot — Equilibrium Sanctuary"
+  date: "Year 860 Day 365"
+  time: "23:58"
+  location: "Ashvale Grand Arena, Theron's Commercial Estate"
   status: "ENDED"
-  theron.hp: 148
-  theron.hp_max: 148
-  theron.mp: 1200
-  theron.mp_max: 1200
+  theron.hp: 5426
+  theron.hp_max: 5426
+  theron.mp: 7180
+  theron.mp_max: 7180
   theron.defense: 52
   theron.rank: "S+"
-  theron.level: 15
-  theron.str: 20
-  theron.dex: 20
-  theron.con: 22
-  theron.int: 26
-  theron.wis: 20
-  theron.cha: 20
+  theron.level: 16
+  theron.str: 33
+  theron.dex: 33
+  theron.con: 38
+  theron.int: 33
+  theron.wis: 30
+  theron.cha: 21
   theron.unspent_attributes: 0
-  resources.equipped_defense: 186
+  resources.equipped_defense: 237
   resources.bracers_defense_bonus: null
-  resources.staff_mp: 60000
-  resources.staff_mp_max: 60000
+  resources.staff_mp: 100000
+  resources.staff_mp_max: 100000
   resources.wagon_mp: null
   resources.wagon_mp_max: 60
-  resources.chronos_eye_locked: true
+  resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -54,6 +55,76 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 860 Day 365 adoption
+
+- Year: 860
+- Day: 365
+- Time: 11:58 PM
+- Location: Ashvale Grand Arena, Theron's Commercial Estate
+- Session status: ENDED
+- Next session requires player initiation.
+
+### Theron Ashvale
+
+- Alias: Blackscale
+- Race: Elf
+- Sex: Male
+- Height: 5 feet 5 inches
+- Weight: 400 lb
+- Physique: Heavyset
+- Rank: S+
+- General level: 16
+- HP: 5,426/5,426
+- Personal MP: 7,180/7,180
+- Natural DEF: 52
+- Equipped DEF: 237
+- Armor buffer: 2,500/2,500
+
+Attributes:
+
+| Attribute | Value |
+|---|---:|
+| STR | 33 |
+| DEX | 33 |
+| CON | 38 |
+| INT | 33 |
+| WIS | 30 |
+| CHA | 21 |
+
+Titles:
+
+- The False Dragon
+- Equilibrium Bearer
+- Starwalker
+- Liberator of the First Light
+- Joint Grand Magical Free-for-All Champion
+
+
+Celestial Blessing Stage V.
+
+Original Runeblade Awakening Stage III, fully mastered.
+
+Theron remains an elf and is not a Dragon Slayer.
+
+Level 13 historical rewards and Level 16 numerical rewards remain pending reconciliation. Do not award automatic Level 17 progression or additional attributes.
+
+Restore Theron's original personality throughout campaign instructions and future session guidance.
+
+Theron is reserved, observant, calculating, confident and sarcastic. His humor is generally dry and understated.
+
+Blackscale's combat persona is eerie, theatrical, intimidating and strategically deceptive.
+
+Theron can be affectionate toward family and companions without constantly behaving like comic relief.
+
+Preserve player agency over significant decisions, declarations, relationships and permanent moral choices.
+
+The Year 860 championship villain performance was intentional theatrical characterization. It does not establish actual corruption, greed-driven alignment change or permanent personality deterioration.
+
+See [Sovereign Thought Acceleration](/entities/mechanics/sovereign-thought-acceleration.md) for its unchanged tariff.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 
@@ -488,24 +559,27 @@ character_sheet:
   - Blackscale
   - The False Dragon
   - Equilibrium Bearer
+  - Starwalker
+  - Liberator of the First Light
+  - Joint Grand Magical Free-for-All Champion
   ancestry: Elf
   sex: Male
   age: 25
   role: Battlemage, advanced runecrafter and Eighth Witness
   rank: S+
-  level: 15
-  hp: 148
-  hp_max: 148
-  mp: 1200
-  mp_max: 1200
+  level: 16
+  hp: 5426
+  hp_max: 5426
+  mp: 7180
+  mp_max: 7180
   defense: 52
-  equipped_defense: 186
-  str: 20
-  dex: 20
-  con: 22
-  int: 26
-  wis: 20
-  cha: 20
+  equipped_defense: 237
+  str: 33
+  dex: 33
+  con: 38
+  int: 33
+  wis: 30
+  cha: 21
   unspent_attributes: 0
   skills:
     Masterwork Runic Engineering: 5/5
@@ -523,15 +597,18 @@ character_sheet:
     Guardian’s Instinct: Trained defensive technique
     Spirit Mana Assimilation II: Mastered
   abilities:
-  - Chronos Eye approximately 19%, locked
-  - Dragon Slayer locked
+  - Chronos Eye 5/5, inactive
+  - Dragon Slayer uninitiated
+  - Celestial Blessing Stage V
+  - Original Runeblade Awakening Stage III
   equipment:
-  - Sovereign Regalia VIII
-  - Sovereign Nexus XVIII
-  - Sovereign Eclipse III
-  - Black Runeblade VIII
-  - White Runeblade VIII
-  - Sovereign Infinite Vault IV
+  - Sovereign Regalia IX
+  - Sovereign Nexus XIX
+  - Sovereign Eclipse IV
+  - Black Runeblade IX
+  - White Runeblade IX
+  - Infinite Vault V
+  - Echoes of the Fallen
   mount: null
   personal_cash: null
   relationships:
@@ -540,24 +617,29 @@ character_sheet:
     uncle: caelan-ashvale
     bonded_wolf: shade
     mother: therons-mother
-  assessment: Level 15. Level 13 reward provenance unresolved.
-  recorded_context: Day 60 at Equilibrium Sanctuary. Transformation inactive; mana
-    suppression active.
+  assessment: General level 16. Level 13 historical and level 16 numerical rewards
+    remain open.
+  recorded_context: Year 860 Day 365, 23:58 at Ashvale Grand Arena. Suppression active;
+    transformation inactive.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
   equipment_refs:
-  - frostguard-bracers
-  - night-sovereign
+  - blackscale-sovereign-regalia
   - sovereign-nexus
+  - sovereign-eclipse
+  - black-runeblade
+  - white-runeblade
+  - sovereign-infinite-vault-i
+  - echoes-of-the-fallen
   resources:
-    equipped_defense: 90
+    equipped_defense: 237
     bracers_defense_bonus: null
-    staff_mp: 16000
-    staff_mp_max: 16000
+    staff_mp: 100000
+    staff_mp_max: 100000
     wagon_mp: null
     wagon_mp_max: 60
-    chronos_eye_locked: true
+    chronos_eye_locked: false
     dragon_slayer_locked: true
     refitted_wagon_mana:
       vanguard-wagon:
@@ -566,12 +648,31 @@ character_sheet:
       ashvale-wagon:
         current: null
         max: 80
+    aux_mana:
+      sovereign-eclipse:
+        current: 100000
+        max: 100000
+      black-runeblade:
+        current: 8000
+        max: 8000
+      white-runeblade:
+        current: 8000
+        max: 8000
+      sovereign-infinite-vault-i:
+        current: 40000
+        max: 40000
+      sovereign-heart-ii:
+        current: null
+        max: 250
+    equipped_defense_contributions:
+      blackscale-sovereign-regalia: 185
   physical_details:
     height: 5 ft 5 in
     weight_lb: 400
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year860-day60-worldroot-equilibrium.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md

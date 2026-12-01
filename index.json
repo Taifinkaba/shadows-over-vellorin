@@ -5571,6 +5571,567 @@
         "dragon",
         "historical-lead"
       ]
+    },
+    {
+      "id": "astral-and-celestial-magic",
+      "type": "mechanics",
+      "title": "Astral and Celestial Magic",
+      "path": "entities/mechanics/astral-and-celestial-magic.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "original-runeblade-awakening",
+      "type": "mechanics",
+      "title": "Original Runeblade Awakening",
+      "path": "entities/mechanics/original-runeblade-awakening.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "chronos-eye",
+      "type": "mechanics",
+      "title": "Chronos Eye and Temporal Combinations",
+      "path": "entities/mechanics/chronos-eye.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "sovereign-botanical-division",
+      "type": "factions",
+      "title": "Sovereign Botanical Division",
+      "path": "entities/factions/sovereign-botanical-division.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "echoes-of-the-fallen",
+      "type": "items",
+      "title": "Echoes of the Fallen",
+      "path": "entities/items/echoes-of-the-fallen.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "grand-festival-of-dragons-year860",
+      "type": "mechanics",
+      "title": "Year 860 Grand Festival",
+      "path": "entities/mechanics/grand-festival-of-dragons-year860.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "year860-material-register",
+      "type": "mechanics",
+      "title": "Year 860 Material and Knowledge Register",
+      "path": "entities/mechanics/year860-material-register.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "homeward-resonance-link",
+      "type": "mechanics",
+      "title": "Homeward Resonance Link",
+      "path": "entities/mechanics/homeward-resonance-link.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "eternal-barrier",
+      "type": "locations",
+      "title": "Eternal Barrier",
+      "path": "entities/locations/eternal-barrier.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "sovereign-celestial-ark",
+      "type": "items",
+      "title": "Sovereign Celestial Ark",
+      "path": "entities/items/sovereign-celestial-ark.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "vaelzoryn",
+      "type": "creatures",
+      "title": "Vaelzoryn",
+      "path": "entities/creatures/vaelzoryn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "oruneth",
+      "type": "characters",
+      "title": "Oruneth",
+      "path": "entities/characters/oruneth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "aelunara",
+      "type": "characters",
+      "title": "Aelunara",
+      "path": "entities/characters/aelunara.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "asterion",
+      "type": "characters",
+      "title": "Asterion",
+      "path": "entities/characters/asterion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "elaranth-vaeloren",
+      "type": "characters",
+      "title": "Elaranth Vaeloren",
+      "path": "entities/characters/elaranth-vaeloren.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "solmira",
+      "type": "characters",
+      "title": "Solmira",
+      "path": "entities/characters/solmira.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "vaelora",
+      "type": "characters",
+      "title": "Vaelora",
+      "path": "entities/characters/vaelora.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "primordial-crownbeast",
+      "type": "creatures",
+      "title": "Primordial Crownbeast",
+      "path": "entities/creatures/primordial-crownbeast.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "primordial-dreadwing",
+      "type": "creatures",
+      "title": "Primordial Dreadwing",
+      "path": "entities/creatures/primordial-dreadwing.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "rift-stalker",
+      "type": "creatures",
+      "title": "Rift Stalker",
+      "path": "entities/creatures/rift-stalker.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "crystal-ravager",
+      "type": "creatures",
+      "title": "Crystal Ravager",
+      "path": "entities/creatures/crystal-ravager.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "storm-devourer",
+      "type": "creatures",
+      "title": "Storm Devourer",
+      "path": "entities/creatures/storm-devourer.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "abyssal-venom-serpent",
+      "type": "creatures",
+      "title": "Abyssal Venom Serpent",
+      "path": "entities/creatures/abyssal-venom-serpent.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "eternal-cinder",
+      "type": "creatures",
+      "title": "Eternal Cinder",
+      "path": "entities/creatures/eternal-cinder.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "rootbreaker-titan",
+      "type": "creatures",
+      "title": "Rootbreaker Titan",
+      "path": "entities/creatures/rootbreaker-titan.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "nightveil-predator",
+      "type": "creatures",
+      "title": "Nightveil Predator",
+      "path": "entities/creatures/nightveil-predator.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "verdant-regenerator",
+      "type": "creatures",
+      "title": "Verdant Regenerator",
+      "path": "entities/creatures/verdant-regenerator.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "crystalroot-basin",
+      "type": "locations",
+      "title": "Crystalroot Basin",
+      "path": "entities/locations/crystalroot-basin.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "everlasting-gardens",
+      "type": "locations",
+      "title": "Everlasting Gardens",
+      "path": "entities/locations/everlasting-gardens.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "citadel-departure-station",
+      "type": "locations",
+      "title": "Citadel Departure Station",
+      "path": "entities/locations/citadel-departure-station.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "primordial-wildlands",
+      "type": "locations",
+      "title": "Primordial Wildlands",
+      "path": "entities/locations/primordial-wildlands.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "emerald-bastion",
+      "type": "creatures",
+      "title": "Emerald Bastion",
+      "path": "entities/creatures/emerald-bastion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "phasescale-serpent",
+      "type": "creatures",
+      "title": "Phasescale Serpent",
+      "path": "entities/creatures/phasescale-serpent.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "ashen-sunbird",
+      "type": "creatures",
+      "title": "Ashen Sunbird",
+      "path": "entities/creatures/ashen-sunbird.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "verdant-monarch",
+      "type": "creatures",
+      "title": "Verdant Monarch",
+      "path": "entities/creatures/verdant-monarch.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "crystal-ring-system",
+      "type": "locations",
+      "title": "Crystal Ring System",
+      "path": "entities/locations/crystal-ring-system.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "celestial-fauna-migration",
+      "type": "mechanics",
+      "title": "Celestial Fauna Migration",
+      "path": "entities/mechanics/celestial-fauna-migration.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "ancient-celestial-structure",
+      "type": "locations",
+      "title": "Ancient Celestial Structure",
+      "path": "entities/locations/ancient-celestial-structure.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "maternal-resonance-current",
+      "type": "locations",
+      "title": "Maternal Resonance Current",
+      "path": "entities/locations/maternal-resonance-current.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "astral-sailray",
+      "type": "creatures",
+      "title": "Astral Sailray",
+      "path": "entities/creatures/astral-sailray.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "voidcoil-serpent",
+      "type": "creatures",
+      "title": "Voidcoil Serpent",
+      "path": "entities/creatures/voidcoil-serpent.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "stellar-lantern",
+      "type": "creatures",
+      "title": "Stellar Lantern",
+      "path": "entities/creatures/stellar-lantern.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "asteroidback-colossus",
+      "type": "creatures",
+      "title": "Asteroidback Colossus",
+      "path": "entities/creatures/asteroidback-colossus.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "empty-expanse",
+      "type": "locations",
+      "title": "Empty Expanse",
+      "path": "entities/locations/empty-expanse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "silent-convergence",
+      "type": "locations",
+      "title": "Silent Convergence",
+      "path": "entities/locations/silent-convergence.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "shattered-crown",
+      "type": "locations",
+      "title": "Shattered Crown",
+      "path": "entities/locations/shattered-crown.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "starbloom-gardens",
+      "type": "locations",
+      "title": "Starbloom Gardens",
+      "path": "entities/locations/starbloom-gardens.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "dawnforge",
+      "type": "locations",
+      "title": "Dawnforge",
+      "path": "entities/locations/dawnforge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "veiled-observatory",
+      "type": "locations",
+      "title": "Veiled Observatory",
+      "path": "entities/locations/veiled-observatory.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "worldroot-celestial-exploration",
+      "type": "mechanics",
+      "title": "Worldroot and Celestial Exploration Register",
+      "path": "entities/mechanics/worldroot-celestial-exploration.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
+    },
+    {
+      "id": "year860-continuing-investigations",
+      "type": "quests",
+      "title": "Year 860 Continuing Investigations",
+      "path": "entities/quests/year860-continuing-investigations.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

@@ -88,7 +88,7 @@ class MagicCombatTests(unittest.TestCase):
         self.assertEqual(defense_reference(None),dict(normal_equipped=49,conditional_if_worn=51,current_equipped=None))
         self.assertEqual(defense_reference(False)['current_equipped'],49);self.assertEqual(defense_reference(True)['current_equipped'],51)
         with self.assertRaises(ValueError):defense_reference(1)
-        state=json.loads((ROOT/'state/checkpoint.json').read_text());self.assertTrue(state['resources']['chronos_eye_locked']);self.assertTrue(state['resources']['dragon_slayer_locked'])
+        state=json.loads((ROOT/'state/checkpoint.json').read_text());self.assertFalse(state['resources']['chronos_eye_locked']);self.assertTrue(state['resources']['dragon_slayer_locked'])
         self.assertIsNone(state['provenance']['current_equipment']['night_sovereign_carried_not_equipped'])
         with isolated_case(self):self.rejected(lambda d:d['equipment_owner_refs'].append('new-staff'),'equipment identity')
         for field in EVENT_ARRAYS:
@@ -139,8 +139,8 @@ class MagicCombatTests(unittest.TestCase):
         before=[p.read_bytes() for p in paths];report=audit(ROOT)
         self.assertEqual([p.read_bytes() for p in paths],before);self.assertFalse(report['numerical_combat_ready']);self.assertFalse(report['gameplay_performed'])
         self.assertEqual(report['dungeon_design_counts'],dict(areas=25,connections=30,encounters=25,hazards=12))
-        self.assertEqual(len(report['audit_findings']),18);self.assertEqual(report['finances']['controlled_cp'],65505300)
-        self.assertEqual(report['finances']['classification'],'REPORTED PLAYED ENDPOINT')
+        self.assertEqual(len(report['audit_findings']),18);self.assertEqual(report['finances']['controlled_cp'],55868800)
+        self.assertEqual(report['finances']['classification'],'PLAYER-APPROVED PLAYED ENDPOINT')
         for p in ('entities/items/sovereign-nexus.md','entities/items/dawnbreakers-promise.md',
                   'entities/items/night-sovereign.md','entities/creatures/alpha.md','entities/creatures/shade.md'):
             with self.subTest(path=p):self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),(SUNCREST262_REVISED_AUTHORITIES | YEAR853_REVISIONS).get(p, {}).get('after_sha256', fixture['unchanged_sha256'][p]))

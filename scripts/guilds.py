@@ -298,16 +298,23 @@ def validate_guilds(root, records, require, repository_file, unique_json):
         from .finance_expedition import SOURCE as EXPEDITION_SOURCE, REWARDS_CP
     else:
         from finance_expedition import SOURCE as EXPEDITION_SOURCE, REWARDS_CP
-    expedition = REWARDS_CP.keys() if (root / EXPEDITION_SOURCE).is_file() else set()
+    expedition = set(REWARDS_CP) if (root / EXPEDITION_SOURCE).is_file() else set()
     historical_ids = history | completed if (root / DAY196).is_file() else history
     westbridge_source = 'archive/session-handoffs/year853-day52-player-handoff.txt'
     westbridge = {f'WG-853-W{number:02}' for number in range(1, 12)} if (root / westbridge_source).is_file() else set()
     legacy_source = 'archive/session-handoffs/year853-day145-player-handoff.txt'
     legacy = {f'WG-853-SL{number:02}' for number in range(1, 15)} if (root / legacy_source).is_file() else set()
-    require(set(contracts) == historical_ids | expedition | westbridge | legacy, 'guilds: missing or unsupported played contract')
+    if __package__:
+        from .validate import ETERNAL_LEGACY_SOURCE
+    else:
+        from validate import ETERNAL_LEGACY_SOURCE
+    eternal_legacy = {'WG-860-186', 'WG-860-189', 'WG-860-193'} if (root / ETERNAL_LEGACY_SOURCE).is_file() else set()
+    require(set(contracts) == historical_ids | expedition | westbridge | legacy | eternal_legacy,
+            'guilds: missing or unsupported played contract')
     for cid,c in contracts.items():
-        if cid in expedition or cid in westbridge or cid in legacy:
-            source = legacy_source if cid in legacy else westbridge_source if cid in westbridge else EXPEDITION_SOURCE
+        if cid in expedition | westbridge | legacy | eternal_legacy:
+            source = (ETERNAL_LEGACY_SOURCE if cid in eternal_legacy else legacy_source if cid in legacy
+                      else westbridge_source if cid in westbridge else EXPEDITION_SOURCE)
             require(c['completion_status'] == 'session-completed' and c['payment_status'] == 'session-paid'
                     and c['current_availability'] == 'completed-not-current-offer'
                     and c['source_refs'] == [source] and c['reward_cp'] is None

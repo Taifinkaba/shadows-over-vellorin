@@ -7,6 +7,7 @@ checkpoint_values:
   world.vaeltharion_chains_attached: 0
   world.protective_anchors_retained: 7
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -25,6 +26,13 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Year 860 Grand Dragon Champion. Hollow Veil Eternal passed a 72-hour independent trial. Seven original anchors and no coercive chains. Vaelora assists voluntarily. Actual current location after farewell unverified.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

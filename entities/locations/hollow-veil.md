@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -15,6 +16,20 @@ source_refs:
 - archive/legacy-modules/codex/11-v1-5-final-cross-session-verification-audit-out-of-world-no-gamep.md
 - archive/session-handoffs/year847-day153-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+- Original seven protective anchors remain intact.
+- Zero coercive chains.
+- Independent supplementary energy circulation.
+- Distributed stabilization and emergency isolation.
+- [Vaelora](../characters/vaelora.md) acts as independent sentinel.
+- Seventy-two-hour independent operation trial passed.
+- Vaeltharion may travel without continuously maintaining ordinary containment.
+- Extreme disturbances may still require intervention.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

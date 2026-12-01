@@ -137,6 +137,11 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "operation-apex-worldroot",
       "source_ref": "entities/quests/operation-apex-worldroot.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "year860-continuing-investigations",
+      "source_ref": "entities/quests/year860-continuing-investigations.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

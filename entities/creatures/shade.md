@@ -4,6 +4,7 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year848-suncrest262-end-session.md
@@ -15,6 +16,25 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Gray wolf.
+
+B+ Rank, HP58, MP45, DEF24.
+
+Last established bond 3/5.
+
+Original traveling companion during Theron's early expeditions and search for Lyanna.
+
+Guardian Links Mark V, 120 MP equipment reserve.
+
+Free to roam and find his own kind.
+
+[Estate](/entities/locations/therons-commercial-estate.md) access and care remain available. See Homeward Resonance Link for voluntary contact.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

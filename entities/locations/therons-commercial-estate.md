@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -12,6 +13,99 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+The player authorized 377,000 GP in consolidated development commitments.
+
+| Category | GP |
+|---|---:|
+| Personal equipment | 90,000 |
+| Transportation | 50,000 |
+| Research and infrastructure | 82,000 |
+| Academy, cultivation and artisans | 25,000 |
+| Additional Grove funding | 60,000 |
+| Celestial guest sanctuary | 18,000 |
+| Industrial expansion | 24,000 |
+| Estate utilities | 12,000 |
+| Commercial expansion | 16,000 |
+| Total | 377,000 |
+
+All commitments have been disbursed and completed.
+
+Existing separate Healing Springs commitment: 20,000 GP, retained.
+
+Completed developments:
+
+- Worldroot Grove.
+- Eternal Orchard.
+- Evergreen Trail.
+- Sovereign Botanical Division.
+- Celestial guest sanctuary.
+- Industrial district.
+- Celestial manufacturing facility.
+- Celestial Observatory.
+- Gravity Skyfleet II.
+- Sovereign Celestial Ark.
+- Estate defensive network.
+- Estate utilities.
+- Commercial expansion.
+- Personal celestial arsenal.
+- Hollow Veil Eternal.
+- Sovereign Eternal Arena Barrier II.
+
+Completion refers to initial authorized specifications. Maintenance and further research continue.
+
+### Sovereign Celestial Ark
+
+Completed Day 348.
+
+Cassian is commanding officer.
+
+Permanent crew assigned.
+
+Certified interstellar routes, atmosphere regulation, gravity regulation and emergency return.
+
+Detailed dimensions, independent power specifications and named crew roster remain outstanding.
+
+### New Godforge standards
+
+Mastered 5/5:
+
+- Modular Runic Engineering.
+- Runic Miniaturization.
+- Distributed Barrier Architecture.
+- Primordial Containment Engineering.
+- Independent Emergency Synchronization.
+
+Future technologies should improve size, efficiency, repairability, modularity, fault isolation and reliability as well as raw capacity.
+
+### Continuing independent assignments
+
+| Responsible party | Assignment |
+|---|---|
+| Tomas and Elowra | Estate administration and financial reporting |
+| Event planning division | Independent festivals and exhibitions |
+| Gareth, Bren and Ormund | Godforge manufacturing and engineering |
+| Eryndra and Sylmerath | Sovereign Botanical Division |
+| Aelunara, Elarathys and Ilyssara | Voluntary cultivation advisory work |
+| Cassian | Skyfleet and Sovereign Celestial Ark |
+| Beren and Maeryn | DSI operations |
+| Nyx | Sanctuary care and returning companions |
+| Vaeltharion and Vaelora | Hollow Veil |
+| Solmira | Eternal Barrier |
+| Orathen and Elaranth | Worldroot and First Citadel |
+| Asterion | Astral Archive |
+| Veyrathion and Iskalyth | Ancestral research |
+| Vaessara and Aelith | Aetherion restoration |
+| Vaelor and Elyssandra | Elaris cooperation |
+| Aric, Lyanna and Lyra | Ashvale investigation |
+| Raze and Aegis | Internal personal research |
+
+Autonomous participants retain their freedom and established relationships.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

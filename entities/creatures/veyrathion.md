@@ -4,11 +4,19 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Year 860 Grand Dragon Championship runner-up. Authenticated Guardian Frost scale donor. Continues independent ancestral research with Iskalyth.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

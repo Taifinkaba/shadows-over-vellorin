@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -25,10 +26,125 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 checkpoint_values:
-  money.total_gp_sp: "655053gp"
-  money.provisional_historic_gp_sp: 9gp 1sp 14cp
-  money.office_petty_gp_sp: 6gp 4sp
+  money.total_gp_sp: "558688gp"
+  money.provisional_historic_gp_sp: "9gp 1sp 14cp"
+  money.office_petty_gp_sp: "6gp 4sp"
 ---
+
+## Year 860 Day 365 adoption
+
+Authoritative final domestic treasury: **558,688 GP**.
+
+### Allocation
+
+| Category | GP |
+|---|---:|
+| Protected reserves | 145,500 |
+| Existing Healing Springs commitment | 20,000 |
+| Uncommitted central funds | 391,678 |
+| Personal purse | 1,510 |
+| Total | 558,688 |
+
+Original consolidated development commitments remaining: zero.
+
+Protected reserve withdrawals: zero.
+
+Other independent accounts:
+
+- DSI academy, last detailed Day 326 report: 78,522.5 GP.
+- DSI student funds, last detailed Day 326 report: 374,630.5 GP.
+- Foreign currency: 18,600 AC.
+- Possible historical salary obligation: 75 GP, unverified.
+
+### Milestone treasury balances
+
+| Checkpoint | GP |
+|---|---:|
+| Day 60 opening | 655,053 |
+| Day 167 after homecoming | 654,738 |
+| Day 168 reconstruction adopted | 683,388 |
+| Day 175 | 636,388 |
+| Day 176 banquet settled | 635,438 |
+| Day 208 | 505,938 |
+| Day 234 | 502,438 |
+| Day 280 | 417,038 |
+| Day 326 | 382,288 |
+| Day 365 corrected close | 558,688 |
+
+### Player-approved 107-day reconstruction
+
+Gross receipts: 112,800 GP.
+
+Direct costs: 61,350 GP.
+
+Central expenses: 22,800 GP.
+
+Net operating surplus: 28,650 GP.
+
+Explicitly approved by the player.
+
+### Year 860 corrected festival admission accounting
+
+Preserve historical admission prices:
+
+Ordinary general 5 GP, reserved 10 GP, premium 20 GP.
+
+Dragon general 10 GP, reserved 20 GP, premium 30 GP.
+
+Designated finals supplement 5 GP.
+
+| Category | Admissions | Revenue |
+|---|---:|---:|
+| Ordinary general | 15,000 | 75,000 |
+| Ordinary reserved | 6,400 | 64,000 |
+| Ordinary premium | 2,500 | 50,000 |
+| Dragon general | 3,000 | 30,000 |
+| Dragon reserved | 1,200 | 24,000 |
+| Dragon premium | 500 | 15,000 |
+| Finals supplements | 1,800 existing admissions | 9,000 |
+| Merchant share | — | 18,400 |
+| Hospitality | — | 12,600 |
+| Estate concessions | — | 16,200 |
+| Total receipts | 28,600 admissions | 314,200 |
+| Total expenses | — | 121,000 |
+| Net profit | — | 193,200 |
+
+Unique visitors: 19,400, provisional narrative figure.
+
+Merchants: 216.
+
+Reconstructed session schedule: fourteen ordinary sessions and three dragon sessions.
+
+Do not count finals supplements as additional admissions.
+
+Merchant share is 25% of eligible merchant profit.
+
+### Closing settlement
+
+| Transaction | GP |
+|---|---:|
+| Day 326 opening | 382,288 |
+| Ordinary operating surplus | +12,400 |
+| Botanical surplus | +5,800 |
+| Corrected festival profit | +193,200 |
+| Arena modernization | −28,000 |
+| Companion equipment | −2,400 |
+| Final Celestial Ark payment | −4,000 |
+| Farewell supplies | −600 |
+| Closing | 558,688 |
+
+The authorized 56,000 GP festival reconciliation is already incorporated.
+
+DO NOT POST IT AGAIN.
+
+Preserve historical restricted holdings, noncash assets, separate institutional accounts and existing open financial verifications.
+
+Do not automatically accrue future income.
+
+[Controlled ledger](/state/finance-ledger.json) · [Independent academy ledger](/state/dsi-finance-ledger.json)
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

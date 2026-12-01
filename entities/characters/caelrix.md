@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -11,6 +12,13 @@ source_refs:
 - changes/chronicles/year853-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Nexus spirit bond 5/5. Existing action and concentration limits remain in force. May control the White blade when authorized, with Theron retaining priority. Autonomous Greater Healing costs 21 Nexus MP for up to 45 HP.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

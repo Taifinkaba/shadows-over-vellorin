@@ -80,7 +80,7 @@ def validate_registries(root):
             'Beyond the Veil: lineage roster or certification differs')
 
 
-def validate_finances(root, state, ledger):
+def validate_finances(root, state, ledger, *, academy=None):
     prev = read_json(root / (PRIOR + '-finance-ledger.json'))
     prev_dsi = read_json(root / (PRIOR + '-dsi-finance-ledger.json'))
     session_confluence.validate_finances(root, read_json(root / (PRIOR + '.json')), prev, academy=prev_dsi)
@@ -127,7 +127,7 @@ def validate_finances(root, state, ledger):
             and sum(fiscal['external_expenses_cp'].values()) == -POSTINGS['festival-external-expenses']
             and fiscal['net_cp'] == 7414000 and fiscal['internal_prize_transfers_cp'] == 20000,
             'Beyond the Veil: festival accounting differs')
-    dsi = read_json(root / 'state/dsi-finance-ledger.json')
+    dsi = (read_json(root / 'state/dsi-finance-ledger.json') if academy is None else academy)
     require(dsi == dict(prev_dsi, previous_ledger_ref=PRIOR + '-dsi-finance-ledger.json',
                         year859_day74_report=dict(source_ref=BEYOND_SOURCE, academy_cp=5152250,
                                                   student_funds_cp=21063050, eligible_net_tithe_percent=25,

@@ -4,9 +4,17 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/session-handoffs/year853-day145-player-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Completed a practical DSI assessment during Year 860. Numerical results and individual certifications require evidence.
+
+## Earlier and standing records
+
 
 # Selene Voss
 

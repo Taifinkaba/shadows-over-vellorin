@@ -4,10 +4,18 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - archive/session-handoffs/year857-day173-public-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Dragon Slayer rank E, level 9. Earth lineage; original donor unresolved. General adventurer progression is tracked separately.
+
+## Earlier and standing records
+
 
 ## Year 859 Day 74 adoption
 
@@ -62,6 +70,7 @@ character_sheet:
   recorded_context: Spear defense; initiated Y856 D265, examination 25/30 vs DC 24.
     Vaeltharion donor. Further individual details unassessed.
   source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - archive/session-handoffs/year857-day173-public-handoff.txt
@@ -81,8 +90,8 @@ character_sheet:
     insignia or magic effects.
   dragon_slayer:
     rank: E
-    level: 8
-    donor: vaeltharion
+    level: 9
+    donor: null
     role: Spear defense
     individual_form_certification: null
     mastery:
@@ -100,4 +109,5 @@ character_sheet:
     nutritional_reserve_percent: null
     certified_lineage_techniques: []
     assessed_affinity: Earth
+    historically_reported_donor: vaeltharion
 ```

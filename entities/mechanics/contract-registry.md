@@ -4,12 +4,20 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year852-day365-end-session.md
 - changes/chronicles/year848-day196-end-session.md
 - changes/chronicles/guild-concord-contracts-design.md
 - entities/factions/wayfarers-guild.md
 - entities/rules/justice-and-jurisdiction.md
 ---
+
+## Year 860 Day 365 adoption
+
+Year 860 completed contracts are routed below to the Wayfarers’ Guild. [Played outcomes and settlement evidence](/changes/chronicles/year860-day365-eternal-legacy.md#guild-completions).
+
+## Earlier and standing records
+
 
 # Contract owner routing and future integration
 
@@ -157,6 +165,18 @@ Routing only; no copied rewards/statuses or second quest ledger. Known contract 
     },
     {
       "contract_id": "WG-853-SL14",
+      "owner_entity_id": "wayfarers-guild"
+    },
+    {
+      "contract_id": "WG-860-186",
+      "owner_entity_id": "wayfarers-guild"
+    },
+    {
+      "contract_id": "WG-860-189",
+      "owner_entity_id": "wayfarers-guild"
+    },
+    {
+      "contract_id": "WG-860-193",
       "owner_entity_id": "wayfarers-guild"
     }
   ],

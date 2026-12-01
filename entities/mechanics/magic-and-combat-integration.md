@@ -11,6 +11,8 @@ source_refs:
 - archive/legacy-modules/world/02-2-rules-of-the-world.md
 ---
 
+The Phase 2 audit below describes its historical review window. For the active rules, see [Chronos Eye](chronos-eye.md) and [Astral and Celestial Magic](astral-and-celestial-magic.md). Dragon Slayer initiation remains separate.
+
 # Magic, combat and Phase 2 integration
 
 Approved public classification/procedure only. Spell, item, creature, progression and current resource owners remain authoritative. No new spell, usable opponent, secret outcome or gameplay action is created.

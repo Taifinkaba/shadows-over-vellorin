@@ -871,6 +871,90 @@ The following single JSON block owns directory membership and containment edges.
       "kind": "sanctuary",
       "classification": "CONFIRMED CANON",
       "parents": []
+    },
+    {
+      "id": "eternal-barrier",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "crystalroot-basin",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "everlasting-gardens",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "citadel-departure-station",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "primordial-wildlands",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "crystal-ring-system",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "ancient-celestial-structure",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "maternal-resonance-current",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "empty-expanse",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "silent-convergence",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "shattered-crown",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "starbloom-gardens",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "dawnforge",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "veiled-observatory",
+      "kind": "unknown",
+      "classification": "CONFIRMED CANON",
+      "parents": []
     }
   ]
 }

@@ -66,7 +66,7 @@
   "reversed_proposed_theron_grant_cp": 2400,
   "included_in_party_total": false,
   "automatic_future_income": false,
-  "previous_ledger_ref": "archive/checkpoints/year857-day173-dsi-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year860-day60-dsi-finance-ledger.json",
   "prospective_tithe_percent": 25,
   "year853": {
     "source_ref": "changes/chronicles/year853-end-session.md",
@@ -526,5 +526,17 @@
     "student_funds_cp": 21063050,
     "eligible_net_tithe_percent": 25,
     "prior_bridge_verified": false
+  },
+  "year860_day326_report": {
+    "date": "Year 860 Day 326",
+    "academy_cp": 7852250,
+    "students_cp": 37463050,
+    "students": 144,
+    "guild_adventurers": 109,
+    "initiated_dragon_slayers": 13,
+    "tithe_percent": 25,
+    "included_in_party_total": false,
+    "year_end_settlement_verified": false,
+    "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
   }
 }

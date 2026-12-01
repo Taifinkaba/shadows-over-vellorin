@@ -4,6 +4,7 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year848-suncrest262-end-session.md
@@ -14,6 +15,25 @@ source_refs:
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Golden eagle.
+
+Established bond 4/5.
+
+Original companion from earlier expeditions.
+
+Numerical combat statistics unassessed.
+
+Equipped with lightweight removable Homeward Resonance band.
+
+Released voluntarily to explore the skies.
+
+[Estate](/entities/locations/therons-commercial-estate.md) access and care remain available. See Homeward Resonance Link for voluntary contact.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

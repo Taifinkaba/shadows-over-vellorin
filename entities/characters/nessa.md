@@ -4,12 +4,20 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year853-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+Completed a practical DSI assessment during Year 860. Numerical results and individual certifications require evidence.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

@@ -126,7 +126,7 @@ class GuildTests(unittest.TestCase):
             self.assertIn('checkpoint valid',validate(self.root))
             self.assertEqual(len(self.data('guild-network')['organizations']),9)
             self.assertEqual(len(self.data('continental-guild-concord')['divisions']),8)
-            self.assertEqual(len(self.data('wayfarers-guild')['contracts']),35)
+            self.assertEqual(len(self.data('wayfarers-guild')['contracts']),38)
         with self.subTest(case='test_duplicate_guild_id'), isolated_case(self):
             self.reject('guild-network',lambda d:d['organizations'].append(d['organizations'][0]),'duplicate guild ID')
         with self.subTest(case='test_branch_guild_reference'), isolated_case(self):
@@ -155,6 +155,9 @@ class GuildTests(unittest.TestCase):
                 prefix = re.sub(r'\n## Year 853 Day 145 reconciliation\n.*?\n## Earlier and standing records\n',
                                 '', prefix, count=1, flags=re.S)
                 prefix = re.sub(r'\n## Year 853 Day 52\n\n[^\n]+\n', '', prefix, count=1)
+                prefix = prefix.replace('- changes/chronicles/year860-day365-eternal-legacy.md\n', '', 1)
+                prefix = re.sub(r'\n## Year 860 Day 365 adoption\n.*?\n## Earlier and standing records\n\n',
+                                '', prefix, count=1, flags=re.S)
                 prefix = prefix.replace('- changes/chronicles/year860-day60-worldroot-equilibrium.md\n', '', 1)
                 prefix = re.sub(r'\n## Year 860 Day 60 adoption\n.*?\n## Earlier and standing records\n',
                                 '', prefix, count=1, flags=re.S)

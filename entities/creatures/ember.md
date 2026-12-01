@@ -4,6 +4,7 @@ type: creatures
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year848-suncrest262-end-session.md
@@ -15,6 +16,29 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+One female reddish wolf.
+
+Frostmoon is her historical identity as the rescued young pup.
+
+Ember and Frostmoon must not exist as two separate living animals.
+
+B+ Rank, HP44, MP85, DEF21.
+
+Established bond with Nyx 5/5.
+
+Guardian Links Mark V, 120 MP equipment reserve.
+
+Free roaming permitted without severing her bond.
+
+Keep the Frostmoon file as a historical alias reference if necessary to preserve existing links.
+
+[Estate](/entities/locations/therons-commercial-estate.md) access and care remain available. See Homeward Resonance Link for voluntary contact.
+
+## Earlier and standing records
+
 
 ## Year 857 Day 173 current record
 

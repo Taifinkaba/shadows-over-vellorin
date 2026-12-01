@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -13,6 +14,13 @@ source_refs:
 - archive/session-handoffs/year847-day153-user-handoff.txt
 - changes/chronicles/character-reference-design-approval.md
 ---
+
+## Year 860 Day 365 adoption
+
+Dragon Slayer rank A, level 29. Frost primary lineage and Cosmic E6 secondary lineage. General adventurer progression is tracked separately.
+
+## Earlier and standing records
+
 
 ## Year 859 Day 74 adoption
 
@@ -179,7 +187,7 @@ character_sheet:
   guild_status: Guild E, supervised contracts
   dragon_slayer:
     rank: A
-    level: 28
+    level: 29
     donor: vaeltharion
     role: Adaptive leadership
     individual_form_certification: null
@@ -202,12 +210,14 @@ character_sheet:
       rank: E
       level: 6
       technique_certification: null
+    assessed_affinity: Frost
   accounted_recent_earnings_cp: 22700
   proposed_assessment:
     status: Proposed; requires approval before play
     specialties:
     - Navigation and team leadership
   source_refs:
+  - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
@@ -219,29 +229,34 @@ character_sheet:
   - entities/factions/dragon-slayer-academy.md
   - entities/creatures/bramble.md
   character_design_profile:
-    classification: Prospective character design; use recorded facts wherever they exist
+    classification: Prospective character design; use recorded facts wherever they
+      exist
     apparent_age_for_art: 29
     presentation_for_art: Male
     visual_ancestry_or_form: Human
-    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin, long
-      face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven.
-    wardrobe_and_props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained
-      fingers and battered notebook.
+    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers.
+      Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead.
+      Clean-shaven.
+    wardrobe_and_props: Carefully mended charcoal tunic, plain trousers, secondhand
+      blue-gray cloak. Ink-stained fingers and battered notebook.
     character_motivation: Wants his team to finish exercises safely and together.
     practice_and_professional_skills:
     - navigation
     - team leadership
-    magic_and_healing: Personal mana pool recorded at 10 MP maximum. Use the recorded spells and certifications
-      where listed.
+    magic_and_healing: Personal mana pool recorded at 10 MP maximum. Use the recorded
+      spells and certifications where listed.
     abilities_and_techniques:
     - Controlled Dragon Essence, F Rank Level 3. Other individual spells remain unassessed.
     portrait_reference: artwork/character-references/elias-renn.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Elias Renn, Male, Human. Version
-    shown at apparent age 29. Appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers.
-    Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven. Clothing
-    and posed props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained
-    fingers and battered notebook. Match the established face, build, colors and costume in artwork/character-references/elias-renn.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Elias
+    Renn, Male, Human. Version shown at apparent age 29. Appearance: Human male, 29;
+    5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin, long
+    face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven. Clothing
+    and posed props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray
+    cloak. Ink-stained fingers and battered notebook. Match the established face,
+    build, colors and costume in artwork/character-references/elias-renn.png if supplied
+    as a reference image. Three-quarter stance, unobstructed face and hands, even
+    natural light, muted neutral backdrop, realistic fabric and material texture.
+    Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues.'
 ```

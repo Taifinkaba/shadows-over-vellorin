@@ -4,9 +4,17 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - archive/session-handoffs/year860-day60-player-handoff.txt
 ---
+
+## Year 860 Day 365 adoption
+
+Eclipse spirit bond 5/5. Existing action and concentration limits remain in force. May control the Black blade when authorized, with Theron retaining priority.
+
+## Earlier and standing records
+
 
 # Nyxara
 

@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -12,6 +13,61 @@ source_refs:
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/year851-day160-end-session.md
 ---
+
+## Year 860 Day 365 adoption
+
+Retain existing infrastructure:
+
+- Two original Phase VI test obelisks.
+- Six original combat obelisks.
+- Independent spectator protection.
+- Medical and evacuation facilities.
+- Separate outdoor natural-form dragon combat grounds.
+- Enclosed arena capacity of 1,800 admissions per session.
+
+### Sovereign Eternal Arena Barrier II
+
+- Operating reserve: 2,400,000 MP.
+- Separate emergency reserve: 600,000 MP.
+- Certified ambient recharge: 120,000 MP/hour.
+- Forty-four independent modular assemblies.
+- Twenty-four spectator modules.
+- Twelve stabilization modules.
+- Eight combat containment modules.
+- Component volume reduced 55%.
+- Regulator throughput six times previous baseline.
+- Individual module isolation and replacement.
+- Controlled six-dragon stress test passed.
+- Restricted Eternal Sovereign Universe testing passed.
+- Unrestricted primordial Supreme Arts not certified.
+
+Total capital expenditure: 28,000 GP, already paid.
+
+### Authorized arena material bill
+
+Record the following reconstructed material consumption once:
+
+| Material | Consumed |
+|---|---:|
+| Starforged Adamant | 60 kg |
+| Celestial Mithril | 80 kg |
+| Void Titanium | 100 kg |
+| Gravitational Adamant | 160 kg |
+| Astral Crystals | 64 |
+| Celestial Resonance Crystals | 16 |
+| Gravitational Sapphires | 8 |
+| Prismatic Star Quartz | 16 |
+| Genesis Crystals | 2 |
+| Eternal Obsidian | 20 kg |
+| Primordial Runestone | 24 |
+| Conductor Filaments | 48 m |
+
+This is an authorized GM reconstruction, not a recovered original invoice.
+
+Other infrastructure material consumption remains an open reconciliation.
+
+## Earlier and standing records
+
 
 ## Year 860 Day 60 adoption
 

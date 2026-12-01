@@ -1,0 +1,198 @@
+{
+  "schema_version": 6,
+  "date": "Year 860 Day 60",
+  "time": "16:45",
+  "location": "Worldroot — Equilibrium Sanctuary",
+  "theron": {
+    "hp": 148,
+    "hp_max": 148,
+    "mp": 1200,
+    "mp_max": 1200,
+    "defense": 52,
+    "rank": "S+",
+    "level": 15,
+    "str": 20,
+    "dex": 20,
+    "con": 22,
+    "int": 26,
+    "wis": 20,
+    "cha": 20,
+    "unspent_attributes": 0
+  },
+  "money": {
+    "total_gp_sp": "655053gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Controlled treasury reconciled through the supplied window, including the purse; older subaccounts unverified.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "ENDED",
+  "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+  "context": {
+    "safety": "Ended at the Equilibrium Sanctuary. Transformation inactive and mana suppression active.",
+    "companions_present": [],
+    "party_roles": {
+      "maeryn-sol": "Close combat and field partner",
+      "aric-ashvale": "Swordsmanship and investigation",
+      "lyra-moonvale": "Research, evidence and archives",
+      "garrick-vale": "Security, logistics and recovery",
+      "nyx-thorne": "Tracking and animal coordination"
+    },
+    "projects": {
+      "next_playable": "All three trials complete. No next operation selected.",
+      "controlled_treasury": "655,053 GP domestic including purse of 1,510 GP. Reserves and commitments remain inside the treasury.",
+      "worldroot": "Twelve grimoires copied. Four destinations discovered and unexplored.",
+      "guardian-reflection": "Original blade cores at Stage I; further functions locked.",
+      "equipment": "Separate Nexus XVIII, Eclipse III, paired blade VIII and Vault IV pools.",
+      "advancement": "Level 15 confirmed. Level 13 reward provenance unresolved."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "51522gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Last approved independent academy cash; settlement bridge and deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Four Worldroot destinations await exploration. No next operation authorized.",
+      "White blade title, historical covenant questions and material inventory remain open."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 186,
+    "bracers_defense_bonus": null,
+    "staff_mp": 60000,
+    "staff_mp_max": 60000,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": true,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    },
+    "aux_mana": {
+      "sovereign-eclipse": {
+        "current": 60000,
+        "max": 60000
+      },
+      "black-runeblade": {
+        "current": 3000,
+        "max": 3000
+      },
+      "white-runeblade": {
+        "current": 3000,
+        "max": 3000
+      },
+      "sovereign-infinite-vault-i": {
+        "current": 20000,
+        "max": 20000
+      },
+      "sovereign-heart-ii": {
+        "current": null,
+        "max": 250
+      }
+    },
+    "equipped_defense_contributions": {
+      "sovereign-regalia-viii": 134
+    }
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 60,
+    "historical_label": "Player-approved closing endpoint. Seasonal label unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYER-APPROVED PLAYED SESSION",
+    "adoption_source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year859-day74.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "UNKNOWN",
+      "evidence_ref": null
+    },
+    "current_equipment": {
+      "status": "CERTIFIED LISTED CONFIGURATION",
+      "evidence_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": null,
+    "conditional_defense": null,
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 460,
+      "to_mp": 1200,
+      "difference_mp": 740,
+      "classification": "APPROVED CAPACITY PROGRESSION; detailed expenditure chronology incomplete",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    },
+    "day173_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 6000,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    },
+    "day74_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 16000,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
+    },
+    "boundary": {
+      "crossed": true,
+      "original_side_return_completed": true,
+      "protective_anchors": 7
+    },
+    "worldroot": {
+      "living_transit_completed": true,
+      "trials_completed": [
+        "guardian",
+        "reflection",
+        "equilibrium"
+      ],
+      "grimoires_copied": 12,
+      "stage_one_awakened": true,
+      "transformed": false,
+      "suppression_active": true,
+      "next_operation": null,
+      "physical_condition": "Excellent",
+      "mental_condition": "Excellent"
+    }
+  }
+}
