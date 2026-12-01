@@ -1,0 +1,189 @@
+{
+  "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "670eacced900f242479ac0609d3a1daa452d8539061d6c15515c4f9e1c89ea2a",
+      "after_sha256": "8c3b6e503e3b0d9c25daa7e28877baefa487bd948489c29d2f68f609d5d101a9"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "cfc9730839eda168303efd0c1dc7775214c20b5ad9dc274575b7ee303dbb32cb",
+      "after_sha256": "bf6e102554d47733aaa04eceb1cd840874b7e8f20bd6c08fc81422c5aafe57ea"
+    },
+    "docs/narration-format.md": {
+      "before_sha256": "078476bff03351146441f97529192e82f993493664f69eef83e983bce3541805",
+      "after_sha256": "91321b50ab7a088afe662c5e1d0d2810ba95028b718cfa7111e4e77ac9195d17"
+    },
+    "docs/sovereign-unknown-discovery.md": {
+      "before_sha256": "e79bdda2b03fe6ca63419766cdbef96ee18a14fd4c015cfe7bf6f975e7c4fc6a",
+      "after_sha256": "8a0e1a7e1c70f7a7f5c13ea4e14bd7715799117c8f11eb0424be3fa847248595"
+    },
+    "entities/characters/caelrix.md": {
+      "before_sha256": "10cbcd26adfb6562988c99f2e0cc269167852533a35dd1957bbe201700c264a8",
+      "after_sha256": "ad88604f20b4dba5b94a3afa42d42872d09b2025768ed556232be22d02109ef6"
+    },
+    "entities/characters/theron-ashvale.md": {
+      "before_sha256": "28d5961ae19c904ed4e0a3166197c63b0821a19c54603b1eb6d439355df761b4",
+      "after_sha256": "46f5a022afcfd4f3ddd21a1b74e9b51bb349d7d1cf76a12a800fbabf160f0ba7"
+    },
+    "entities/creatures/astraea.md": {
+      "before_sha256": "6b1e7f73718f002d10c151128bc44837dc8146ad5949a028cc44f637dd2870db",
+      "after_sha256": "9581062a50ad3c42141615e3e5199108b1d1f5ad2cb96bee069baf245ad87c64"
+    },
+    "entities/creatures/glaciera.md": {
+      "before_sha256": "f418547e8eeeb1a94cad6bcdefcdf2c2e6ef6aca44d941ae551466be8b47cf95",
+      "after_sha256": "9ada978025860aecace09a3e7f4efb1af3b57e89e284465d7c42ae0f25bbb0c2"
+    },
+    "entities/creatures/iskalyth.md": {
+      "before_sha256": "ec6be65e8b8a3e360c2b1472dab980e68c18d48207a95bc83260774b5703641f",
+      "after_sha256": "47c87c0fc7fd49b6aa73ea763514b34cb1e13f2c33c2b7fd2b2fd4f5756299f9"
+    },
+    "entities/creatures/vaeltharion.md": {
+      "before_sha256": "2a5a95d5527560a14516a297af0e04899199e7da3f45f4ad08697199d09631c0",
+      "after_sha256": "bc692980eab4aea35d581042f7c87517b4e1c86ccf096a21ef18eb8e658e7903"
+    },
+    "entities/creatures/veyrathion.md": {
+      "before_sha256": "38726391cb04a57d5448ea4a948535058e6eaa610d2338f1a854c2dd1d2c5ed7",
+      "after_sha256": "32da29607e3a543c5180753561560c652437d0aea0bc9c3a50fdab4b135ec687"
+    },
+    "entities/factions/dragon-slayer-academy.md": {
+      "before_sha256": "6e197aea1c12a7070f9f32aee81ad1ab91db35e74998eb5c3e4195c7e2c8aa39",
+      "after_sha256": "9f4674f41f9a277d60a65dd08bceaf08f52568160990959c31988f7dd89d611a"
+    },
+    "entities/items/black-runeblade.md": {
+      "before_sha256": "51c03ee9217cc5ca2696b918d88510230f2d892d2a99db308bdd19fb162aa026",
+      "after_sha256": "66d9f19cc9656479a98a9b0aea3b3cf9e48a67873dc81da8e3ce7c33c0108d94"
+    },
+    "entities/items/blackscale-sovereign-regalia.md": {
+      "before_sha256": "0531d5b50fc1634ca3c6e77c330c38cbace9865ac609418f935e3779d34ae6e7",
+      "after_sha256": "5b6a56a666c61f732fa5be4ac6dd20d8be3be32e028d857a8abdd8f0fdfccf1c"
+    },
+    "entities/items/sovereign-heart-ii.md": {
+      "before_sha256": "d6cb60f711919c85132b35494133958cc2cb0f6977c83960b9a53ca5b3dbd20c",
+      "after_sha256": "a8d39c7ccd2b92c33b568a9d7bc842a47f498fc14c66befb836ebaf9b2bbd46e"
+    },
+    "entities/items/sovereign-infinite-vault-i.md": {
+      "before_sha256": "5c78fca28d68577495bfd5128c95b2fd125bee7b4421114c2d4b2c692453c56c",
+      "after_sha256": "80c1004578fcbc5047dbc52469260fc2f90e5f27f3b2cc2823f4a68576a309c0"
+    },
+    "entities/items/sovereign-nexus.md": {
+      "before_sha256": "28339d0e0deb9dc9118ea7153d10a36e3b5b14d37ebc9436412b96e9ad44a219",
+      "after_sha256": "58ba0f266207053ba7b1c1e03c4b4e655994f60e7e78f196933b03f9c34ac460"
+    },
+    "entities/items/white-runeblade.md": {
+      "before_sha256": "b48a63d24d0f258620c38a31206c388430961cf96cb242f3de1c7c27d58124eb",
+      "after_sha256": "d66b39a7a7c7050a68aa923a085ef3c48cc0a2f47636d63f1b75d7724074f446"
+    },
+    "entities/locations/ashvale-grand-arena.md": {
+      "before_sha256": "d4cb44a16694be0b02514913e3aaeffc5f7984afa0a1b50d748495b171152d6c",
+      "after_sha256": "b01a0a0f8b4d57a282bb192134e305f6cdd761e72d79dc5d8d9612e892bfc568"
+    },
+    "entities/locations/hollow-veil-boundary.md": {
+      "before_sha256": "82c6162483419c57cae6bcfde605e154ecb291391bbd764090d24a29078a200b",
+      "after_sha256": "45424ff1580cefbad3b07e48866e87b70c8a674fb021477378819e4ad8a31544"
+    },
+    "entities/locations/hollow-veil.md": {
+      "before_sha256": "db76cf6be3fb2bc6cd882c54b2e3c4430bf6f22704c44021022d2ff735919d2c",
+      "after_sha256": "6a6fa253b8ad4b06c82b62bbed83743fc109097141fd2fac436f9138a3383183"
+    },
+    "entities/locations/therons-commercial-estate.md": {
+      "before_sha256": "400d7d3a4b5f6f3b0d71587e7eebc72d02c11355f456764813f21627d52b7f25",
+      "after_sha256": "0cea03c4c538377b55a9b02f4beb7ee8d2123b1ce654fe711d488a4127b6e5e8"
+    },
+    "entities/mechanics/draconic-lineage-codex.md": {
+      "before_sha256": "da595b803330a0edcb0ebb21dfd69890ddf8ae3a4b498a948b80ace46458cfc0",
+      "after_sha256": "3147604582c2e2e1f0971ded9f56b72aed88cdf28378c2a219cea1fb5ad32977"
+    },
+    "entities/mechanics/independent-assignments.md": {
+      "before_sha256": "b909f34c120f157bea18c00ddc0c0ebb9cfaa7c54fa083fc79e06702a97c45a5",
+      "after_sha256": "2c84ba8507c2feb4d265b4aebe3b7eeed0a2817a509701548b577420fc5e2744"
+    },
+    "entities/mechanics/main-quest-map.md": {
+      "before_sha256": "0999d36ae4d94bedc99cd72d8836375f74f4642b8de7805959047bbc84ad9f58",
+      "after_sha256": "43c26b38d584e42470ebf8d5569c11a1ff034f4a009d9de427035b361360a927"
+    },
+    "entities/mechanics/party-finances.md": {
+      "before_sha256": "a2acb03e90b8b512ea244e678b9f5cc064b380c5057a113a0bf401979065f456",
+      "after_sha256": "05ce86f6b5b1eeb03d2d60f5ba371438977d3a345cbde4c7dfdc4386af85d984"
+    },
+    "entities/mechanics/sovereign-combat-combinations.md": {
+      "before_sha256": "a2637e6bf760d875c70bb1be2b9c870dd4789cdbc6e6c6d80d6dd6ffa2b62499",
+      "after_sha256": "fa4381126a16dec5539c2bde9084d6f9bb5d7dc1fa089a4aef07870dae2fbf07"
+    },
+    "entities/mechanics/sovereign-commercial-and-naval-register.md": {
+      "before_sha256": "72583640e5f27f3d266f66fe7d71a8c4a6952cd5f3fc9b0700fa47d7e41ce1a7",
+      "after_sha256": "524ede20e1e01608c57173c692dd11f92c858a6fc15a96cce2464dcd31542a4a"
+    },
+    "entities/mechanics/sovereign-godforge.md": {
+      "before_sha256": "f1c002f7c1349984301285420a32cdfacb93aeb0f7bc6300272fd43aa8838784",
+      "after_sha256": "0ac98b16cd3fa45af86e8d8737cf2682933ef8fe3abae58a31e7f170659951d7"
+    },
+    "entities/mechanics/theron-abilities.md": {
+      "before_sha256": "d155347ae98568ae067fa8d8c58bbd706588d0d81a01956897996107a9bd15f9",
+      "after_sha256": "210e745a4ec3bafaf68424775808b2246498d7b46f639f03776f9609e1ecd181"
+    },
+    "entities/mechanics/theron-skills.md": {
+      "before_sha256": "bc29ba070ff203c183fbb8e513f40f6489fee93dfdde248b0dd3757aab351494",
+      "after_sha256": "5f021dd38e13d74a4f5623e2436dd01d0ecf3a4947d4073d73bb70e568a05229"
+    },
+    "entities/mechanics/theron-spells.md": {
+      "before_sha256": "0c92cf64b478632cf664ee386a4cad6fc8eba3d2d662d8ee5c93e6da6d469b72",
+      "after_sha256": "85943dc3f3f7f9c0c9bf4cd58a27a01dc5a1cfdb8d21e12e45437f68822daa0b"
+    },
+    "entities/mechanics/world-geography.md": {
+      "before_sha256": "897cb97d59c3e583d3b790c4a0919a27441b6b6e2a4118a7255ff83c9203a5f6",
+      "after_sha256": "6f8718ce7f099b03b26ddccfb5ad6d65184ce2435a89da3c34c9dfd0275c78b4"
+    },
+    "entities/quests/operation-sovereign-unknown.md": {
+      "before_sha256": "5663ef0c9979fc0c5ed206a707f43c6947c70cdde16a1ef30dda8a9798f897be",
+      "after_sha256": "fbc2b8efaad054ab6c47321d23adf6bdb734093375b45b99135781ba4aea4868"
+    },
+    "entities/quests/twin-sword-origin.md": {
+      "before_sha256": "5451b16ecdc1b689cdb6a07ab5d49e973e171a5f637f1033e112742116133ca5",
+      "after_sha256": "db6baf8869196d927ede4f7c6b365fa5eaec47e0389b0b00a176bfcded2e41d3"
+    },
+    "index.json": {
+      "before_sha256": "9a6b94c67517b38fc03a8f2b590240dcf198a5eca498eef28493d243d71d8bb9",
+      "after_sha256": "a416d85a4d09b42cabd57b17c46c8d69587b573188c46edec44aa2ae38937802"
+    },
+    "scripts/economy.py": {
+      "before_sha256": "1792d41707b2a701f271d588085599bc8243ab663a595d4ec22f1e12c973b1d5",
+      "after_sha256": "0547b757f87304e49e9de66fffdfb2198008b6ac28a21a1542eb6cb8f4cbee81"
+    },
+    "scripts/finance_v3.py": {
+      "before_sha256": "9648cb7a148e86cec2bd2d66bdf43d239da8057c2a680979123ada444bf3159c",
+      "after_sha256": "d1a3f489ebcc63ac0bad1636fbfde3a8e980214ca96850ecda3bd47b401c5ea8"
+    },
+    "scripts/gm_dashboard.py": {
+      "before_sha256": "6752bfe3044358a3b24740e4d5b9ab7a2827baa632c2dd20a46383cbde705566",
+      "after_sha256": "67988243f4fead6c77000df872587041fb1d42acac33e9d67bfd9a7bce06c588"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "abc12f6721b1f3c95b20b0a8131544d4582f7f30a9cddf2231f89d6242fe8efa",
+      "after_sha256": "ef50c88871bc30db9f73f56d8bde906a05b3872d2ff202c8d8e6de9c88d14271"
+    },
+    "scripts/travel.py": {
+      "before_sha256": "5255e4785e93b69a96fcbf087dc8201c1b1b92a24c23508c2cadcfd1b3d24550",
+      "after_sha256": "8d4d42e7f6eb84dee7d766a5e9895b76baedfc6c7013d93a1fd266270bddd613"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "d8727fecc23a6bb95b15a19dc27452077f08e61b7129f66ea4b439600546e691",
+      "after_sha256": "e7e6e5d40b9b532a6bb4f7f202aa51dc9537a16fffd3d6d3616252099357da4e"
+    },
+    "state/checkpoint.json": {
+      "before_sha256": "9ecbab3ac40394cb21858221ef951b5d04702ba12e1aac8901f90d1b4d4f2742",
+      "after_sha256": "ffabbf080ba12d7b014a9ae7948a6dbf9599ebb2fb438daceae2b426889f083e"
+    },
+    "state/finance-ledger.json": {
+      "before_sha256": "c60575752fb06a9381c6ebda6dc1efed76404a954c4a90a2aa16b55507885123",
+      "after_sha256": "590f61ec6ae21d1d5d3e529f9ba88c2d60072657dea023470a2555fe33528c67"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "c5d634accbe0e5f1b0e9c7e1b966821c00262f820e9c375d1e99b8dbd1142da3",
+      "after_sha256": "db91096352678f6df484b3955213fe0e6d88d6951324078dab55b54ec8a94a8b"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "22dccd10072cfe77dbe0dbfdd50f89ec63feeb6f1a363f1dd2892bfcbce7c8a6",
+      "after_sha256": "a567c6404c5d82dc99e9ea47811ea921e8a84d16c94e96c7ffd6cab0b92dccd1"
+    }
+  }
+}

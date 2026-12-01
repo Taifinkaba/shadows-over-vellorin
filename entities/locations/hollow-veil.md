@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -14,6 +15,12 @@ source_refs:
 - archive/legacy-modules/codex/11-v1-5-final-cross-session-verification-audit-out-of-world-no-gamep.md
 - archive/session-handoffs/year847-day153-user-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Theron crossed the boundary on Year 859 Day 74 and returned to the original side on Day 253. Vaeltharion remains the voluntary guardian of seven protective anchors. See the [played expedition](../mechanics/hollow-veil-expedition-register.md) and the distinct [Worldroot transit](../mechanics/worldroot-transit.md).
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

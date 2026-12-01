@@ -1,15 +1,15 @@
 {
-  "schema_version": 12,
+  "schema_version": 13,
   "as_of": {
-    "date": "Year 859 Day 74",
-    "annual_day": 74,
+    "date": "Year 860 Day 60",
+    "annual_day": 60,
     "season": null,
-    "time": "10:00",
-    "location": "Hollow Veil Boundary, Mount Vaelspire",
+    "time": "16:45",
+    "location": "Worldroot — Equilibrium Sanctuary",
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year859-day74-beyond-the-veil.md",
-  "qualification": "Documented domestic window reconciles to the supplied pre-festival balance. No fabricated bridge to Day 173.",
+  "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+  "qualification": "Approved controlled cash window reconciles to the Year 859 Day 74 opening. Older settlements and cash gaps remain unverified.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,24 +18,21 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 859 Day 74",
-      "annual_day": 74,
+      "date": "Year 860 Day 60",
+      "annual_day": 60,
       "season": null,
-      "time": "10:00",
-      "location": "Hollow Veil Boundary, Mount Vaelspire",
+      "time": "16:45",
+      "location": "Worldroot — Equilibrium Sanctuary",
       "session_status": "ENDED"
     },
-    "total_cp": 137941300,
-    "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
+    "total_cp": 65505300,
+    "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
     "classification": "REPORTED PLAYED ENDPOINT"
   },
   "bridge": {
-    "opening_cp": 147662300,
-    "post_festival_cp": 155076300,
-    "closing_cp": 137941300,
-    "net_change_cp": -9721000,
-    "prior_implemented_total_cp": 191564300,
-    "prior_bridge_verified": false
+    "opening_cp": 137941300,
+    "closing_cp": 65505300,
+    "net_change_cp": -72436000
   },
   "account_verifications": [],
   "transactions": [
@@ -3794,12 +3791,132 @@
       "account_id": null,
       "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md",
       "advance": false
+    },
+    {
+      "id": "year860-day60-frontier-development",
+      "name": "Frontier development",
+      "event": "year860-day60-reconciliation",
+      "category": "frontier-development",
+      "amount_cp": 4800000,
+      "cash_effect_cp": -4800000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-godforge-development",
+      "name": "Godforge development",
+      "event": "year860-day60-reconciliation",
+      "category": "godforge-development",
+      "amount_cp": 12600000,
+      "cash_effect_cp": -12600000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-eclipse-i-construction",
+      "name": "Eclipse i construction",
+      "event": "year860-day60-reconciliation",
+      "category": "eclipse-i-construction",
+      "amount_cp": 7200000,
+      "cash_effect_cp": -7200000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-apex-godforge",
+      "name": "Apex godforge",
+      "event": "year860-day60-reconciliation",
+      "category": "apex-godforge",
+      "amount_cp": 20000000,
+      "cash_effect_cp": -20000000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-year859-festival-revenue",
+      "name": "Year859 festival revenue",
+      "event": "year860-day60-reconciliation",
+      "category": "year859-festival-revenue",
+      "amount_cp": 15344000,
+      "cash_effect_cp": 15344000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-year859-festival-expenses",
+      "name": "Year859 festival expenses",
+      "event": "year860-day60-reconciliation",
+      "category": "year859-festival-expenses",
+      "amount_cp": 6380000,
+      "cash_effect_cp": -6380000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-ascension-program",
+      "name": "Ascension program",
+      "event": "year860-day60-reconciliation",
+      "category": "ascension-program",
+      "amount_cp": 29400000,
+      "cash_effect_cp": -29400000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
+    },
+    {
+      "id": "year860-day60-gravity-skyfleet",
+      "name": "Gravity skyfleet",
+      "event": "year860-day60-reconciliation",
+      "category": "gravity-skyfleet",
+      "amount_cp": 7400000,
+      "cash_effect_cp": -7400000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": null,
+      "source_ref": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+      "advance": false
     }
   ],
   "controlled_cash": {
-    "total_cp": 137941300,
+    "total_cp": 65505300,
     "accounts": [],
-    "allocation_status": "Domestic cash reconciled through this supplied window; earlier bridge and other subaccounts unverified. Purse is included."
+    "allocation_status": "Controlled treasury reconciled through the supplied window, including the purse; older subaccounts unverified."
   },
   "commitments": {
     "expansion_committed_cp": null,
@@ -3963,7 +4080,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year857-day173-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year859-day74-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -4063,5 +4180,66 @@
     "ordinary_profit": 45950,
     "reference_surplus": 28150,
     "posted": false
+  },
+  "year860_domestic_allocations_cp": {
+    "protected_reserves": 14550000,
+    "healing_springs_commitment": 2000000,
+    "uncommitted_including_purse": 48955300,
+    "personal_purse": 151000,
+    "uncommitted_excluding_purse": 48804300
+  },
+  "year860_internal_transfers": [
+    {
+      "id": "year859-dragon-champion-prize",
+      "amount_cp": 10000,
+      "cash_effect_cp": 0
+    },
+    {
+      "id": "year859-adventurer-champion-prize",
+      "amount_cp": 10000,
+      "cash_effect_cp": 0
+    }
+  ],
+  "year860_foreign_account": {
+    "currency": "AC",
+    "last_approved_amount": 18600,
+    "combined_with_domestic": false,
+    "latest_settlement_verified": false
+  },
+  "year860_cost_breakdowns_cp": {
+    "eclipse-i-construction": {
+      "Construction": 4200000,
+      "Spirit housing": 1200000,
+      "Levitation": 600000,
+      "Harness": 200000,
+      "Anti-Void systems": 600000,
+      "Supplies": 400000
+    },
+    "apex-godforge": {
+      "Black blade": 2400000,
+      "White blade": 2400000,
+      "Nexus": 3200000,
+      "Eclipse": 3000000,
+      "Regalia": 3800000,
+      "Vault": 2200000,
+      "Astraea": 1200000,
+      "Glaciera": 1000000,
+      "Coordination systems": 800000
+    },
+    "ascension-program": {
+      "regalia-viii": 6500000,
+      "nexus-xviii": 4800000,
+      "eclipse-iii": 4500000,
+      "black-runeblade-viii": 3500000,
+      "white-runeblade-viii": 3500000,
+      "fourfold-network": 1800000,
+      "personal-ascension-research": 2200000,
+      "infinite-vault-iv": 2600000
+    },
+    "gravity-skyfleet": {
+      "vessel-construction": 5400000,
+      "cargo-systems": 1200000,
+      "logistics-infrastructure": 800000
+    }
   }
 }

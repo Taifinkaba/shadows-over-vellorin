@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day52.md
@@ -11,6 +12,22 @@ source_refs:
 - changes/chronicles/year848-suncrest262-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Capacity: 60,000 MP.
+
+Direct recharge: 4,000 MP/hour under sufficient ambient conditions.
+
+Emergency transfer: Up to 240 MP/exchange.
+
+Resident spirit: Caelrix.
+
+New functions include chronal targeting, enhanced regulation, expanded protection and restoration prioritization.
+
+Preserve previously approved functions and spell tariffs.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

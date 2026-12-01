@@ -4,9 +4,52 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+### Days298–352 — Eternal Worldroot Godforge
+
+Regalia VII.
+
+Nexus XVII.
+
+Eclipse II.
+
+Black and White Runeblades VII.
+
+Infinite Vault III.
+
+Four-weapon spirit coordination and martial arts development.
+
+These configurations are historical predecessors to the current Ascension equipment.
+
+### Ascension engineering
+
+All eight projects completed or funded within their authorized scopes.
+
+| Project | GP |
+|---|---:|
+| Regalia VIII | 65,000 |
+| Nexus XVIII | 48,000 |
+| Eclipse III | 45,000 |
+| Black Runeblade VIII | 35,000 |
+| White Runeblade VIII | 35,000 |
+| Fourfold Combat Network | 18,000 |
+| Personal Ascension research | 22,000 |
+| Infinite Vault IV | 26,000 |
+| Total | 294,000 |
+
+Exact consumed stock quantities and remaining inventory require reconciliation.
+
+Do not automatically reproduce consumed materials as available salvage.
+
+Exact material consumption and residual inventory are unresolved.
+
+## Earlier and standing records
 
 # Sovereign Godforge
 

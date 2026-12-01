@@ -4,6 +4,7 @@ type: items
 status: gm-secret-locked
 visibility: gm-secret
 source_refs:
+  - changes/chronicles/year860-day60-worldroot-equilibrium.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
@@ -16,6 +17,59 @@ source_refs:
   - "archive/legacy-modules/world/08-8-the-two-swords-origin-dossier.md"
   - "archive/legacy-modules/codex/09-v1-3-reconciliation-and-dm-operating-rules-approved-day-46-pause-.md"
 ---
+
+## Year 860 Day 60 adoption
+
+Original smith: Gareth Vaelwright.
+
+Original donor: Iskalyth.
+
+Damage: 2d8+18.
+
+Mana capacity: 3,000 MP.
+
+Remote range: 250 meters.
+
+Alignment: Reflection Frost.
+
+Functions:
+
+- Controlled force redirection.
+- Reflection-resistant edge.
+- Paired synchronization.
+- Original core awakening Stage I.
+
+### Partial original-core awakening
+
+Both blades achieved Stage I awakening.
+
+Bearer recognition accepted.
+
+Paired resonance 5/5.
+
+Guardian-Reflection Covenant 5/5.
+
+Remaining original dormant functions remain locked.
+
+| Ability | Cost | Mastery |
+|---|---|---:|
+| Guardian's Absolute Foundation | 150 Black blade MP | 1/5 |
+| Reflection's Infinite Path | 150 White blade MP | 1/5 |
+| Equilibrium Dominion | 200 MP from each blade | 1/5 |
+
+Guardian's Absolute Foundation reinforces a selected structure or magical formation.
+
+Reflection's Infinite Path divides and redirects compatible force through controlled trajectories.
+
+Equilibrium Dominion coordinates both effects within a localized field.
+
+All require suitable conditions and resistance resolution.
+
+Names do not grant infinite capacity or absolute immunity.
+
+No automatic weapon damage or reservoir increase from awakening.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

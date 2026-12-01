@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class BeyondTheVeilTests(unittest.TestCase):
     def test_checkpoint_rejects_unsupported_progress_and_defense(self):
-        state = read_json(ROOT / 'state/checkpoint.json')
+        state = read_json(ROOT / 'archive/checkpoints/year859-day74.json')
         for mutate in (
             lambda entry: entry['provenance']['boundary'].update(crossed=True),
             lambda entry: entry['theron'].update(level=14),
@@ -22,8 +22,8 @@ class BeyondTheVeilTests(unittest.TestCase):
                 session_beyond.validate_checkpoint(ROOT, modified)
 
     def test_finances_reject_posting_an_internal_or_unverified_movement(self):
-        state = read_json(ROOT / 'state/checkpoint.json')
-        ledger = read_json(ROOT / 'state/finance-ledger.json')
+        state = read_json(ROOT / 'archive/checkpoints/year859-day74.json')
+        ledger = read_json(ROOT / 'archive/checkpoints/year859-day74-finance-ledger.json')
         for mutate in (
             lambda entry: entry['year859_internal_transfers'][0].update(cash_effect_cp=-10000),
             lambda entry: entry['bridge'].update(prior_bridge_verified=True),

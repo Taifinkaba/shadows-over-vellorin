@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -17,6 +18,67 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+DSI remains physically separate from Theron's commercial estate.
+
+Visits require travel.
+
+Independent academy administration, students, recruitment, training, equipment development and Guild missions continue.
+
+Tithe: 25% of eligible student net mission earnings.
+
+Student and academy funds remain separate from Theron's treasury.
+
+Known senior classifications:
+
+| Individual | Dragon Slayer status |
+|---|---|
+| Maeryn | S rank, DS Level33 |
+| Elias Renn | A rank, DS Level28 |
+| Kaela | A rank, DS Level28 |
+| Riven Ashford | E rank, DS Level8 |
+
+Do not confuse Dragon Slayer levels with general adventurer levels.
+
+Maeryn's last verified general level remains separate.
+
+Preserve original donor uncertainties for Maeryn and Riven.
+
+Maeryn demonstrated sustained True Dragon Force and advanced martial adaptation.
+
+Use existing transformation rules for bonus health, damage reduction, temporary attributes, endurance and metabolic consumption.
+
+New academy courses:
+
+- Anti-Spatial Combat.
+- Magical Formation Warfare.
+- Multiple-Affinity Coordination.
+- Dragon Force Endurance.
+- Countermagic and Energy Redirection.
+- Independent Combat Judgment.
+- Gravity Magic elective.
+
+Development divisions:
+
+- Draconic Evolution.
+- Multiple-Essence research.
+- Ancient Dragon Studies.
+
+Elias requires mental composure and illusion-detection training.
+
+Kaela requires spatial awareness and reaction-speed development.
+
+Riven requires mobility and reinforcement development.
+
+Maeryn requires advanced multi-discipline counters and formation leadership.
+
+Remaining student assessments and mission reports require individual records.
+
+No unearned promotions.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -20,6 +21,12 @@ source_refs:
 - entities/locations/hollow-veil.md
 - changes/chronicles/phase2-02-settlement-approval.md
 ---
+
+## Year 860 Day 60 adoption
+
+The [expedition register](hollow-veil-expedition-register.md) and [Worldroot transit](worldroot-transit.md) distinguish surveyed sites, authenticated gateways and unexplored destinations.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 
@@ -736,6 +743,134 @@ The following single JSON block owns directory membership and containment edges.
           ]
         }
       ]
+    },
+    {
+      "id": "worldroot",
+      "kind": "realm",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "equilibrium-sanctuary",
+      "kind": "sanctuary",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "worldroot",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sovereign-frontier",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "aetherion-institute",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "aetherion",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aetherion-grand-transit-city",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "aetherion",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elaris",
+      "kind": "realm",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "first-citadel",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "worldroot",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primordial-forge",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "worldroot",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancestral-dragon-grounds",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "worldroot",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forbidden-canopy",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "worldroot",
+          "classification": "CONFIRMED CANON",
+          "source_refs": [
+            "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aetherion",
+      "kind": "realm",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "silent-stars-sanctuary",
+      "kind": "sanctuary",
+      "classification": "CONFIRMED CANON",
+      "parents": []
     }
   ]
 }

@@ -5007,6 +5007,534 @@
         "year859",
         "beyond-the-veil"
       ]
+    },
+    {
+      "id": "sovereign-eclipse",
+      "type": "items",
+      "title": "Sovereign Eclipse",
+      "path": "entities/items/sovereign-eclipse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "fourfold-combat-network",
+      "type": "mechanics",
+      "title": "Fourfold Combat Network",
+      "path": "entities/mechanics/fourfold-combat-network.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "false-dragon-transformation",
+      "type": "mechanics",
+      "title": "False Dragon transformation",
+      "path": "entities/mechanics/false-dragon-transformation.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "sovereign-staff-spell-registry",
+      "type": "mechanics",
+      "title": "Sovereign staff spells",
+      "path": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "personal-air-gravity-magic",
+      "type": "mechanics",
+      "title": "Personal Air and Gravity Magic",
+      "path": "entities/mechanics/personal-air-gravity-magic.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "anti-dragon-magical-research",
+      "type": "mechanics",
+      "title": "Anti-dragon magical research",
+      "path": "entities/mechanics/anti-dragon-magical-research.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "guardian-reflection-magic",
+      "type": "mechanics",
+      "title": "Guardian and Reflection Magic",
+      "path": "entities/mechanics/guardian-reflection-magic.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "grand-festival-of-dragons-year859",
+      "type": "mechanics",
+      "title": "Year 859 Grand Festival of Dragons",
+      "path": "entities/mechanics/grand-festival-of-dragons-year859.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hollow-veil-expedition-register",
+      "type": "mechanics",
+      "title": "Hollow Veil expedition register",
+      "path": "entities/mechanics/hollow-veil-expedition-register.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "worldroot-transit",
+      "type": "mechanics",
+      "title": "Worldroot transit",
+      "path": "entities/mechanics/worldroot-transit.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "sovereign-frontier",
+      "type": "locations",
+      "title": "Sovereign Frontier",
+      "path": "entities/locations/sovereign-frontier.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "aetherion-institute",
+      "type": "locations",
+      "title": "Aetherion Institute",
+      "path": "entities/locations/aetherion-institute.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "aetherion-grand-transit-city",
+      "type": "locations",
+      "title": "Grand Transit City",
+      "path": "entities/locations/aetherion-grand-transit-city.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "elaris",
+      "type": "locations",
+      "title": "Elaris",
+      "path": "entities/locations/elaris.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "worldroot",
+      "type": "locations",
+      "title": "Worldroot",
+      "path": "entities/locations/worldroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "equilibrium-sanctuary",
+      "type": "locations",
+      "title": "Equilibrium Sanctuary",
+      "path": "entities/locations/equilibrium-sanctuary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "first-citadel",
+      "type": "locations",
+      "title": "The First Citadel",
+      "path": "entities/locations/first-citadel.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "primordial-forge",
+      "type": "locations",
+      "title": "The Primordial Forge",
+      "path": "entities/locations/primordial-forge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "ancestral-dragon-grounds",
+      "type": "locations",
+      "title": "The Ancestral Dragon Grounds",
+      "path": "entities/locations/ancestral-dragon-grounds.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "forbidden-canopy",
+      "type": "locations",
+      "title": "The Forbidden Canopy",
+      "path": "entities/locations/forbidden-canopy.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "operation-apex-worldroot",
+      "type": "quests",
+      "title": "Operation Apex Worldroot",
+      "path": "entities/quests/operation-apex-worldroot.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "serathiel-vaenor",
+      "type": "characters",
+      "title": "Serathiel Vaenor",
+      "path": "entities/characters/serathiel-vaenor.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "aelith-vaenor",
+      "type": "characters",
+      "title": "Aelith Vaenor",
+      "path": "entities/characters/aelith-vaenor.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "elder-vaessara",
+      "type": "characters",
+      "title": "Elder Vaessara",
+      "path": "entities/characters/elder-vaessara.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "vaelor-thalannis",
+      "type": "characters",
+      "title": "Vaelor Thalannis",
+      "path": "entities/characters/vaelor-thalannis.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "elyssandra-thalor",
+      "type": "characters",
+      "title": "Elyssandra Thalor",
+      "path": "entities/characters/elyssandra-thalor.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "orathen",
+      "type": "characters",
+      "title": "Orathen",
+      "path": "entities/characters/orathen.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "nyxara",
+      "type": "characters",
+      "title": "Nyxara",
+      "path": "entities/characters/nyxara.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv001",
+      "type": "creatures",
+      "title": "Mana Devourer",
+      "path": "entities/creatures/hv001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv002",
+      "type": "creatures",
+      "title": "Gravitational Leviathan",
+      "path": "entities/creatures/hv002.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv003",
+      "type": "creatures",
+      "title": "Colossus",
+      "path": "entities/creatures/hv003.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv004",
+      "type": "creatures",
+      "title": "Celestial Rift Predator",
+      "path": "entities/creatures/hv004.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv005",
+      "type": "creatures",
+      "title": "Sovereign Rift Behemoth",
+      "path": "entities/creatures/hv005.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "hv006",
+      "type": "creatures",
+      "title": "Abyssal Sovereign",
+      "path": "entities/creatures/hv006.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "guardian-construct",
+      "type": "creatures",
+      "title": "Guardian Construct",
+      "path": "entities/creatures/guardian-construct.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "reflection-construct",
+      "type": "creatures",
+      "title": "Reflection Construct",
+      "path": "entities/creatures/reflection-construct.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "aetherion-civic-administration",
+      "type": "factions",
+      "title": "Aetherion civic administration",
+      "path": "entities/factions/aetherion-civic-administration.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "elarian-enclave",
+      "type": "factions",
+      "title": "Elarian Enclave",
+      "path": "entities/factions/elarian-enclave.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "darius-stoneheart",
+      "type": "characters",
+      "title": "Darius Stoneheart",
+      "path": "entities/characters/darius-stoneheart.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "selene-nightwhisper",
+      "type": "characters",
+      "title": "Selene Nightwhisper",
+      "path": "entities/characters/selene-nightwhisper.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "gorath-ironbane",
+      "type": "characters",
+      "title": "Gorath Ironbane",
+      "path": "entities/characters/gorath-ironbane.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "vaelorian-starweaver",
+      "type": "characters",
+      "title": "Vaelorian Starweaver",
+      "path": "entities/characters/vaelorian-starweaver.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "silent-stars-sanctuary",
+      "type": "locations",
+      "title": "Silent Stars sanctuary",
+      "path": "entities/locations/silent-stars-sanctuary.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
+    },
+    {
+      "id": "aetherion",
+      "type": "locations",
+      "title": "Aetherion",
+      "path": "entities/locations/aetherion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year860",
+        "worldroot"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

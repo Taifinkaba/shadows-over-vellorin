@@ -4,9 +4,28 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Capacity: 20,000 MP.
+
+Internal volume: 400,000 cubic feet.
+
+Weight capacity: 2,000 tons.
+
+Preserve secure compartments, specimen isolation and combat retrieval functions.
+
+Living storage prohibited.
+
+Do not assume unlimited access speed, unlimited cargo aperture or unrestricted nesting.
+
+Actual occupancy and material inventory remain pending reconciliation.
+
+## Earlier and standing records
 
 # Sovereign Infinite Vault I
 

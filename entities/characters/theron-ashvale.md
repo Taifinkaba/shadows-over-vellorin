@@ -4,33 +4,34 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 859 Day 74"
-  time: "10:00"
-  location: "Hollow Veil Boundary, Mount Vaelspire"
+  date: "Year 860 Day 60"
+  time: "16:45"
+  location: "Worldroot — Equilibrium Sanctuary"
   status: "ENDED"
-  theron.hp: 124
-  theron.hp_max: 124
-  theron.mp: 460
-  theron.mp_max: 460
-  theron.defense: 46
+  theron.hp: 148
+  theron.hp_max: 148
+  theron.mp: 1200
+  theron.mp_max: 1200
+  theron.defense: 52
   theron.rank: "S+"
-  theron.level: 13
+  theron.level: 15
   theron.str: 20
   theron.dex: 20
-  theron.con: 20
-  theron.int: 24
+  theron.con: 22
+  theron.int: 26
   theron.wis: 20
   theron.cha: 20
   theron.unspent_attributes: 0
-  resources.equipped_defense: 90
+  resources.equipped_defense: 186
   resources.bracers_defense_bonus: null
-  resources.staff_mp: 16000
-  resources.staff_mp_max: 16000
+  resources.staff_mp: 60000
+  resources.staff_mp_max: 60000
   resources.wagon_mp: null
   resources.wagon_mp_max: 60
   resources.chronos_eye_locked: true
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -53,6 +54,109 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 ---
+
+## Year 860 Day 60 adoption
+
+### Theron Ashvale
+
+Aliases:
+
+- Blackscale
+- The False Dragon
+- Equilibrium Bearer
+
+These identities refer to the same individual.
+
+Self-proclaimed Apex of all kind is a personal declaration, not an independently proven universal power ranking.
+
+Ancestry: Elf.
+
+Gender: Male.
+
+Height: 5 feet 5 inches.
+
+Reference weight: 400 pounds.
+
+Physique: Heavyset and broad-bodied.
+
+Class: Battlemage and Advanced Runecrafter.
+
+Guild rank: S+.
+
+General level: 15.
+
+### Permanent attributes
+
+| Attribute | Value |
+|---|---:|
+| STR | 20 |
+| DEX | 20 |
+| CON | 22 |
+| INT | 26 |
+| WIS | 20 |
+| CHA | 20 |
+
+Unspent attribute points: 0.
+
+The player explicitly allocated four available points: CON +2 and INT +2. No campaign time was consumed by allocation.
+
+### Current resources
+
+| Resource | Current | Maximum |
+|---|---:|---:|
+| HP | 148 | 148 |
+| Personal MP | 1,200 | 1,200 |
+| Sovereign Nexus XVIII | 60,000 | 60,000 |
+| Sovereign Eclipse III | 60,000 | 60,000 |
+| Black Runeblade VIII | 3,000 | 3,000 |
+| White Runeblade VIII | 3,000 | 3,000 |
+| Infinite Vault IV | 20,000 | 20,000 |
+
+Natural DEF: 52.
+
+Equipped DEF: 186.
+
+Ascendant natural DEF: 77.
+
+Ascendant equipped DEF: 211.
+
+Transformation inactive at closing.
+
+Mana suppression active by default following deliberate release and subsequent recovery periods.
+
+Physical condition: Excellent.
+
+Mental condition: Excellent.
+
+Chronos Eye: Locked.
+
+Dragon Slayer initiation: Not undertaken.
+
+Theron does not possess biological Dragon Slayer scales, lineage transformation or genuine dragon transformation.
+
+### Advancement provenance
+
+Repository starting endpoint: Level 13, HP124, MP460.
+
+Level 14 awarded following Year859 Day259 Grand Council.
+
+Level 15 awarded following Year860 Day1 assessment.
+
+Each of these two advancements awarded:
+
+- +4 maximum HP.
+- +10 maximum personal MP.
+- Two attribute points.
+
+Internal body reinforcement subsequently awarded +16 HP and +6 natural DEF.
+
+Level 13 historical rewards remain unresolved. Do not award them again without reconciliation.
+
+No additional numerical CON or INT resource conversion was approved.
+
+The session ended at Worldroot — Equilibrium Sanctuary.
+
+## Earlier and standing records
 
 ## Year 859 Day 74 adoption
 
@@ -382,22 +486,24 @@ character_sheet:
   name: Theron Ashvale / Blackscale
   aliases:
   - Blackscale
+  - The False Dragon
+  - Equilibrium Bearer
   ancestry: Elf
   sex: Male
   age: 25
-  role: Battlemage, runecrafter and Eighth Witness
+  role: Battlemage, advanced runecrafter and Eighth Witness
   rank: S+
-  level: 13
-  hp: 124
-  hp_max: 124
-  mp: 460
-  mp_max: 460
-  defense: 46
-  equipped_defense: 90
+  level: 15
+  hp: 148
+  hp_max: 148
+  mp: 1200
+  mp_max: 1200
+  defense: 52
+  equipped_defense: 186
   str: 20
   dex: 20
-  con: 20
-  int: 24
+  con: 22
+  int: 26
   wis: 20
   cha: 20
   unspent_attributes: 0
@@ -420,11 +526,12 @@ character_sheet:
   - Chronos Eye approximately 19%, locked
   - Dragon Slayer locked
   equipment:
-  - Sovereign Nexus XV
-  - Sovereign Regalia V
-  - Black Runeblade V
-  - White Runeblade V
-  - Sovereign Infinite Vault I
+  - Sovereign Regalia VIII
+  - Sovereign Nexus XVIII
+  - Sovereign Eclipse III
+  - Black Runeblade VIII
+  - White Runeblade VIII
+  - Sovereign Infinite Vault IV
   mount: null
   personal_cash: null
   relationships:
@@ -433,10 +540,9 @@ character_sheet:
     uncle: caelan-ashvale
     bonded_wolf: shade
     mother: therons-mother
-  assessment: Level 13 held at closing. Outstanding rewards under reconciliation. Level
-    14 unawarded.
-  recorded_context: Year 859 Day 74 at 10:00 AM. Ended at Hollow Veil Boundary, original
-    side. Cross-boundary return uncertified.
+  assessment: Level 15. Level 13 reward provenance unresolved.
+  recorded_context: Day 60 at Equilibrium Sanctuary. Transformation inactive; mana
+    suppression active.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
@@ -466,6 +572,7 @@ character_sheet:
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year860-day60-worldroot-equilibrium.md
   - changes/chronicles/year859-day74-beyond-the-veil.md
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
@@ -484,24 +591,65 @@ character_sheet:
   - entities/mechanics/theron-abilities.md
   - entities/mechanics/theron-spells.md
   character_design_profile:
-    classification: Prospective character design; use recorded facts wherever they exist
+    classification: Prospective character design; use recorded facts wherever they
+      exist
     apparent_age_for_art: 25
     presentation_for_art: Male
     visual_ancestry_or_form: Elf
-    appearance: short, very heavyset male elf with established Blackscale portrait features
-    wardrobe_and_props: player-card outfit with Sovereign Nexus as an optional posed prop
-    character_motivation: Wants the Ashvale evidence followed while preserving player choice.
+    appearance: short, very heavyset male elf with established Blackscale portrait
+      features
+    wardrobe_and_props: player-card outfit with Sovereign Nexus as an optional posed
+      prop
+    character_motivation: Wants the Ashvale evidence followed while preserving player
+      choice.
     practice_and_professional_skills:
     - runecrafting
     - disciplined battlemagic
-    magic_and_healing: Personal mana pool recorded at 410 MP maximum. Use the recorded spells and certifications
-      where listed.
+    magic_and_healing: Personal mana pool recorded at 410 MP maximum. Use the recorded
+      spells and certifications where listed.
     abilities_and_techniques:
-    - Use the established spell and ability registers for runecrafting, battlemagic and healing.
+    - Use the established spell and ability registers for runecrafting, battlemagic
+      and healing.
     portrait_reference: artwork/player-cards/theron-ashvale.png
-  image_generator_prompt: Use the approved Theron Ashvale / Blackscale player-card face in artwork/player-cards/theron-ashvale.png, height and
-    distinctive heavyset build, 5 ft 5 in and about 400 lb. Depict the Blackscale Sovereign
-    Regalia Mark II with functional black dragon-scale plates, blackened silver, dark
-    crimson lining, frost-blue runes and hood. Full body, optional established black
-    dragon mask, Sovereign Nexus XII and paired Runeblades. No automatic draconic transformation.
+  image_generator_prompt: Use the approved Theron Ashvale / Blackscale player-card
+    face in artwork/player-cards/theron-ashvale.png, height and distinctive heavyset
+    build, 5 ft 5 in and about 400 lb. Depict the Blackscale Sovereign Regalia Mark
+    II with functional black dragon-scale plates, blackened silver, dark crimson lining,
+    frost-blue runes and hood. Full body, optional established black dragon mask,
+    Sovereign Nexus XII and paired Runeblades. No automatic draconic transformation.
+  resource_snapshot:
+    equipped_defense: 186
+    bracers_defense_bonus: null
+    staff_mp: 60000
+    staff_mp_max: 60000
+    wagon_mp: null
+    wagon_mp_max: 60
+    chronos_eye_locked: true
+    dragon_slayer_locked: true
+    refitted_wagon_mana:
+      vanguard-wagon:
+        current: null
+        max: 120
+      ashvale-wagon:
+        current: null
+        max: 80
+    aux_mana:
+      sovereign-eclipse:
+        current: 60000
+        max: 60000
+      black-runeblade:
+        current: 3000
+        max: 3000
+      white-runeblade:
+        current: 3000
+        max: 3000
+      sovereign-infinite-vault-i:
+        current: 20000
+        max: 20000
+      sovereign-heart-ii:
+        current: null
+        max: 250
+    equipped_defense_contributions:
+      sovereign-regalia-viii: 134
+    with_frostguard_bracers_and_night_sovereign: null
 ```

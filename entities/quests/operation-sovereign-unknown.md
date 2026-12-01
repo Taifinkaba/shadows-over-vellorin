@@ -4,9 +4,24 @@ type: quests
 status: active
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - archive/session-handoffs/year859-day74-player-handoff.txt
 ---
+
+## Year 860 Day 60 adoption
+
+Theron crossed, established the initial outpost, and completed return to the original side. See the [expedition record](../mechanics/hollow-veil-expedition-register.md). Further operations are tracked separately.
+
+```current-boundary-status
+{
+  "crossed": true,
+  "original_side_return_completed": true,
+  "protective_anchors": 7
+}
+```
+
+## Historical departure record — Year 859 Day 74, 10:00 AM
 
 # Operation Sovereign Unknown
 

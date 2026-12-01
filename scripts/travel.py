@@ -7,7 +7,7 @@ import re
 
 CLASSIFICATIONS = {'CONFIRMED CANON', 'PROPOSED'}
 MODES = {'walking', 'riding', 'wagon', 'caravan', 'unknown'}
-KINDS = {'continent', 'territory', 'region', 'province', 'city', 'town', 'settlement',
+KINDS = {'realm', 'continent', 'territory', 'region', 'province', 'city', 'town', 'settlement',
          'village', 'hamlet', 'property', 'watch-station', 'landmark', 'wilderness',
          'dungeon-site', 'dungeon-entrance', 'sanctuary', 'unknown'}
 

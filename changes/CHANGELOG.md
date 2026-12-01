@@ -1,3 +1,7 @@
+# Year 860 Day 60 — Worldroot Equilibrium
+
+Adopted the approved Worldroot checkpoint, intervening expeditions, cultivation and equipped resources, Year 859 festival and domestic reconciliation. [Chronicle](chronicles/year860-day60-worldroot-equilibrium.md)
+
 # Year 859 Day 74 — Beyond the Veil
 
 Adopted the ended boundary checkpoint, festival results, lineage assessments, Air Magic and flight, Infinite Vault and Godforge, and documented domestic accounting. [Chronicle](chronicles/year859-day74-beyond-the-veil.md)
