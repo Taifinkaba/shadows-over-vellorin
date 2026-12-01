@@ -17,3 +17,29 @@ Lineage codex reports Arcane. Primordial Arcanum is proposed. Preserve prior cer
 # Arcanthys
 
 Friendly True Dragon named in the approved lineage roster. Unmeasured physical, sensory and environmental details remain unassessed.
+
+## Standardized dragon profile — design supplement
+
+**Prospective design, not a new encounter or certified ability.** Historical canon above takes precedence. See [shared design rules](../../archive/design-proposals/dragon-registry-overhaul.md). Actual age, current resources, rank and unrecorded history remain unknown unless sourced.
+
+Arcanthys — Arcane
+Evidence: Friendly, tournament participant; broad magical versatility observed.
+Proposed natural dimensions: 175/275/55 (length/wingspan/tons); coloration as established above or affinity-matched illustrative scales if absent. Proposed person-form: Gnome male 68;3'8,105 lb;34/33/34/14/19/6; short rounded build; tawny skin, white curls, purple eyes, many-pocket scholar coat; quick high baritone.
+Personality, residence and preferences: Inquisitive, eccentric, collects diagrams; proposed Prism Archive.
+Proposed STR/DEX/CON/INT/WIS/CHA: 19/26/25/38/33/29; HP/MP/DEF: 2600/16000/235; ground/flight mph and HP/MP per safe rest hour: 20/120;120/1150.
+Biology, resistance, weakness, sense and breath: Arcane pressure; unfamiliar nonmagical tactics can bypass counters; spell structure sensing; prismatic breath.
+Spell tiers B/I/A/S/U/X: Rune Dart; Counterseal; Spell Matrix; Arcane Lattice; Grand Formula; Primordial Arcanum. Use tier costs, range, caps and cooldowns above; effect follows named domain and must be specified before consequential use. No automatic certification.
+Rare inheritance and mentorship: Runic flexibility and counterspell aptitude. Current whereabouts/condition, material balances, exact natural age and disciple list remain unknown unless cited. Image prompts use the shared template and this profile's features; missing natural-form visual details are proposed, not recovered. No new donations.
+
+### Proposed spell mechanics
+
+| Technique | MP | Maximum range | Maximum duration | Effect |
+|---|---:|---|---|---|
+| Rune Dart | 20 | 60 ft | instant | Launch a runic projectile |
+| Counterseal | 80 | 120 ft | up to 3 exchanges | Attempt to interrupt one incoming spell; successful check reduces up to 100 damage |
+| Spell Matrix | 200 | 180 ft | up to 1 minute | Construct a 250-point adaptable ward; select one damage type at casting |
+| Arcane Lattice | 350 | 240 ft | up to 1 minute | Maintain a runic lattice with 400 shared absorption or 16d10 total damage; choose one |
+| Grand Formula | 600 | 300 ft | up to 1 minute | Attempt to unravel up to three accessible hostile spell formations; separate opposed checks |
+| Primordial Arcanum | 1200 | 400 ft | up to 2 minutes | Maintain a 1200-point arcane ward or deal up to 36d10 cumulative damage; choose one |
+
+One action per cast; sustained effects require concentration; opposed checks apply to hostile effects. Damage without an explicit number uses the tier dice in shared rules; instant effects end immediately. Ultimate cooldown ten minutes; Supreme once per eligible eight-hour rest. No automatic player knowledge or inheritance.

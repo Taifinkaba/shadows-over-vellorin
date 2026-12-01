@@ -359,3 +359,10 @@ Day472 [source](../archive/session-handoffs/year847-day472-user-handoff.txt) sup
 - Duren’s denial, Mael/Karel cooperation and Voss-authorized routing do not establish theft/sabotage guilt. Saboteur and links between N-17 and older Crown/Witness/V-9/Fifth Bell threads unresolved. Caelan’s recollections remain uncertain fragments.
 - Chronos Eye about19% theory remains locked. Guardian Links warning tests do not prove healing, true injury sensing, reliable extended range or recall. Concentration timing in the five-spell Day153 sequence is not supplied; no new stacking rule inferred.
 - Existing Vaeltharion chain artwork depicts an earlier phase. Written Day153 canon (zero chains, seven anchors retained) overrides illustration. Other visual interpretations cannot supply names, powers, site equivalence or evidence.
+
+## Dragon registry overhaul — pending evidence
+
+- Verify original transcripts for Aevythera's reported age and appearance, Seyrath encounter and historical expense, Vaeltharion's reported sanctuary contribution, and Aethren attendance.
+- Reconcile donor-level historical scale quantities against subsequent use; do not credit duplicate inventory. See [design evidence ledger](../archive/design-proposals/dragon-registry-overhaul.md#donor-materials-recovered-from-year-857-handoff).
+- Confirm actual ages, current whereabouts, actual full-power combat readings, transformations, individual disciple assignments and approved spell mastery separately from prospective designs.
+- New gnome and aquatic beastfolk designs remain proposals; artwork pending. No additional friendly roster members inferred.

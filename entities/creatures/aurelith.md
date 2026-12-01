@@ -86,3 +86,29 @@ Use the [copy-ready Aurelith prompt](../mechanics/dragon-image-reference-prompts
 ## Year 853 session
 
 Voluntarily competed in the [Year 853 dragon tournament](../mechanics/grand-festival-of-dragons-year853.md). Voluntary consultant on Sovereign Thought Acceleration.
+
+## Standardized dragon profile — design supplement
+
+**Prospective design, not a new encounter or certified ability.** Historical canon above takes precedence. See [shared design rules](../../archive/design-proposals/dragon-registry-overhaul.md). Actual age, current resources, rank and unrecorded history remain unknown. No new donations or mentorship obligations.
+
+Aurelith — Silver/Radiant
+Evidence: Silverwake Keeper, ancient silver dragon, strategy collaborator; silver-haired sapphire-eyed elf woman reported, detailed form proposed.
+Proposed natural dimensions: 245/380/105 (length/wingspan/tons); coloration as established above or affinity-matched illustrative scales if absent. Proposed person-form: High elf female 32; 5'11,155 lb; 36/26/38/16.5/34/7.25; athletic; ivory skin, long silver hair, sapphire eyes, scholarly robes and circlet; clear measured voice.
+Personality, residence and preferences: Composed scholar; enjoys games and history; Silverwake.
+Proposed STR/DEX/CON/INT/WIS/CHA: 27/29/28/35/34/32; HP/MP/DEF: 3300/12500/295; ground/flight mph and HP/MP per safe rest hour: 26/145; 150/1050.
+Biology, resistance, weakness, sense and breath: Radiant/cold; obscured light weakens radiant projection; fine optical and magical sensing; Moonfrost Breath.
+Spell tiers B/I/A/S/U/X: Moonbeam Lance; Silver Reprieve; Lunar Binding; Silverwake Restoration; Moonlit Sanctuary; Silver Mirror Dominion. Use tier costs, range, caps and cooldowns above; effect follows named domain and must be specified before consequential use. No automatic certification.
+Rare inheritance and mentorship: Radiant shielding and discernment. Current whereabouts/condition, material balances, exact natural age and disciple list remain unknown unless cited. Image prompts use the shared template and this profile's features; missing natural-form visual details are proposed, not recovered. No new donations.
+
+### Proposed spell mechanics
+
+| Technique | MP | Maximum range | Maximum duration | Effect |
+|---|---:|---|---|---|
+| Moonbeam Lance | 20 | 60 ft | instant | Radiant lance at one target |
+| Silver Reprieve | 80 | 120 ft | up to 3 exchanges | Reduce one incoming ally hit by up to 100 |
+| Lunar Binding | 200 | 180 ft | up to 1 minute | Bind one target with light; repeat resistance each exchange |
+| Silverwake Restoration | 350 | 240 ft | up to 1 minute | Restore up to 400 missing HP to one living ally |
+| Moonlit Sanctuary | 600 | 300 ft | up to 1 minute | Shelter allies with a 700-point shared light ward |
+| Silver Mirror Dominion | 1200 | 400 ft | up to 2 minutes | Redirect compatible radiant or kinetic pressure up to 1200 damage into harmless channels |
+
+One action per cast; sustained effects require concentration; opposed checks apply to hostile effects. Damage, where indicated without an explicit number, uses the tier dice in shared rules. Instant effects end immediately. Ultimate cooldown ten minutes; Supreme once per eligible eight-hour rest. These are design mechanics, not player-known or automatically learned magic.

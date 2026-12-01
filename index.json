@@ -5535,6 +5535,42 @@
         "year860",
         "worldroot"
       ]
+    },
+    {
+      "id": "vaelkorath",
+      "type": "creatures",
+      "title": "Vaelkorath",
+      "path": "entities/creatures/vaelkorath.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "dragon",
+        "historical-lead"
+      ]
+    },
+    {
+      "id": "aelithyra",
+      "type": "creatures",
+      "title": "Aelithyra",
+      "path": "entities/creatures/aelithyra.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "dragon",
+        "historical-lead"
+      ]
+    },
+    {
+      "id": "seyrath",
+      "type": "creatures",
+      "title": "Seyrath",
+      "path": "entities/creatures/seyrath.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "dragon",
+        "historical-lead"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

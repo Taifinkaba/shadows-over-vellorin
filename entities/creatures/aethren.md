@@ -55,3 +55,29 @@ Patient, analytical, disciplined, philosophical, and quietly demanding. Voice un
 ### Image prompt and provenance
 
 Use the [copy-ready Aethren prompt](../mechanics/dragon-image-reference-prompts.md#aethren). The [player submission](../../archive/design-proposals/ancient-dragon-humanoid-forms.md) supplies the visual design. Established history is sourced in this record’s front matter.
+
+## Standardized dragon profile — design supplement
+
+**Prospective design, not a new encounter or certified ability.** Historical canon above takes precedence. See [shared design rules](../../archive/design-proposals/dragon-registry-overhaul.md). Actual age, current resources, rank and unrecorded history remain unknown unless sourced.
+
+Aethren — Covenant/Balance (proposal)
+Evidence: Historical Third Covenant teacher lead; pale-gold scales and reported wing injury qualified; attendance disputed, not confirmed encounter.
+Proposed natural dimensions: 235/350/100 (length/wingspan/tons); coloration as established above or affinity-matched illustrative scales if absent. Proposed person-form: Elf male 52;6'3,205 lb;44/33/38/19/36/9.25; lean; pale gold skin, pale-blond hair and beard, amber eyes, cream scholar-warrior robes; measured bass.
+Personality, residence and preferences: Patient, philosophical, demanding; proposed historical retreat, actual home unknown.
+Proposed STR/DEX/CON/INT/WIS/CHA: 27/24/30/35/36/28; HP/MP/DEF: 3600/12500/305; ground/flight mph and HP/MP per safe rest hour: 20/115;155/900.
+Biology, resistance, weakness, sense and breath: Ward disruption; oath conflict cannot be solved by force; covenant sensing; stabilizing breath.
+Spell tiers B/I/A/S/U/X: Oath Mark; Balance Ward; Covenant Anchor; Harmony Field; Witness Sanctuary; Third Covenant Dominion. Use tier costs, range, caps and cooldowns above; effect follows named domain and must be specified before consequential use. No automatic certification.
+Rare inheritance and mentorship: Oath structure analysis; no binding without consent. Current whereabouts/condition, material balances, exact natural age and disciple list remain unknown unless cited. Image prompts use the shared template and this profile's features; missing natural-form visual details are proposed, not recovered. No new donations.
+
+### Proposed spell mechanics
+
+| Technique | MP | Maximum range | Maximum duration | Effect |
+|---|---:|---|---|---|
+| Oath Mark | 20 | 60 ft | instant | Mark a willing participant's oath signature |
+| Balance Ward | 80 | 120 ft | up to 3 exchanges | Create a 100-point ward around an agreed formation |
+| Covenant Anchor | 200 | 180 ft | up to 1 minute | Stabilize one accessible oath formation with up to 250 protection |
+| Harmony Field | 350 | 240 ft | up to 1 minute | Balance compatible magical currents, 400 shared absorption |
+| Witness Sanctuary | 600 | 300 ft | up to 1 minute | Preserve voluntary testimony against magical tampering during duration, 700 shared protection |
+| Third Covenant Dominion | 1200 | 400 ft | up to 2 minutes | Maintain a 1200-point covenant sanctuary; no compulsory binding or truth detection |
+
+One action per cast; sustained effects require concentration; opposed checks apply to hostile effects. Damage without an explicit number uses the tier dice in shared rules; instant effects end immediately. Ultimate cooldown ten minutes; Supreme once per eligible eight-hour rest. No automatic player knowledge or inheritance.
