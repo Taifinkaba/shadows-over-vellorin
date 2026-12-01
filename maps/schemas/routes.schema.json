@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "mapId",
+    "origin",
+    "destination",
+    "geometry",
+    "bidirectional",
+    "status",
+    "available",
+    "sources",
+    "modes",
+    "terrainMultiplier"
+  ],
+  "properties": {
+    "bidirectional": {
+      "type": "boolean"
+    },
+    "available": {
+      "type": "boolean"
+    },
+    "terrainMultiplier": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

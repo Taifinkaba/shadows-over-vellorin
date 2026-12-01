@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "dimensions",
+    "bounds",
+    "coordinateSystem",
+    "origin",
+    "axes",
+    "scale",
+    "parent",
+    "relation",
+    "era",
+    "entryIds",
+    "exitIds",
+    "visibility",
+    "discoveryStatus"
+  ],
+  "properties": {
+    "dimensions": {
+      "enum": [
+        2,
+        3
+      ]
+    },
+    "bounds": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "minItems": 2,
+      "maxItems": 3
+    },
+    "coordinateSystem": {
+      "enum": [
+        "cartesian",
+        "schematic"
+      ]
+    },
+    "origin": {
+      "const": "top-left"
+    },
+    "relation": {
+      "enum": [
+        "containment",
+        "context"
+      ]
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "visibility": {
+      "enum": [
+        "player",
+        "gm"
+      ]
+    }
+  }
+}

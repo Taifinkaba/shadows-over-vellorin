@@ -1,0 +1,5577 @@
+{
+  "schemaVersion": 1,
+  "maps": {
+    "vellorin": {
+      "id": "vellorin",
+      "name": "Vellorin",
+      "bounds": [
+        1200,
+        850
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "cartesian",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": null,
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/vellorin.md",
+      "discoveryStatus": "unverified"
+    },
+    "holdings": {
+      "id": "holdings",
+      "name": "Sovereign Holdings",
+      "bounds": [
+        1000,
+        650
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": null,
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "realm-network": {
+      "id": "realm-network",
+      "name": "Realm Network",
+      "bounds": [
+        1050,
+        650
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": null,
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "celestial-frontier": {
+      "id": "celestial-frontier",
+      "name": "Celestial Frontier",
+      "bounds": [
+        1150,
+        740
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": null,
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "valedorn": {
+      "id": "valedorn",
+      "name": "Valedorn",
+      "bounds": [
+        600,
+        450
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "vellorin",
+      "relation": "containment",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/valedorn.md",
+      "discoveryStatus": "unverified",
+      "anchor": {
+        "parentPoint": [
+          524,
+          401
+        ],
+        "localPoint": [
+          270,
+          210
+        ],
+        "ratio": null
+      }
+    },
+    "greyhaven-valley": {
+      "id": "greyhaven-valley",
+      "name": "Greyhaven Valley",
+      "bounds": [
+        1600,
+        1000
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "cartesian",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "vellorin",
+      "relation": "containment",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/greyhaven-valley.md",
+      "discoveryStatus": "unverified"
+    },
+    "dsi-academy": {
+      "id": "dsi-academy",
+      "name": "DSI Academy",
+      "bounds": [
+        360,
+        240
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "cartesian",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "greyhaven-valley",
+      "relation": "containment",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "ashvale-estate": {
+      "id": "ashvale-estate",
+      "name": "Ashvale Family Estate",
+      "bounds": [
+        900,
+        650
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "holdings",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/ashvale-estate.md",
+      "discoveryStatus": "unverified"
+    },
+    "ashvale-lodge": {
+      "id": "ashvale-lodge",
+      "name": "Ashvale Lodge",
+      "bounds": [
+        730,
+        500
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "cartesian",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "holdings",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/ashvale-lodge.md",
+      "discoveryStatus": "unverified"
+    },
+    "therons-commercial-estate": {
+      "id": "therons-commercial-estate",
+      "name": "Theron’s Commercial Estate",
+      "bounds": [
+        2200,
+        1600
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "cartesian",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "holdings",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/therons-commercial-estate.md",
+      "discoveryStatus": "unverified"
+    },
+    "worldroot": {
+      "id": "worldroot",
+      "name": "Worldroot Overview",
+      "bounds": [
+        1060,
+        700
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "realm-network",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [
+        "worldroot"
+      ],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": "entities/locations/worldroot.md",
+      "discoveryStatus": "unverified"
+    },
+    "worldroot-vertical": {
+      "id": "worldroot-vertical",
+      "name": "Worldroot Vertical Atlas",
+      "bounds": [
+        1060,
+        700,
+        900
+      ],
+      "dimensions": 3,
+      "projection": "xz",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south",
+        "up"
+      ],
+      "scale": null,
+      "parent": "worldroot",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "aetherion": {
+      "id": "aetherion",
+      "name": "Aetherion",
+      "bounds": [
+        1000,
+        650
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "realm-network",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [
+        "aetherion"
+      ],
+      "exitIds": [
+        "aetherion"
+      ],
+      "visibility": "player",
+      "entityRef": "entities/locations/aetherion.md",
+      "discoveryStatus": "unverified"
+    },
+    "elaris": {
+      "id": "elaris",
+      "name": "Elaris",
+      "bounds": [
+        850,
+        600
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "realm-network",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [
+        "elaris"
+      ],
+      "exitIds": [
+        "elaris"
+      ],
+      "visibility": "player",
+      "entityRef": "entities/locations/elaris.md",
+      "discoveryStatus": "unverified"
+    },
+    "verdant-refuge": {
+      "id": "verdant-refuge",
+      "name": "Verdant Refuge",
+      "bounds": [
+        850,
+        600
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "realm-network",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    },
+    "ivory-expanse": {
+      "id": "ivory-expanse",
+      "name": "Ivory Expanse",
+      "bounds": [
+        850,
+        600
+      ],
+      "dimensions": 2,
+      "projection": "xy",
+      "coordinateSystem": "schematic",
+      "origin": "top-left",
+      "axes": [
+        "east",
+        "south"
+      ],
+      "scale": null,
+      "parent": "realm-network",
+      "relation": "context",
+      "era": {
+        "year": 860,
+        "day": 365
+      },
+      "entryIds": [],
+      "exitIds": [],
+      "visibility": "player",
+      "entityRef": null,
+      "discoveryStatus": "unverified"
+    }
+  },
+  "features": {
+    "vellorin": {
+      "type": "Feature",
+      "id": "vellorin",
+      "geometry": null,
+      "properties": {
+        "name": "Vellorin",
+        "category": "land",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/vellorin.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/vellorin.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "localMapId": "vellorin"
+      }
+    },
+    "valedorn": {
+      "type": "Feature",
+      "id": "valedorn",
+      "geometry": null,
+      "properties": {
+        "name": "Valedorn",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/valedorn.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/valedorn.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "localMapId": "valedorn",
+        "parentRegion": "vellorin",
+        "ownerRef": "entities/locations/valedorn.md"
+      }
+    },
+    "elyndor": {
+      "type": "Feature",
+      "id": "elyndor",
+      "geometry": null,
+      "properties": {
+        "name": "Elyndor",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/elyndor.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elyndor.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin",
+        "ownerRef": "entities/locations/elyndor.md"
+      }
+    },
+    "frostmarch": {
+      "type": "Feature",
+      "id": "frostmarch",
+      "geometry": null,
+      "properties": {
+        "name": "Frostmarch",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/frostmarch.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/frostmarch.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin",
+        "ownerRef": "entities/locations/frostmarch.md"
+      }
+    },
+    "ironhollow-holds": {
+      "type": "Feature",
+      "id": "ironhollow-holds",
+      "geometry": null,
+      "properties": {
+        "name": "Ironhollow Holds",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ironhollow-holds.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ironhollow-holds.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin",
+        "ownerRef": "entities/locations/ironhollow-holds.md"
+      }
+    },
+    "rivermere-league": {
+      "type": "Feature",
+      "id": "rivermere-league",
+      "geometry": null,
+      "properties": {
+        "name": "Rivermere League",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/rivermere-league.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/rivermere-league.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin",
+        "ownerRef": "entities/locations/rivermere-league.md"
+      }
+    },
+    "tiravel": {
+      "type": "Feature",
+      "id": "tiravel",
+      "geometry": null,
+      "properties": {
+        "name": "Tiravel",
+        "category": "territory",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/tiravel.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/tiravel.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "ownerRef": "entities/locations/tiravel.md"
+      }
+    },
+    "northern-marches": {
+      "type": "Feature",
+      "id": "northern-marches",
+      "geometry": null,
+      "properties": {
+        "name": "Northern Marches",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/northern-marches.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-marches.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin"
+      }
+    },
+    "northern-highlands": {
+      "type": "Feature",
+      "id": "northern-highlands",
+      "geometry": null,
+      "properties": {
+        "name": "Northern Highlands",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/northern-highlands.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-highlands.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "caelthorne": {
+      "type": "Feature",
+      "id": "caelthorne",
+      "geometry": null,
+      "properties": {
+        "name": "Caelthorne",
+        "category": "capital",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/caelthorne.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/caelthorne.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Valedorn capital per approved Phase 2 design.",
+        "parentRegion": "valedorn"
+      }
+    },
+    "eastrun": {
+      "type": "Feature",
+      "id": "eastrun",
+      "geometry": null,
+      "properties": {
+        "name": "Eastrun",
+        "category": "city",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/eastrun.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/eastrun.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "briarfall-crossing": {
+      "type": "Feature",
+      "id": "briarfall-crossing",
+      "geometry": null,
+      "properties": {
+        "name": "Briarfall Crossing",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/briarfall-crossing.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/briarfall-crossing.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "brackenford": {
+      "type": "Feature",
+      "id": "brackenford",
+      "geometry": null,
+      "properties": {
+        "name": "Brackenford",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/brackenford.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/brackenford.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "northern-marches"
+      }
+    },
+    "westbridge": {
+      "type": "Feature",
+      "id": "westbridge",
+      "geometry": null,
+      "properties": {
+        "name": "Westbridge",
+        "category": "city",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/westbridge.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/westbridge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "ironhollow-hold": {
+      "type": "Feature",
+      "id": "ironhollow-hold",
+      "geometry": null,
+      "properties": {
+        "name": "Ironhollow Hold",
+        "category": "city",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ironhollow-hold.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ironhollow-hold.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "ironhollow-holds"
+      }
+    },
+    "rivermere": {
+      "type": "Feature",
+      "id": "rivermere",
+      "geometry": null,
+      "properties": {
+        "name": "Rivermere",
+        "category": "city",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/rivermere.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/rivermere.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "rivermere-league"
+      }
+    },
+    "greyhaven-valley": {
+      "type": "Feature",
+      "id": "greyhaven-valley",
+      "geometry": null,
+      "properties": {
+        "name": "Greyhaven Valley",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/greyhaven-valley.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/greyhaven-valley.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "localMapId": "greyhaven-valley"
+      }
+    },
+    "silverbrook": {
+      "type": "Feature",
+      "id": "silverbrook",
+      "geometry": null,
+      "properties": {
+        "name": "Silverbrook",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/silverbrook.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/silverbrook.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin"
+      }
+    },
+    "stoneford": {
+      "type": "Feature",
+      "id": "stoneford",
+      "geometry": null,
+      "properties": {
+        "name": "Stoneford",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/stoneford.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/stoneford.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin"
+      }
+    },
+    "southbank-landing": {
+      "type": "Feature",
+      "id": "southbank-landing",
+      "geometry": null,
+      "properties": {
+        "name": "Southbank Landing",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/southbank-landing.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/southbank-landing.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin"
+      }
+    },
+    "windmere": {
+      "type": "Feature",
+      "id": "windmere",
+      "geometry": null,
+      "properties": {
+        "name": "Windmere",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/windmere.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/windmere.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "approved-design",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "vellorin"
+      }
+    },
+    "aereth": {
+      "type": "Feature",
+      "id": "aereth",
+      "geometry": null,
+      "properties": {
+        "name": "Aereth",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/aereth.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aereth.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "vaelcrest": {
+      "type": "Feature",
+      "id": "vaelcrest",
+      "geometry": null,
+      "properties": {
+        "name": "Vaelcrest",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/vaelcrest.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/vaelcrest.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "nareth": {
+      "type": "Feature",
+      "id": "nareth",
+      "geometry": null,
+      "properties": {
+        "name": "Nareth",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/nareth.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/nareth.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "velshore": {
+      "type": "Feature",
+      "id": "velshore",
+      "geometry": null,
+      "properties": {
+        "name": "Velshore",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/velshore.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/velshore.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "greyhaven-mill": {
+      "type": "Feature",
+      "id": "greyhaven-mill",
+      "geometry": null,
+      "properties": {
+        "name": "Greyhaven Mill",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/greyhaven-mill.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/greyhaven-mill.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "northwatch-crossing": {
+      "type": "Feature",
+      "id": "northwatch-crossing",
+      "geometry": null,
+      "properties": {
+        "name": "Northwatch Crossing",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/northwatch-crossing.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northwatch-crossing.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "rootward-settlement": {
+      "type": "Feature",
+      "id": "rootward-settlement",
+      "geometry": null,
+      "properties": {
+        "name": "Rootward Settlement",
+        "category": "settlement",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/rootward-settlement.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/rootward-settlement.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "frostspire-peaks": {
+      "type": "Feature",
+      "id": "frostspire-peaks",
+      "geometry": null,
+      "properties": {
+        "name": "Frostspire Peaks",
+        "category": "mountain",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/frostspire-peaks.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/frostspire-peaks.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "mount-vaelspire": {
+      "type": "Feature",
+      "id": "mount-vaelspire",
+      "geometry": null,
+      "properties": {
+        "name": "Mount Vaelspire",
+        "category": "mountain",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/mount-vaelspire.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/mount-vaelspire.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "mount-elarion": {
+      "type": "Feature",
+      "id": "mount-elarion",
+      "geometry": null,
+      "properties": {
+        "name": "Mount Elarion",
+        "category": "mountain",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/mount-elarion.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/mount-elarion.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "stormspire-peaks": {
+      "type": "Feature",
+      "id": "stormspire-peaks",
+      "geometry": null,
+      "properties": {
+        "name": "Stormspire Peaks",
+        "category": "mountain",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/stormspire-peaks.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/stormspire-peaks.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "lake-veyl": {
+      "type": "Feature",
+      "id": "lake-veyl",
+      "geometry": null,
+      "properties": {
+        "name": "Lake Veyl",
+        "category": "water",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/lake-veyl.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/lake-veyl.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "nareth"
+      }
+    },
+    "elderwood-basin": {
+      "type": "Feature",
+      "id": "elderwood-basin",
+      "geometry": null,
+      "properties": {
+        "name": "Elderwood Basin",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/elderwood-basin.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elderwood-basin.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "three-pillars-valley": {
+      "type": "Feature",
+      "id": "three-pillars-valley",
+      "geometry": null,
+      "properties": {
+        "name": "Three Pillars Valley",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/three-pillars-valley.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/three-pillars-valley.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "highwind-plateau": {
+      "type": "Feature",
+      "id": "highwind-plateau",
+      "geometry": null,
+      "properties": {
+        "name": "Highwind Plateau",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/highwind-plateau.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/highwind-plateau.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "hollow-veil": {
+      "type": "Feature",
+      "id": "hollow-veil",
+      "geometry": null,
+      "properties": {
+        "name": "Hollow Veil sanctuary",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/hollow-veil.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/hollow-veil.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "mount-vaelspire"
+      }
+    },
+    "hollow-first-hour": {
+      "type": "Feature",
+      "id": "hollow-first-hour",
+      "geometry": null,
+      "properties": {
+        "name": "Hollow of the First Hour",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/hollow-first-hour.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/hollow-first-hour.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "mount-elarion"
+      }
+    },
+    "ninth-vault": {
+      "type": "Feature",
+      "id": "ninth-vault",
+      "geometry": null,
+      "properties": {
+        "name": "Ninth Vault",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ninth-vault.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ninth-vault.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "blackthorn-watch": {
+      "type": "Feature",
+      "id": "blackthorn-watch",
+      "geometry": null,
+      "properties": {
+        "name": "Blackthorn Watch",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/blackthorn-watch.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/blackthorn-watch.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "blackthorn-north-waystation": {
+      "type": "Feature",
+      "id": "blackthorn-north-waystation",
+      "geometry": null,
+      "properties": {
+        "name": "Blackthorn North Waystation",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/blackthorn-north-waystation.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/blackthorn-north-waystation.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "forgotten-watchpost": {
+      "type": "Feature",
+      "id": "forgotten-watchpost",
+      "geometry": null,
+      "properties": {
+        "name": "Forgotten Watchpost",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/forgotten-watchpost.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/forgotten-watchpost.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "mirror-foundation": {
+      "type": "Feature",
+      "id": "mirror-foundation",
+      "geometry": null,
+      "properties": {
+        "name": "Mirror Foundation",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/mirror-foundation.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/mirror-foundation.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "mirror-repository": {
+      "type": "Feature",
+      "id": "mirror-repository",
+      "geometry": null,
+      "properties": {
+        "name": "Mirror Repository",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/mirror-repository.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/mirror-repository.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "westbridge"
+      }
+    },
+    "greywatch-relay-station": {
+      "type": "Feature",
+      "id": "greywatch-relay-station",
+      "geometry": null,
+      "properties": {
+        "name": "Greywatch Relay Station",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/greywatch-relay-station.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/greywatch-relay-station.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "northern-custodial-annex": {
+      "type": "Feature",
+      "id": "northern-custodial-annex",
+      "geometry": null,
+      "properties": {
+        "name": "Northern Custodial Annex",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/northern-custodial-annex.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-custodial-annex.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "northern-archival-station": {
+      "type": "Feature",
+      "id": "northern-archival-station",
+      "geometry": null,
+      "properties": {
+        "name": "Northern archival station",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/northern-archival-station.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-archival-station.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "ancient-rootward-observatory": {
+      "type": "Feature",
+      "id": "ancient-rootward-observatory",
+      "geometry": null,
+      "properties": {
+        "name": "Ancient Rootward Observatory",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ancient-rootward-observatory.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancient-rootward-observatory.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "stormspire-ward-station": {
+      "type": "Feature",
+      "id": "stormspire-ward-station",
+      "geometry": null,
+      "properties": {
+        "name": "Stormspire ward station",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/stormspire-ward-station.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/stormspire-ward-station.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "stormspire-peaks"
+      }
+    },
+    "ancient-dragon-instruction-grounds": {
+      "type": "Feature",
+      "id": "ancient-dragon-instruction-grounds",
+      "geometry": null,
+      "properties": {
+        "name": "Ancient Dragon Instruction Grounds",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ancient-dragon-instruction-grounds.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancient-dragon-instruction-grounds.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "lake-veyl-island-sanctuary": {
+      "type": "Feature",
+      "id": "lake-veyl-island-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Lake Veyl Island Sanctuary",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/lake-veyl-island-sanctuary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/lake-veyl-island-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "lake-veyl"
+      }
+    },
+    "seven-bells-witness-entry": {
+      "type": "Feature",
+      "id": "seven-bells-witness-entry",
+      "geometry": null,
+      "properties": {
+        "name": "Seven Bells independent Witness entry",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/seven-bells-witness-entry.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/seven-bells-witness-entry.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "north-return-house": {
+      "type": "Feature",
+      "id": "north-return-house",
+      "geometry": null,
+      "properties": {
+        "name": "North Return House",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/north-return-house.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/north-return-house.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "aethoria": {
+      "type": "Feature",
+      "id": "aethoria",
+      "geometry": null,
+      "properties": {
+        "name": "Aethoria",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/aethoria.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aethoria.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "proposed",
+        "aliases": [],
+        "note": "Proposed continent framework; no enclosing coastline or confirmed continent membership."
+      }
+    },
+    "elderwood-forest": {
+      "type": "Feature",
+      "id": "elderwood-forest",
+      "geometry": null,
+      "properties": {
+        "name": "Elderwood Forest",
+        "category": "forest",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "historical",
+        "aliases": [],
+        "note": "Historical named woodland. No current polygon or relation to Elderwood Basin is asserted."
+      }
+    },
+    "briarfall-woods": {
+      "type": "Feature",
+      "id": "briarfall-woods",
+      "geometry": null,
+      "properties": {
+        "name": "Briarfall Woods",
+        "category": "forest",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/route-eastrun-briarfall.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "unverified",
+        "aliases": [],
+        "note": "Brief-supplied label. The route owner records a woodland path but does not establish the woodland’s proper name or extent."
+      }
+    },
+    "western-sea": {
+      "type": "Feature",
+      "id": "western-sea",
+      "geometry": null,
+      "properties": {
+        "name": "The Western Sea",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "archive/Shadows_Over_Vellorin_NPC_Settlement_Registry_v1.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "historical",
+        "aliases": [],
+        "note": "Historical named destination. Coastline and terrestrial placement unresolved."
+      }
+    },
+    "graylands": {
+      "type": "Feature",
+      "id": "graylands",
+      "geometry": null,
+      "properties": {
+        "name": "The Graylands",
+        "category": "label",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "docs/phase2-geography-map-spec.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "unverified",
+        "aliases": [],
+        "note": "Requested conditional label. No supporting geography owner or checked-in Year 848 illustration was found. Omit from painted geography pending evidence."
+      }
+    },
+    "bracken-river": {
+      "type": "Feature",
+      "id": "bracken-river",
+      "geometry": null,
+      "properties": {
+        "name": "Bracken River",
+        "category": "river",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/briarstone-cottage.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "River documented at Brackenford. Source and downstream course unplaced."
+      }
+    },
+    "northern-vault-district": {
+      "type": "Feature",
+      "id": "northern-vault-district",
+      "geometry": null,
+      "properties": {
+        "name": "Northern Vault District",
+        "category": "ruin",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "historical",
+        "aliases": [],
+        "note": "Archival district heading associated with Ninth Vault. Extent and access remain unverified."
+      }
+    },
+    "dsi-in-greyhaven": {
+      "type": "Feature",
+      "id": "dsi-in-greyhaven",
+      "geometry": null,
+      "properties": {
+        "name": "DSI Academy",
+        "category": "settlement",
+        "mapId": "dsi-academy",
+        "entityRef": "entities/factions/dragon-slayer-academy.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/greyhaven-valley.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [
+          "Dragon Slayer Academy",
+          "Dragon Slayer Initiative"
+        ],
+        "note": "Independent school in Greyhaven Valley. Greyhaven Mill and the Commercial Estate are separate.",
+        "parentRegion": "greyhaven-valley",
+        "localMapId": "dsi-academy"
+      }
+    },
+    "ashvale-estate": {
+      "type": "Feature",
+      "id": "ashvale-estate",
+      "geometry": null,
+      "properties": {
+        "name": "Ashvale Estate",
+        "category": "property",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ashvale-estate.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Aric Ashvale’s ancestral family home.",
+        "localMapId": "ashvale-estate"
+      }
+    },
+    "ashvale-lodge": {
+      "type": "Feature",
+      "id": "ashvale-lodge",
+      "geometry": null,
+      "properties": {
+        "name": "Ashvale Lodge",
+        "category": "property",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/ashvale-lodge.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-lodge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Theron’s earlier lodge and commercial grounds.",
+        "localMapId": "ashvale-lodge"
+      }
+    },
+    "therons-commercial-estate": {
+      "type": "Feature",
+      "id": "therons-commercial-estate",
+      "geometry": null,
+      "properties": {
+        "name": "Theron’s Commercial Estate",
+        "category": "property",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/therons-commercial-estate.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Separate later sovereign complex.",
+        "localMapId": "therons-commercial-estate"
+      }
+    },
+    "ashvale-grand-arena": {
+      "type": "Feature",
+      "id": "ashvale-grand-arena",
+      "geometry": null,
+      "properties": {
+        "name": "Ashvale Grand Arena",
+        "category": "current",
+        "mapId": "therons-commercial-estate",
+        "entityRef": "entities/locations/ashvale-grand-arena.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "discovered",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-grand-arena.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Year 860 Day 365 at 23:58. The only current-location star.",
+        "parentRegion": "therons-commercial-estate"
+      }
+    },
+    "sovereign-celestial-ark": {
+      "type": "Feature",
+      "id": "sovereign-celestial-ark",
+      "geometry": null,
+      "properties": {
+        "name": "Sovereign Celestial Ark",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": "entities/items/sovereign-celestial-ark.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/items/sovereign-celestial-ark.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Completed vessel. Hangar, access alignment and current berth lack survey evidence."
+      }
+    },
+    "worldroot-grove": {
+      "type": "Feature",
+      "id": "worldroot-grove",
+      "geometry": null,
+      "properties": {
+        "name": "Worldroot Grove",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/factions/sovereign-botanical-division.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "eternal-orchard": {
+      "type": "Feature",
+      "id": "eternal-orchard",
+      "geometry": null,
+      "properties": {
+        "name": "Eternal Orchard",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/factions/sovereign-botanical-division.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "evergreen-trail": {
+      "type": "Feature",
+      "id": "evergreen-trail",
+      "geometry": null,
+      "properties": {
+        "name": "Evergreen Trail",
+        "category": "trail",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/factions/sovereign-botanical-division.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified.",
+        "recordedLengthMeters": 2400
+      }
+    },
+    "celestial-observatory": {
+      "type": "Feature",
+      "id": "celestial-observatory",
+      "geometry": null,
+      "properties": {
+        "name": "Celestial Observatory",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "godforge": {
+      "type": "Feature",
+      "id": "godforge",
+      "geometry": null,
+      "properties": {
+        "name": "Godforge",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "industrial-district": {
+      "type": "Feature",
+      "id": "industrial-district",
+      "geometry": null,
+      "properties": {
+        "name": "Industrial district",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "celestial-guest-sanctuary": {
+      "type": "Feature",
+      "id": "celestial-guest-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Celestial guest sanctuary",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "estate-utilities": {
+      "type": "Feature",
+      "id": "estate-utilities",
+      "geometry": null,
+      "properties": {
+        "name": "Estate utilities and artisan facilities",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Facility or program association only. Exact site plan unverified."
+      }
+    },
+    "healing-springs": {
+      "type": "Feature",
+      "id": "healing-springs",
+      "geometry": null,
+      "properties": {
+        "name": "Healing Springs",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Separate retained commitment and commercial springs references. Do not infer a new completed project or merge with the lodge’s historical facility."
+      }
+    },
+    "briarstone-cottage": {
+      "type": "Feature",
+      "id": "briarstone-cottage",
+      "geometry": null,
+      "properties": {
+        "name": "Briarstone Cottage",
+        "category": "property",
+        "mapId": "vellorin",
+        "entityRef": "entities/locations/briarstone-cottage.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/briarstone-cottage.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "House Ashvale ownership. “Briarstone Guesthouse” in the brief is an unverified alternative name, not a second pin.",
+        "parentRegion": "brackenford"
+      }
+    },
+    "crownway-property": {
+      "type": "Feature",
+      "id": "crownway-property",
+      "geometry": null,
+      "properties": {
+        "name": "Crownway property",
+        "category": "property",
+        "mapId": "holdings",
+        "entityRef": "entities/locations/crownway-property.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/crownway-property.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "westwind-coastal-estate": {
+      "type": "Feature",
+      "id": "westwind-coastal-estate",
+      "geometry": null,
+      "properties": {
+        "name": "Westwind coastal estate",
+        "category": "property",
+        "mapId": "holdings",
+        "entityRef": "entities/locations/westwind-coastal-estate.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/westwind-coastal-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "dragon-friendship-retreat": {
+      "type": "Feature",
+      "id": "dragon-friendship-retreat",
+      "geometry": null,
+      "properties": {
+        "name": "Dragon Friendship Retreat",
+        "category": "property",
+        "mapId": "holdings",
+        "entityRef": "entities/locations/dragon-friendship-retreat.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/dragon-friendship-retreat.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Retreat association per owner; exact footprint and approach unverified.",
+        "parentRegion": "therons-commercial-estate"
+      }
+    },
+    "observatory-of-first-light": {
+      "type": "Feature",
+      "id": "observatory-of-first-light",
+      "geometry": null,
+      "properties": {
+        "name": "Observatory of First Light",
+        "category": "property",
+        "mapId": "holdings",
+        "entityRef": "entities/locations/observatory-of-first-light.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/observatory-of-first-light.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Separate research facility; do not alias to the Celestial Observatory."
+      }
+    },
+    "sovereign-vault": {
+      "type": "Feature",
+      "id": "sovereign-vault",
+      "geometry": null,
+      "properties": {
+        "name": "Sovereign Vault",
+        "category": "property",
+        "mapId": "holdings",
+        "entityRef": "entities/locations/sovereign-vault.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/sovereign-vault.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "ashvale-lodge"
+      }
+    },
+    "hollow-veil-boundary": {
+      "type": "Feature",
+      "id": "hollow-veil-boundary",
+      "geometry": null,
+      "properties": {
+        "name": "Hollow Veil Boundary",
+        "category": "gateway",
+        "mapId": "realm-network",
+        "entityRef": "entities/locations/hollow-veil-boundary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/hollow-veil-boundary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "hollow-veil"
+      }
+    },
+    "sovereign-frontier": {
+      "type": "Feature",
+      "id": "sovereign-frontier",
+      "geometry": null,
+      "properties": {
+        "name": "Sovereign Frontier",
+        "category": "gateway",
+        "mapId": "realm-network",
+        "entityRef": "entities/locations/sovereign-frontier.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/sovereign-frontier.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "aetherion": {
+      "type": "Feature",
+      "id": "aetherion",
+      "geometry": null,
+      "properties": {
+        "name": "Aetherion",
+        "category": "gateway",
+        "mapId": "realm-network",
+        "entityRef": "entities/locations/aetherion.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aetherion.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "localMapId": "aetherion"
+      }
+    },
+    "aetherion-grand-transit-city": {
+      "type": "Feature",
+      "id": "aetherion-grand-transit-city",
+      "geometry": null,
+      "properties": {
+        "name": "Aetherion Grand Transit City",
+        "category": "gateway",
+        "mapId": "aetherion",
+        "entityRef": "entities/locations/aetherion-grand-transit-city.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aetherion-grand-transit-city.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "aetherion"
+      }
+    },
+    "aetherion-institute": {
+      "type": "Feature",
+      "id": "aetherion-institute",
+      "geometry": null,
+      "properties": {
+        "name": "Aetherion Institute",
+        "category": "gateway",
+        "mapId": "aetherion",
+        "entityRef": "entities/locations/aetherion-institute.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aetherion-institute.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "aetherion"
+      }
+    },
+    "elaris": {
+      "type": "Feature",
+      "id": "elaris",
+      "geometry": null,
+      "properties": {
+        "name": "Elaris",
+        "category": "gateway",
+        "mapId": "realm-network",
+        "entityRef": "entities/locations/elaris.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elaris.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "localMapId": "elaris"
+      }
+    },
+    "elarian-enclave": {
+      "type": "Feature",
+      "id": "elarian-enclave",
+      "geometry": null,
+      "properties": {
+        "name": "Elarian Enclave",
+        "category": "gateway",
+        "mapId": "elaris",
+        "entityRef": "entities/factions/elarian-enclave.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elaris.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Independent Aetherborn civilization; no surveyed city pin.",
+        "parentRegion": "elaris"
+      }
+    },
+    "worldroot": {
+      "type": "Feature",
+      "id": "worldroot",
+      "geometry": null,
+      "properties": {
+        "name": "Worldroot",
+        "category": "realm",
+        "mapId": "realm-network",
+        "entityRef": "entities/locations/worldroot.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/worldroot.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "localMapId": "worldroot"
+      }
+    },
+    "equilibrium-sanctuary": {
+      "type": "Feature",
+      "id": "equilibrium-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Equilibrium Sanctuary",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/equilibrium-sanctuary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/equilibrium-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "worldroot"
+      }
+    },
+    "first-citadel": {
+      "type": "Feature",
+      "id": "first-citadel",
+      "geometry": null,
+      "properties": {
+        "name": "The First Citadel",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/first-citadel.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/first-citadel.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "worldroot"
+      }
+    },
+    "primordial-forge": {
+      "type": "Feature",
+      "id": "primordial-forge",
+      "geometry": null,
+      "properties": {
+        "name": "The Primordial Forge",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/primordial-forge.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/primordial-forge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "worldroot"
+      }
+    },
+    "ancestral-dragon-grounds": {
+      "type": "Feature",
+      "id": "ancestral-dragon-grounds",
+      "geometry": null,
+      "properties": {
+        "name": "The Ancestral Dragon Grounds",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/ancestral-dragon-grounds.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancestral-dragon-grounds.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "worldroot"
+      }
+    },
+    "forbidden-canopy": {
+      "type": "Feature",
+      "id": "forbidden-canopy",
+      "geometry": null,
+      "properties": {
+        "name": "The Forbidden Canopy",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/forbidden-canopy.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/forbidden-canopy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null,
+        "parentRegion": "worldroot"
+      }
+    },
+    "crystalroot-basin": {
+      "type": "Feature",
+      "id": "crystalroot-basin",
+      "geometry": null,
+      "properties": {
+        "name": "Crystalroot Basin",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/crystalroot-basin.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/crystalroot-basin.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "everlasting-gardens": {
+      "type": "Feature",
+      "id": "everlasting-gardens",
+      "geometry": null,
+      "properties": {
+        "name": "Everlasting Gardens",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/everlasting-gardens.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/everlasting-gardens.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "citadel-departure-station": {
+      "type": "Feature",
+      "id": "citadel-departure-station",
+      "geometry": null,
+      "properties": {
+        "name": "Citadel Departure Station",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/citadel-departure-station.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/citadel-departure-station.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "primordial-wildlands": {
+      "type": "Feature",
+      "id": "primordial-wildlands",
+      "geometry": null,
+      "properties": {
+        "name": "Primordial Wildlands",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": "entities/locations/primordial-wildlands.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/primordial-wildlands.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "apex-base": {
+      "type": "Feature",
+      "id": "apex-base",
+      "geometry": null,
+      "properties": {
+        "name": "Apex Base",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Temporary expedition base. Present activity and exact position unverified."
+      }
+    },
+    "verdant-refuge": {
+      "type": "Feature",
+      "id": "verdant-refuge",
+      "geometry": null,
+      "properties": {
+        "name": "Verdant Refuge",
+        "category": "unresolved",
+        "mapId": "realm-network",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/quests/year860-continuing-investigations.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "incomplete",
+        "aliases": [],
+        "note": "Peaceful contact established; diplomatic exchange pending.",
+        "localMapId": "verdant-refuge"
+      }
+    },
+    "ivory-expanse": {
+      "type": "Feature",
+      "id": "ivory-expanse",
+      "geometry": null,
+      "properties": {
+        "name": "Ivory Expanse",
+        "category": "unresolved",
+        "mapId": "realm-network",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/quests/year860-continuing-investigations.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "incomplete",
+        "aliases": [],
+        "note": "Partially explored preservation sanctuary; repositories still under investigation.",
+        "localMapId": "ivory-expanse"
+      }
+    },
+    "sevenfold-haven": {
+      "type": "Feature",
+      "id": "sevenfold-haven",
+      "geometry": null,
+      "properties": {
+        "name": "Sevenfold Haven",
+        "category": "unresolved",
+        "mapId": "realm-network",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/quests/year860-continuing-investigations.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "incomplete",
+        "aliases": [],
+        "note": "Authentication incomplete, 4/7. No verified gateway or surveyed position."
+      }
+    },
+    "crystal-ring-system": {
+      "type": "Feature",
+      "id": "crystal-ring-system",
+      "geometry": null,
+      "properties": {
+        "name": "Crystal Ring System",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/crystal-ring-system.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/crystal-ring-system.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "maternal-resonance-current": {
+      "type": "Feature",
+      "id": "maternal-resonance-current",
+      "geometry": null,
+      "properties": {
+        "name": "Maternal Resonance Current",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/maternal-resonance-current.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/maternal-resonance-current.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "empty-expanse": {
+      "type": "Feature",
+      "id": "empty-expanse",
+      "geometry": null,
+      "properties": {
+        "name": "Empty Expanse",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/empty-expanse.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/empty-expanse.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "silent-convergence": {
+      "type": "Feature",
+      "id": "silent-convergence",
+      "geometry": null,
+      "properties": {
+        "name": "Silent Convergence",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/silent-convergence.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/silent-convergence.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "eternal-barrier": {
+      "type": "Feature",
+      "id": "eternal-barrier",
+      "geometry": null,
+      "properties": {
+        "name": "Eternal Barrier",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/eternal-barrier.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/eternal-barrier.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "shattered-crown": {
+      "type": "Feature",
+      "id": "shattered-crown",
+      "geometry": null,
+      "properties": {
+        "name": "Shattered Crown",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/shattered-crown.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/shattered-crown.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "starbloom-gardens": {
+      "type": "Feature",
+      "id": "starbloom-gardens",
+      "geometry": null,
+      "properties": {
+        "name": "Starbloom Gardens",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/starbloom-gardens.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/starbloom-gardens.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "dawnforge": {
+      "type": "Feature",
+      "id": "dawnforge",
+      "geometry": null,
+      "properties": {
+        "name": "Dawnforge",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/dawnforge.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/dawnforge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "veiled-observatory": {
+      "type": "Feature",
+      "id": "veiled-observatory",
+      "geometry": null,
+      "properties": {
+        "name": "Veiled Observatory",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/veiled-observatory.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/veiled-observatory.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "celestial-fauna-migration": {
+      "type": "Feature",
+      "id": "celestial-fauna-migration",
+      "geometry": null,
+      "properties": {
+        "name": "Celestial Fauna Migration",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/mechanics/celestial-fauna-migration.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/mechanics/celestial-fauna-migration.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "ancient-celestial-structure": {
+      "type": "Feature",
+      "id": "ancient-celestial-structure",
+      "geometry": null,
+      "properties": {
+        "name": "Ancient Celestial Structure",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": "entities/locations/ancient-celestial-structure.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancient-celestial-structure.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": null
+      }
+    },
+    "astral-archive": {
+      "type": "Feature",
+      "id": "astral-archive",
+      "geometry": null,
+      "properties": {
+        "name": "Astral Archive",
+        "category": "celestial",
+        "mapId": "celestial-frontier",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/characters/asterion.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "recorded",
+        "aliases": [],
+        "note": "Asterari archive; Asterion is custodian. No equivalence with CF-003 established."
+      }
+    },
+    "outer-silence": {
+      "type": "Feature",
+      "id": "outer-silence",
+      "geometry": null,
+      "properties": {
+        "name": "Outer Silence",
+        "category": "unresolved",
+        "mapId": "celestial-frontier",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/mechanics/worldroot-celestial-exploration.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "atlasStatus": "unresolved",
+        "aliases": [],
+        "note": "Dangerous extracosmic region or associated phenomena. Boundary and relation to Hollow Veil unverified."
+      }
+    },
+    "northern-freight-enclosure": {
+      "type": "Feature",
+      "id": "northern-freight-enclosure",
+      "geometry": null,
+      "properties": {
+        "name": "Northern freight enclosure near Greyhaven",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/northern-freight-enclosure.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-freight-enclosure.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "gardens-of-ilyssara": {
+      "type": "Feature",
+      "id": "gardens-of-ilyssara",
+      "geometry": null,
+      "properties": {
+        "name": "Gardens of Ilyssara",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/gardens-of-ilyssara.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/gardens-of-ilyssara.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "thunderwake-cliffs": {
+      "type": "Feature",
+      "id": "thunderwake-cliffs",
+      "geometry": null,
+      "properties": {
+        "name": "Thunderwake Cliffs",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/thunderwake-cliffs.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/thunderwake-cliffs.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "elderbloom-hollow": {
+      "type": "Feature",
+      "id": "elderbloom-hollow",
+      "geometry": null,
+      "properties": {
+        "name": "Elderbloom Hollow",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/elderbloom-hollow.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elderbloom-hollow.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "blackwater-exchange": {
+      "type": "Feature",
+      "id": "blackwater-exchange",
+      "geometry": null,
+      "properties": {
+        "name": "Blackwater Exchange",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/blackwater-exchange.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/blackwater-exchange.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "parentRegion": "westbridge"
+      }
+    },
+    "restricted-index-repository": {
+      "type": "Feature",
+      "id": "restricted-index-repository",
+      "geometry": null,
+      "properties": {
+        "name": "Restricted Index Repository",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/restricted-index-repository.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/restricted-index-repository.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "northern-protected-crossing": {
+      "type": "Feature",
+      "id": "northern-protected-crossing",
+      "geometry": null,
+      "properties": {
+        "name": "Northern protected crossing",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/northern-protected-crossing.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/northern-protected-crossing.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "deepstone-sanctuary": {
+      "type": "Feature",
+      "id": "deepstone-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Deepstone Sanctuary",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/deepstone-sanctuary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/deepstone-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "ancient-travelers-terrace": {
+      "type": "Feature",
+      "id": "ancient-travelers-terrace",
+      "geometry": null,
+      "properties": {
+        "name": "Ancient Traveler’s Terrace",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/ancient-travelers-terrace.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancient-travelers-terrace.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "windscar-crossing": {
+      "type": "Feature",
+      "id": "windscar-crossing",
+      "geometry": null,
+      "properties": {
+        "name": "Windscar Crossing",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/windscar-crossing.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/windscar-crossing.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "suspended-sanctuary": {
+      "type": "Feature",
+      "id": "suspended-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Suspended Sanctuary",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/suspended-sanctuary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/suspended-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "parentRegion": "aereth"
+      }
+    },
+    "umbral-hollow": {
+      "type": "Feature",
+      "id": "umbral-hollow",
+      "geometry": null,
+      "properties": {
+        "name": "Umbral Hollow",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/umbral-hollow.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/umbral-hollow.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "silent-stars-sanctuary": {
+      "type": "Feature",
+      "id": "silent-stars-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Silent Stars sanctuary",
+        "category": "site",
+        "mapId": null,
+        "entityRef": "entities/locations/silent-stars-sanctuary.md",
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/silent-stars-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "frostspire-zone": {
+      "type": "Feature",
+      "id": "frostspire-zone",
+      "geometry": null,
+      "properties": {
+        "name": "Frostspire uplands",
+        "category": "elevation",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "docs/phase2-geography-map-spec.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "stormspire-zone": {
+      "type": "Feature",
+      "id": "stormspire-zone",
+      "geometry": null,
+      "properties": {
+        "name": "Stormspire uplands",
+        "category": "elevation",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "docs/phase2-geography-map-spec.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "eastrun-plains": {
+      "type": "Feature",
+      "id": "eastrun-plains",
+      "geometry": null,
+      "properties": {
+        "name": "Eastrun plains",
+        "category": "terrain",
+        "mapId": "vellorin",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "docs/phase2-geography-map-spec.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "dragon-combat-grounds": {
+      "type": "Feature",
+      "id": "dragon-combat-grounds",
+      "geometry": null,
+      "properties": {
+        "name": "Outdoor dragon combat grounds",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "spectator-facilities": {
+      "type": "Feature",
+      "id": "spectator-facilities",
+      "geometry": null,
+      "properties": {
+        "name": "Spectator facilities",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "botanical-research": {
+      "type": "Feature",
+      "id": "botanical-research",
+      "geometry": null,
+      "properties": {
+        "name": "Botanical research and Time Chamber module",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "visitor-pavilions": {
+      "type": "Feature",
+      "id": "visitor-pavilions",
+      "geometry": null,
+      "properties": {
+        "name": "Visitor pavilions",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "quiet-pond": {
+      "type": "Feature",
+      "id": "quiet-pond",
+      "geometry": null,
+      "properties": {
+        "name": "Quiet pond",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "waterfront": {
+      "type": "Feature",
+      "id": "waterfront",
+      "geometry": null,
+      "properties": {
+        "name": "Waterfront",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "artisan-facilities": {
+      "type": "Feature",
+      "id": "artisan-facilities",
+      "geometry": null,
+      "properties": {
+        "name": "Artisan facilities",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "celestial-manufacturing": {
+      "type": "Feature",
+      "id": "celestial-manufacturing",
+      "geometry": null,
+      "properties": {
+        "name": "Celestial manufacturing",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "skyfleet-hangars": {
+      "type": "Feature",
+      "id": "skyfleet-hangars",
+      "geometry": null,
+      "properties": {
+        "name": "Skyfleet hangars and Ark facilities",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "animal-sanctuary": {
+      "type": "Feature",
+      "id": "animal-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Animal sanctuary",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "wyvern-grounds": {
+      "type": "Feature",
+      "id": "wyvern-grounds",
+      "geometry": null,
+      "properties": {
+        "name": "Wyvern flight grounds",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "commercial-market": {
+      "type": "Feature",
+      "id": "commercial-market",
+      "geometry": null,
+      "properties": {
+        "name": "Commercial market",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "event-facilities": {
+      "type": "Feature",
+      "id": "event-facilities",
+      "geometry": null,
+      "properties": {
+        "name": "Event facilities",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "estate-defenses": {
+      "type": "Feature",
+      "id": "estate-defenses",
+      "geometry": null,
+      "properties": {
+        "name": "Estate defenses",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "estate-administration": {
+      "type": "Feature",
+      "id": "estate-administration",
+      "geometry": null,
+      "properties": {
+        "name": "Administration and storage",
+        "category": "property",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "commercial-estate-boundary": {
+      "type": "Feature",
+      "id": "commercial-estate-boundary",
+      "geometry": null,
+      "properties": {
+        "name": "Proposed estate grounds",
+        "category": "terrain",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "therons-commercial-estate"
+      }
+    },
+    "arena-footprint": {
+      "type": "Feature",
+      "id": "arena-footprint",
+      "geometry": null,
+      "properties": {
+        "name": "Proposed arena footprint",
+        "category": "terrain",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "ashvale-grand-arena"
+      }
+    },
+    "orchard-block": {
+      "type": "Feature",
+      "id": "orchard-block",
+      "geometry": null,
+      "properties": {
+        "name": "Proposed orchard block",
+        "category": "terrain",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "eternal-orchard"
+      }
+    },
+    "grove-block": {
+      "type": "Feature",
+      "id": "grove-block",
+      "geometry": null,
+      "properties": {
+        "name": "Proposed Grove protection area",
+        "category": "terrain",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/therons-commercial-estate.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "worldroot-grove"
+      }
+    },
+    "arena-obelisk": {
+      "type": "Feature",
+      "id": "arena-obelisk",
+      "geometry": null,
+      "properties": {
+        "name": "Arena Obelisk",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-grand-arena.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "arena-module": {
+      "type": "Feature",
+      "id": "arena-module",
+      "geometry": null,
+      "properties": {
+        "name": "Arena Module",
+        "category": "arcane",
+        "mapId": "therons-commercial-estate",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-grand-arena.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "lodge-court": {
+      "type": "Feature",
+      "id": "lodge-court",
+      "geometry": null,
+      "properties": {
+        "name": "Merchant court",
+        "category": "property",
+        "mapId": "ashvale-lodge",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-lodge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "lodge-forge": {
+      "type": "Feature",
+      "id": "lodge-forge",
+      "geometry": null,
+      "properties": {
+        "name": "Lodge forge",
+        "category": "property",
+        "mapId": "ashvale-lodge",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-lodge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "lodge-springs": {
+      "type": "Feature",
+      "id": "lodge-springs",
+      "geometry": null,
+      "properties": {
+        "name": "Lodge Healing Springs",
+        "category": "property",
+        "mapId": "ashvale-lodge",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ashvale-lodge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "dsi-regional-marker": {
+      "type": "Feature",
+      "id": "dsi-regional-marker",
+      "geometry": null,
+      "properties": {
+        "name": "DSI Academy grounds",
+        "category": "property",
+        "mapId": "greyhaven-valley",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/greyhaven-valley.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "valedorn-capital-inset": {
+      "type": "Feature",
+      "id": "valedorn-capital-inset",
+      "geometry": null,
+      "properties": {
+        "name": "Caelthorne",
+        "category": "property",
+        "mapId": "valedorn",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/valedorn.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "aetherion-restoration": {
+      "type": "Feature",
+      "id": "aetherion-restoration",
+      "geometry": null,
+      "properties": {
+        "name": "Grand Transit City restoration area",
+        "category": "property",
+        "mapId": "aetherion",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/aetherion.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "elaris-gateway-site": {
+      "type": "Feature",
+      "id": "elaris-gateway-site",
+      "geometry": null,
+      "properties": {
+        "name": "Living gateway district",
+        "category": "property",
+        "mapId": "elaris",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/elaris.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "verdant-contact": {
+      "type": "Feature",
+      "id": "verdant-contact",
+      "geometry": null,
+      "properties": {
+        "name": "Peaceful contact area",
+        "category": "property",
+        "mapId": "verdant-refuge",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/quests/year860-continuing-investigations.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "ivory-sanctuary": {
+      "type": "Feature",
+      "id": "ivory-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Preservation sanctuary",
+        "category": "property",
+        "mapId": "ivory-expanse",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/quests/year860-continuing-investigations.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "vertical-equilibrium-sanctuary": {
+      "type": "Feature",
+      "id": "vertical-equilibrium-sanctuary",
+      "geometry": null,
+      "properties": {
+        "name": "Equilibrium Sanctuary",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/equilibrium-sanctuary.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "equilibrium-sanctuary"
+      }
+    },
+    "vertical-first-citadel": {
+      "type": "Feature",
+      "id": "vertical-first-citadel",
+      "geometry": null,
+      "properties": {
+        "name": "The First Citadel",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/first-citadel.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "first-citadel"
+      }
+    },
+    "vertical-primordial-forge": {
+      "type": "Feature",
+      "id": "vertical-primordial-forge",
+      "geometry": null,
+      "properties": {
+        "name": "The Primordial Forge",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/primordial-forge.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "primordial-forge"
+      }
+    },
+    "vertical-ancestral-dragon-grounds": {
+      "type": "Feature",
+      "id": "vertical-ancestral-dragon-grounds",
+      "geometry": null,
+      "properties": {
+        "name": "The Ancestral Dragon Grounds",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/ancestral-dragon-grounds.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "ancestral-dragon-grounds"
+      }
+    },
+    "vertical-forbidden-canopy": {
+      "type": "Feature",
+      "id": "vertical-forbidden-canopy",
+      "geometry": null,
+      "properties": {
+        "name": "The Forbidden Canopy",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/forbidden-canopy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "forbidden-canopy"
+      }
+    },
+    "vertical-crystalroot-basin": {
+      "type": "Feature",
+      "id": "vertical-crystalroot-basin",
+      "geometry": null,
+      "properties": {
+        "name": "Crystalroot Basin",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/crystalroot-basin.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "crystalroot-basin"
+      }
+    },
+    "vertical-everlasting-gardens": {
+      "type": "Feature",
+      "id": "vertical-everlasting-gardens",
+      "geometry": null,
+      "properties": {
+        "name": "Everlasting Gardens",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/everlasting-gardens.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "everlasting-gardens"
+      }
+    },
+    "vertical-citadel-departure-station": {
+      "type": "Feature",
+      "id": "vertical-citadel-departure-station",
+      "geometry": null,
+      "properties": {
+        "name": "Citadel Departure Station",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/citadel-departure-station.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "citadel-departure-station"
+      }
+    },
+    "vertical-primordial-wildlands": {
+      "type": "Feature",
+      "id": "vertical-primordial-wildlands",
+      "geometry": null,
+      "properties": {
+        "name": "Primordial Wildlands",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/primordial-wildlands.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "primordial-wildlands"
+      }
+    },
+    "vertical-apex-base": {
+      "type": "Feature",
+      "id": "vertical-apex-base",
+      "geometry": null,
+      "properties": {
+        "name": "Apex Base",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "apex-base"
+      }
+    },
+    "living-archive": {
+      "type": "Feature",
+      "id": "living-archive",
+      "geometry": null,
+      "properties": {
+        "name": "Living Archive",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "vertical-living-archive": {
+      "type": "Feature",
+      "id": "vertical-living-archive",
+      "geometry": null,
+      "properties": {
+        "name": "Living Archive",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "living-archive"
+      }
+    },
+    "hall-of-continuance": {
+      "type": "Feature",
+      "id": "hall-of-continuance",
+      "geometry": null,
+      "properties": {
+        "name": "Hall Of Continuance",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "vertical-hall-of-continuance": {
+      "type": "Feature",
+      "id": "vertical-hall-of-continuance",
+      "geometry": null,
+      "properties": {
+        "name": "Hall Of Continuance",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "changes/chronicles/year860-day365-eternal-legacy.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "hall-of-continuance"
+      }
+    },
+    "upper-currents": {
+      "type": "Feature",
+      "id": "upper-currents",
+      "geometry": null,
+      "properties": {
+        "name": "Upper Currents",
+        "category": "realm",
+        "mapId": "worldroot",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/creatures/vaelzoryn.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "vertical-upper-currents": {
+      "type": "Feature",
+      "id": "vertical-upper-currents",
+      "geometry": null,
+      "properties": {
+        "name": "Upper Currents",
+        "category": "realm",
+        "mapId": "worldroot-vertical",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/creatures/vaelzoryn.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        },
+        "relatedFeature": "upper-currents"
+      }
+    },
+    "barrier-primary": {
+      "type": "Feature",
+      "id": "barrier-primary",
+      "geometry": null,
+      "properties": {
+        "name": "Eternal Barrier primary nodes",
+        "category": "arcane",
+        "mapId": "celestial-frontier",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/eternal-barrier.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "barrier-secondary": {
+      "type": "Feature",
+      "id": "barrier-secondary",
+      "geometry": null,
+      "properties": {
+        "name": "Eternal Barrier secondary nodes",
+        "category": "arcane",
+        "mapId": "celestial-frontier",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/eternal-barrier.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    },
+    "barrier-outer": {
+      "type": "Feature",
+      "id": "barrier-outer",
+      "geometry": null,
+      "properties": {
+        "name": "Eternal Barrier outer nodes",
+        "category": "arcane",
+        "mapId": "celestial-frontier",
+        "entityRef": null,
+        "placementStatus": "unknown",
+        "discoveryStatus": "unverified",
+        "visibility": "player",
+        "sources": [
+          "entities/locations/eternal-barrier.md"
+        ],
+        "era": {
+          "year": 860,
+          "day": 365
+        }
+      }
+    }
+  },
+  "routes": {
+    "route-ashvale-eastrun": {
+      "id": "route-ashvale-eastrun",
+      "mapId": "vellorin",
+      "origin": "ashvale-estate",
+      "destination": "eastrun",
+      "bidirectional": false,
+      "status": "historical",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-ashvale-eastrun.md"
+      ],
+      "geometry": null,
+      "routeType": "road",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "unknown",
+            "minimum": 120,
+            "maximum": null,
+            "unit": "minutes",
+            "qualifier": "A little over two hours; mode unspecified; 120 is a strict lower bound, not an exact duration.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "a little over two hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-ashvale-estate-ashvale-lodge": {
+      "id": "route-ashvale-estate-ashvale-lodge",
+      "mapId": "vellorin",
+      "origin": "ashvale-estate",
+      "destination": "ashvale-lodge",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-ashvale-estate-ashvale-lodge.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-blackthorn-watch-blackthorn-north-waystation": {
+      "id": "route-blackthorn-watch-blackthorn-north-waystation",
+      "mapId": "vellorin",
+      "origin": "blackthorn-watch",
+      "destination": "blackthorn-north-waystation",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-blackthorn-watch-blackthorn-north-waystation.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-brackenford-cottage": {
+      "id": "route-brackenford-cottage",
+      "mapId": "vellorin",
+      "origin": "brackenford",
+      "destination": "briarstone-cottage",
+      "bidirectional": false,
+      "status": "historical",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-brackenford-cottage.md"
+      ],
+      "geometry": null,
+      "routeType": "village lane",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 8,
+            "maximum": 8,
+            "unit": "minutes",
+            "qualifier": "Approximately8 minutes from village center; not from village boundary.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~8 minutes walk from village center"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-ashvale-estate": {
+      "id": "route-caelthorne-ashvale-estate",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "ashvale-estate",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-ashvale-estate.md"
+      ],
+      "geometry": null,
+      "routeType": "estate road",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-blackthorn-watch": {
+      "id": "route-caelthorne-blackthorn-watch",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "blackthorn-watch",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-blackthorn-watch.md"
+      ],
+      "geometry": null,
+      "routeType": "northeastern roads",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 4,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-briarfall-crossing": {
+      "id": "route-caelthorne-briarfall-crossing",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "briarfall-crossing",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-briarfall-crossing.md"
+      ],
+      "geometry": null,
+      "routeType": "road and bridge",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 1,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-eastrun": {
+      "id": "route-caelthorne-eastrun",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "eastrun",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-eastrun.md"
+      ],
+      "geometry": null,
+      "routeType": "trade road",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 3,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-elyndor": {
+      "id": "route-caelthorne-elyndor",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "elyndor",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-elyndor.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-frostmarch": {
+      "id": "route-caelthorne-frostmarch",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "frostmarch",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-frostmarch.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-frostspire-peaks": {
+      "id": "route-caelthorne-frostspire-peaks",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "frostspire-peaks",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-frostspire-peaks.md"
+      ],
+      "geometry": null,
+      "routeType": "northern mountain roads",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 7,
+            "maximum": 12,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-ironhollow-hold": {
+      "id": "route-caelthorne-ironhollow-hold",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "ironhollow-hold",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-ironhollow-hold.md"
+      ],
+      "geometry": null,
+      "routeType": "western mountain roads",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 4,
+            "maximum": 6,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-mount-vaelspire": {
+      "id": "route-caelthorne-mount-vaelspire",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "mount-vaelspire",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-mount-vaelspire.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-caelthorne-rivermere": {
+      "id": "route-caelthorne-rivermere",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "rivermere",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-caelthorne-rivermere.md"
+      ],
+      "geometry": null,
+      "routeType": "southern road/river links",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 5,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-eastrun-briarfall": {
+      "id": "route-eastrun-briarfall",
+      "mapId": "vellorin",
+      "origin": "eastrun",
+      "destination": "briarfall-crossing",
+      "bidirectional": false,
+      "status": "historical",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-eastrun-briarfall.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 180,
+            "maximum": 180,
+            "unit": "minutes",
+            "qualifier": "Approximately three hours; approximation, not exact survey.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "walking route to Briarfall Crossing ~three hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-eastrun-greyhaven-mill": {
+      "id": "route-eastrun-greyhaven-mill",
+      "mapId": "vellorin",
+      "origin": "eastrun",
+      "destination": "greyhaven-mill",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-mill.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-eastrun-greyhaven-valley": {
+      "id": "route-eastrun-greyhaven-valley",
+      "mapId": "vellorin",
+      "origin": "eastrun",
+      "destination": "greyhaven-valley",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-valley.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-elyndor-woodland-passage": {
+      "id": "route-elyndor-woodland-passage",
+      "mapId": "vellorin",
+      "origin": "elyndor",
+      "destination": "vellorin",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-elyndor-woodland-passage.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-northern-marches-frostmarch": {
+      "id": "route-northern-marches-frostmarch",
+      "mapId": "vellorin",
+      "origin": "northern-marches",
+      "destination": "frostmarch",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-northern-marches-frostmarch.md"
+      ],
+      "geometry": null,
+      "routeType": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "route-waystation-brackenford": {
+      "id": "route-waystation-brackenford",
+      "mapId": "vellorin",
+      "origin": "blackthorn-north-waystation",
+      "destination": "brackenford",
+      "bidirectional": false,
+      "status": "historical",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/route-waystation-brackenford.md"
+      ],
+      "geometry": null,
+      "routeType": "village branch of northern road",
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 35,
+            "maximum": 35,
+            "unit": "minutes",
+            "qualifier": "Approximately35 minutes by wagon; source estimate.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~35 minutes by wagon"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "terrainMultiplier": 1,
+      "modes": [
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "draft-eastrun-caelthorne": {
+      "id": "draft-eastrun-caelthorne",
+      "mapId": "vellorin",
+      "origin": "eastrun",
+      "destination": "caelthorne",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "docs/phase2-geography-map-spec.md"
+      ],
+      "geometry": null,
+      "routeType": "trade road",
+      "evidence": {},
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    },
+    "draft-caelthorne-blackthorn": {
+      "id": "draft-caelthorne-blackthorn",
+      "mapId": "vellorin",
+      "origin": "caelthorne",
+      "destination": "blackthorn-watch",
+      "bidirectional": false,
+      "status": "proposed",
+      "available": false,
+      "visibility": "player",
+      "sources": [
+        "docs/phase2-geography-map-spec.md"
+      ],
+      "geometry": null,
+      "routeType": "trade road",
+      "evidence": {},
+      "terrainMultiplier": 1,
+      "modes": [
+        "walking",
+        "horseback",
+        "wagon"
+      ],
+      "mana": null,
+      "cost": null,
+      "requirements": []
+    }
+  },
+  "gateways": {
+    "aetherion--elaris": {
+      "id": "aetherion--elaris",
+      "origin": "aetherion",
+      "destination": "elaris",
+      "bidirectional": true,
+      "status": "verified",
+      "available": true,
+      "visibility": "player",
+      "sources": [
+        "entities/locations/elaris.md"
+      ],
+      "requirements": [
+        "Authenticated living gateway. Luminous stroke with gateway endpoints; no road."
+      ],
+      "distanceMeters": null,
+      "seconds": null,
+      "mana": null,
+      "cost": null
+    },
+    "hollow-veil-boundary--worldroot": {
+      "id": "hollow-veil-boundary--worldroot",
+      "origin": "hollow-veil-boundary",
+      "destination": "worldroot",
+      "bidirectional": false,
+      "status": "verified",
+      "available": true,
+      "visibility": "player",
+      "sources": [
+        "entities/mechanics/worldroot-transit.md"
+      ],
+      "requirements": [
+        "Via established Hollow Veil infrastructure. Unconditional return and other routes unverified."
+      ],
+      "distanceMeters": null,
+      "seconds": null,
+      "mana": null,
+      "cost": null
+    }
+  },
+  "annotations": [
+    {
+      "id": "unmaking-presence",
+      "mapId": "celestial-frontier",
+      "name": "Unmaking Presence",
+      "visibility": "player",
+      "sources": [
+        "entities/mechanics/worldroot-celestial-exploration.md"
+      ],
+      "note": "Side annotation only. Identity and position unresolved; no confirmed unrestricted encounter."
+    },
+    {
+      "id": "oruneth",
+      "mapId": "celestial-frontier",
+      "name": "Oruneth",
+      "visibility": "player",
+      "sources": [
+        "entities/characters/oruneth.md"
+      ],
+      "note": null
+    },
+    {
+      "id": "aelunara",
+      "mapId": "celestial-frontier",
+      "name": "Aelunara",
+      "visibility": "player",
+      "sources": [
+        "entities/characters/aelunara.md"
+      ],
+      "note": null
+    },
+    {
+      "id": "solmira",
+      "mapId": "celestial-frontier",
+      "name": "Solmira",
+      "visibility": "player",
+      "sources": [
+        "entities/characters/solmira.md"
+      ],
+      "note": null
+    },
+    {
+      "id": "asterion",
+      "mapId": "celestial-frontier",
+      "name": "Asterion",
+      "visibility": "player",
+      "sources": [
+        "entities/characters/asterion.md"
+      ],
+      "note": null
+    }
+  ],
+  "profiles": {
+    "walking": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true,
+      "draftSpeedKph": 4
+    },
+    "horseback": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true,
+      "draftSpeedKph": 8
+    },
+    "battlehorse": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "wagon": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true,
+      "draftSpeedKph": 4.5
+    },
+    "sovereign-wagon": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "maritime": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "airship": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "wyvern": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "magic-flight": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "spatial": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "celestial-ark": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    },
+    "gateway": {
+      "speedKph": null,
+      "status": "unknown",
+      "requiresAvailability": true
+    }
+  },
+  "atlasSource": "artwork/maps/year860-expanded-atlas-label-registry.json",
+  "era": {
+    "year": 860,
+    "day": 365
+  },
+  "importCounts": {
+    "labels": 120,
+    "connections": 22
+  }
+}

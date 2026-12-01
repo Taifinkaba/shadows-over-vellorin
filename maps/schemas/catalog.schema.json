@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "maps",
+    "features",
+    "routes",
+    "gateways",
+    "profiles",
+    "annotations",
+    "importCounts",
+    "era"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "maps": {
+      "type": "object"
+    },
+    "features": {
+      "type": "object"
+    },
+    "routes": {
+      "type": "object"
+    },
+    "gateways": {
+      "type": "object"
+    },
+    "profiles": {
+      "type": "object"
+    },
+    "importCounts": {
+      "type": "object"
+    },
+    "era": {
+      "type": "object"
+    },
+    "annotations": {
+      "type": "array"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
+import { chromium } from "playwright";
+
+const port=43183;
+const base=`http://127.0.0.1:${port}`;
+const server=spawn("python",["server.py","--port",String(port)],{stdio:"ignore"});
+let browser;
+try {
+  for(let attempt=0;attempt<40;attempt++){
+    if(await fetch(`${base}/api/atlas`).then(async r=>{await r.arrayBuffer();return r.ok;}).catch(()=>false))break;
+    await new Promise(resolve=>setTimeout(resolve,125));
+  }
+  browser=await chromium.launch({
+    executablePath:process.env.CHROMIUM_PATH || (existsSync("/usr/bin/chromium") ? "/usr/bin/chromium" : undefined),
+    args:["--no-sandbox"],
+  });
+  const page=await browser.newPage({viewport:{width:1440,height:900},acceptDownloads:true});
+  const errors=[];
+  page.on("pageerror",error=>errors.push(error.message));
+  await page.goto(base);
+  await page.waitForFunction(()=>document.querySelector("#checkpoint").textContent.includes("23:58"));
+  assert.match(await page.locator("#checkpoint").textContent(),/Ashvale Grand Arena/);
+  assert.equal(await page.locator("#draft").isChecked(),false);
+  await page.locator("#search").fill("Caelthorne");
+  await page.locator("#results button").filter({hasText:"Caelthorne"}).first().click();
+  assert.match(await page.locator("#detail").textContent(),/Unplaced/);
+  await page.locator("#draft").check();
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("1000 m per unit"));
+  await page.locator("#results button").filter({hasText:"Caelthorne"}).first().click();
+  assert.match(await page.locator("#detail").textContent(),/524, 401/);
+  const axis=await page.evaluate(async()=>{
+    const {toLeaflet}=await import("/app.js");
+    return [toLeaflet([0,0],850),toLeaflet([1200,850],850),toLeaflet([8,9,12],850,true)];
+  });
+  assert.deepEqual(axis,[[850,0],[0,1200],[12,8]]);
+  const before=await page.locator(".leaflet-overlay-pane path").count();
+  await page.locator("#layer-proposed").uncheck();
+  assert.ok(await page.locator(".leaflet-overlay-pane path").count()<before);
+  await page.locator("#layer-proposed").check();
+  await page.locator("#map-select").selectOption("dsi-academy");
+  assert.match(await page.locator("#breadcrumb").textContent(),/VellorinGreyhaven ValleyDSI Academy/);
+  await page.locator("#map-select").selectOption("vellorin");
+  await page.getByText("Plan a route",{exact:true}).click();
+  await page.locator("#origin").fill("ashvale-estate");
+  await page.locator("#destination").fill("eastrun");
+  await page.locator("#measure").click();
+  await page.waitForFunction(()=>document.querySelector("#route-result").textContent.includes("straight line"));
+  await page.locator("#route").click();
+  await page.waitForFunction(()=>document.querySelector("#route-result").textContent.includes("ashvale-estate"));
+  await page.locator("#edition").selectOption("historical");
+  await page.locator("#map-select").selectOption("iv");
+  await page.waitForFunction(()=>document.querySelector("#historical").naturalWidth>0);
+  await page.locator("#edition").selectOption("current");
+  await page.getByText("Design review",{exact:true}).click();
+  const [approval]=await Promise.all([page.waitForEvent("download"),page.locator("#approval").click()]);
+  assert.equal(approval.suggestedFilename(),"worldforge-approval-request.json");
+  const [atlas]=await Promise.all([page.waitForEvent("download"),page.locator("#export").click()]);
+  assert.equal(atlas.suggestedFilename(),"worldforge-player.json");
+  const safe=await (await page.request.get(`${base}/api/atlas?draft=1`)).json();
+  assert.ok(Object.values(safe.features).every(f=>f.properties.visibility==="player"));
+  assert.equal((await page.request.get(`${base}/maps/catalog.json`)).status(),404);
+  assert.deepEqual(errors,[]);
+  if(process.env.ATLAS_SCREENSHOT) await page.screenshot({path:process.env.ATLAS_SCREENSHOT,fullPage:true});
+  console.log("Chromium atlas smoke checks passed");
+}finally{
+  await browser?.close();
+  server.kill();
+}

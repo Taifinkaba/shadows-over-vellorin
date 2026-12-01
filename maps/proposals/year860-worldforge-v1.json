@@ -1,0 +1,2363 @@
+{
+  "schemaVersion": 1,
+  "id": "year860-worldforge-v1",
+  "groups": {
+    "vellorin": {
+      "scale": 1000,
+      "geometry": {
+        "caelthorne": {
+          "type": "Point",
+          "coordinates": [
+            524,
+            401
+          ]
+        },
+        "eastrun": {
+          "type": "Point",
+          "coordinates": [
+            618,
+            421
+          ]
+        },
+        "ashvale-estate": {
+          "type": "Point",
+          "coordinates": [
+            613,
+            417
+          ]
+        },
+        "ashvale-lodge": {
+          "type": "Point",
+          "coordinates": [
+            610,
+            412
+          ]
+        },
+        "therons-commercial-estate": {
+          "type": "Point",
+          "coordinates": [
+            633,
+            425
+          ]
+        },
+        "briarfall-crossing": {
+          "type": "Point",
+          "coordinates": [
+            625,
+            426
+          ]
+        },
+        "brackenford": {
+          "type": "Point",
+          "coordinates": [
+            589,
+            229
+          ]
+        },
+        "briarstone-cottage": {
+          "type": "Point",
+          "coordinates": [
+            588.4,
+            229
+          ]
+        },
+        "blackthorn-north-waystation": {
+          "type": "Point",
+          "coordinates": [
+            587,
+            228
+          ]
+        },
+        "blackthorn-watch": {
+          "type": "Point",
+          "coordinates": [
+            586,
+            250
+          ]
+        },
+        "westbridge": {
+          "type": "Point",
+          "coordinates": [
+            410,
+            427
+          ]
+        },
+        "ironhollow-hold": {
+          "type": "Point",
+          "coordinates": [
+            270,
+            350
+          ]
+        },
+        "rivermere": {
+          "type": "Point",
+          "coordinates": [
+            497,
+            626
+          ]
+        },
+        "greyhaven-valley": {
+          "type": "Point",
+          "coordinates": [
+            655,
+            438
+          ]
+        },
+        "greyhaven-mill": {
+          "type": "Point",
+          "coordinates": [
+            646,
+            444
+          ]
+        },
+        "silverbrook": {
+          "type": "Point",
+          "coordinates": [
+            406,
+            533
+          ]
+        },
+        "stoneford": {
+          "type": "Point",
+          "coordinates": [
+            314,
+            393
+          ]
+        },
+        "southbank-landing": {
+          "type": "Point",
+          "coordinates": [
+            495,
+            656
+          ]
+        },
+        "windmere": {
+          "type": "Point",
+          "coordinates": [
+            689,
+            296
+          ]
+        },
+        "aereth": {
+          "type": "Point",
+          "coordinates": [
+            899,
+            560
+          ]
+        },
+        "vaelcrest": {
+          "type": "Point",
+          "coordinates": [
+            930,
+            520
+          ]
+        },
+        "nareth": {
+          "type": "Point",
+          "coordinates": [
+            950,
+            588
+          ]
+        },
+        "velshore": {
+          "type": "Point",
+          "coordinates": [
+            993,
+            640
+          ]
+        },
+        "mount-vaelspire": {
+          "type": "Point",
+          "coordinates": [
+            502,
+            160
+          ]
+        },
+        "mount-elarion": {
+          "type": "Point",
+          "coordinates": [
+            685,
+            149
+          ]
+        },
+        "hollow-veil": {
+          "type": "Point",
+          "coordinates": [
+            502,
+            160
+          ]
+        },
+        "hollow-first-hour": {
+          "type": "Point",
+          "coordinates": [
+            685,
+            149
+          ]
+        },
+        "stormspire-peaks": {
+          "type": "Point",
+          "coordinates": [
+            838,
+            284
+          ]
+        },
+        "frostspire-peaks": {
+          "type": "Point",
+          "coordinates": [
+            587,
+            116
+          ]
+        },
+        "elderwood-basin": {
+          "type": "Point",
+          "coordinates": [
+            390,
+            555
+          ]
+        },
+        "three-pillars-valley": {
+          "type": "Point",
+          "coordinates": [
+            706,
+            256
+          ]
+        },
+        "highwind-plateau": {
+          "type": "Point",
+          "coordinates": [
+            895,
+            420
+          ]
+        },
+        "rootward-settlement": {
+          "type": "Point",
+          "coordinates": [
+            437,
+            541
+          ]
+        },
+        "northwatch-crossing": {
+          "type": "Point",
+          "coordinates": [
+            613,
+            257
+          ]
+        },
+        "ninth-vault": {
+          "type": "Point",
+          "coordinates": [
+            554,
+            303
+          ]
+        },
+        "mirror-foundation": {
+          "type": "Point",
+          "coordinates": [
+            554,
+            303
+          ]
+        },
+        "lake-veyl-island-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            925,
+            622
+          ]
+        },
+        "vellorin": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                108,
+                417
+              ],
+              [
+                155,
+                244
+              ],
+              [
+                235,
+                146
+              ],
+              [
+                382,
+                90
+              ],
+              [
+                536,
+                51
+              ],
+              [
+                691,
+                72
+              ],
+              [
+                828,
+                150
+              ],
+              [
+                982,
+                211
+              ],
+              [
+                1070,
+                346
+              ],
+              [
+                1100,
+                523
+              ],
+              [
+                1057,
+                673
+              ],
+              [
+                981,
+                740
+              ],
+              [
+                846,
+                771
+              ],
+              [
+                713,
+                723
+              ],
+              [
+                577,
+                758
+              ],
+              [
+                439,
+                787
+              ],
+              [
+                322,
+                721
+              ],
+              [
+                238,
+                692
+              ],
+              [
+                154,
+                571
+              ],
+              [
+                108,
+                417
+              ]
+            ]
+          ]
+        },
+        "valedorn": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                380,
+                260
+              ],
+              [
+                675,
+                260
+              ],
+              [
+                723,
+                420
+              ],
+              [
+                666,
+                540
+              ],
+              [
+                405,
+                490
+              ],
+              [
+                355,
+                389
+              ],
+              [
+                380,
+                260
+              ]
+            ]
+          ]
+        },
+        "ironhollow-holds": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                166,
+                250
+              ],
+              [
+                263,
+                175
+              ],
+              [
+                379,
+                226
+              ],
+              [
+                380,
+                260
+              ],
+              [
+                355,
+                389
+              ],
+              [
+                405,
+                490
+              ],
+              [
+                320,
+                498
+              ],
+              [
+                212,
+                425
+              ],
+              [
+                166,
+                250
+              ]
+            ]
+          ]
+        },
+        "elyndor": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                250,
+                521
+              ],
+              [
+                404,
+                497
+              ],
+              [
+                542,
+                535
+              ],
+              [
+                493,
+                600
+              ],
+              [
+                435,
+                699
+              ],
+              [
+                324,
+                681
+              ],
+              [
+                250,
+                521
+              ]
+            ]
+          ]
+        },
+        "rivermere-league": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                542,
+                535
+              ],
+              [
+                669,
+                553
+              ],
+              [
+                690,
+                684
+              ],
+              [
+                578,
+                735
+              ],
+              [
+                435,
+                699
+              ],
+              [
+                493,
+                600
+              ],
+              [
+                542,
+                535
+              ]
+            ]
+          ]
+        },
+        "frostmarch": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                380,
+                112
+              ],
+              [
+                545,
+                65
+              ],
+              [
+                684,
+                87
+              ],
+              [
+                795,
+                162
+              ],
+              [
+                750,
+                255
+              ],
+              [
+                675,
+                260
+              ],
+              [
+                380,
+                260
+              ],
+              [
+                379,
+                226
+              ],
+              [
+                380,
+                112
+              ]
+            ]
+          ]
+        },
+        "tiravel": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                825,
+                373
+              ],
+              [
+                962,
+                320
+              ],
+              [
+                1053,
+                438
+              ],
+              [
+                1071,
+                564
+              ],
+              [
+                1028,
+                678
+              ],
+              [
+                963,
+                728
+              ],
+              [
+                827,
+                704
+              ],
+              [
+                784,
+                545
+              ],
+              [
+                825,
+                373
+              ]
+            ]
+          ]
+        },
+        "lake-veyl": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                892,
+                595
+              ],
+              [
+                920,
+                585
+              ],
+              [
+                951,
+                604
+              ],
+              [
+                962,
+                624
+              ],
+              [
+                942,
+                648
+              ],
+              [
+                905,
+                646
+              ],
+              [
+                883,
+                626
+              ],
+              [
+                892,
+                595
+              ]
+            ]
+          ]
+        },
+        "bracken-river": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              602,
+              162
+            ],
+            [
+              597,
+              201
+            ],
+            [
+              589,
+              229
+            ],
+            [
+              577,
+              259
+            ],
+            [
+              550,
+              285
+            ],
+            [
+              522,
+              345
+            ],
+            [
+              466,
+              410
+            ],
+            [
+              401,
+              471
+            ],
+            [
+              335,
+              529
+            ],
+            [
+              252,
+              584
+            ],
+            [
+              185,
+              614
+            ]
+          ]
+        },
+        "frostspire-zone": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                462,
+                115
+              ],
+              [
+                568,
+                89
+              ],
+              [
+                704,
+                104
+              ],
+              [
+                733,
+                150
+              ],
+              [
+                654,
+                190
+              ],
+              [
+                526,
+                183
+              ],
+              [
+                462,
+                115
+              ]
+            ]
+          ]
+        },
+        "stormspire-zone": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                749,
+                215
+              ],
+              [
+                810,
+                192
+              ],
+              [
+                907,
+                234
+              ],
+              [
+                943,
+                289
+              ],
+              [
+                895,
+                341
+              ],
+              [
+                794,
+                325
+              ],
+              [
+                749,
+                215
+              ]
+            ]
+          ]
+        },
+        "elderwood-forest": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                272,
+                531
+              ],
+              [
+                365,
+                492
+              ],
+              [
+                455,
+                504
+              ],
+              [
+                500,
+                543
+              ],
+              [
+                432,
+                595
+              ],
+              [
+                359,
+                607
+              ],
+              [
+                299,
+                582
+              ],
+              [
+                272,
+                531
+              ]
+            ]
+          ]
+        },
+        "eastrun-plains": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                467,
+                355
+              ],
+              [
+                572,
+                334
+              ],
+              [
+                676,
+                379
+              ],
+              [
+                693,
+                469
+              ],
+              [
+                610,
+                507
+              ],
+              [
+                503,
+                477
+              ],
+              [
+                467,
+                355
+              ]
+            ]
+          ]
+        },
+        "route-ashvale-eastrun": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              613,
+              417
+            ],
+            [
+              614.6666666666666,
+              419.6666666666667
+            ],
+            [
+              618,
+              421
+            ]
+          ]
+        },
+        "route-ashvale-estate-ashvale-lodge": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              613,
+              417
+            ],
+            [
+              612.0,
+              413.6666666666667
+            ],
+            [
+              610,
+              412
+            ]
+          ]
+        },
+        "route-blackthorn-watch-blackthorn-north-waystation": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              586,
+              250
+            ],
+            [
+              586.3333333333334,
+              235.33333333333334
+            ],
+            [
+              587,
+              228
+            ]
+          ]
+        },
+        "route-brackenford-cottage": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              589,
+              229
+            ],
+            [
+              588.8000000000001,
+              229.0
+            ],
+            [
+              588.4,
+              229
+            ]
+          ]
+        },
+        "route-caelthorne-ashvale-estate": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              553.6666666666666,
+              411.6666666666667
+            ],
+            [
+              613,
+              417
+            ]
+          ]
+        },
+        "route-caelthorne-blackthorn-watch": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              544.6666666666666,
+              300.3333333333333
+            ],
+            [
+              586,
+              250
+            ]
+          ]
+        },
+        "route-caelthorne-briarfall-crossing": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              557.6666666666666,
+              417.6666666666667
+            ],
+            [
+              625,
+              426
+            ]
+          ]
+        },
+        "route-caelthorne-eastrun": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              555.3333333333334,
+              414.3333333333333
+            ],
+            [
+              618,
+              421
+            ]
+          ]
+        },
+        "route-caelthorne-frostspire-peaks": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              545.0,
+              211.0
+            ],
+            [
+              587,
+              116
+            ]
+          ]
+        },
+        "route-caelthorne-ironhollow-hold": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              439.3333333333333,
+              367.0
+            ],
+            [
+              270,
+              350
+            ]
+          ]
+        },
+        "route-caelthorne-mount-vaelspire": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              516.6666666666666,
+              240.33333333333334
+            ],
+            [
+              502,
+              160
+            ]
+          ]
+        },
+        "route-caelthorne-rivermere": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              515.0,
+              551.0
+            ],
+            [
+              497,
+              626
+            ]
+          ]
+        },
+        "route-eastrun-briarfall": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              618,
+              421
+            ],
+            [
+              620.3333333333334,
+              424.3333333333333
+            ],
+            [
+              625,
+              426
+            ]
+          ]
+        },
+        "route-eastrun-greyhaven-mill": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              618,
+              421
+            ],
+            [
+              627.3333333333334,
+              436.3333333333333
+            ],
+            [
+              646,
+              444
+            ]
+          ]
+        },
+        "route-eastrun-greyhaven-valley": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              618,
+              421
+            ],
+            [
+              630.3333333333334,
+              432.3333333333333
+            ],
+            [
+              655,
+              438
+            ]
+          ]
+        },
+        "route-waystation-brackenford": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              587,
+              228
+            ],
+            [
+              587.6666666666666,
+              228.66666666666666
+            ],
+            [
+              589,
+              229
+            ]
+          ]
+        },
+        "draft-eastrun-caelthorne": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              618,
+              421
+            ],
+            [
+              524,
+              401
+            ]
+          ]
+        },
+        "draft-caelthorne-blackthorn": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              524,
+              401
+            ],
+            [
+              586,
+              250
+            ]
+          ]
+        }
+      }
+    },
+    "holdings": {
+      "scale": null,
+      "geometry": {
+        "crownway-property": {
+          "type": "Point",
+          "coordinates": [
+            360,
+            220
+          ]
+        },
+        "westwind-coastal-estate": {
+          "type": "Point",
+          "coordinates": [
+            635,
+            380
+          ]
+        },
+        "dragon-friendship-retreat": {
+          "type": "Point",
+          "coordinates": [
+            525,
+            150
+          ]
+        }
+      }
+    },
+    "realm-network": {
+      "scale": null,
+      "geometry": {
+        "hollow-veil-boundary": {
+          "type": "Point",
+          "coordinates": [
+            130,
+            185
+          ]
+        },
+        "worldroot": {
+          "type": "Point",
+          "coordinates": [
+            370,
+            185
+          ]
+        },
+        "sovereign-frontier": {
+          "type": "Point",
+          "coordinates": [
+            610,
+            185
+          ]
+        },
+        "aetherion": {
+          "type": "Point",
+          "coordinates": [
+            850,
+            185
+          ]
+        },
+        "elaris": {
+          "type": "Point",
+          "coordinates": [
+            130,
+            440
+          ]
+        },
+        "verdant-refuge": {
+          "type": "Point",
+          "coordinates": [
+            370,
+            440
+          ]
+        },
+        "ivory-expanse": {
+          "type": "Point",
+          "coordinates": [
+            610,
+            440
+          ]
+        },
+        "sevenfold-haven": {
+          "type": "Point",
+          "coordinates": [
+            850,
+            440
+          ]
+        }
+      }
+    },
+    "celestial-frontier": {
+      "scale": null,
+      "geometry": {
+        "crystal-ring-system": {
+          "type": "Point",
+          "coordinates": [
+            140,
+            120
+          ]
+        },
+        "maternal-resonance-current": {
+          "type": "Point",
+          "coordinates": [
+            410,
+            120
+          ]
+        },
+        "empty-expanse": {
+          "type": "Point",
+          "coordinates": [
+            680,
+            120
+          ]
+        },
+        "silent-convergence": {
+          "type": "Point",
+          "coordinates": [
+            950,
+            120
+          ]
+        },
+        "eternal-barrier": {
+          "type": "Point",
+          "coordinates": [
+            140,
+            275
+          ]
+        },
+        "shattered-crown": {
+          "type": "Point",
+          "coordinates": [
+            410,
+            275
+          ]
+        },
+        "starbloom-gardens": {
+          "type": "Point",
+          "coordinates": [
+            680,
+            275
+          ]
+        },
+        "dawnforge": {
+          "type": "Point",
+          "coordinates": [
+            950,
+            275
+          ]
+        },
+        "veiled-observatory": {
+          "type": "Point",
+          "coordinates": [
+            140,
+            430
+          ]
+        },
+        "celestial-fauna-migration": {
+          "type": "Point",
+          "coordinates": [
+            410,
+            430
+          ]
+        },
+        "ancient-celestial-structure": {
+          "type": "Point",
+          "coordinates": [
+            680,
+            430
+          ]
+        },
+        "astral-archive": {
+          "type": "Point",
+          "coordinates": [
+            950,
+            430
+          ]
+        },
+        "outer-silence": {
+          "type": "Point",
+          "coordinates": [
+            140,
+            585
+          ]
+        },
+        "barrier-primary": {
+          "type": "MultiPoint",
+          "coordinates": [
+            [
+              980.0,
+              275.0
+            ],
+            [
+              965.0,
+              300.98
+            ],
+            [
+              935.0,
+              300.98
+            ],
+            [
+              920.0,
+              275.0
+            ],
+            [
+              935.0,
+              249.02
+            ],
+            [
+              965.0,
+              249.02
+            ]
+          ]
+        },
+        "barrier-secondary": {
+          "type": "MultiPoint",
+          "coordinates": [
+            [
+              1003.0,
+              275.0
+            ],
+            [
+              995.9,
+              301.5
+            ],
+            [
+              976.5,
+              320.9
+            ],
+            [
+              950.0,
+              328.0
+            ],
+            [
+              923.5,
+              320.9
+            ],
+            [
+              904.1,
+              301.5
+            ],
+            [
+              897.0,
+              275.0
+            ],
+            [
+              904.1,
+              248.5
+            ],
+            [
+              923.5,
+              229.1
+            ],
+            [
+              950.0,
+              222.0
+            ],
+            [
+              976.5,
+              229.1
+            ],
+            [
+              995.9,
+              248.5
+            ]
+          ]
+        },
+        "barrier-outer": {
+          "type": "MultiPoint",
+          "coordinates": [
+            [
+              1026.0,
+              275.0
+            ],
+            [
+              1023.41,
+              294.67
+            ],
+            [
+              1015.82,
+              313.0
+            ],
+            [
+              1003.74,
+              328.74
+            ],
+            [
+              988.0,
+              340.82
+            ],
+            [
+              969.67,
+              348.41
+            ],
+            [
+              950.0,
+              351.0
+            ],
+            [
+              930.33,
+              348.41
+            ],
+            [
+              912.0,
+              340.82
+            ],
+            [
+              896.26,
+              328.74
+            ],
+            [
+              884.18,
+              313.0
+            ],
+            [
+              876.59,
+              294.67
+            ],
+            [
+              874.0,
+              275.0
+            ],
+            [
+              876.59,
+              255.33
+            ],
+            [
+              884.18,
+              237.0
+            ],
+            [
+              896.26,
+              221.26
+            ],
+            [
+              912.0,
+              209.18
+            ],
+            [
+              930.33,
+              201.59
+            ],
+            [
+              950.0,
+              199.0
+            ],
+            [
+              969.67,
+              201.59
+            ],
+            [
+              988.0,
+              209.18
+            ],
+            [
+              1003.74,
+              221.26
+            ],
+            [
+              1015.82,
+              237.0
+            ],
+            [
+              1023.41,
+              255.33
+            ]
+          ]
+        }
+      }
+    },
+    "valedorn": {
+      "scale": null,
+      "geometry": {
+        "valedorn-capital-inset": {
+          "type": "Point",
+          "coordinates": [
+            270,
+            210
+          ]
+        }
+      }
+    },
+    "greyhaven-valley": {
+      "scale": 1,
+      "geometry": {
+        "dsi-regional-marker": {
+          "type": "Point",
+          "coordinates": [
+            780,
+            460
+          ]
+        }
+      }
+    },
+    "dsi-academy": {
+      "scale": 1,
+      "geometry": {
+        "dsi-in-greyhaven": {
+          "type": "Point",
+          "coordinates": [
+            180,
+            120
+          ]
+        }
+      }
+    },
+    "ashvale-estate": {
+      "scale": null,
+      "geometry": {}
+    },
+    "ashvale-lodge": {
+      "scale": 1,
+      "geometry": {
+        "lodge-court": {
+          "type": "Point",
+          "coordinates": [
+            340,
+            230
+          ]
+        },
+        "lodge-forge": {
+          "type": "Point",
+          "coordinates": [
+            500,
+            235
+          ]
+        },
+        "lodge-springs": {
+          "type": "Point",
+          "coordinates": [
+            230,
+            345
+          ]
+        }
+      }
+    },
+    "therons-commercial-estate": {
+      "scale": 1,
+      "geometry": {
+        "ashvale-grand-arena": {
+          "type": "Point",
+          "coordinates": [
+            480,
+            410
+          ]
+        },
+        "worldroot-grove": {
+          "type": "Point",
+          "coordinates": [
+            440,
+            1100
+          ]
+        },
+        "eternal-orchard": {
+          "type": "Point",
+          "coordinates": [
+            980,
+            1100
+          ]
+        },
+        "celestial-observatory": {
+          "type": "Point",
+          "coordinates": [
+            1320,
+            240
+          ]
+        },
+        "godforge": {
+          "type": "Point",
+          "coordinates": [
+            1570,
+            600
+          ]
+        },
+        "industrial-district": {
+          "type": "Point",
+          "coordinates": [
+            1790,
+            640
+          ]
+        },
+        "celestial-guest-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            1230,
+            1140
+          ]
+        },
+        "estate-utilities": {
+          "type": "Point",
+          "coordinates": [
+            1900,
+            1130
+          ]
+        },
+        "healing-springs": {
+          "type": "Point",
+          "coordinates": [
+            265,
+            1180
+          ]
+        },
+        "evergreen-trail": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              350,
+              760
+            ],
+            [
+              1050,
+              760
+            ],
+            [
+              1050,
+              1260
+            ],
+            [
+              350,
+              1260
+            ],
+            [
+              350,
+              760
+            ]
+          ]
+        },
+        "dragon-combat-grounds": {
+          "type": "Point",
+          "coordinates": [
+            670,
+            270
+          ]
+        },
+        "spectator-facilities": {
+          "type": "Point",
+          "coordinates": [
+            390,
+            550
+          ]
+        },
+        "botanical-research": {
+          "type": "Point",
+          "coordinates": [
+            760,
+            1010
+          ]
+        },
+        "visitor-pavilions": {
+          "type": "Point",
+          "coordinates": [
+            830,
+            790
+          ]
+        },
+        "quiet-pond": {
+          "type": "Point",
+          "coordinates": [
+            300,
+            970
+          ]
+        },
+        "waterfront": {
+          "type": "Point",
+          "coordinates": [
+            480,
+            1340
+          ]
+        },
+        "artisan-facilities": {
+          "type": "Point",
+          "coordinates": [
+            1650,
+            770
+          ]
+        },
+        "celestial-manufacturing": {
+          "type": "Point",
+          "coordinates": [
+            1890,
+            780
+          ]
+        },
+        "skyfleet-hangars": {
+          "type": "Point",
+          "coordinates": [
+            1840,
+            310
+          ]
+        },
+        "animal-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            1230,
+            1330
+          ]
+        },
+        "wyvern-grounds": {
+          "type": "Point",
+          "coordinates": [
+            1620,
+            1180
+          ]
+        },
+        "commercial-market": {
+          "type": "Point",
+          "coordinates": [
+            900,
+            470
+          ]
+        },
+        "event-facilities": {
+          "type": "Point",
+          "coordinates": [
+            770,
+            610
+          ]
+        },
+        "estate-defenses": {
+          "type": "Point",
+          "coordinates": [
+            1970,
+            980
+          ]
+        },
+        "estate-administration": {
+          "type": "Point",
+          "coordinates": [
+            1210,
+            620
+          ]
+        },
+        "commercial-estate-boundary": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                80,
+                110
+              ],
+              [
+                2050,
+                110
+              ],
+              [
+                2110,
+                1450
+              ],
+              [
+                150,
+                1500
+              ],
+              [
+                80,
+                110
+              ]
+            ]
+          ]
+        },
+        "arena-footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                390,
+                340
+              ],
+              [
+                570,
+                340
+              ],
+              [
+                585,
+                460
+              ],
+              [
+                520,
+                505
+              ],
+              [
+                400,
+                485
+              ],
+              [
+                365,
+                420
+              ],
+              [
+                390,
+                340
+              ]
+            ]
+          ]
+        },
+        "orchard-block": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                855,
+                1015
+              ],
+              [
+                1010,
+                1015
+              ],
+              [
+                1020,
+                1200
+              ],
+              [
+                855,
+                1200
+              ],
+              [
+                855,
+                1015
+              ]
+            ]
+          ]
+        },
+        "grove-block": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                375,
+                1010
+              ],
+              [
+                620,
+                1010
+              ],
+              [
+                620,
+                1215
+              ],
+              [
+                375,
+                1215
+              ],
+              [
+                375,
+                1010
+              ]
+            ]
+          ]
+        },
+        "arena-obelisk": {
+          "type": "MultiPoint",
+          "coordinates": [
+            [
+              605.0,
+              410.0
+            ],
+            [
+              568.39,
+              498.39
+            ],
+            [
+              480.0,
+              535.0
+            ],
+            [
+              391.61,
+              498.39
+            ],
+            [
+              355.0,
+              410.0
+            ],
+            [
+              391.61,
+              321.61
+            ],
+            [
+              480.0,
+              285.0
+            ],
+            [
+              568.39,
+              321.61
+            ]
+          ]
+        },
+        "arena-module": {
+          "type": "MultiPoint",
+          "coordinates": [
+            [
+              646.0,
+              410.0
+            ],
+            [
+              644.31,
+              433.62
+            ],
+            [
+              639.28,
+              456.77
+            ],
+            [
+              631.0,
+              478.96
+            ],
+            [
+              619.65,
+              499.75
+            ],
+            [
+              605.45,
+              518.71
+            ],
+            [
+              588.71,
+              535.45
+            ],
+            [
+              569.75,
+              549.65
+            ],
+            [
+              548.96,
+              561.0
+            ],
+            [
+              526.77,
+              569.28
+            ],
+            [
+              503.62,
+              574.31
+            ],
+            [
+              480.0,
+              576.0
+            ],
+            [
+              456.38,
+              574.31
+            ],
+            [
+              433.23,
+              569.28
+            ],
+            [
+              411.04,
+              561.0
+            ],
+            [
+              390.25,
+              549.65
+            ],
+            [
+              371.29,
+              535.45
+            ],
+            [
+              354.55,
+              518.71
+            ],
+            [
+              340.35,
+              499.75
+            ],
+            [
+              329.0,
+              478.96
+            ],
+            [
+              320.72,
+              456.77
+            ],
+            [
+              315.69,
+              433.62
+            ],
+            [
+              314.0,
+              410.0
+            ],
+            [
+              315.69,
+              386.38
+            ],
+            [
+              320.72,
+              363.23
+            ],
+            [
+              329.0,
+              341.04
+            ],
+            [
+              340.35,
+              320.25
+            ],
+            [
+              354.55,
+              301.29
+            ],
+            [
+              371.29,
+              284.55
+            ],
+            [
+              390.25,
+              270.35
+            ],
+            [
+              411.04,
+              259.0
+            ],
+            [
+              433.23,
+              250.72
+            ],
+            [
+              456.38,
+              245.69
+            ],
+            [
+              480.0,
+              244.0
+            ],
+            [
+              503.62,
+              245.69
+            ],
+            [
+              526.77,
+              250.72
+            ],
+            [
+              548.96,
+              259.0
+            ],
+            [
+              569.75,
+              270.35
+            ],
+            [
+              588.71,
+              284.55
+            ],
+            [
+              605.45,
+              301.29
+            ],
+            [
+              619.65,
+              320.25
+            ],
+            [
+              631.0,
+              341.04
+            ],
+            [
+              639.28,
+              363.23
+            ],
+            [
+              644.31,
+              386.38
+            ]
+          ]
+        }
+      }
+    },
+    "worldroot": {
+      "scale": null,
+      "geometry": {
+        "equilibrium-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            125
+          ]
+        },
+        "first-citadel": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            125
+          ]
+        },
+        "primordial-forge": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            125
+          ]
+        },
+        "ancestral-dragon-grounds": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            125
+          ]
+        },
+        "forbidden-canopy": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            265
+          ]
+        },
+        "crystalroot-basin": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            265
+          ]
+        },
+        "everlasting-gardens": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            265
+          ]
+        },
+        "citadel-departure-station": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            265
+          ]
+        },
+        "primordial-wildlands": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            405
+          ]
+        },
+        "apex-base": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            405
+          ]
+        },
+        "living-archive": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            405
+          ]
+        },
+        "hall-of-continuance": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            405
+          ]
+        },
+        "upper-currents": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            545
+          ]
+        }
+      }
+    },
+    "worldroot-vertical": {
+      "scale": null,
+      "geometry": {
+        "vertical-equilibrium-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            125,
+            760
+          ]
+        },
+        "vertical-first-citadel": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            125,
+            760
+          ]
+        },
+        "vertical-primordial-forge": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            125,
+            760
+          ]
+        },
+        "vertical-ancestral-dragon-grounds": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            125,
+            760
+          ]
+        },
+        "vertical-forbidden-canopy": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            265,
+            580
+          ]
+        },
+        "vertical-crystalroot-basin": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            265,
+            580
+          ]
+        },
+        "vertical-everlasting-gardens": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            265,
+            580
+          ]
+        },
+        "vertical-citadel-departure-station": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            265,
+            580
+          ]
+        },
+        "vertical-primordial-wildlands": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            405,
+            400
+          ]
+        },
+        "vertical-apex-base": {
+          "type": "Point",
+          "coordinates": [
+            395,
+            405,
+            400
+          ]
+        },
+        "vertical-living-archive": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            405,
+            400
+          ]
+        },
+        "vertical-hall-of-continuance": {
+          "type": "Point",
+          "coordinates": [
+            865,
+            405,
+            400
+          ]
+        },
+        "vertical-upper-currents": {
+          "type": "Point",
+          "coordinates": [
+            160,
+            545,
+            220
+          ]
+        }
+      }
+    },
+    "aetherion": {
+      "scale": null,
+      "geometry": {
+        "aetherion-restoration": {
+          "type": "Point",
+          "coordinates": [
+            660,
+            425
+          ]
+        },
+        "aetherion-grand-transit-city": {
+          "type": "Point",
+          "coordinates": [
+            630,
+            360
+          ]
+        },
+        "aetherion-institute": {
+          "type": "Point",
+          "coordinates": [
+            530,
+            270
+          ]
+        }
+      }
+    },
+    "elaris": {
+      "scale": null,
+      "geometry": {
+        "elaris-gateway-site": {
+          "type": "Point",
+          "coordinates": [
+            540,
+            350
+          ]
+        },
+        "elarian-enclave": {
+          "type": "Point",
+          "coordinates": [
+            390,
+            260
+          ]
+        }
+      }
+    },
+    "verdant-refuge": {
+      "scale": null,
+      "geometry": {
+        "verdant-contact": {
+          "type": "Point",
+          "coordinates": [
+            370,
+            285
+          ]
+        }
+      }
+    },
+    "ivory-expanse": {
+      "scale": null,
+      "geometry": {
+        "ivory-sanctuary": {
+          "type": "Point",
+          "coordinates": [
+            370,
+            315
+          ]
+        }
+      }
+    }
+  },
+  "era": {
+    "year": 860,
+    "day": 365
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "year860-worldforge-v1",
+  "proposalStatus": "pending-player-approval",
+  "catalog": "maps/catalog.json",
+  "proposal": "maps/proposals/year860-worldforge-v1.json",
+  "review": "maps/proposals/year860-worldforge-geography-review.md",
+  "checkpointSource": "state/checkpoint.json"
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "geometry",
+    "properties"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "type": {
+      "const": "Feature"
+    },
+    "geometry": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "properties": {
+      "type": "object",
+      "required": [
+        "name",
+        "category",
+        "mapId",
+        "placementStatus",
+        "discoveryStatus",
+        "visibility",
+        "sources",
+        "era"
+      ],
+      "properties": {}
+    }
+  }
+}
