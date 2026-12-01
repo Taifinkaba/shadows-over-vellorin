@@ -29,3 +29,7 @@ Existing four historical duration reports and seven archived proposed laden-wago
 Before operational use establish local gates, intermediate alignment, compatible terrain and mode, crossings, lawful access, seasonal availability, current weather/conditions, rest/water/feed and actual road authority/toll requirements. Record evidence in the existing route owner. Approval of a corridor or a realm does not satisfy these checks. Unsurveyed gaps must remain visible; do not imply a continuous road by crossing containment lines.
 
 Preserve Greyhaven Mill/Valley, Blackthorn Watch/North Waystation, Frostmarch/Frostspire Peaks, Hollow Veil/Hollow of the First Hour and the distinct lodge identities. No new secret site, discovered entrance, hidden answer or NPC whereabouts belongs on this public design map.
+
+## Year 860 successor
+
+For current artwork, use the [Year 860 expanded atlas](../artwork/maps/year860-expanded-atlas-spec.md) and [map handoff](../state/world-map-handoff.md). This document remains the Phase 2 design record. The newer artwork uses dashed lines for historical legs and keeps verified dimensional passages on a separate plate.

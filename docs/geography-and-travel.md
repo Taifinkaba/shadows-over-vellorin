@@ -76,3 +76,7 @@ Use the ten-step [travel procedure](../entities/rules/travel-procedure.md). Befo
 If blocked, retain the last established position and offer waiting, returning or a documented alternative. An unsourced bypass is a proposal requiring a persistent record and approval. “Closest settlement” is UNKNOWN without a sourced current position and route geometry. Presently Theron remains at the unchanged checkpoint, not on any road.
 
 Open geography decisions: complete versioned expansion source; continent/nation topology and borders; Elyndor/Frostmarch identities; Greyhaven and lodge equivalences; missing intermediate settlements; exact mileage, riding/caravan baselines; road surfaces, hazards, current patrol coverage, toll schedules, seasonal closures, rest availability and dungeon approach coordinates. Do not fill these from similarly named places or archived initial faction-clock values. The preexisting Day156/Day181 reconciliation remains out of scope.
+
+## Year 860 atlas
+
+The [world map handoff](../state/world-map-handoff.md) links the four published plates and their evidence registry. Use the geography directory and route owners above for playable travel questions. The illustrated assets convey associations and sourced connections without adding usable itineraries.
