@@ -39,6 +39,12 @@ try {
   await page.locator("#layer-proposed").uncheck();
   assert.ok(await page.locator(".leaflet-overlay-pane path").count()<before);
   await page.locator("#layer-proposed").check();
+  await page.locator("#edition").selectOption("v1");
+  await page.waitForFunction(()=>!Array.from(document.querySelector("#map-select").options).some(o=>o.value==="tiravel"));
+  await page.locator("#edition").selectOption("current");
+  await page.waitForFunction(()=>Array.from(document.querySelector("#map-select").options).some(o=>o.value==="tiravel"));
+  await page.locator("#map-select").selectOption("tiravel");
+  assert.match(await page.locator("#breadcrumb").textContent(),/Tiravel island/);
   await page.locator("#map-select").selectOption("dsi-academy");
   assert.match(await page.locator("#breadcrumb").textContent(),/VellorinGreyhaven ValleyDSI Academy/);
   await page.locator("#map-select").selectOption("vellorin");

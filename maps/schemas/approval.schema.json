@@ -17,7 +17,9 @@
     "status": {
       "enum": [
         "approved",
-        "requested"
+        "requested",
+        "rejected",
+        "changes-requested"
       ]
     },
     "groups": {

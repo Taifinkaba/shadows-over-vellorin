@@ -39,6 +39,7 @@ def render(data,map_id,style="illustrated",prefix=""):
     width,height=meta["bounds"][0],meta["bounds"][-1 if meta["projection"]=="xz" else 1]
     space=map_id in {"celestial-frontier","realm-network","worldroot","worldroot-vertical"}
     dark=space and style=="illustrated"
+    v2=data["proposalId"].endswith("-v2")
     ink="#f4e4ba" if dark else "#332820"
     paper="#151e34" if dark else "#f7edda"
     frame="#b89252" if dark else "#947039"
@@ -51,12 +52,25 @@ def render(data,map_id,style="illustrated",prefix=""):
     def paint(ident,g,category,status,label):
         kind=g["type"]; coordinates=g["coordinates"]
         fill,stroke=PALETTE.get(category,("#7a492c",ink))
+        if v2:
+            colors={"owned":("#88a56e","#466238"),"expansion":("#edd2ab","#996137"),
+                    "administrative":("#8fafac","#315e68"),"unresolved":("#d6cbbb","#736456")}
+            fill,stroke=colors.get(category,(fill,stroke))
+            engineering=data["features"][ident]["properties"].get("engineeringGroup")
+            if engineering:
+                fill={"phase-vi-test":"#a4719d","combat-obelisk":"#973842","spectator-protection":"#3e8196",
+                      "stabilization":"#5c8350","combat-containment":"#ce783e","primary":"#c37a1b",
+                      "secondary":"#5964a6","outer":"#39867e"}[engineering]
         if category=="territory":
             fill=KINGDOMS[sum(map(ord,ident))%len(KINGDOMS)]
         size=max(2,width/215)
         dashed=' stroke-dasharray="5 4"' if status=="proposed" and kind!="Point" else ""
         attr=f'id="{prefix}f-{ident}" fill="{fill}" stroke="{stroke}" stroke-width="{number(size/2)}"{dashed}'
         group=MARKER_LAYERS.get(category,"arcane-sites")
+        if v2:
+            group={"owned":"landmasses","expansion":"landmasses","administrative":"borders"}.get(category,group)
+            if category=="unresolved" and "Polygon" in kind:
+                group="political-territories"
         if kind in {"Point","MultiPoint"}:
             points=[coordinates] if kind=="Point" else coordinates
             body=[]
@@ -75,8 +89,10 @@ def render(data,map_id,style="illustrated",prefix=""):
             polys=[coordinates] if kind=="Polygon" else coordinates
             path=" ".join("M "+" L ".join(coord(p) for p in ring)+" Z" for poly in polys for ring in poly)
             opacity=.72 if category=="territory" else .96
+            if v2:
+                opacity={"administrative":.36,"unresolved":.33}.get(category,opacity)
             append(group,f'<path {attr} fill-rule="evenodd" opacity="{opacity}" d="{path}"><title>{escape(label)}</title></path>')
-            if category=="territory":
+            if category=="territory" or v2 and category in {"owned","expansion","administrative","unresolved"}:
                 ring=polys[0][0][:-1]
                 avg=[sum(p[axis] for p in ring)/len(ring) for axis in range(len(ring[0]))]
                 labels.append((*project(avg,meta),label,ident))
@@ -92,6 +108,8 @@ def render(data,map_id,style="illustrated",prefix=""):
         "technical":None,"illustrated":None,"discovery":None,
     }
     focus=subsets[style]
+    if v2 and style=="political":
+        focus=focus|{"administrative","unresolved"}
     for ident,f in sorted(data["features"].items()):
         p=f["properties"]
         if f["geometry"] and p["mapId"]==map_id and (focus is None or p["category"] in focus):
@@ -106,10 +124,17 @@ def render(data,map_id,style="illustrated",prefix=""):
                 append(target,f'<path id="{prefix}route-{ident}" d="{path}" fill="none" stroke="#8c473a" stroke-width="2.2"{dashed}><title>{escape(ident)}</title></path>')
     if map_id=="realm-network":
         for ident,g in sorted(data["gateways"].items()):
-            a,b=(data["features"][g[k]]["geometry"] for k in ("origin","destination"))
+            a,b=(data["features"].get(g[k],{}).get("geometry") for k in ("origin","destination"))
             if a and b:
                 dash="" if g["bidirectional"] else ' stroke-dasharray="4 7"'
                 append("dimensional-gateways",f'<path id="{prefix}gateway-{ident}" d="M {coord(a["coordinates"])} L {coord(b["coordinates"])}" stroke="#64b8b6" stroke-width="4"{dash}><title>{escape(g["requirements"][0])}</title></path>')
+    if v2:
+        for row in data.get("relationships",[]):
+            a,b=(data["features"].get(row[key]) for key in ("origin","destination"))
+            if all(f and f["geometry"] and f["geometry"]["type"]=="Point" and f["properties"]["mapId"]==map_id for f in (a,b)):
+                color="#b15453" if row["status"]=="restricted" else "#ac8b59"
+                path=" L ".join(coord(f["geometry"]["coordinates"]) for f in (a,b))
+                append("dimensional-gateways",f'<path id="{prefix}relationship-{row["id"]}" d="M {path}" fill="none" stroke="{color}" stroke-width="3" stroke-dasharray="4 5"><title>{escape(row["qualifier"])}</title></path>')
     positions=[]
     font=max(10,width/90)
     for x,y,text,ident in labels:
@@ -142,13 +167,21 @@ def render(data,map_id,style="illustrated",prefix=""):
     legend=read(MAPS/"legend.json")
     if width>=650:
         heading="Draft geometry · dashed     |     Gold star · closing location"
+        if v2 and map_id=="ashvale-grand-arena":
+            heading="Test / combat obelisks · spectator / stability / containment"
+        if v2 and map_id=="eternal-barrier":
+            heading="Gold primary · indigo secondary · teal outer"
+        if v2 and map_id=="therons-commercial-estate":
+            heading="Green owned parcel · orange proposed expansion"
         append("legend",f'<g><title>{escape(legend["proposed"])}</title><rect x="{width-350}" y="{height-49}" width="328" height="29" rx="4" fill="{paper}" stroke="{frame}"/><text x="{width-342}" y="{height-31}" font-size="11" fill="{ink}">{heading}</text></g>')
     content="".join(f'<g id="{prefix}{layer}">{"".join(layers[layer])}</g>' for layer in LAYERS)
     bar=52
     notice="DRAFT · proposed placements and scales" if data["draft"] else "APPROVED AND HISTORICAL DATA"
     text_size=max(13,width/54)
     title=f"{meta['name']}  /  {style.title()}"
-    background="#a8c4c7" if map_id=="vellorin" else paper
+    if v2:
+        title=f"{meta['name']}  /  V2 {style.title()}"
+    background="#a8c4c7" if map_id=="vellorin" or v2 and map_id=="tiravel" else paper
     texture=(f'<defs><pattern id="{prefix}paper-lines" width="7" height="7" patternUnits="userSpaceOnUse">'
         f'<path d="M 0 7 L 7 0" stroke="{frame}" stroke-width=".3" opacity=".27"/></pattern></defs>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height+2*bar}" font-family="Georgia,serif" role="img">'
@@ -162,22 +195,52 @@ def render(data,map_id,style="illustrated",prefix=""):
             '</svg>\n')
 
 
-def suite():
-    data=player_export(load_atlas(True))
+def suite(edition="year860-worldforge-v1"):
+    data=player_export(load_atlas(True,edition=edition))
     result={mid:render(data,mid) for mid in data["maps"]}
     result.update({f"vellorin-{style}":render(data,"vellorin",style)
                    for style in ("physical","political","transport","discovery","technical")})
     for i,mid in enumerate(("vellorin","therons-commercial-estate","realm-network","celestial-frontier"),1):
         result[f"worldforge-sheet-{i}"]=result[mid]
+    if edition.endswith("-v2"):
+        def focused(name,frame,categories):
+            view={**data,"features":{key:f for key,f in data["features"].items()
+                  if f["properties"]["category"] in categories}}
+            result[name]=render(view,frame)
+        focused("vellorin-watersheds","vellorin",{"land","water","river","elevation","forest","terrain","mountain"})
+        focused("vellorin-elevation","vellorin",{"land","elevation","mountain"})
+        focused("vellorin-historical-sites","vellorin",{"land","site","ruin","unresolved"})
+        focused("estate-ownership","therons-commercial-estate",{"owned","expansion","property"})
+        focused("estate-expansion-overlay","therons-commercial-estate",{"owned","expansion"})
+        focused("evergreen-trail","therons-commercial-estate",{"owned","terrain","trail","property"})
+        focused("worldroot-floating-regions","worldroot",{"terrain","realm"})
+        result["worldroot-technical"]=render(data,"worldroot","technical")
+        comparison=player_export(load_atlas(True))
+        for name,frame in [("vellorin","vellorin"),("estate","therons-commercial-estate"),
+                           ("worldroot","worldroot-vertical"),("barrier","celestial-frontier")]:
+            left=render(comparison,frame,prefix="before-").replace(
+                '<svg xmlns=', '<svg x="0" y="48" width="760" height="570" xmlns=',1)
+            right=render(data,frame,prefix="after-").replace(
+                '<svg xmlns=', '<svg x="760" y="48" width="760" height="570" xmlns=',1)
+            result[f"compare-{name}"]=(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 625">'
+                f'<rect width="1520" height="625" fill="#f6ebd4"/><text x="20" y="30" font-family="Georgia" font-size="25">'
+                f'Worldforge V1  /  V2 draft comparison</text>{left.strip()}{right.strip()}</svg>\n')
     return result
 
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--png",action="store_true")
+    parser.add_argument("--edition",choices=("year860-worldforge-v1","year860-worldforge-v2"),default="year860-worldforge-v2")
     args=parser.parse_args()
-    for name,body in suite().items():
-        (MAPS/"generated"/f"{name}.svg").write_text(body)
-        if args.png and (name.startswith("worldforge-sheet") or name in {"vellorin-physical","vellorin-political","vellorin-transport","worldroot"}):
+    destination=MAPS/"generated"
+    if args.edition.endswith("-v2"):
+        destination=destination/"v2"
+    destination.mkdir(parents=True,exist_ok=True)
+    previews={"vellorin-physical","vellorin-political","vellorin-transport","worldroot","worldroot-vertical",
+              "tiravel","ashvale-grand-arena","eternal-barrier","evergreen-trail","compare-vellorin","compare-estate"}
+    for name,body in suite(args.edition).items():
+        (destination/f"{name}.svg").write_text(body)
+        if args.png and (name.startswith("worldforge-sheet") or name in previews):
             from cairosvg import svg2png
-            svg2png(bytestring=body.encode(),write_to=str(MAPS/"generated"/f"{name}.png"),output_width=1050)
+            svg2png(bytestring=body.encode(),write_to=str(destination/f"{name}.png"),output_width=1050)

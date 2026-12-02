@@ -2,12 +2,13 @@
 import argparse
 import json
 from pathlib import Path
-from worldforge import load_atlas,player_export
+from worldforge import EDITIONS, load_atlas,player_export
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path)
     parser.add_argument("--draft",action="store_true")
+    parser.add_argument("--edition",choices=EDITIONS,default="year860-worldforge-v2")
     args=parser.parse_args()
     with args.output.open("x") as stream:
-        json.dump(player_export(load_atlas(args.draft)),stream,ensure_ascii=False,indent=2)
+        json.dump(player_export(load_atlas(args.draft,edition=args.edition)),stream,ensure_ascii=False,indent=2)
