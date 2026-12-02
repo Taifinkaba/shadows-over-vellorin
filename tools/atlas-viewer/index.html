@@ -11,13 +11,14 @@
 </head>
 <body>
 <header>
-  <div><p class="eyebrow">SHADOWS OVER VELLORIN</p><h1>Worldforge Atlas</h1></div>
+  <div><p class="eyebrow">SHADOWS OVER VELLORIN</p><h1>The Living Atlas of Vellorin</h1></div>
   <p id="checkpoint" role="status">Loading checkpoint</p>
 </header>
 <main>
   <aside class="tools">
     <label for="edition">Edition</label>
     <select id="edition"><option value="current">Worldforge v2.1</option><option value="v2">Worldforge v2 comparison</option><option value="v1">Worldforge v1 comparison</option><option value="historical">Year 860 illustrated atlas</option></select>
+    <label for="theme">Map theme</label><select id="theme"></select>
     <label for="map-select">Map</label><select id="map-select"></select>
     <label class="draft"><input id="draft" type="checkbox"> Preview proposed geography</label>
     <label for="search">Find a location</label><input id="search" type="search" placeholder="Name, region, or ID">
@@ -47,7 +48,7 @@
     <button id="export">Export player atlas</button>
   </aside>
   <section class="map-region" aria-label="Atlas map">
-    <div class="map-toolbar"><nav id="breadcrumb" aria-label="Map hierarchy"></nav><button id="reset">Fit map</button><button id="fullscreen">Full screen</button></div>
+    <div class="map-toolbar"><nav id="breadcrumb" aria-label="Map hierarchy"></nav><button id="ashvale-inset" type="button">Zoom to Ashvale</button><button id="reset">Fit map</button><button id="fullscreen">Full screen</button></div>
     <div id="map" aria-label="Interactive map"></div>
     <img id="historical" alt="Original illustrated atlas plate" hidden>
     <p id="notice"></p>

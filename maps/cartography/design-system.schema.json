@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["version", "geographyRevision", "defaultTheme", "themes", "terrain", "kingdoms", "typography", "layers", "lines", "colors", "symbols", "crop", "zoom", "patterns", "terrainByFeature", "symbolByFeature"],
+  "properties": {
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+$"},
+    "geographyRevision": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "defaultTheme": {"type": "string"},
+    "themes": {
+      "type": "object", "minProperties": 11,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "paper", "water", "ink", "territoryOpacity", "transportEmphasis"],
+        "properties": {
+          "name": {"type":"string"},
+          "paper": {"$ref":"#/$defs/color"},
+          "water": {"$ref":"#/$defs/color"},
+          "ink": {"$ref":"#/$defs/color"},
+          "territoryOpacity": {"type":"number","minimum":0,"maximum":1},
+          "transportEmphasis": {"type":"boolean"}
+        }
+      }
+    },
+    "terrain": {"$ref":"#/$defs/palette"},
+    "kingdoms": {"$ref":"#/$defs/palette"},
+    "colors": {"$ref":"#/$defs/palette"},
+    "layers": {"type":"array","minItems":9,"uniqueItems":true,"items":{"type":"string"}},
+    "symbols": {"$ref":"#/$defs/paths"},
+    "patterns": {"$ref":"#/$defs/paths"},
+    "symbolByFeature": {"type":"object","additionalProperties":{"type":"string"}},
+    "terrainByFeature": {"type":"object","additionalProperties":{"type":"string"}},
+    "crop": {"type":"array","minItems":4,"maxItems":4,"items":{"type":"number"}},
+    "zoom": {
+      "type":"object","required":["worldFrameFraction","compactWidth","compactPriority"],
+      "properties":{"worldFrameFraction":{"type":"number","exclusiveMinimum":0,"maximum":1},
+                    "compactWidth":{"type":"integer","minimum":320},"compactPriority":{"type":"integer","minimum":0}}
+    },
+    "typography": {
+      "type":"object","required":["major","regular","halo","serif","sans","fontMetrics"],
+      "properties":{"major":{"type":"number","minimum":13},"regular":{"type":"number","minimum":12},
+                    "halo":{"type":"number","minimum":0,"maximum":2},"serif":{"type":"string"},"sans":{"type":"string"},
+                    "fontMetrics":{"type":"object","required":["regular","bold"]}}
+    },
+    "lines": {
+      "type":"object","required":["verified","historical","proposed","restricted"],
+      "additionalProperties":{"type":"object","required":["weight"],
+        "properties":{"weight":{"type":"number","exclusiveMinimum":0},"dash":{"type":"string"}}}
+    }
+  },
+  "$defs": {
+    "color":{"type":"string","pattern":"^#[A-Fa-f0-9]{6}$"},
+    "palette":{"type":"object","additionalProperties":{"$ref":"#/$defs/color"}},
+    "paths":{"type":"object","minProperties":1,"additionalProperties":{"type":"string","pattern":"^M"}}
+  }
+}

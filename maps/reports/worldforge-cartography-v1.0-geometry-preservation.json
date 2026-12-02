@@ -1,0 +1,31 @@
+{
+  "baselineCommit": "968f17043dac40b977448e675e1067ef066ac680",
+  "originalApprovedRevision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "currentRevision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "checkedProtectedFiles": {
+    "maps/catalog.json": "aafce8ce6f6764a89e0dc9644b7adda55401a15a9ebb079d094ec10a4870a9d5",
+    "maps/proposals/year860-worldforge-v2.1.json": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+    "maps/proposals/year860-worldforge-v2.json": "518d10bc5025169f5eb5ea1027c63b9359a43e32518fb6b3a9f92de37ef89e59",
+    "scripts/worldforge.py": "9aa48383cd39b88a9c8c3a277291977719b79767ecdbcefd07a1a7b627e7c04c",
+    "scripts/approve_geography.py": "17f75dd59990efd2ab808afea3637302ab77ec3a4dab7767d17c91e21b00da53",
+    "maps/schemas/approval.schema.json": "c10d5c624487a785d3e7f7d1f71a3e12c6bd80c7887f3bebf425fd678b358521",
+    "maps/approvals/year860-worldforge-v2.1-player-approved.json": "7bf6959e30a0ae44cc58452eda7537108f997b77fa075b719e5ff808936d47a8",
+    "state/checkpoint.json": "5d16db312db9f637c9a8869dafbb6b16aa3751d6061776ccd20d6f0ec6e7e468",
+    "state/finance-ledger.json": "13f4406673bc049475927e4ddda43bcc03c6292d164373813f00e9de503937d4",
+    "state/dsi-finance-ledger.json": "524dcae1e77833a49ab20d683390847f1cb416d9276979f56dd944db9a14ef19"
+  },
+  "changes": {
+    "featureGeometry": 0,
+    "routeGeometry": 0,
+    "physicalScale": 0,
+    "ownership": 0,
+    "checkpoint": 0
+  },
+  "retained": [
+    "entities",
+    "archive",
+    "artwork",
+    "approved and draft map assets",
+    "existing chat exports"
+  ]
+}

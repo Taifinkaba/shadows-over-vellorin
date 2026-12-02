@@ -1,6 +1,7 @@
 """Serve the player-filtered atlas on loopback only."""
 import argparse
 import json
+import math
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import sys
@@ -9,9 +10,11 @@ from urllib.parse import parse_qs, urlsplit
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
+from cartography import default_theme, scene
 from worldforge import ACTIVE_EDITION, approved, edition_inputs, journey, load_atlas, player_export, straight_line
 
 STATIC={
+    "/cartography.json": (ROOT/"maps/cartography/design-system.json","application/json"),
     "/": (HERE/"index.html","text/html"),
     "/app.js": (HERE/"app.js","text/javascript"),
     "/style.css": (HERE/"style.css","text/css"),
@@ -30,7 +33,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Content-Length",str(len(content)))
         self.send_header("X-Content-Type-Options","nosniff")
         self.end_headers()
-        self.wfile.write(content)
+        try:
+            self.wfile.write(content)
+        except (BrokenPipeError, ConnectionResetError):
+            return
 
     def do_GET(self):
         target=urlsplit(self.path)
@@ -39,7 +45,7 @@ class Handler(BaseHTTPRequestHandler):
             path,mime=STATIC[target.path]
             if path.is_file():
                 return self.send(200,mime,path.read_bytes())
-        if target.path in {"/api/atlas","/api/route","/api/distance"}:
+        if target.path in {"/api/atlas","/api/route","/api/distance","/api/scene"}:
             try:
                 data=player_export(load_atlas(query.get("draft")=="1",
                     edition=query.get("edition",ACTIVE_EDITION)))
@@ -47,7 +53,16 @@ class Handler(BaseHTTPRequestHandler):
                     data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"),planning=query.get("planning")=="1")
                 elif target.path=="/api/distance":
                     data=straight_line(data,query["from"],query["to"])
+                elif target.path=="/api/scene":
+                    width=int(query["width"])
+                    crop=[float(v) for v in query["bounds"].split(",")]
+                    if not 100<=width<=4000 or len(crop)!=4 or not all(math.isfinite(v) for v in crop) or min(crop[2:])<=0:
+                        raise ValueError("Invalid cartographic viewport")
+                    data=scene(data,query["map"],query.get("theme") or None,width,crop,
+                               selected=query.get("selected"),
+                               label_ids=set(query["labels"].split(",")) if "labels" in query else None)
                 else:
+                    data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}
                     data["approvedGroups"]=sorted(approved(*edition_inputs(data["proposalId"])))
                 return self.send(200,"application/json",json.dumps(data,ensure_ascii=False).encode())
             except (ValueError,KeyError) as error:

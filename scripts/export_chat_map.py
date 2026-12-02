@@ -56,8 +56,29 @@ def main():
     parser.add_argument("--map",dest="map_id")
     parser.add_argument("--edition",choices=EDITIONS,default=ACTIVE_EDITION)
     parser.add_argument("--draft",action="store_true")
+    parser.add_argument("--cartography",action="store_true",help="Include Living Atlas presentation for the approved edition")
+    parser.add_argument("--theme",help="Override the automatic cartographic theme")
+    parser.add_argument("--width",type=int,default=1024,help="Cartographic layout width in pixels")
     parser.add_argument("--generate",action="store_true",help="Regenerate files for all frames in maps/exports/chat.")
     args=parser.parse_args()
+    if args.cartography:
+        if args.draft or args.edition!=ACTIVE_EDITION or args.generate or not 320<=args.width<=1920:
+            parser.error("Cartography requires an effective V2.1 frame and a width from 320 to 1920")
+        if __package__:
+            from .cartography import atlas, chat_presentation
+        else:
+            from cartography import atlas, chat_presentation
+        data=atlas()
+        if args.map_id not in data["maps"] and args.map_id!="ashvale-inset":
+            parser.error("Supply a registered frame ID or ashvale-inset")
+        try:
+            export=chat_presentation(data,args.map_id,args.theme,args.width)
+        except KeyError:
+            parser.error("Unknown cartographic theme")
+        base=export_view(data,export["mapId"])
+        base["presentation"]=export
+        print(json.dumps(base,ensure_ascii=False,separators=(",",":")))
+        return
     applied=args.edition==ACTIVE_EDITION and bool(approved(*edition_inputs(args.edition)))
     if args.draft and applied:
         if args.generate:

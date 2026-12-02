@@ -23,6 +23,11 @@ try {
   await page.waitForFunction(()=>document.querySelector("#checkpoint").textContent.includes("23:58"));
   assert.match(await page.locator("#checkpoint").textContent(),/Ashvale Grand Arena/);
   assert.equal(await page.locator("#draft").isChecked(),false);
+  await page.locator("#theme").selectOption("sovereign");
+  await page.waitForFunction(()=>getComputedStyle(document.querySelector("#map")).backgroundColor==="rgb(181, 202, 212)");
+  await page.locator("#theme").selectOption("");
+  await page.locator("#ashvale-inset").click();
+  await page.waitForFunction(()=>document.querySelector('[data-feature="eastrun"]'));
   await page.locator("#search").fill("Caelthorne");
   await page.locator("#results button").filter({hasText:"Caelthorne"}).first().click();
   assert.match(await page.locator("#detail").textContent(),/524, 401/);
@@ -37,9 +42,9 @@ try {
     return [toLeaflet([0,0],850),toLeaflet([1200,850],850),toLeaflet([8,9,12],850,true)];
   });
   assert.deepEqual(axis,[[850,0],[0,1200],[12,8]]);
-  const before=await page.locator(".leaflet-overlay-pane path").count();
+  const before=await page.locator(".leaflet-atlas-politics-pane path").count();
   await page.locator("#layer-proposed").uncheck();
-  assert.ok(await page.locator(".leaflet-overlay-pane path").count()<before);
+  assert.ok(await page.locator(".leaflet-atlas-politics-pane path").count()<before);
   await page.locator("#layer-proposed").check();
   await page.locator("#edition").selectOption("v1");
   await page.waitForFunction(()=>!Array.from(document.querySelector("#map-select").options).some(o=>o.value==="tiravel"));
