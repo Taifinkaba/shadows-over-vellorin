@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "proposalId": "year860-worldforge-v2.1",
-  "proposalStatus": "pending-player-approval",
+  "proposalStatus": "approved",
   "catalog": "maps/catalog.json",
   "proposal": "maps/proposals/year860-worldforge-v2.1.json",
   "review": "maps/proposals/year860-worldforge-v2.1-final-approval-review.md",
@@ -9,5 +9,25 @@
   "reconciliation": "maps/proposals/year860-worldforge-v2.1-discovery-reconciliation.json",
   "revision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
   "approvalRequest": "maps/proposals/year860-worldforge-v2.1-approval-request.json",
-  "mapCoverage": "maps/reports/year860-worldforge-v2.1-map-coverage.json"
+  "mapCoverage": "maps/reports/year860-worldforge-v2.1-map-coverage.json",
+  "effectiveGeographyStatus": "approved-design",
+  "approvalRecord": "maps/approvals/year860-worldforge-v2.1-player-approved.json",
+  "approvedGroups": [
+    "borders",
+    "celestial",
+    "holdings",
+    "landmass",
+    "realms",
+    "regional",
+    "settlements",
+    "terrain",
+    "transport",
+    "worldroot"
+  ],
+  "historicalEditions": "maps/history/editions.json",
+  "limitations": [
+    "Unplaced and incomplete locations retain their existing status.",
+    "Schematic realm and celestial frames are uncalibrated.",
+    "Operational access, gateways, surveys and discovery require separate evidence."
+  ]
 }

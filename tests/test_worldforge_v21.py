@@ -16,11 +16,12 @@ V21=wf.ACTIVE_EDITION
 class WorldforgeV21Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.draft=wf.load_atlas(True,edition=V21)
+        with patch.object(wf,"approved",return_value={}):
+            cls.draft=wf.load_atlas(True,edition=V21)
         cls.effective=wf.load_atlas(edition=V21)
 
     def test_preserve_geometry_and_completeness(self):
-        self.assertEqual(validate_v21(self.draft),{"detailed":3,"partial":27,"schematic":18,"unplaced":3})
+        self.assertEqual(validate_v21(wf.load_atlas(True,edition=V21)),{"detailed":3,"partial":27,"schematic":18,"unplaced":3})
         for ident in ("ashvale-estate","briarstone-cottage","aetherion-grand-transit-city"):
             self.assertEqual(self.draft["maps"][ident]["placedFeatureCount"],0)
         city=export_view(self.draft,"aetherion-grand-transit-city")
@@ -29,7 +30,10 @@ class WorldforgeV21Tests(unittest.TestCase):
         self.assertEqual(self.draft["maps"]["dsi-academy"]["relationshipType"],"physical-containment")
         self.assertEqual(self.draft["maps"]["worldroot"]["relationshipType"],"independent-realm")
         self.assertEqual(self.draft["maps"]["tiravel"]["relationshipType"],"calibrated-physical-attachment")
-        self.assertFalse(any(f["geometry"] for f in self.effective["features"].values()))
+        self.assertEqual(sum(f["geometry"] is not None for f in self.effective["features"].values()),342)
+        for key in ("features","routes"):
+            self.assertEqual({i:r["geometry"] for i,r in self.draft[key].items()},
+                             {i:r["geometry"] for i,r in self.effective[key].items()})
 
     def test_evidence_and_visit_distinctions(self):
         features=self.draft["features"]
@@ -132,4 +136,5 @@ class WorldforgeV21Tests(unittest.TestCase):
         self.assertEqual(view["map"]["completenessStatus"],"detailed")
         self.assertEqual(view["checkpoint"]["featureId"],"ashvale-grand-arena")
         effective=export_view(wf.player_export(self.effective),"vellorin-transport")
-        self.assertTrue(all(row["geometry"] is None for row in effective["routes"]))
+        self.assertTrue(any(row["geometry"] is not None for row in effective["routes"]))
+        self.assertTrue(all(row.get("placementStatus")!="proposed" for row in effective["routes"]))

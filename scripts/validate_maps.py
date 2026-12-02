@@ -67,7 +67,7 @@ def validate(edition="year860-worldforge-v1"):
     require(set(proposal["groups"])==set(base["maps"]),"Proposal map coverage differs")
     for path in (MAPS/"approvals").glob("*.json"):
         schema("approval",read(path))
-    approved(base,proposal)
+    applied=approved(base,proposal)
     draft=load_atlas(True,edition=edition)
     maps,features=draft["maps"],draft["features"]
     entities={e["path"] for e in read(ROOT/"index.json")["entries"]}
@@ -169,7 +169,10 @@ def validate(edition="year860-worldforge-v1"):
             else:
                 from validate_worldforge_v21 import validate_v21
             validate_v21(draft)
-    for name,body in suite(edition).items():
+    effective=edition==ACTIVE_EDITION and bool(applied)
+    if effective:
+        directory=directory/"approved"
+    for name,body in suite(edition,effective=effective).items():
         path=directory/f"{name}.svg"
         require(path.read_text()==body,f"Stale generated map {name}; rerun renderer")
         tree=ET.fromstring(body)
