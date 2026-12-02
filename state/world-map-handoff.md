@@ -1,6 +1,6 @@
 # World map handoff — Year 860 close
 
-Use the [four-plate atlas](../artwork/maps/year860-expanded-atlas-spec.md) for cartographic presentation, the [label and connection registry](../artwork/maps/year860-expanded-atlas-label-registry.json) for transcription, and the [implementation notes](../artwork/maps/year860-expanded-atlas-notes.md) for the next revision. The [prompt package](../artwork/maps/year860-expanded-atlas-prompt.md) supports both four separate plates and a unified four-panel poster.
+The original [four-plate atlas](../artwork/maps/year860-expanded-atlas-spec.md), [label and connection registry](../artwork/maps/year860-expanded-atlas-label-registry.json), and [implementation notes](../artwork/maps/year860-expanded-atlas-notes.md) document the historical illustrated edition.
 
 Theron’s map marker is at Ashvale Grand Arena within Theron’s Commercial Estate, **Year 860 Day 365, 23:58, ENDED**. The arena star represents the closing snapshot. The original painted plates are conceptual. The active Worldforge atlas supplies scale for its calibrated frames. Read the [campaign checkpoint](checkpoint.json), [continuation handoff](next-chat-handoff.md), and [verification queue](open-verifications.md) before interpreting an unplaced label or resuming action.
 
@@ -16,4 +16,8 @@ Before narrating travel, query the endpoints by ID and verify direction, access,
 
 ## Living Atlas visual presentation
 
-Use the [Living Atlas visual guide](../maps/cartography/README.md) for future map displays. Default to Royal Atlas for the mortal overview and to the frame’s assigned theme for a local or schematic map. Use the [generated file index](../maps/generated/cartography/v1.0/asset-index.json) for the exact SVG and PNG. For an interactive reconstruction, retrieve one frame with `python scripts/export_chat_map.py --cartography --map FRAME` and apply its shared symbols, labels and layer order. Open the Ashvale inset when world-scale names are crowded. Continue using the live checkpoint and keep decoration separate from geography and Theron’s knowledge.
+The player reviewed and accepted Living Atlas v1.0. Project Worldforge’s initial geographical and cartographic development is complete. Use **Royal Atlas** as the default campaign map presentation and retain the assigned themes for local and schematic frames. All twelve themes, permanent palettes, shared symbols, typography, label rules and responsive profiles remain part of the accepted visual baseline. See the [Living Atlas visual guide](../maps/cartography/README.md#player-acceptance-and-project-closeout).
+
+Future expansion comes through campaign discoveries and authorized geographical proposals. Visual improvements are released as separately versioned cartographic editions.
+
+Use the [generated file index](../maps/generated/cartography/v1.0/asset-index.json) for the exact SVG and PNG. For an interactive reconstruction, retrieve one frame with `python scripts/export_chat_map.py --cartography --map FRAME` and apply its shared symbols, labels and layer order. Open the Ashvale inset when world-scale names are crowded. Continue using the live checkpoint and keep decoration separate from geography and Theron’s knowledge.
