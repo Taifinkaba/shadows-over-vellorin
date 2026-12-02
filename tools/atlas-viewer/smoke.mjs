@@ -72,6 +72,7 @@ try {
   await page.locator("#map-select").selectOption("iv");
   await page.waitForFunction(()=>document.querySelector("#historical").naturalWidth>0);
   await page.locator("#edition").selectOption("current");
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2.1"));
   await page.getByText("Design review",{exact:true}).click();
   await page.locator("#group").selectOption("celestial");
   await page.locator("#inspect-group").click();

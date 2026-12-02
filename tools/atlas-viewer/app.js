@@ -53,14 +53,22 @@ function mapOptions() {
     $("map-select").value=state.id;
   }
 }
+let refreshRevision=0;
 async function refresh(){
-  state.data=await api("atlas");
+  const request=++refreshRevision;
+  const data=await api("atlas");
+  if(request!==refreshRevision || isHistoric()) return;
+  state.data=data;
+  const group=$("group").value;
+  const mode=$("mode").value;
   if(!state.data.maps[state.id])state.id="vellorin";
   const cp=state.data.checkpoint;
   $("checkpoint").textContent=cp ? `${cp.location} · ${cp.date}, ${cp.time} · ${cp.status}` : "Closing marker unavailable in this export";
   $("location-options").replaceChildren(...Object.values(catalog()).map(row=>option(row.id,row.properties.name)));
   $("mode").replaceChildren(...Object.keys(state.data.profiles).map(id=>option(id,id.replaceAll("-"," "))));
   $("group").replaceChildren(...state.data.groups.map(id=>option(id,id)));
+  if(state.data.groups.includes(group))$("group").value=group;
+  if(mode in state.data.profiles)$("mode").value=mode;
   mapOptions();
   search();
   draw(true);
