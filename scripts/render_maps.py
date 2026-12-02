@@ -4,9 +4,9 @@ from collections import defaultdict
 from html import escape
 
 if __package__:
-    from .worldforge import MAPS, load_atlas, player_export, read
+    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
 else:
-    from worldforge import MAPS, load_atlas, player_export, read
+    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
 
 LAYERS=("water","landmasses","terrain","elevation","forests","rivers-and-lakes","political-territories","borders",
         "roads-and-trails","maritime-routes","air-corridors","settlements","properties","arcane-sites",
@@ -39,7 +39,8 @@ def render(data,map_id,style="illustrated",prefix=""):
     width,height=meta["bounds"][0],meta["bounds"][-1 if meta["projection"]=="xz" else 1]
     space=map_id in {"celestial-frontier","realm-network","worldroot","worldroot-vertical"}
     dark=space and style=="illustrated"
-    v2=data["proposalId"].endswith("-v2")
+    v21=data["proposalId"]==ACTIVE_EDITION
+    v2=v21 or data["proposalId"].endswith("-v2")
     ink="#f4e4ba" if dark else "#332820"
     paper="#151e34" if dark else "#f7edda"
     frame="#b89252" if dark else "#947039"
@@ -156,6 +157,15 @@ def render(data,map_id,style="illustrated",prefix=""):
         append("current-location",f'<path id="{prefix}checkpoint" transform="translate({x} {y})" d="M 0 -14 L 4 -4 L 14 -4 L 6 2 L 9 13 L 0 6 L -9 13 L -6 2 L -14 -4 L -4 -4 Z" fill="#e9aa33" stroke="#614324"><title>Closing checkpoint</title></path>')
     if not any(f["geometry"] and f["properties"]["mapId"]==map_id for f in data["features"].values()):
         append("exploration-status",f'<text x="{width/2}" y="{height/2}" text-anchor="middle" fill="{ink}" font-size="20">No sourced site plan · unplaced</text>')
+    if v21 and style=="discovery":
+        for ident,f in data["features"].items():
+            p=f["properties"]
+            if p["mapId"]==map_id and f["geometry"] and f["geometry"]["type"]=="Point":
+                visited=p.get("visitStatus") in {"historically-visited","currently-occupied"}
+                known=p["discoveryStatus"] in {"discovered","historically-known","partially-explored"}
+                x,y=project(f["geometry"]["coordinates"],meta)
+                stroke="#3b754d" if visited else "#60749a" if known else "#a37335"
+                layers["exploration-status"].append(f'<circle id="{prefix}discovery-{ident}" cx="{x}" cy="{y}" r="8" fill="none" stroke="{stroke}"/>')
     if style=="discovery":
         append("exploration-status",f'<text x="15" y="{height-15}" fill="{ink}" font-size="14">Recorded locations do not establish survey coverage or player discovery.</text>')
     scale=meta["scale"]
@@ -180,10 +190,13 @@ def render(data,map_id,style="illustrated",prefix=""):
     text_size=max(13,width/54)
     title=f"{meta['name']}  /  {style.title()}"
     if v2:
-        title=f"{meta['name']}  /  V2 {style.title()}"
+        title=f"{meta['name']}  /  {'V2.1' if v21 else 'V2'} {style.title()}"
     background="#a8c4c7" if map_id=="vellorin" or v2 and map_id=="tiravel" else paper
     texture=(f'<defs><pattern id="{prefix}paper-lines" width="7" height="7" patternUnits="userSpaceOnUse">'
         f'<path d="M 0 7 L 7 0" stroke="{frame}" stroke-width=".3" opacity=".27"/></pattern></defs>')
+    if v21:
+        notice=(f"{meta['completenessStatus'].title()} · {meta['geographyApprovalStatus']} · "
+                f"{data['revision'][:12]}")
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height+2*bar}" font-family="Georgia,serif" role="img">'
             f'<title>{escape(title)}</title>{texture}<rect width="{width}" height="{height+2*bar}" fill="{paper}"/>'
             f'<rect x="0" y="{bar}" width="{width}" height="{height}" fill="{background}"/>'
@@ -202,7 +215,7 @@ def suite(edition="year860-worldforge-v1"):
                    for style in ("physical","political","transport","discovery","technical")})
     for i,mid in enumerate(("vellorin","therons-commercial-estate","realm-network","celestial-frontier"),1):
         result[f"worldforge-sheet-{i}"]=result[mid]
-    if edition.endswith("-v2"):
+    if not edition.endswith("-v1"):
         def focused(name,frame,categories):
             view={**data,"features":{key:f for key,f in data["features"].items()
                   if f["properties"]["category"] in categories}}
@@ -231,11 +244,11 @@ def suite(edition="year860-worldforge-v1"):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--png",action="store_true")
-    parser.add_argument("--edition",choices=("year860-worldforge-v1","year860-worldforge-v2"),default="year860-worldforge-v2")
+    parser.add_argument("--edition",choices=EDITIONS,default=ACTIVE_EDITION)
     args=parser.parse_args()
     destination=MAPS/"generated"
-    if args.edition.endswith("-v2"):
-        destination=destination/"v2"
+    if not args.edition.endswith("-v1"):
+        destination=destination/args.edition.rsplit("-",1)[1]
     destination.mkdir(parents=True,exist_ok=True)
     previews={"vellorin-physical","vellorin-political","vellorin-transport","worldroot","worldroot-vertical",
               "tiravel","ashvale-grand-arena","eternal-barrier","evergreen-trail","compare-vellorin","compare-estate"}

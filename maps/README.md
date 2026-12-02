@@ -71,3 +71,12 @@ Distance is the sum of Euclidean segments within a frame. Movement estimates mul
 - Print one chat frame with `python scripts/export_chat_map.py --map eternal-barrier --edition year860-worldforge-v2 --draft`. Omit `--draft` for the approved view. Use `python scripts/export_chat_map.py --generate --draft` for the checked-in focused exports. Early v2 geometries are already compact and the exporter retains exact shared vertices. Where a survey adds higher-resolution geometry, generalize only a derivative that preserves topology, endpoints and scale.
 - Reproduce the reviewed proposal with `python scripts/reconcile_worldforge.py /tmp/worldforge-v2-rebuilt.json`. The builder requires a new filename. Compare the output to the checked-in proposal before replacing any revision. Refresh the reconciliation index with `python scripts/build_worldforge_evidence.py` and rerender affected assets after review.
 - Decisions are bound to the exact V2 SHA-256. Use `--edition year860-worldforge-v2` with the approval CLI. The `reject` and `request-changes` actions export feedback outside the applied approvals directory. Supply `--reason`. Dependencies are checked before application. V1 approvals, if any, apply only to V1.
+
+## Active review edition — Worldforge V2.1
+
+[V2.1 final approval review](proposals/year860-worldforge-v2.1-final-approval-review.md) is the current edition. V1, V2 and the original painted atlas remain accessible. No group has permanent approval from this review.
+
+- The local viewer runs with `cd tools/atlas-viewer && npm ci && npm run dev`. It exposes draft, effective and historical V1/V2 views and exports review requests or feedback.
+- `python scripts/export_chat_map.py --map vellorin-physical --draft` gives a focused draft view. Omit `--draft` for effective approved or historical geometry. Use `--edition year860-worldforge-v2` for the older edition.
+- `python scripts/calculate_travel.py route --from eastrun --to briarfall-crossing --draft` gives a geometry-only hypothetical comparison. `--planning` admits already approved alignments for planning without treating access as verified. The default keeps operational requirements.
+- `python scripts/render_maps.py --png`, `python scripts/export_chat_map.py --generate --draft` and `python scripts/export_chat_map.py --generate` rebuild the separate V2.1 derivatives. Edit source data through an explicit reviewed edition and regenerate evidence with `python scripts/build_worldforge_v21_reports.py`.

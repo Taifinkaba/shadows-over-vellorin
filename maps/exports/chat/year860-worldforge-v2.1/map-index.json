@@ -1,0 +1,282 @@
+{
+  "vellorin": {
+    "name": "Vellorin",
+    "parent": null,
+    "file": "vellorin.json"
+  },
+  "holdings": {
+    "name": "Sovereign Holdings",
+    "parent": null,
+    "file": "holdings.json"
+  },
+  "realm-network": {
+    "name": "Realm Network",
+    "parent": null,
+    "file": "realm-network.json"
+  },
+  "celestial-frontier": {
+    "name": "Celestial Frontier",
+    "parent": null,
+    "file": "celestial-frontier.json"
+  },
+  "valedorn": {
+    "name": "Valedorn",
+    "parent": "vellorin",
+    "file": "valedorn.json"
+  },
+  "greyhaven-valley": {
+    "name": "Greyhaven Valley",
+    "parent": "vellorin",
+    "file": "greyhaven-valley.json"
+  },
+  "dsi-academy": {
+    "name": "DSI Academy",
+    "parent": "greyhaven-valley",
+    "file": "dsi-academy.json"
+  },
+  "ashvale-estate": {
+    "name": "Ashvale Family Estate",
+    "parent": "holdings",
+    "file": "ashvale-estate.json"
+  },
+  "ashvale-lodge": {
+    "name": "Ashvale Lodge",
+    "parent": "holdings",
+    "file": "ashvale-lodge.json"
+  },
+  "therons-commercial-estate": {
+    "name": "Theron’s Commercial Estate",
+    "parent": "holdings",
+    "file": "therons-commercial-estate.json"
+  },
+  "worldroot": {
+    "name": "Worldroot Overview",
+    "parent": "realm-network",
+    "file": "worldroot.json"
+  },
+  "worldroot-vertical": {
+    "name": "Worldroot Vertical Atlas",
+    "parent": "worldroot",
+    "file": "worldroot-vertical.json"
+  },
+  "aetherion": {
+    "name": "Aetherion",
+    "parent": "realm-network",
+    "file": "aetherion.json"
+  },
+  "elaris": {
+    "name": "Elaris",
+    "parent": "realm-network",
+    "file": "elaris.json"
+  },
+  "verdant-refuge": {
+    "name": "Verdant Refuge",
+    "parent": "realm-network",
+    "file": "verdant-refuge.json"
+  },
+  "ivory-expanse": {
+    "name": "Ivory Expanse",
+    "parent": "realm-network",
+    "file": "ivory-expanse.json"
+  },
+  "tiravel": {
+    "name": "Tiravel island",
+    "parent": "vellorin",
+    "file": "tiravel.json"
+  },
+  "ironhollow-holds": {
+    "name": "Ironhollow Holds",
+    "parent": "vellorin",
+    "file": "ironhollow-holds.json"
+  },
+  "elyndor": {
+    "name": "Elyndor",
+    "parent": "vellorin",
+    "file": "elyndor.json"
+  },
+  "frostmarch": {
+    "name": "Frostmarch",
+    "parent": "vellorin",
+    "file": "frostmarch.json"
+  },
+  "rivermere-league": {
+    "name": "Rivermere League",
+    "parent": "vellorin",
+    "file": "rivermere-league.json"
+  },
+  "northern-marches": {
+    "name": "Northern Marches",
+    "parent": "vellorin",
+    "file": "northern-marches.json"
+  },
+  "caelthorne": {
+    "name": "Caelthorne",
+    "parent": "valedorn",
+    "file": "caelthorne.json"
+  },
+  "eastrun": {
+    "name": "Eastrun",
+    "parent": "valedorn",
+    "file": "eastrun.json"
+  },
+  "brackenford": {
+    "name": "Brackenford",
+    "parent": "northern-marches",
+    "file": "brackenford.json"
+  },
+  "westbridge": {
+    "name": "Westbridge",
+    "parent": "vellorin",
+    "file": "westbridge.json"
+  },
+  "ironhollow-hold": {
+    "name": "Ironhollow Hold",
+    "parent": "ironhollow-holds",
+    "file": "ironhollow-hold.json"
+  },
+  "rivermere": {
+    "name": "Rivermere",
+    "parent": "rivermere-league",
+    "file": "rivermere.json"
+  },
+  "aereth": {
+    "name": "Aereth",
+    "parent": "vellorin",
+    "file": "aereth.json"
+  },
+  "vaelcrest": {
+    "name": "Vaelcrest",
+    "parent": "vellorin",
+    "file": "vaelcrest.json"
+  },
+  "nareth": {
+    "name": "Nareth",
+    "parent": "vellorin",
+    "file": "nareth.json"
+  },
+  "velshore": {
+    "name": "Velshore",
+    "parent": "vellorin",
+    "file": "velshore.json"
+  },
+  "crownway-property": {
+    "name": "Crownway Property",
+    "parent": "holdings",
+    "file": "crownway-property.json"
+  },
+  "westwind-coastal-estate": {
+    "name": "Westwind Coastal Estate",
+    "parent": "holdings",
+    "file": "westwind-coastal-estate.json"
+  },
+  "briarstone-cottage": {
+    "name": "Briarstone Cottage",
+    "parent": "brackenford",
+    "file": "briarstone-cottage.json"
+  },
+  "dragon-friendship-retreat": {
+    "name": "Dragon Friendship Retreat",
+    "parent": "therons-commercial-estate",
+    "file": "dragon-friendship-retreat.json"
+  },
+  "ashvale-grand-arena": {
+    "name": "Ashvale Grand Arena",
+    "parent": "therons-commercial-estate",
+    "file": "ashvale-grand-arena.json"
+  },
+  "godforge": {
+    "name": "Godforge",
+    "parent": "therons-commercial-estate",
+    "file": "godforge.json"
+  },
+  "celestial-observatory": {
+    "name": "Celestial Observatory",
+    "parent": "therons-commercial-estate",
+    "file": "celestial-observatory.json"
+  },
+  "observatory-of-first-light": {
+    "name": "Observatory Of First Light",
+    "parent": "holdings",
+    "file": "observatory-of-first-light.json"
+  },
+  "botanical-division": {
+    "name": "Botanical Division",
+    "parent": "therons-commercial-estate",
+    "file": "botanical-division.json"
+  },
+  "worldroot-archives": {
+    "name": "Living Archive and Hall of Continuance",
+    "parent": "worldroot",
+    "file": "worldroot-archives.json"
+  },
+  "sovereign-frontier": {
+    "name": "Sovereign Frontier installation",
+    "parent": "realm-network",
+    "file": "sovereign-frontier.json"
+  },
+  "aetherion-grand-transit-city": {
+    "name": "Grand Transit City gateway register",
+    "parent": "aetherion",
+    "file": "aetherion-grand-transit-city.json"
+  },
+  "eternal-barrier": {
+    "name": "Eternal Barrier",
+    "parent": "celestial-frontier",
+    "file": "eternal-barrier.json"
+  },
+  "silent-convergence": {
+    "name": "Silent Convergence",
+    "parent": "celestial-frontier",
+    "file": "silent-convergence.json"
+  },
+  "crystal-ring-system": {
+    "name": "Crystal Ring System",
+    "parent": "celestial-frontier",
+    "file": "crystal-ring-system.json"
+  },
+  "astral-archive": {
+    "name": "Astral Archive",
+    "parent": "celestial-frontier",
+    "file": "astral-archive.json"
+  },
+  "dawnforge": {
+    "name": "Dawnforge",
+    "parent": "celestial-frontier",
+    "file": "dawnforge.json"
+  },
+  "starbloom-gardens": {
+    "name": "Starbloom Gardens",
+    "parent": "celestial-frontier",
+    "file": "starbloom-gardens.json"
+  },
+  "veiled-observatory": {
+    "name": "Veiled Observatory",
+    "parent": "celestial-frontier",
+    "file": "veiled-observatory.json"
+  },
+  "vellorin-political": {
+    "name": "Vellorin Political",
+    "parent": "vellorin",
+    "file": "vellorin-political.json"
+  },
+  "vellorin-physical": {
+    "name": "Vellorin Physical",
+    "parent": "vellorin",
+    "file": "vellorin-physical.json"
+  },
+  "vellorin-transport": {
+    "name": "Vellorin Transport",
+    "parent": "vellorin",
+    "file": "vellorin-transport.json"
+  },
+  "estate-ownership": {
+    "name": "Estate Ownership",
+    "parent": "therons-commercial-estate",
+    "file": "estate-ownership.json"
+  },
+  "evergreen-trail": {
+    "name": "Evergreen Trail",
+    "parent": "therons-commercial-estate",
+    "file": "evergreen-trail.json"
+  }
+}

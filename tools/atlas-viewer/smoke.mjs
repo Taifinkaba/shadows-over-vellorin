@@ -43,6 +43,19 @@ try {
   await page.waitForFunction(()=>!Array.from(document.querySelector("#map-select").options).some(o=>o.value==="tiravel"));
   await page.locator("#edition").selectOption("current");
   await page.waitForFunction(()=>Array.from(document.querySelector("#map-select").options).some(o=>o.value==="tiravel"));
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2.1"));
+  await page.locator("#edition").selectOption("v2");
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2 ·"));
+  await page.locator("#edition").selectOption("current");
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2.1"));
+  await page.locator("#map-select").selectOption("aetherion-grand-transit-city");
+  assert.match(await page.locator("#notice").textContent(),/unplaced map/);
+  assert.match(await page.locator("#annotations").textContent(),/Unassigned gateway record 7/);
+  await page.locator("#discovery-filter").selectOption("visited");
+  await page.locator("#search").fill("Tiravel");
+  await page.locator("#results button").filter({hasText:"Tiravel"}).first().click();
+  assert.match(await page.locator("#detail").textContent(),/historically-visited/);
+  await page.locator("#discovery-filter").selectOption("all");
   await page.locator("#map-select").selectOption("tiravel");
   assert.match(await page.locator("#breadcrumb").textContent(),/Tiravel island/);
   await page.locator("#map-select").selectOption("dsi-academy");
@@ -59,6 +72,7 @@ try {
   await page.locator("#map-select").selectOption("iv");
   await page.waitForFunction(()=>document.querySelector("#historical").naturalWidth>0);
   await page.locator("#edition").selectOption("current");
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2.1"));
   await page.getByText("Design review",{exact:true}).click();
   await page.locator("#group").selectOption("celestial");
   await page.locator("#inspect-group").click();
@@ -66,6 +80,8 @@ try {
   assert.match(await page.locator("#annotations").textContent(),/Unmaking Presence/);
   const [approval]=await Promise.all([page.waitForEvent("download"),page.locator("#approval").click()]);
   assert.equal(approval.suggestedFilename(),"worldforge-approval-request.json");
+  const [feedback]=await Promise.all([page.waitForEvent("download"),page.locator("#defer").click()]);
+  assert.equal(feedback.suggestedFilename(),"worldforge-review-feedback.json");
   const [atlas]=await Promise.all([page.waitForEvent("download"),page.locator("#export").click()]);
   assert.equal(atlas.suggestedFilename(),"worldforge-player.json");
   const safe=await (await page.request.get(`${base}/api/atlas?draft=1`)).json();

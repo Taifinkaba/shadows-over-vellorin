@@ -1,0 +1,2454 @@
+{
+  "id": "year860-worldforge-v2.1",
+  "schemaVersion": 1,
+  "era": {
+    "year": 860,
+    "day": 365
+  },
+  "baseEdition": "year860-worldforge-v2",
+  "inputs": {
+    "maps/catalog.json": "aafce8ce6f6764a89e0dc9644b7adda55401a15a9ebb079d094ec10a4870a9d5",
+    "maps/proposals/year860-worldforge-v2.json": "518d10bc5025169f5eb5ea1027c63b9359a43e32518fb6b3a9f92de37ef89e59",
+    "scripts/worldforge.py": "9aa48383cd39b88a9c8c3a277291977719b79767ecdbcefd07a1a7b627e7c04c",
+    "scripts/approve_geography.py": "17f75dd59990efd2ab808afea3637302ab77ec3a4dab7767d17c91e21b00da53",
+    "maps/schemas/approval.schema.json": "c10d5c624487a785d3e7f7d1f71a3e12c6bd80c7887f3bebf425fd678b358521"
+  },
+  "historicalMetadata": {
+    "ashvale-grand-arena": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "currently-occupied",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "The closing scene places Theron at the arena."
+        }
+      ]
+    },
+    "therons-commercial-estate": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Theron returned to the Commercial Estate on Day 166."
+        }
+      ]
+    },
+    "greyhaven-valley": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "The Days 168–175 account records a separate DSI Academy visit in Greyhaven Valley."
+        }
+      ]
+    },
+    "dsi-in-greyhaven": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "The Days 168–175 account records a separate DSI Academy visit in Greyhaven Valley."
+        }
+      ]
+    },
+    "tiravel": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/tiravel.md",
+          "qualifier": "Described as a visited island territory with established maritime commerce."
+        }
+      ]
+    },
+    "first-citadel": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/first-citadel.md",
+          "qualifier": "Entered through authorized civic and covenant procedures."
+        }
+      ]
+    },
+    "equilibrium-sanctuary": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "The Day 60 opening checkpoint places Theron here."
+        }
+      ]
+    },
+    "apex-base": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Party established the temporary base with Orathen’s consent."
+        }
+      ]
+    },
+    "worldroot": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Chronicle explicitly records Theron returning to Worldroot."
+        }
+      ]
+    },
+    "caelthorne": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "Westbridge expedition travelled via Caelthorne."
+        }
+      ]
+    },
+    "westbridge": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "Westbridge expedition reached and worked in the city."
+        }
+      ]
+    },
+    "mirror-repository": {
+      "discoveryStatus": "partially-explored",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "partially-explored",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "Central Archive and Examination Chamber were explored. Further vault work required later authorization."
+        }
+      ]
+    },
+    "mount-vaelspire": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "The expedition departed the Mount Vaelspire/Hollow Veil area."
+        }
+      ]
+    },
+    "hollow-veil": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "The expedition began at Hollow Veil before descending toward Caelthorne."
+        }
+      ]
+    },
+    "sovereign-frontier": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "Expedition established the far-side outpost and later developed the Frontier."
+        }
+      ]
+    },
+    "aetherion-grand-transit-city": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "Expedition reached and recorded Grand Transit City and its gateways."
+        }
+      ]
+    },
+    "aetherion": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "The expedition reached the Aetherion city and worked with its people."
+        }
+      ]
+    },
+    "ashvale-estate": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year848-day156-end-session.md",
+          "qualifier": "The checkpoint places Theron in the Ashvale Estate family sitting room."
+        }
+      ]
+    },
+    "ashvale-lodge": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "historically-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year857-day173-sovereign-confluence.md",
+          "qualifier": "The closing checkpoint places Theron at Ashvale Lodge."
+        }
+      ]
+    },
+    "blackwater-exchange": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year853-day52.md",
+          "qualifier": "Authorized investigation examined Exchange records; this entry does not assert a personal site visit."
+        }
+      ]
+    },
+    "eastrun": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/route-eastrun-briarfall.md",
+          "qualifier": "The historical foot route joins these places; the route owner does not establish Theron’s personal visit."
+        }
+      ]
+    },
+    "briarfall-crossing": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/route-eastrun-briarfall.md",
+          "qualifier": "The historical foot route joins these places; the route owner does not establish Theron’s personal visit."
+        }
+      ]
+    },
+    "blackthorn-north-waystation": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/route-waystation-brackenford.md",
+          "qualifier": "Historical northern-road leg recorded; personal visit not established by the route duration."
+        }
+      ]
+    },
+    "brackenford": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/route-waystation-brackenford.md",
+          "qualifier": "Historical northern-road leg recorded; personal visit not established by the route duration."
+        }
+      ]
+    },
+    "briarstone-cottage": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/briarstone-cottage.md",
+          "qualifier": "House Ashvale title and settlement context are recorded independently of a visit."
+        }
+      ]
+    },
+    "blackthorn-watch": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/blackthorn-watch.md",
+          "qualifier": "The fortified site is recorded; preserve separate identity from the North Waystation."
+        }
+      ]
+    },
+    "mount-elarion": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year847-day472-first-hour.md",
+          "qualifier": "Hollow of the First Hour was located beneath Mount Elarion. Recognition does not establish a full survey."
+        }
+      ]
+    },
+    "hollow-first-hour": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year847-day472-first-hour.md",
+          "qualifier": "Hollow of the First Hour was located beneath Mount Elarion. Recognition does not establish a full survey."
+        }
+      ]
+    },
+    "dragon-friendship-retreat": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "worldroot-grove": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "eternal-orchard": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "evergreen-trail": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "godforge": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "healing-springs": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "celestial-observatory": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The estate owner records the facility or program; no surveyed outline or current visit is inferred."
+        }
+      ]
+    },
+    "sovereign-vault": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/sovereign-vault.md",
+          "qualifier": "The constructed vault is established independently of the proposed footprint."
+        }
+      ]
+    },
+    "skyfleet-hangars": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The skyfleet and Ark are recorded; the draft hangar siting is a separate design."
+        }
+      ]
+    },
+    "sovereign-celestial-ark": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/therons-commercial-estate.md",
+          "qualifier": "The skyfleet and Ark are recorded; the draft hangar siting is a separate design."
+        }
+      ]
+    },
+    "primordial-forge": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "Registered as discovered destinations; preservation of the owner’s exploration limits."
+        }
+      ]
+    },
+    "ancestral-dragon-grounds": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "Registered as discovered destinations; preservation of the owner’s exploration limits."
+        }
+      ]
+    },
+    "forbidden-canopy": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day60-worldroot-equilibrium.md",
+          "qualifier": "Registered as discovered destinations; preservation of the owner’s exploration limits."
+        }
+      ]
+    },
+    "crystalroot-basin": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed in the Worldroot exploration register; personal visit or survey is not separately certified."
+        }
+      ]
+    },
+    "everlasting-gardens": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed in the Worldroot exploration register; personal visit or survey is not separately certified."
+        }
+      ]
+    },
+    "citadel-departure-station": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed in the Worldroot exploration register; personal visit or survey is not separately certified."
+        }
+      ]
+    },
+    "primordial-wildlands": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed in the Worldroot exploration register; personal visit or survey is not separately certified."
+        }
+      ]
+    },
+    "living-archive": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Both features were discovered. Actual chamber boundaries and recorded personal entry remain unresolved."
+        }
+      ]
+    },
+    "hall-of-continuance": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Both features were discovered. Actual chamber boundaries and recorded personal entry remain unresolved."
+        }
+      ]
+    },
+    "upper-currents": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "known-remotely",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/creatures/vaelzoryn.md",
+          "qualifier": "Vaelzoryn’s upper Worldroot dwelling context is established; no full exploration follows."
+        }
+      ]
+    },
+    "elaris": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/elaris.md",
+          "qualifier": "Verified gateway and Elarian contact establish knowledge; access does not by itself prove a personal visit."
+        }
+      ]
+    },
+    "elarian-enclave": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/elaris.md",
+          "qualifier": "Verified gateway and Elarian contact establish knowledge; access does not by itself prove a personal visit."
+        }
+      ]
+    },
+    "verdant-refuge": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "known-remotely",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/quests/year860-continuing-investigations.md",
+          "qualifier": "Peaceful contact established; exchange pending."
+        }
+      ]
+    },
+    "ivory-expanse": {
+      "discoveryStatus": "partially-explored",
+      "visitStatus": "unknown",
+      "explorationStatus": "partially-explored",
+      "discoveryEvidence": [
+        {
+          "source": "entities/quests/year860-continuing-investigations.md",
+          "qualifier": "Preservation sanctuary and repositories remain under assessment."
+        }
+      ]
+    },
+    "sevenfold-haven": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "never-visited",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/quests/year860-continuing-investigations.md",
+          "qualifier": "Authentication 4/7; full access not established."
+        }
+      ]
+    },
+    "crystal-ring-system": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "celestial-fauna-migration": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "ancient-celestial-structure": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "astral-archive": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "maternal-resonance-current": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "empty-expanse": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "shattered-crown": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "starbloom-gardens": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "dawnforge": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "veiled-observatory": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "entities/mechanics/worldroot-celestial-exploration.md",
+          "qualifier": "Listed celestial landmark or phenomenon. Personal landing and precise astronomical location remain unverified."
+        }
+      ]
+    },
+    "silent-convergence": {
+      "discoveryStatus": "discovered",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Chronicle records locating Silent Convergence."
+        }
+      ]
+    },
+    "eternal-barrier": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Barrier development and containment trials are recorded independently of geographical survey."
+        }
+      ]
+    },
+    "outer-silence": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "known-remotely",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+          "qualifier": "Outer Silence was identified; the threat origin or bounds were not surveyed."
+        }
+      ]
+    },
+    "dunmere": {
+      "discoveryStatus": "unverified",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+          "qualifier": "Historical prospective settlement design, without a played visit."
+        }
+      ]
+    },
+    "hearthford": {
+      "discoveryStatus": "unverified",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+          "qualifier": "Historical prospective settlement design, without a played visit."
+        }
+      ]
+    },
+    "red-quarry": {
+      "discoveryStatus": "unverified",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+          "qualifier": "Historical prospective settlement design, without a played visit."
+        }
+      ]
+    },
+    "whiteglass-outpost": {
+      "discoveryStatus": "unverified",
+      "visitStatus": "unknown",
+      "explorationStatus": "unverified",
+      "discoveryEvidence": [
+        {
+          "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+          "qualifier": "Historical prospective settlement design, without a played visit."
+        }
+      ]
+    },
+    "arena-phase-vi-test-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-phase-vi-test-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-obelisk-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-07": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-08": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-09": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-10": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-11": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-12": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-13": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-14": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-15": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-16": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-17": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-18": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-19": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-20": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-21": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-22": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-23": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-spectator-protection-24": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-07": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-08": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-09": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-10": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-11": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-stabilization-12": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-07": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "arena-combat-containment-08": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/ashvale-grand-arena.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-primary-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-07": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-08": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-09": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-10": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-11": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-secondary-12": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-01": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-02": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-03": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-04": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-05": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-06": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-07": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-08": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-09": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-10": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-11": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-12": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-13": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-14": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-15": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-16": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-17": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-18": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-19": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-20": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-21": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-22": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-23": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    },
+    "eternal-barrier-outer-24": {
+      "discoveryStatus": "historically-known",
+      "visitStatus": "not-applicable",
+      "explorationStatus": "not-applicable",
+      "discoveryEvidence": [
+        {
+          "source": "entities/locations/eternal-barrier.md",
+          "qualifier": "Established engineering group count. Individual placement remains proposed."
+        }
+      ]
+    }
+  },
+  "mapMetadata": {
+    "vellorin": {
+      "completenessStatus": "detailed",
+      "placedFeatureCount": 68,
+      "unplacedFeatureCount": 22,
+      "relationshipType": "independent-frame",
+      "coverageDescription": "Detailed regional draft; incomplete planet, unverified exact borders, and no new survey.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "holdings": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 2,
+      "relationshipType": "independent-frame",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "realm-network": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 8,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-frame",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "celestial-frontier": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 13,
+      "unplacedFeatureCount": 3,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "valedorn": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "greyhaven-valley": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "dsi-academy": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 8,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Partial measured-frame planning only. Program and Greyhaven containment are distinct from survey or property title.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "ashvale-estate": {
+      "completenessStatus": "unplaced",
+      "placedFeatureCount": 0,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Family estate is established. Measured footprint and layout remain unresolved.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "ashvale-lodge": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Three proposed planning marks. Building dimensions and circulation remain unresolved.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "therons-commercial-estate": {
+      "completenessStatus": "detailed",
+      "placedFeatureCount": 38,
+      "unplacedFeatureCount": 3,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Detailed local master plan; 280 acres established, bearings pending, no calibrated world attachment.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "worldroot": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 17,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Schematic tree and floating regions; no inherited mortal scale or measured elevation.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "worldroot-vertical": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 7,
+      "unplacedFeatureCount": 12,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "aetherion": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "elaris": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "verdant-refuge": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "ivory-expanse": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "independent-realm",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "tiravel": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "calibrated-physical-attachment",
+      "coverageDescription": "Local draft inherits the proposal scale. Parent anchor takes effect only when Regional and Landmass are both approved.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      },
+      "parentAttachment": {
+        "requires": [
+          "regional",
+          "landmass"
+        ],
+        "transform": {
+          "parentPoint": [
+            1180,
+            390
+          ],
+          "localPoint": [
+            0,
+            0
+          ],
+          "ratio": 1
+        }
+      }
+    },
+    "ironhollow-holds": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "elyndor": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "frostmarch": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "rivermere-league": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "northern-marches": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "caelthorne": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 4,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "eastrun": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "brackenford": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "westbridge": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 3,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "ironhollow-hold": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "rivermere": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "aereth": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "vaelcrest": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "nareth": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "velshore": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "crownway-property": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "westwind-coastal-estate": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "briarstone-cottage": {
+      "completenessStatus": "unplaced",
+      "placedFeatureCount": 0,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Title and Brackenford context are established. Site footprint unplaced.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "dragon-friendship-retreat": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 4,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "ashvale-grand-arena": {
+      "completenessStatus": "detailed",
+      "placedFeatureCount": 59,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Detailed engineering draft; geometry gives no new capacity or magical certification.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "godforge": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "celestial-observatory": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "observatory-of-first-light": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "botanical-division": {
+      "completenessStatus": "partial",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "physical-containment",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "worldroot-archives": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "sovereign-frontier": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 12,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "aetherion-grand-transit-city": {
+      "completenessStatus": "unplaced",
+      "placedFeatureCount": 0,
+      "unplacedFeatureCount": 7,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Seven identified but unplaced slots. Floor plan and slot-to-destination assignment remain unresolved.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "eternal-barrier": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 45,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Schematic engineering geometry; forty-two nodes with proposed spacing and no astronomical scale.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "silent-convergence": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 2,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "crystal-ring-system": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "astral-archive": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "dawnforge": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "starbloom-gardens": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    },
+    "veiled-observatory": {
+      "completenessStatus": "schematic",
+      "placedFeatureCount": 1,
+      "unplacedFeatureCount": 0,
+      "relationshipType": "contextual-association",
+      "coverageDescription": "Partial contextual design. Exact footprint, operational access and any parent map calibration remain unverified.",
+      "lastReviewedEra": {
+        "year": 860,
+        "day": 365
+      }
+    }
+  },
+  "approvalScopes": {
+    "landmass": {
+      "recommendation": "Ready",
+      "scope": "Mainland, Tiravel and the 1 km/unit review frame.",
+      "limits": "Planetary extent, Aethoria and unnamed seas remain unresolved."
+    },
+    "borders": {
+      "recommendation": "Ready with landmass",
+      "scope": "Five realm polygons and administrative overlays.",
+      "limits": "The outline does not enact sovereignty or political events."
+    },
+    "settlements": {
+      "recommendation": "Ready for placement only",
+      "scope": "Reviewed mortal points and prospective settlement designs.",
+      "limits": "Historical visits require individual evidence; omitted coordinates remain unknown."
+    },
+    "terrain": {
+      "recommendation": "Ready with landmass",
+      "scope": "Mountains, forests, drainage and proposed basins.",
+      "limits": "Surveyed elevation and navigability remain open."
+    },
+    "transport": {
+      "recommendation": "Ready for alignment only",
+      "scope": "V2 road distances and directional geometry.",
+      "limits": "Current access and speed require separate evidence; historical discrepancies are preserved."
+    },
+    "regional": {
+      "recommendation": "Ready for local designs only",
+      "scope": "Existing partial and schematic local layouts. Tiravel attachment needs landmass as well.",
+      "limits": "No implicit calibrated attachment or completeness."
+    },
+    "holdings": {
+      "recommendation": "Ready",
+      "scope": "Internal estate plans, acreage, trail and arena engineering placement.",
+      "limits": "No acquisition, construction or new operational certification."
+    },
+    "worldroot": {
+      "recommendation": "Ready as schematic",
+      "scope": "Upper Currents and proposed internal schematic layout.",
+      "limits": "No measured height or new traversal."
+    },
+    "realms": {
+      "recommendation": "Ready as schematic",
+      "scope": "Realm diagrams and qualified historical relationships.",
+      "limits": "No new authenticated destinations, operations or costs."
+    },
+    "celestial": {
+      "recommendation": "Ready as schematic",
+      "scope": "Celestial and Eternal Barrier engineering arrangement.",
+      "limits": "No physical astronomical scale or new barrier capability."
+    }
+  }
+}

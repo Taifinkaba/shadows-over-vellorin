@@ -1,0 +1,100 @@
+{
+  "proposalId": "year860-worldforge-v2.1",
+  "revision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "groups": [
+    "borders",
+    "celestial",
+    "holdings",
+    "landmass",
+    "realms",
+    "regional",
+    "settlements",
+    "terrain",
+    "transport",
+    "worldroot"
+  ],
+  "status": "requested",
+  "approvalRef": "",
+  "checkpoint": {
+    "date": "Year 860 Day 365",
+    "time": "23:58",
+    "location": "Ashvale Grand Arena, Theron's Commercial Estate",
+    "status": "ENDED"
+  },
+  "reason": null,
+  "permanentApproval": false,
+  "groupScopes": {
+    "landmass": {
+      "recommendation": "Ready",
+      "scope": "Mainland, Tiravel and the 1 km/unit review frame.",
+      "limits": "Planetary extent, Aethoria and unnamed seas remain unresolved."
+    },
+    "borders": {
+      "recommendation": "Ready with landmass",
+      "scope": "Five realm polygons and administrative overlays.",
+      "limits": "The outline does not enact sovereignty or political events."
+    },
+    "settlements": {
+      "recommendation": "Ready for placement only",
+      "scope": "Reviewed mortal points and prospective settlement designs.",
+      "limits": "Historical visits require individual evidence; omitted coordinates remain unknown."
+    },
+    "terrain": {
+      "recommendation": "Ready with landmass",
+      "scope": "Mountains, forests, drainage and proposed basins.",
+      "limits": "Surveyed elevation and navigability remain open."
+    },
+    "transport": {
+      "recommendation": "Ready for alignment only",
+      "scope": "V2 road distances and directional geometry.",
+      "limits": "Current access and speed require separate evidence; historical discrepancies are preserved."
+    },
+    "regional": {
+      "recommendation": "Ready for local designs only",
+      "scope": "Existing partial and schematic local layouts. Tiravel attachment needs landmass as well.",
+      "limits": "No implicit calibrated attachment or completeness."
+    },
+    "holdings": {
+      "recommendation": "Ready",
+      "scope": "Internal estate plans, acreage, trail and arena engineering placement.",
+      "limits": "No acquisition, construction or new operational certification."
+    },
+    "worldroot": {
+      "recommendation": "Ready as schematic",
+      "scope": "Upper Currents and proposed internal schematic layout.",
+      "limits": "No measured height or new traversal."
+    },
+    "realms": {
+      "recommendation": "Ready as schematic",
+      "scope": "Realm diagrams and qualified historical relationships.",
+      "limits": "No new authenticated destinations, operations or costs."
+    },
+    "celestial": {
+      "recommendation": "Ready as schematic",
+      "scope": "Celestial and Eternal Barrier engineering arrangement.",
+      "limits": "No physical astronomical scale or new barrier capability."
+    }
+  },
+  "dependencies": {
+    "borders": [
+      "landmass"
+    ],
+    "settlements": [
+      "landmass"
+    ],
+    "terrain": [
+      "landmass"
+    ],
+    "transport": [
+      "landmass",
+      "settlements"
+    ]
+  },
+  "attachmentDependencies": {
+    "tiravel": [
+      "landmass",
+      "regional"
+    ]
+  },
+  "review": "maps/proposals/year860-worldforge-v2.1-final-approval-review.md"
+}
