@@ -25,7 +25,9 @@ try {
   assert.equal(await page.locator("#draft").isChecked(),false);
   await page.locator("#search").fill("Caelthorne");
   await page.locator("#results button").filter({hasText:"Caelthorne"}).first().click();
-  assert.match(await page.locator("#detail").textContent(),/Unplaced/);
+  assert.match(await page.locator("#detail").textContent(),/524, 401/);
+  await page.locator("#edition").selectOption("v2");
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("v2 ·"));
   await page.locator("#draft").check();
   await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("1000 m per unit"));
   await page.locator("#results button").filter({hasText:"Caelthorne"}).first().click();
@@ -66,6 +68,8 @@ try {
   await page.locator("#destination").fill("eastrun");
   await page.locator("#measure").click();
   await page.waitForFunction(()=>document.querySelector("#route-result").textContent.includes("straight line"));
+  await page.locator("#draft").uncheck();
+  await page.locator("#planning").check();
   await page.locator("#route").click();
   await page.waitForFunction(()=>document.querySelector("#route-result").textContent.includes("ashvale-estate"));
   await page.locator("#edition").selectOption("historical");
@@ -78,8 +82,9 @@ try {
   await page.locator("#inspect-group").click();
   await page.waitForFunction(()=>document.querySelector("#map-select").value==="celestial-frontier");
   assert.match(await page.locator("#annotations").textContent(),/Unmaking Presence/);
-  const [approval]=await Promise.all([page.waitForEvent("download"),page.locator("#approval").click()]);
-  assert.equal(approval.suggestedFilename(),"worldforge-approval-request.json");
+  assert.equal(await page.locator("#approval").isDisabled(),true);
+  assert.equal(await page.locator("#group option").filter({hasText:"approved"}).count(),10);
+  assert.match(await page.locator("#approval-revision").textContent(),/f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e/);
   const [feedback]=await Promise.all([page.waitForEvent("download"),page.locator("#defer").click()]);
   assert.equal(feedback.suggestedFilename(),"worldforge-review-feedback.json");
   const [atlas]=await Promise.all([page.waitForEvent("download"),page.locator("#export").click()]);

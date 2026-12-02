@@ -4,9 +4,9 @@ import json
 from pathlib import Path
 
 if __package__:
-    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
+    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, approved, edition_inputs, load_atlas, player_export, read
 else:
-    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
+    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, approved, edition_inputs, load_atlas, player_export, read
 
 
 VIEWS={
@@ -58,6 +58,17 @@ def main():
     parser.add_argument("--draft",action="store_true")
     parser.add_argument("--generate",action="store_true",help="Regenerate files for all frames in maps/exports/chat.")
     args=parser.parse_args()
+    applied=args.edition==ACTIVE_EDITION and bool(approved(*edition_inputs(args.edition)))
+    if args.draft and applied:
+        if args.generate:
+            parser.error("The reviewed draft exports are archived. Generate the effective edition without --draft.")
+        if args.map_id:
+            target=MAPS/"exports/chat"/args.edition
+            entry=read(target/"map-index-draft.json").get(args.map_id)
+            if entry:
+                print((target/entry["file"]).read_text(),end="")
+                return
+        parser.error("Supply a registered --map ID")
     data=player_export(load_atlas(args.draft,edition=args.edition))
     if args.generate:
         target=MAPS/"exports/chat"/args.edition
@@ -71,6 +82,9 @@ def main():
                for key,m in data["maps"].items()}
         index.update({key:{"name":key.replace("-"," ").title(),"parent":mid,"file":f"{key}{suffix}.json"}
                       for key,(mid,_) in views.items()})
+        if applied:
+            for item in index.values():
+                item.update(mode="effective", revision=data["revision"])
         (target/f"map-index{suffix}.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n")
     elif args.map_id in data["maps"] or args.map_id in VIEWS and args.edition==ACTIVE_EDITION:
         print(json.dumps(export_view(data,args.map_id),ensure_ascii=False,separators=(",",":")))

@@ -1,0 +1,25 @@
+{
+  "proposalId": "year860-worldforge-v2.1",
+  "revision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "groups": [
+    "borders",
+    "celestial",
+    "holdings",
+    "landmass",
+    "realms",
+    "regional",
+    "settlements",
+    "terrain",
+    "transport",
+    "worldroot"
+  ],
+  "status": "approved",
+  "approvalRef": "Explicit player approval in sections 1 and 38 of Worldforge V2.1 Permanent Geographical Approval and Canonical Atlas Activation; campaign checkpoint Year 860 Day 365 23:58 ENDED.",
+  "checkpoint": {
+    "date": "Year 860 Day 365",
+    "time": "23:58",
+    "location": "Ashvale Grand Arena, Theron's Commercial Estate",
+    "status": "ENDED"
+  },
+  "reason": null
+}

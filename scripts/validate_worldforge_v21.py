@@ -1,9 +1,9 @@
 """Verify metadata finalization without modifying historical geometry."""
 from collections import Counter
 if __package__:
-    from .worldforge import ACTIVE_EDITION, ROOT, load_atlas, player_export
+    from .worldforge import ACTIVE_EDITION, ROOT, approved, edition_inputs, load_atlas, player_export
 else:
-    from worldforge import ACTIVE_EDITION, ROOT, load_atlas, player_export
+    from worldforge import ACTIVE_EDITION, ROOT, approved, edition_inputs, load_atlas, player_export
 
 
 def require(condition,message):
@@ -45,4 +45,15 @@ def validate_v21(draft):
     safe=player_export(effective)
     require(all(f["properties"]["placementStatus"]!="proposed" or f["geometry"] is None
                 for f in safe["features"].values()),"Effective export exposes draft geometry")
+    applied=approved(*edition_inputs(ACTIVE_EDITION))
+    if set(applied)==set(draft["groups"]):
+        for key in ("maps","features","routes","gateways","relationships","checkpoint"):
+            require(draft[key]==effective[key],f"Reviewed and effective atlas differ: {key}")
+        for ident,row in effective["features"].items():
+            properties=row["properties"]
+            prior=previous["features"][ident]["properties"]
+            require(properties.get("ownershipStatus")==prior.get("ownershipStatus"),
+                    f"Ownership changed: {ident}")
+        require(effective["maps"]["tiravel"]["parentAttachmentStatus"]=="approved-design",
+                "Approved Tiravel attachment unavailable")
     return Counter(meta["completenessStatus"] for meta in draft["maps"].values())

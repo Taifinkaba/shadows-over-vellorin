@@ -4,9 +4,9 @@ from collections import defaultdict
 from html import escape
 
 if __package__:
-    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
+    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, approved, edition_inputs, load_atlas, player_export, read
 else:
-    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
+    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, approved, edition_inputs, load_atlas, player_export, read
 
 LAYERS=("water","landmasses","terrain","elevation","forests","rivers-and-lakes","political-territories","borders",
         "roads-and-trails","maritime-routes","air-corridors","settlements","properties","arcane-sites",
@@ -174,16 +174,19 @@ def render(data,map_id,style="illustrated",prefix=""):
         append("scale-bar",f'<path d="M 25 {height-26} h {number(units)}" stroke="{ink}" stroke-width="3"/><text x="25" y="{height-34}" font-size="12" fill="{ink}">{number(units*scale["metersPerUnit"]/1000)} km · {scale["status"]}</text>')
     if meta["coordinateSystem"]=="cartesian":
         append("compass",f'<text x="{width-22}" y="32" font-size="16" fill="{ink}">N</text><path d="M {width-17} 38 l -6 12 h 12 Z" fill="{frame}"/>')
+    effective=v21 and not data["draft"]
     legend=read(MAPS/"legend.json")
     if width>=650:
         heading="Draft geometry · dashed     |     Gold star · closing location"
+        if effective:
+            heading="Dashed roads · access unverified  |  Gold star · closing location"
         if v2 and map_id=="ashvale-grand-arena":
             heading="Test / combat obelisks · spectator / stability / containment"
         if v2 and map_id=="eternal-barrier":
             heading="Gold primary · indigo secondary · teal outer"
         if v2 and map_id=="therons-commercial-estate":
             heading="Green owned parcel · orange proposed expansion"
-        append("legend",f'<g><title>{escape(legend["proposed"])}</title><rect x="{width-350}" y="{height-49}" width="328" height="29" rx="4" fill="{paper}" stroke="{frame}"/><text x="{width-342}" y="{height-31}" font-size="11" fill="{ink}">{heading}</text></g>')
+        append("legend",f'<g><title>{escape(heading if effective else legend["proposed"])}</title><rect x="{width-350}" y="{height-49}" width="328" height="29" rx="4" fill="{paper}" stroke="{frame}"/><text x="{width-342}" y="{height-31}" font-size="11" fill="{ink}">{heading}</text></g>')
     content="".join(f'<g id="{prefix}{layer}">{"".join(layers[layer])}</g>' for layer in LAYERS)
     bar=52
     notice="DRAFT · proposed placements and scales" if data["draft"] else "APPROVED AND HISTORICAL DATA"
@@ -191,6 +194,8 @@ def render(data,map_id,style="illustrated",prefix=""):
     title=f"{meta['name']}  /  {style.title()}"
     if v2:
         title=f"{meta['name']}  /  {'V2.1' if v21 else 'V2'} {style.title()}"
+    if effective:
+        title=f"{meta['name']} / V2.1 Approved {style.title()}"
     background="#a8c4c7" if map_id=="vellorin" or v2 and map_id=="tiravel" else paper
     texture=(f'<defs><pattern id="{prefix}paper-lines" width="7" height="7" patternUnits="userSpaceOnUse">'
         f'<path d="M 0 7 L 7 0" stroke="{frame}" stroke-width=".3" opacity=".27"/></pattern></defs>')
@@ -208,8 +213,8 @@ def render(data,map_id,style="illustrated",prefix=""):
             '</svg>\n')
 
 
-def suite(edition="year860-worldforge-v1"):
-    data=player_export(load_atlas(True,edition=edition))
+def suite(edition="year860-worldforge-v1", *, effective=False):
+    data=player_export(load_atlas(not effective,edition=edition))
     result={mid:render(data,mid) for mid in data["maps"]}
     result.update({f"vellorin-{style}":render(data,"vellorin",style)
                    for style in ("physical","political","transport","discovery","technical")})
@@ -228,6 +233,7 @@ def suite(edition="year860-worldforge-v1"):
         focused("evergreen-trail","therons-commercial-estate",{"owned","terrain","trail","property"})
         focused("worldroot-floating-regions","worldroot",{"terrain","realm"})
         result["worldroot-technical"]=render(data,"worldroot","technical")
+    if not edition.endswith("-v1") and not effective:
         comparison=player_export(load_atlas(True))
         for name,frame in [("vellorin","vellorin"),("estate","therons-commercial-estate"),
                            ("worldroot","worldroot-vertical"),("barrier","celestial-frontier")]:
@@ -249,11 +255,14 @@ if __name__=="__main__":
     destination=MAPS/"generated"
     if not args.edition.endswith("-v1"):
         destination=destination/args.edition.rsplit("-",1)[1]
+    effective=args.edition==ACTIVE_EDITION and bool(approved(*edition_inputs(args.edition)))
+    if effective:
+        destination=destination/"approved"
     destination.mkdir(parents=True,exist_ok=True)
     previews={"vellorin-physical","vellorin-political","vellorin-transport","worldroot","worldroot-vertical",
               "tiravel","ashvale-grand-arena","eternal-barrier","evergreen-trail","compare-vellorin","compare-estate"}
-    for name,body in suite(args.edition).items():
+    for name,body in suite(args.edition,effective=effective).items():
         (destination/f"{name}.svg").write_text(body)
-        if args.png and (name.startswith("worldforge-sheet") or name in previews):
+        if args.png and (effective or name.startswith("worldforge-sheet") or name in previews):
             from cairosvg import svg2png
             svg2png(bytestring=body.encode(),write_to=str(destination/f"{name}.png"),output_width=1050)

@@ -66,8 +66,10 @@ async function refresh(){
   $("checkpoint").textContent=cp ? `${cp.location} · ${cp.date}, ${cp.time} · ${cp.status}` : "Closing marker unavailable in this export";
   $("location-options").replaceChildren(...Object.values(catalog()).map(row=>option(row.id,row.properties.name)));
   $("mode").replaceChildren(...Object.keys(state.data.profiles).map(id=>option(id,id.replaceAll("-"," "))));
-  $("group").replaceChildren(...state.data.groups.map(id=>option(id,id)));
+  $("group").replaceChildren(...state.data.groups.map(id=>option(id,
+    `${id} · ${state.data.approvedGroups.includes(id)?"approved":"pending"}`)));
   if(state.data.groups.includes(group))$("group").value=group;
+  showGroupStatus();
   if(mode in state.data.profiles)$("mode").value=mode;
   mapOptions();
   search();
@@ -278,16 +280,23 @@ $("inspect-group").addEventListener("click",async()=>{
   state.highlight=group;
   const targets=state.data.groupMaps[group] || [];
   if(!targets.includes(state.id) && targets[0])state.id=targets[0];
-  $("edition").value="current";
-  $("draft").checked=true;
+  $("draft").checked=!state.data.approvedGroups.includes(group);
   await refresh().catch(showError);
   $("group").value=group;
+  showGroupStatus();
   const deps=state.data.dependencies?.[group] || [];
   if(deps.length)$("notice").textContent+=` · Approval prerequisites: ${deps.join(", ")}`;
   const scope=state.data.approvalScopes?.[group];
   if(scope)$("notice").textContent+=` · ${scope.scope} ${scope.limits}`;
 });
+function showGroupStatus(){
+  const approved=state.data.approvedGroups.includes($("group").value);
+  $("approval").disabled=approved;
+  $("approval-revision").textContent=`${approved?"Approved":"Pending"} · SHA-256 ${state.data.revision}`;
+}
+$("group").addEventListener("change",showGroupStatus);
 $("approval").addEventListener("click",()=>{
+  if(state.data.approvedGroups.includes($("group").value))return;
   const {featureId,...checkpoint}=state.data.checkpoint;
   download("worldforge-approval-request.json",{proposalId:state.data.proposalId,revision:state.data.revision,
     groups:[$("group").value],status:"requested",approvalRef:"",checkpoint});

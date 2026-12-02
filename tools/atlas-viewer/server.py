@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
-from worldforge import ACTIVE_EDITION, journey, load_atlas, player_export, straight_line
+from worldforge import ACTIVE_EDITION, approved, edition_inputs, journey, load_atlas, player_export, straight_line
 
 STATIC={
     "/": (HERE/"index.html","text/html"),
@@ -47,6 +47,8 @@ class Handler(BaseHTTPRequestHandler):
                     data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"),planning=query.get("planning")=="1")
                 elif target.path=="/api/distance":
                     data=straight_line(data,query["from"],query["to"])
+                else:
+                    data["approvedGroups"]=sorted(approved(*edition_inputs(data["proposalId"])))
                 return self.send(200,"application/json",json.dumps(data,ensure_ascii=False).encode())
             except (ValueError,KeyError) as error:
                 return self.send(400,"application/json",json.dumps({"error":str(error)}).encode())
