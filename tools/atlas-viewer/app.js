@@ -4,7 +4,7 @@ const map = L.map("map", {crs:L.CRS.Simple, minZoom:-5, maxZoom:4, zoomSnap:.25}
 const controls = [
   ["terrain","Terrain"],["borders","Borders"],["settlement","Settlements"],["property","Properties"],
   ["road","Roads"],["trail","Trails"],["water","Rivers & lakes"],["gateway","Gateways"],["celestial","Celestial"],
-  ["historical","Historical"],["proposed","Proposals"],["discovery","Discovery"],["grid","Grid"],
+  ["historical","Historical"],["owned","Owned parcel"],["expansion","Proposed expansion"],["engineering","Engineering groups"],["proposed","Proposals"],["discovery","Discovery"],["grid","Grid"],
 ];
 const filters = {};
 for (const [id,label] of controls) {
@@ -37,7 +37,8 @@ export const toLeaflet = (xy, h, vertical=false) => [vertical ? xy[2] : h-xy[1],
 const point = xy => toLeaflet(xy,height(frame()),frame().projection==="xz");
 
 async function api(path, args={}) {
-  const parameters=new URLSearchParams({...args,draft:$("draft").checked?"1":"0"});
+  const edition=$("edition").value==="v1"?"year860-worldforge-v1":"year860-worldforge-v2";
+  const parameters=new URLSearchParams({...args,edition,draft:$("draft").checked?"1":"0"});
   const response=await fetch(`/api/${path}?${parameters}`);
   const data=await response.json();
   if(!response.ok) throw new Error(data.error);
@@ -53,6 +54,7 @@ function mapOptions() {
 }
 async function refresh(){
   state.data=await api("atlas");
+  if(!state.data.maps[state.id])state.id="vellorin";
   const cp=state.data.checkpoint;
   $("checkpoint").textContent=cp ? `${cp.location} · ${cp.date}, ${cp.time} · ${cp.status}` : "Closing marker unavailable in this export";
   $("location-options").replaceChildren(...Object.values(catalog()).map(row=>option(row.id,row.properties.name)));
@@ -65,7 +67,7 @@ async function refresh(){
 function selectMap(id){
   if(!state.data.maps[id]) return;
   state.id=id;
-  $("edition").value="current";
+  if(isHistoric())$("edition").value="current";
   mapOptions();
   draw(true);
 }
@@ -104,22 +106,30 @@ function draw(fit){
     L.polyline([[h*n/10,0],[h*n/10,meta.bounds[0]]],{color:"#615b49",weight:1,interactive:false}).addTo(layers);
   }
   const categoryLayer={city:"settlement",capital:"settlement",land:"terrain",elevation:"terrain",forest:"terrain",
-    territory:"borders",river:"water",realm:"gateway",arcane:"terrain",unresolved:"discovery"};
+    territory:"borders",administrative:"borders",river:"water",realm:"gateway",arcane:"terrain",unresolved:"discovery"};
   const color={land:"#dbc696",water:"#5b8ba4",river:"#428097",territory:"#a26340",forest:"#708759",
-    terrain:"#909868",elevation:"#807668",gateway:"#3d7c83",celestial:"#68598a",property:"#965932"};
+    terrain:"#909868",elevation:"#807668",gateway:"#3d7c83",celestial:"#68598a",property:"#965932",
+    owned:"#5e824d",expansion:"#b67833",administrative:"#397981"};
+  const engineering={"phase-vi-test":"#a4719d","combat-obelisk":"#973842","spectator-protection":"#3e8196",
+    stabilization:"#5c8350","combat-containment":"#ce783e",primary:"#c37a1b",secondary:"#5964a6",outer:"#39867e"};
   for(const f of Object.values(catalog())){
     const p=f.properties;
     if(!f.geometry || p.mapId!==state.id || (!enabled("proposed") && p.placementStatus==="proposed")
        || (!enabled("historical") && p.atlasStatus==="historical"))continue;
     const filter=categoryLayer[p.category]||p.category;
-    if(filters[filter]&&!enabled(filter))continue;
-    const stroke=color[p.category]||"#634934";
+    if(filters[filter]&&!enabled(filter) || p.engineeringGroup&&!enabled("engineering"))continue;
+    const stroke=engineering[p.engineeringGroup]||color[p.category]||"#634934";
     const isCurrent=state.data.checkpoint?.featureId===f.id;
     const options={color:state.highlight===p.proposalGroup?"#e58b20":stroke,weight:2,fillColor:isCurrent?"#ecad37":stroke,
       fillOpacity:.45,dashArray:p.placementStatus==="proposed"?"5 4":null};
     const drawGeometry=L.geoJSON(f,{coordsToLatLng:point,style:()=>options,
       pointToLayer:(_,xy)=>L.circleMarker(xy,{...options,radius:isCurrent?10:5,fillOpacity:.85})});
-    drawGeometry.bindTooltip(element("span",isCurrent?`★ ${p.name}`:p.name));
+    const ring=f.geometry.type==="Polygon" && f.geometry.coordinates[0];
+    const showArea=ring && meta.scale && ["owned","expansion"].includes(p.category);
+    const doubledArea=showArea && ring.slice(1).reduce((sum,[x,y],i)=>sum+ring[i][0]*y-x*ring[i][1],0);
+    const acres=showArea && Math.abs(doubledArea)*meta.scale.metersPerUnit**2/(2*4046.8564224);
+    const title=showArea?`${p.name} · ${acres.toFixed(2)} draft acres`:p.name;
+    drawGeometry.bindTooltip(element("span",isCurrent?`★ ${title}`:title));
     drawGeometry.on("click",()=>inspect(f.id,false));
     drawGeometry.addTo(layers);
     if(enabled("discovery") && p.discoveryStatus==="discovered" && f.geometry.type==="Point"){
@@ -131,7 +141,8 @@ function draw(fit){
        || (!enabled("historical")&&r.status==="historical")
        || !enabled(r.routeType?.includes("trail")?"trail":"road"))continue;
     L.polyline(r.geometry.coordinates.map(point),{color:"#845537",weight:2,dashArray:r.status==="verified"?null:"5 5"})
-      .bindTooltip(element("span",`${r.origin} → ${r.destination} · ${r.status}`)).addTo(layers);
+      .bindTooltip(element("span",[`${r.origin} → ${r.destination} · ${r.status}`,
+        ...(r.evidence?.durations || []).map(row=>row.qualifier)].join(" · "))).addTo(layers);
   }
   if(enabled("gateway"))for(const g of Object.values(state.data.gateways)){
     const a=catalog()[g.origin], b=catalog()[g.destination];
@@ -139,6 +150,15 @@ function draw(fit){
        && (enabled("proposed") || [a,b].every(f=>f.properties.placementStatus!=="proposed"))){
       L.polyline([a,b].map(f=>point(f.geometry.coordinates)),{color:"#287982",weight:4,dashArray:g.bidirectional?null:"3 7"})
         .bindTooltip(element("span",g.requirements.join(" · "))).addTo(layers);
+    }
+  }
+  if(enabled("historical")){
+    for(const row of state.data.relationships || []){
+      const a=catalog()[row.origin], b=catalog()[row.destination];
+      if([a,b].every(f=>f?.properties.mapId===state.id && f.geometry?.type==="Point")){
+        L.polyline([a,b].map(f=>point(f.geometry.coordinates)),{color:row.status==="restricted"?"#ae4b4b":"#967846",
+          weight:3,dashArray:"3 6"}).bindTooltip(element("span",row.qualifier)).addTo(layers);
+      }
     }
   }
   for(const leg of state.route?.legs || [])if(leg.mapId===state.id && leg.geometry){
@@ -158,7 +178,8 @@ function inspect(id,recenter=true){
   const list=element("dl","");
   for(const [key,value] of [["Category",p.category],["Map",state.data.maps[p.mapId]?.name],
     ["Parent region",catalog()[p.parentRegion]?.properties.name],["Coordinates",f.geometry?.type==="Point"?f.geometry.coordinates.join(", "):f.geometry?.type || "Unplaced"],
-    ["Placement",p.placementStatus],["Discovery",p.discoveryStatus],["Ownership",p.ownerRef],["Inspection note",p.note]]){
+    ["Placement",p.placementStatus],["Existence",p.existenceStatus],["Discovery",p.discoveryStatus],
+    ["Ownership",p.ownershipStatus||p.ownerRef],["Engineering group",p.engineeringGroup],["Inspection note",p.note]]){
     if(value)list.append(element("dt",key),element("dd",value));
   }
   const detail=$("detail");detail.replaceChildren(list);
@@ -167,7 +188,11 @@ function inspect(id,recenter=true){
     detail.append(button(child.name,()=>selectMap(child.id)));
   }
   for(const row of [...Object.values(state.data.routes),...Object.values(state.data.gateways)].filter(r=>[r.origin,r.destination].includes(id))){
-    detail.append(element("p",`${row.origin} → ${row.destination} · ${row.status}`));
+    detail.append(element("p",[`${row.origin} → ${row.destination} · ${row.status}`,
+      ...(row.evidence?.durations || []).map(item=>item.qualifier)].join(" · ")));
+  }
+  for(const row of (state.data.relationships||[]).filter(r=>[r.origin,r.destination].includes(id))){
+    detail.append(element("p",`${row.status} · ${row.qualifier}`));
   }
   for(const path of new Set([p.entityRef,...p.sources].filter(Boolean))){
     const link=element("a",path);
@@ -207,7 +232,10 @@ async function plan(kind){
 }
 $("search").addEventListener("input",search);
 $("draft").addEventListener("change",()=>{state.route=null;refresh().catch(showError);});
-$("edition").addEventListener("change",()=>{mapOptions();draw(true);});
+$("edition").addEventListener("change",()=>{
+  state.route=null;
+  if(isHistoric()){mapOptions();draw(true);}else refresh().catch(showError);
+});
 $("map-select").addEventListener("change",()=>isHistoric()?draw(false):selectMap($("map-select").value));
 $("reset").addEventListener("click",()=>draw(true));
 $("fullscreen").addEventListener("click",()=>document.fullscreenElement?document.exitFullscreen():$("map").parentElement.requestFullscreen());
@@ -224,6 +252,8 @@ $("inspect-group").addEventListener("click",async()=>{
   $("draft").checked=true;
   await refresh().catch(showError);
   $("group").value=group;
+  const deps=state.data.dependencies?.[group] || [];
+  if(deps.length)$("notice").textContent+=` · Approval prerequisites: ${deps.join(", ")}`;
 });
 $("approval").addEventListener("click",()=>{
   const {featureId,...checkpoint}=state.data.checkpoint;

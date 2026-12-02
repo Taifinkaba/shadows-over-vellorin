@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "revision": "518d10bc5025169f5eb5ea1027c63b9359a43e32518fb6b3a9f92de37ef89e59",
+  "corrections": [
+    {
+      "id": "tiravel-island",
+      "approvalGroup": "landmass",
+      "classification": "confirmed-canon-conflict",
+      "affectedFeatures": [
+        "tiravel",
+        "tiravel-island"
+      ],
+      "historicalEvidence": [
+        "entities/locations/tiravel.md"
+      ],
+      "v1Issue": "Tiravel occupied a mainland polygon.",
+      "v2Resolution": "Separate island with coastal outline, landmass and matching independent territory.",
+      "remainingIssue": "Harbor identity, maritime passage, durations and named island settlements remain unverified.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "stable-scale",
+      "approvalGroup": "landmass",
+      "classification": "design-constraint",
+      "affectedFeatures": [
+        "vellorin"
+      ],
+      "historicalEvidence": [
+        "entities/mechanics/world-geography.md"
+      ],
+      "v1Issue": "The original viewport had no room for an independent island.",
+      "v2Resolution": "Preserve 1,200 × 850 km known-region frame at 1 km/unit; extend review viewport east.",
+      "remainingIssue": "Aethoria and planetary dimensions remain unplaced.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "political-topology",
+      "approvalGroup": "borders",
+      "classification": "design-improvement",
+      "affectedFeatures": [
+        "valedorn",
+        "ironhollow-holds",
+        "rivermere-league",
+        "northern-marches",
+        "northern-highlands"
+      ],
+      "historicalEvidence": [
+        "entities/mechanics/world-geography.md"
+      ],
+      "v1Issue": "Northern regions lacked their own overlay.",
+      "v2Resolution": "Administrative overlays remain distinct from five established political realms and independent Tiravel.",
+      "remainingIssue": "Precise regional bounds and ownership of eastern lands remain proposed or unresolved.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "historical-coverage",
+      "approvalGroup": "settlements",
+      "classification": "missing-historical-coverage",
+      "affectedFeatures": [
+        "dunmere",
+        "hearthford",
+        "red-quarry",
+        "whiteglass-outpost",
+        "stoneveil-ranges",
+        "withered-vale",
+        "emberwastes",
+        "ashen-marches"
+      ],
+      "historicalEvidence": [
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ],
+      "v1Issue": "Archive names omitted and some indexed records unplaced.",
+      "v2Resolution": "Import historical region, prospective settlement and dragon-lead records with their separate classifications.",
+      "remainingIssue": "Emberwastes/Ashen Marches relationship and historical dragon identity or presence remain unresolved.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "watersheds",
+      "approvalGroup": "terrain",
+      "classification": "design-improvement",
+      "affectedFeatures": [
+        "bracken-river",
+        "bracken-tributary",
+        "briarfall-water",
+        "rivermere-outlet"
+      ],
+      "historicalEvidence": [
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+        "entities/mechanics/world-geography.md"
+      ],
+      "v1Issue": "Bracken drainage stopped short of the coast.",
+      "v2Resolution": "Draft source-to-coast drainage, tributary, independent Briarfall crossing and directional waterway. Add elevation bands.",
+      "remainingIssue": "Actual river elevation and Briarfall watercourse identity remain unsurveyed.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "road-reconciliation",
+      "approvalGroup": "transport",
+      "classification": "historical-estimate-difference",
+      "affectedFeatures": [
+        "route-ashvale-eastrun",
+        "route-eastrun-briarfall",
+        "route-vaelspire-caelthorne-expedition",
+        "route-caelthorne-westbridge-expedition"
+      ],
+      "historicalEvidence": [
+        "entities/mechanics/travel-routes.md",
+        "changes/chronicles/year853-day52.md",
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ],
+      "v1Issue": "Reported walking times and draft distances diverged; two shortcuts duplicated directions.",
+      "v2Resolution": "Reconcile draft legs, preserve qualifiers, replace duplicate shortcuts with an explicitly separate reverse corridor, and record the seven-day expedition.",
+      "remainingIssue": "Historic mode, live road conditions, winter access and tariff remain uncertain. Seven days is combined itinerary time.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "local-insets",
+      "approvalGroup": "regional",
+      "classification": "missing-historical-coverage",
+      "affectedFeatures": [
+        "dsi-in-greyhaven",
+        "caelthorne",
+        "brackenford",
+        "westbridge"
+      ],
+      "historicalEvidence": [
+        "entities/mechanics/world-geography.md",
+        "entities/factions/dragon-slayer-academy.md"
+      ],
+      "v1Issue": "Local frames were sparse.",
+      "v2Resolution": "Add regional, settlement and institutional layouts with separate DSI campus context.",
+      "remainingIssue": "Campus ownership and unmeasured parent transforms remain unresolved.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "estate-acreage",
+      "approvalGroup": "holdings",
+      "classification": "confirmed-canon-conflict",
+      "affectedFeatures": [
+        "commercial-estate-boundary",
+        "estate-expansion",
+        "crownway-property-owned",
+        "westwind-coastal-estate-owned"
+      ],
+      "historicalEvidence": [
+        "entities/locations/therons-commercial-estate.md",
+        "entities/mechanics/sovereign-commercial-and-naval-register.md"
+      ],
+      "v1Issue": "V1 polygon implied about 663.19 acres owned.",
+      "v2Resolution": "Draft ~280-acre parcel plus independent unpurchased envelope. Separate 60- and 120-acre insets.",
+      "remainingIssue": "Boundary bearings, expansion seller, price and acquisition availability remain unknown.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "evergreen-trail",
+      "approvalGroup": "holdings",
+      "classification": "design-improvement",
+      "affectedFeatures": [
+        "evergreen-trail"
+      ],
+      "historicalEvidence": [
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "v1Issue": "Rectangular abstraction did not capture the scenic trail.",
+      "v2Resolution": "Measured curved ~2.4 km loop and seven public stops within the owned parcel.",
+      "remainingIssue": "Exact bearings, grades and research access controls remain under review.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "dragon-retreat",
+      "approvalGroup": "holdings",
+      "classification": "confirmed-canon-conflict",
+      "affectedFeatures": [
+        "dragon-friendship-retreat",
+        "retreat-holdings-reference"
+      ],
+      "historicalEvidence": [
+        "entities/locations/dragon-friendship-retreat.md"
+      ],
+      "v1Issue": "Retreat was plotted as a holdings-diagram feature alone.",
+      "v2Resolution": "Place it in the secured estate context and provide a pavilion/terrace inset and holdings cross-reference.",
+      "remainingIssue": "Terrace dimensions and capacity remain unmeasured.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "arena-engineering",
+      "approvalGroup": "holdings",
+      "classification": "technical-geometry-error",
+      "affectedFeatures": [
+        "ashvale-grand-arena",
+        "arena-structure"
+      ],
+      "historicalEvidence": [
+        "entities/locations/ashvale-grand-arena.md"
+      ],
+      "v1Issue": "All obelisks and modules used uniform rings.",
+      "v2Resolution": "Identify 2 Phase VI and 6 combat obelisks; locate 24 spectator, 12 stabilization and 8 containment modules in distinct draft zones.",
+      "remainingIssue": "Exact placement, capacities over existing certifications, and unrestricted combat suitability remain unverified.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "worldroot-layers",
+      "approvalGroup": "worldroot",
+      "classification": "confirmed-canon-conflict",
+      "affectedFeatures": [
+        "upper-currents",
+        "vertical-upper-currents",
+        "living-archive",
+        "hall-of-continuance"
+      ],
+      "historicalEvidence": [
+        "entities/creatures/vaelzoryn.md",
+        "entities/mechanics/worldroot-transit.md",
+        "changes/chronicles/year860-day365-eternal-legacy.md"
+      ],
+      "v1Issue": "Upper Currents had the lowest plotted Z.",
+      "v2Resolution": "Raise Upper Currents in schematic cross-section; keep specific region altitudes unresolved. Draw trunk, roots, floating regions, water descents, and a joint archival context.",
+      "remainingIssue": "Actual Worldroot height, archive chamber hierarchy and unrestricted paths remain unknown.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "frontier-gateways",
+      "approvalGroup": "realms",
+      "classification": "missing-historical-coverage",
+      "affectedFeatures": [
+        "hollow-veil-boundary",
+        "sovereign-frontier",
+        "aetherion-grand-transit-city"
+      ],
+      "historicalEvidence": [
+        "entities/locations/sovereign-frontier.md",
+        "entities/locations/aetherion-grand-transit-city.md",
+        "entities/locations/elaris.md"
+      ],
+      "v1Issue": "Far-side distance constraints and seven gateway records were not structured.",
+      "v2Resolution": "Add ∼400 m original-outpost and ∼90 mile city relationships, Frontier facilities, and seven anonymous slots. Preserve the two verified gateways.",
+      "remainingIssue": "Slot identities, prior and present operational status, distances as route lengths and gateway costs remain unknown.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "eternal-barrier",
+      "approvalGroup": "celestial",
+      "classification": "technical-geometry-error",
+      "affectedFeatures": [
+        "eternal-barrier",
+        "dawnforge",
+        "silent-convergence"
+      ],
+      "historicalEvidence": [
+        "entities/locations/eternal-barrier.md",
+        "changes/chronicles/year860-day365-eternal-legacy.md"
+      ],
+      "v1Issue": "Node rings were centered on Dawnforge.",
+      "v2Resolution": "Create 42 individual engineering nodes in a distinct Eternal Barrier frame with the original lattice and Silent Convergence context.",
+      "remainingIssue": "Schematic association and spacing convey no physical astronomical distances or new containment certification.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "uncertainty",
+      "approvalGroup": "settlements",
+      "classification": "missing-historical-coverage",
+      "affectedFeatures": [
+        "aethoria",
+        "graylands",
+        "briarfall-woods",
+        "sevenfold-haven",
+        "outer-silence"
+      ],
+      "historicalEvidence": [
+        "state/open-verifications.md",
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ],
+      "v1Issue": "Placement, existence and knowledge risked being conflated.",
+      "v2Resolution": "Keep independent status dimensions, unplaced features, and player-safe restricted-path handling.",
+      "remainingIssue": "Known world extent, actual character knowledge and hidden locations must be established individually.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    },
+    {
+      "id": "edition-preservation",
+      "approvalGroup": "regional",
+      "classification": "technical-geometry-error",
+      "affectedFeatures": [
+        "vellorin"
+      ],
+      "historicalEvidence": [
+        "artwork/maps/year860-expanded-atlas-spec.md",
+        "maps/proposals/year860-worldforge-v1.json"
+      ],
+      "v1Issue": "V1 graphics remain valuable as an historical draft.",
+      "v2Resolution": "Generate separate v2 SVG, PNG and chat exports plus comparisons using revision-bound approvals.",
+      "remainingIssue": "No revised placement has permanent approval.",
+      "status": "implemented-pending-review",
+      "permanentApproval": false
+    }
+  ],
+  "archivalRouteEvidence": [
+    {
+      "destination": "northern-vault-district",
+      "estimate": "3–5 days",
+      "direction": "north",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "stoneveil-ranges",
+      "estimate": "5–8 days",
+      "direction": "west",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "elderwood-forest",
+      "estimate": "4–7 days",
+      "direction": "southwest",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "withered-vale",
+      "estimate": "6–9 days",
+      "direction": "south",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "emberwastes",
+      "estimate": "10–16 days",
+      "direction": "southwest",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "whiteglass-pass",
+      "estimate": null,
+      "direction": "northern approaches",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    }
+  ],
+  "westbridgeItinerary": {
+    "sequence": [
+      "mount-vaelspire",
+      "caelthorne",
+      "westbridge"
+    ],
+    "reportedIntervalDays": 7,
+    "includes": [
+      "travel",
+      "contracts",
+      "supplies",
+      "overnight rest"
+    ],
+    "pointToPointDuration": null,
+    "source": "changes/chronicles/year853-day52.md"
+  },
+  "v1UnplacedDisposition": [
+    {
+      "id": "northern-marches",
+      "indexedLocation": true,
+      "disposition": "proposed placement",
+      "mapId": "vellorin",
+      "parent": "vellorin",
+      "sources": [
+        "entities/mechanics/world-geography.md"
+      ]
+    },
+    {
+      "id": "northern-highlands",
+      "indexedLocation": true,
+      "disposition": "proposed placement",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/mechanics/world-geography.md"
+      ]
+    },
+    {
+      "id": "forgotten-watchpost",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/forgotten-watchpost.md"
+      ]
+    },
+    {
+      "id": "mirror-repository",
+      "indexedLocation": true,
+      "disposition": "proposed placement",
+      "mapId": "westbridge",
+      "parent": "westbridge",
+      "sources": [
+        "entities/locations/mirror-repository.md"
+      ]
+    },
+    {
+      "id": "greywatch-relay-station",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/greywatch-relay-station.md"
+      ]
+    },
+    {
+      "id": "northern-custodial-annex",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/northern-custodial-annex.md"
+      ]
+    },
+    {
+      "id": "northern-archival-station",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/northern-archival-station.md"
+      ]
+    },
+    {
+      "id": "ancient-rootward-observatory",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/ancient-rootward-observatory.md"
+      ]
+    },
+    {
+      "id": "stormspire-ward-station",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": "stormspire-peaks",
+      "sources": [
+        "entities/locations/stormspire-ward-station.md"
+      ]
+    },
+    {
+      "id": "ancient-dragon-instruction-grounds",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/ancient-dragon-instruction-grounds.md"
+      ]
+    },
+    {
+      "id": "seven-bells-witness-entry",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/seven-bells-witness-entry.md"
+      ]
+    },
+    {
+      "id": "north-return-house",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/north-return-house.md"
+      ]
+    },
+    {
+      "id": "aethoria",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/aethoria.md"
+      ]
+    },
+    {
+      "id": "briarfall-woods",
+      "indexedLocation": false,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "entities/locations/route-eastrun-briarfall.md"
+      ]
+    },
+    {
+      "id": "western-sea",
+      "indexedLocation": false,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "archive/Shadows_Over_Vellorin_NPC_Settlement_Registry_v1.md"
+      ]
+    },
+    {
+      "id": "graylands",
+      "indexedLocation": false,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "docs/phase2-geography-map-spec.md"
+      ]
+    },
+    {
+      "id": "northern-vault-district",
+      "indexedLocation": false,
+      "disposition": "deliberately unplaced",
+      "mapId": "vellorin",
+      "parent": null,
+      "sources": [
+        "archive/legacy-modules/world/03-3-world-map-and-regions.md"
+      ]
+    },
+    {
+      "id": "sovereign-celestial-ark",
+      "indexedLocation": false,
+      "disposition": "deliberately unplaced",
+      "mapId": "therons-commercial-estate",
+      "parent": null,
+      "sources": [
+        "entities/items/sovereign-celestial-ark.md"
+      ]
+    },
+    {
+      "id": "observatory-of-first-light",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "holdings",
+      "parent": null,
+      "sources": [
+        "entities/locations/observatory-of-first-light.md"
+      ]
+    },
+    {
+      "id": "sovereign-vault",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": "holdings",
+      "parent": "ashvale-lodge",
+      "sources": [
+        "entities/locations/sovereign-vault.md"
+      ]
+    },
+    {
+      "id": "northern-freight-enclosure",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/northern-freight-enclosure.md"
+      ]
+    },
+    {
+      "id": "gardens-of-ilyssara",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/gardens-of-ilyssara.md"
+      ]
+    },
+    {
+      "id": "thunderwake-cliffs",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/thunderwake-cliffs.md"
+      ]
+    },
+    {
+      "id": "elderbloom-hollow",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/elderbloom-hollow.md"
+      ]
+    },
+    {
+      "id": "blackwater-exchange",
+      "indexedLocation": true,
+      "disposition": "proposed placement",
+      "mapId": "westbridge",
+      "parent": "westbridge",
+      "sources": [
+        "entities/locations/blackwater-exchange.md"
+      ]
+    },
+    {
+      "id": "restricted-index-repository",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/restricted-index-repository.md"
+      ]
+    },
+    {
+      "id": "northern-protected-crossing",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/northern-protected-crossing.md"
+      ]
+    },
+    {
+      "id": "deepstone-sanctuary",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/deepstone-sanctuary.md"
+      ]
+    },
+    {
+      "id": "ancient-travelers-terrace",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/ancient-travelers-terrace.md"
+      ]
+    },
+    {
+      "id": "windscar-crossing",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/windscar-crossing.md"
+      ]
+    },
+    {
+      "id": "suspended-sanctuary",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": "aereth",
+      "sources": [
+        "entities/locations/suspended-sanctuary.md"
+      ]
+    },
+    {
+      "id": "umbral-hollow",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/umbral-hollow.md"
+      ]
+    },
+    {
+      "id": "silent-stars-sanctuary",
+      "indexedLocation": true,
+      "disposition": "deliberately unplaced",
+      "mapId": null,
+      "parent": null,
+      "sources": [
+        "entities/locations/silent-stars-sanctuary.md"
+      ]
+    }
+  ],
+  "routeComparison": [
+    {
+      "id": "route-ashvale-eastrun",
+      "origin": "ashvale-estate",
+      "destination": "eastrun",
+      "verification": "historical",
+      "sources": [
+        "entities/locations/route-ashvale-eastrun.md"
+      ],
+      "v1Kilometers": 6.734770248775227,
+      "v2Kilometers": 7.39834563766817,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "unknown",
+            "minimum": 120,
+            "maximum": null,
+            "unit": "minutes",
+            "qualifier": "A little over two hours; mode unspecified; 120 is a strict lower bound, not an exact duration.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "a little over two hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-ashvale-estate-ashvale-lodge",
+      "origin": "ashvale-estate",
+      "destination": "ashvale-lodge",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-ashvale-estate-ashvale-lodge.md"
+      ],
+      "v1Kilometers": 6.083518728272395,
+      "v2Kilometers": 6.083518728272395,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-blackthorn-watch-blackthorn-north-waystation",
+      "origin": "blackthorn-watch",
+      "destination": "blackthorn-north-waystation",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-blackthorn-watch-blackthorn-north-waystation.md"
+      ],
+      "v1Kilometers": 22.034028067901765,
+      "v2Kilometers": 38.46377050958697,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-brackenford-cottage",
+      "origin": "brackenford",
+      "destination": "briarstone-cottage",
+      "verification": "historical",
+      "sources": [
+        "entities/locations/route-brackenford-cottage.md"
+      ],
+      "v1Kilometers": 0.6000000000000227,
+      "v2Kilometers": 0.6000000000000227,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 8,
+            "maximum": 8,
+            "unit": "minutes",
+            "qualifier": "Approximately8 minutes from village center; not from village boundary.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~8 minutes walk from village center"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-ashvale-estate",
+      "origin": "caelthorne",
+      "destination": "ashvale-estate",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-ashvale-estate.md"
+      ],
+      "v1Kilometers": 91.09855484844195,
+      "v2Kilometers": 91.09855484844195,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-blackthorn-watch",
+      "origin": "caelthorne",
+      "destination": "blackthorn-watch",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-blackthorn-watch.md"
+      ],
+      "v1Kilometers": 167.89597049208447,
+      "v2Kilometers": 150.66074565036322,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 4,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-briarfall-crossing",
+      "origin": "caelthorne",
+      "destination": "briarfall-crossing",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-briarfall-crossing.md"
+      ],
+      "v1Kilometers": 105.41328800719617,
+      "v2Kilometers": 105.41328800719617,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 1,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-eastrun",
+      "origin": "caelthorne",
+      "destination": "eastrun",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-eastrun.md"
+      ],
+      "v1Kilometers": 97.07252636084021,
+      "v2Kilometers": 100.66936362716375,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 3,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-elyndor",
+      "origin": "caelthorne",
+      "destination": "elyndor",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-elyndor.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-frostmarch",
+      "origin": "caelthorne",
+      "destination": "frostmarch",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-frostmarch.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-frostspire-peaks",
+      "origin": "caelthorne",
+      "destination": "frostspire-peaks",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-frostspire-peaks.md"
+      ],
+      "v1Kilometers": 295.0271147303731,
+      "v2Kilometers": 295.0271147303731,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 7,
+            "maximum": 12,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-ironhollow-hold",
+      "origin": "caelthorne",
+      "destination": "ironhollow-hold",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-ironhollow-hold.md"
+      ],
+      "v1Kilometers": 261.422933838675,
+      "v2Kilometers": 201.88548009927288,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 4,
+            "maximum": 6,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-mount-vaelspire",
+      "origin": "caelthorne",
+      "destination": "mount-vaelspire",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-mount-vaelspire.md"
+      ],
+      "v1Kilometers": 242.4951621311517,
+      "v2Kilometers": 242.4951621311517,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-caelthorne-rivermere",
+      "origin": "caelthorne",
+      "destination": "rivermere",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-rivermere.md"
+      ],
+      "v1Kilometers": 227.39951822951298,
+      "v2Kilometers": 199.36150827095264,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 5,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-eastrun-briarfall",
+      "origin": "eastrun",
+      "destination": "briarfall-crossing",
+      "verification": "historical",
+      "sources": [
+        "entities/locations/route-eastrun-briarfall.md"
+      ],
+      "v1Kilometers": 9.02420812101738,
+      "v2Kilometers": 12.71904820162566,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 180,
+            "maximum": 180,
+            "unit": "minutes",
+            "qualifier": "Approximately three hours; approximation, not exact survey.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "walking route to Briarfall Crossing ~three hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-eastrun-greyhaven-mill",
+      "origin": "eastrun",
+      "destination": "greyhaven-mill",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-mill.md"
+      ],
+      "v1Kilometers": 38.130297180668734,
+      "v2Kilometers": 38.130297180668734,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-eastrun-greyhaven-valley",
+      "origin": "eastrun",
+      "destination": "greyhaven-valley",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-valley.md"
+      ],
+      "v1Kilometers": 42.05899173217242,
+      "v2Kilometers": 42.05899173217242,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-elyndor-woodland-passage",
+      "origin": "elyndor",
+      "destination": "vellorin",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-elyndor-woodland-passage.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-northern-marches-frostmarch",
+      "origin": "northern-marches",
+      "destination": "frostmarch",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-northern-marches-frostmarch.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": null,
+      "evidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-waystation-brackenford",
+      "origin": "blackthorn-north-waystation",
+      "destination": "brackenford",
+      "verification": "historical",
+      "sources": [
+        "entities/locations/route-waystation-brackenford.md"
+      ],
+      "v1Kilometers": 2.3171775834546224,
+      "v2Kilometers": 2.983959380190814,
+      "evidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 35,
+            "maximum": 35,
+            "unit": "minutes",
+            "qualifier": "Approximately35 minutes by wagon; source estimate.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~35 minutes by wagon"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      }
+    },
+    {
+      "id": "route-vaelspire-caelthorne-expedition",
+      "origin": "mount-vaelspire",
+      "destination": "caelthorne",
+      "verification": "historical",
+      "sources": [
+        "changes/chronicles/year853-day52.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": 249.63800855230102,
+      "evidence": {
+        "note": "Reported itinerary; seven days included contracts, rest and resupply."
+      }
+    },
+    {
+      "id": "route-caelthorne-westbridge-expedition",
+      "origin": "caelthorne",
+      "destination": "westbridge",
+      "verification": "historical",
+      "sources": [
+        "changes/chronicles/year853-day52.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": 117.16319185136524,
+      "evidence": {
+        "note": "Reported itinerary; seven days included contracts, rest and resupply."
+      }
+    },
+    {
+      "id": "route-eastrun-caelthorne-review",
+      "origin": "eastrun",
+      "destination": "caelthorne",
+      "verification": "proposed",
+      "sources": [
+        "entities/locations/route-caelthorne-eastrun.md"
+      ],
+      "v1Kilometers": null,
+      "v2Kilometers": 100.66936362716375,
+      "evidence": {
+        "note": "Reverse direction is a distinct proposal sharing the forward corridor design."
+      }
+    }
+  ]
+}

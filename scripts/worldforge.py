@@ -9,6 +9,8 @@ from copy import deepcopy
 ROOT = Path(__file__).resolve().parents[1]
 MAPS = ROOT / "maps"
 PROPOSAL = MAPS / "proposals/year860-worldforge-v1.json"
+V2 = MAPS / "proposals/year860-worldforge-v2.json"
+EDITIONS = {"year860-worldforge-v1": PROPOSAL, "year860-worldforge-v2": V2}
 MILE_METERS = 1609.344
 STATUS = {"historical","proposed","approved-design","surveyed","approximate","unknown"}
 
@@ -68,7 +70,7 @@ def group_parts(map_id, group, catalog):
         return group
     selectors={
         "landmass":{"land"},
-        "borders":{"territory"},
+        "borders":{"territory","administrative","unresolved"},
         "settlements":None,
         "terrain":{"water","river","elevation","forest","terrain"},
         "transport":{"route"},
@@ -88,7 +90,9 @@ def proposal_groups(catalog, draft):
         if name=="mortal":
             output.update({key:{"vellorin":part} for key,part in group_parts("vellorin",draft["groups"]["vellorin"],catalog).items()})
         else:
-            output[name]={mid:draft["groups"][mid] for mid in ids}
+            members=(*ids,*(mid for mid,m in catalog["maps"].items() if mid not in ids and mid!="vellorin"
+                             and m.get("approvalGroup")==name))
+            output[name]={mid:draft["groups"][mid] for mid in members}
     return output
 
 
@@ -97,20 +101,44 @@ def approved(catalog, proposal):
     groups=proposal_groups(catalog,proposal)
     for path in sorted((MAPS/"approvals").glob("*.json")):
         record=read(path)
-        if (record["status"]!="approved" or record["proposalId"]!=proposal["id"]
-                or record["revision"]!=revision() or not record["approvalRef"].strip()
+        if record["proposalId"] not in EDITIONS:
+            raise ValueError(f"Unknown approval edition: {path.name}")
+        if record["proposalId"]!=proposal["id"]:
+            continue
+        if (record["status"]!="approved"
+                or record["revision"]!=revision(EDITIONS[proposal["id"]]) or not record["approvalRef"].strip()
                 or set(record["checkpoint"])!={"date","time","location","status"}):
             raise ValueError(f"Invalid or stale approval: {path.name}")
         for name in record["groups"]:
             if name in result or name not in groups:
                 raise ValueError(f"Unknown or duplicated approval group: {name}")
             result[name]=record["approvalRef"]
+    check_dependencies(proposal,result)
     return result
 
 
-def load_atlas(draft=False, *, private_catalog=None):
+def check_dependencies(proposal, groups):
+    for group,deps in proposal.get("dependencies",{}).items():
+        if group in groups and (missing:=set(deps)-set(groups)):
+            raise ValueError(f"{group} requires approval of {', '.join(sorted(missing))}")
+
+
+def edition_inputs(edition):
+    if edition not in EDITIONS:
+        raise ValueError(f"Unknown map edition: {edition}")
     data=read(MAPS/"catalog.json")
-    proposal=read(PROPOSAL)
+    proposal=read(EDITIONS[edition])
+    for key,rows in proposal.get("updates",{}).items():
+        data[key].update(rows)
+    for route in proposal.get("retiredRoutes",[]):
+        del data["routes"][route]
+    return data,proposal
+
+
+def load_atlas(draft=False, *, private_catalog=None, edition="year860-worldforge-v1"):
+    data,proposal=edition_inputs(edition)
+    data["relationships"]=proposal.get("relationships",[])
+    data["dependencies"]=proposal.get("dependencies",{})
     groups=proposal_groups(data,proposal)
     approvals=approved(data,proposal)
     for name,entries in groups.items():
@@ -141,7 +169,7 @@ def load_atlas(draft=False, *, private_catalog=None):
     current=next((ident for ident,f in data["features"].items()
                   if checkpoint["location"].split(",")[0].strip()==f["properties"]["name"]),None)
     data.update(checkpoint={**{key:checkpoint[key] for key in ("date","time","location","status")},"featureId":current},
-                revision=revision(),proposalId=proposal["id"],groups=list(groups),
+                revision=revision(EDITIONS[edition]),proposalId=proposal["id"],groups=list(groups),
                 groupMaps={name:list(entries) for name,entries in groups.items()},draft=draft)
     return data
 
@@ -171,6 +199,8 @@ def player_export(data):
             p.pop("localMapId",None)
     clean["groupMaps"]={group:[map_id for map_id in ids if map_id in clean["maps"]]
                         for group,ids in clean["groupMaps"].items()}
+    clean["relationships"]=[row for row in clean.get("relationships",[]) if row.get("visibility","player")=="player"
+                             and row["origin"] in clean["features"] and row["destination"] in clean["features"]]
     clean["annotations"]=[a for a in clean["annotations"] if a["visibility"]=="player"
                           and a["mapId"] in clean["maps"]]
     if clean["checkpoint"]["featureId"] not in clean["features"]:

@@ -41,7 +41,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200,mime,path.read_bytes())
         if target.path in {"/api/atlas","/api/route","/api/distance"}:
             try:
-                data=player_export(load_atlas(query.get("draft")=="1"))
+                data=player_export(load_atlas(query.get("draft")=="1",
+                    edition=query.get("edition","year860-worldforge-v2")))
                 if target.path=="/api/route":
                     data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"))
                 elif target.path=="/api/distance":

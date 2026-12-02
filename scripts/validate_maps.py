@@ -10,9 +10,9 @@ from jsonschema import Draft202012Validator
 from shapely.geometry import shape
 
 if __package__:
-    from .worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, load_atlas, player_export, read
+    from .worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
 else:
-    from worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, load_atlas, player_export, read
+    from worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
 
 
 DISCOVERY={"unverified","discovered","undiscovered","partially-explored"}
@@ -56,16 +56,19 @@ def geometry(row,meta):
     return spatial
 
 
-def validate():
-    base=read(MAPS/"catalog.json")
-    proposal=read(PROPOSAL)
+def validate(edition="year860-worldforge-v1"):
+    base,proposal=edition_inputs(edition)
+    # Preserve the legacy import seam used by the v1 fixture tests.
+    if edition.endswith("-v1"):
+        base=read(MAPS/"catalog.json")
+        proposal=read(PROPOSAL)
     schema("catalog",base)
     schema("geography-proposals",proposal)
     require(set(proposal["groups"])==set(base["maps"]),"Proposal map coverage differs")
     for path in (MAPS/"approvals").glob("*.json"):
         schema("approval",read(path))
     approved(base,proposal)
-    draft=load_atlas(True)
+    draft=load_atlas(True,edition=edition)
     maps,features=draft["maps"],draft["features"]
     entities={e["path"] for e in read(ROOT/"index.json")["entries"]}
     atlas=read(ROOT/base["atlasSource"])
@@ -116,7 +119,8 @@ def validate():
     for ident,f in features.items():
         p=f["properties"]
         if p["mapId"]=="vellorin" and p["category"] in {"settlement","city","capital"} and ident in shapes:
-            require(shapes["vellorin"].covers(shapes[ident]),f"{ident} is offshore")
+            require(shapes["vellorin"].covers(shapes[ident]) or
+                    "tiravel-island" in shapes and shapes["tiravel-island"].covers(shapes[ident]),f"{ident} is offshore")
             require(not shapes["lake-veyl"].contains(shapes[ident]),f"{ident} lies inside the lake")
     for key in ("routes","gateways"):
         for row in draft[key].values():
@@ -151,8 +155,16 @@ def validate():
         from .render_maps import suite
     else:
         from render_maps import suite
-    for name,body in suite().items():
-        path=MAPS/"generated"/f"{name}.svg"
+    directory=MAPS/"generated"
+    if edition.endswith("-v2"):
+        if __package__:
+            from .validate_worldforge_v2 import validate_v2
+        else:
+            from validate_worldforge_v2 import validate_v2
+        validate_v2(draft,shapes)
+        directory=directory/"v2"
+    for name,body in suite(edition).items():
+        path=directory/f"{name}.svg"
         require(path.read_text()==body,f"Stale generated map {name}; rerun renderer")
         tree=ET.fromstring(body)
         ids=Counter(element.get("id") for element in tree.iter() if element.get("id"))
@@ -162,7 +174,8 @@ def validate():
 
 if __name__=="__main__":
     try:
-        print(validate())
+        print("V1",validate())
+        print("V2",validate("year860-worldforge-v2"))
     except Exception as error:
         print(f"Worldforge validation failed: {error}",file=sys.stderr)
         sys.exit(1)

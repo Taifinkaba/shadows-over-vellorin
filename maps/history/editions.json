@@ -18,6 +18,15 @@
       "date": "Year 860 Day 365",
       "kind": "draft",
       "source": "maps/proposals/year860-worldforge-v1.json"
+    },
+    {
+      "id": "year860-worldforge-v2",
+      "date": "Year 860 Day 365",
+      "kind": "draft",
+      "source": "maps/proposals/year860-worldforge-v2.json",
+      "assets": [
+        "maps/generated/v2/worldforge-sheet-1.svg"
+      ]
     }
   ]
 }

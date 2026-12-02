@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "proposalId": "year860-worldforge-v1",
+  "proposalId": "year860-worldforge-v2",
   "proposalStatus": "pending-player-approval",
   "catalog": "maps/catalog.json",
-  "proposal": "maps/proposals/year860-worldforge-v1.json",
-  "review": "maps/proposals/year860-worldforge-geography-review.md",
-  "checkpointSource": "state/checkpoint.json"
+  "proposal": "maps/proposals/year860-worldforge-v2.json",
+  "review": "maps/proposals/year860-worldforge-v2-geography-review.md",
+  "checkpointSource": "state/checkpoint.json",
+  "reconciliation": "maps/proposals/year860-worldforge-v2-reconciliation.json"
 }
