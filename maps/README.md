@@ -80,3 +80,7 @@ All ten geographical design groups are permanently approved for the revision in 
 - Run `python scripts/render_maps.py --png` and `python scripts/export_chat_map.py --generate` to rebuild approved derivatives. The renderer writes into `generated/v2.1/approved/`. The V2.1 review sheets remain in the parent directory.
 - The viewer defaults to effective V2.1 and lists all approved groups and the exact revision under **Design review**. Select an earlier edition and enable **Preview proposed geography** to inspect historical proposal layers.
 - Use `--planning` to measure approved road alignments where operational access is unverified. Check the route owner and requirements before narrating travel. Approval covers spatial design within the documented scopes. Surveys, discoveries and property transfers require their own evidence.
+
+## Living Atlas presentation
+
+The [Living Atlas design guide](cartography/README.md) is the active visual specification. [Review the plates and real viewer captures](cartography/previews/cartographic-design-review.md). For chat, select one approved frame and run `python scripts/export_chat_map.py --cartography --map FRAME`. The original approved V2.1 plates and structured exports remain available for reference.

@@ -29,3 +29,8 @@ dl{display:grid;grid-template-columns:1fr;gap:.25rem}dt{font-weight:bold}dd{marg
 [hidden]{display:none!important}
 @media(max-width:1050px){main{grid-template-columns:15rem minmax(0,1fr)}.inspection{grid-column:2;grid-row:2}}
 @media(max-width:680px){header{padding:.8rem;align-items:flex-start;flex-direction:column}header p:last-child{margin:0;text-align:left}main{display:flex;flex-direction:column}.map-region{order:-1}#map{height:53vh;min-height:320px}}
+
+.atlas-map-label{display:block;width:max-content;white-space:pre;line-height:1.12;text-shadow:1px 0 var(--halo),-1px 0 var(--halo),0 1px var(--halo),0 -1px var(--halo);pointer-events:none}
+.atlas-label-icon,.atlas-symbol{background:none;border:0}
+
+.atlas-scale span{display:inline-block;background:#fff9e6;color:#2c221e;padding:.17rem .35rem;border-bottom:2px solid #2c221e;font:600 .75rem system-ui}
