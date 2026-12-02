@@ -4,6 +4,14 @@ Cartographic version **1.0** presents the permanently approved Worldforge V2.1 g
 
 [The shared specification](design-system.json) defines theme defaults, terrain and kingdom colors, measured typography, approved feature-to-symbol references, reusable vector paths, line styles, zoom thresholds and ordered layers. Its schema and regression tests check that presentation stays separate from geography.
 
+## Player acceptance and project closeout
+
+The player reviewed and accepted the Living Atlas v1.0 visual implementation on December 1, 2026. Project Worldforge’s initial geographical and cartographic development is complete.
+
+**Royal Atlas is the default campaign map presentation.** Local and schematic frames retain their assigned themes. The accepted visual baseline includes all twelve themes, permanent terrain and kingdom palettes, shared symbols, typography, label placement rules, and the 360, 600, 1024, and 1920 px rendering profiles.
+
+Future geographical expansion follows discoveries established in play and separately authorized geographical proposals. Future visual improvements use separately versioned cartographic editions. The [permanent V2.1 geographical approval](../approvals/year860-worldforge-v2.1-player-approved.json) and [historical editions](../history/editions.json) remain authoritative records of their respective releases.
+
 ## Themes
 
 | Theme | Typical frame |

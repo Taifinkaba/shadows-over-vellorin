@@ -29,5 +29,12 @@
     "Unplaced and incomplete locations retain their existing status.",
     "Schematic realm and celestial frames are uncalibrated.",
     "Operational access, gateways, surveys and discovery require separate evidence."
-  ]
+  ],
+  "initialDevelopmentStatus": "complete",
+  "cartography": {
+    "version": "1.0",
+    "status": "player-accepted",
+    "defaultTheme": "royal",
+    "acceptanceRecord": "maps/cartography/README.md#player-acceptance-and-project-closeout"
+  }
 }
