@@ -37,7 +37,8 @@ export const toLeaflet = (xy, h, vertical=false) => [vertical ? xy[2] : h-xy[1],
 const point = xy => toLeaflet(xy,height(frame()),frame().projection==="xz");
 
 async function api(path, args={}) {
-  const edition=$("edition").value==="v1"?"year860-worldforge-v1":"year860-worldforge-v2";
+  const edition={v1:"year860-worldforge-v1",v2:"year860-worldforge-v2",current:"year860-worldforge-v2.1"}[$("edition").value]
+    || "year860-worldforge-v2.1";
   const parameters=new URLSearchParams({...args,edition,draft:$("draft").checked?"1":"0"});
   const response=await fetch(`/api/${path}?${parameters}`);
   const data=await response.json();
@@ -94,7 +95,11 @@ function draw(fit){
   }));
   $("notice").textContent=[$("draft").checked?"Draft geometry preview":"Approved and historical data",
     meta.scale ? `${meta.scale.metersPerUnit} m per unit · ${meta.scale.status}` : "No calibrated physical scale",
-    meta.coordinateSystem==="schematic"?"Schematic relationships":null].filter(Boolean).join(" · ");
+    meta.coordinateSystem==="schematic"?"Schematic relationships":null,
+    meta.completenessStatus ? `${meta.completenessStatus} map` : null,meta.relationshipType,meta.geographyApprovalStatus,
+    meta.parentAttachmentStatus ? `Attachment ${meta.parentAttachmentStatus}` : null,
+    `${state.data.proposalId} · ${state.data.revision.slice(0,12)}`].filter(Boolean).join(" · ");
+  if(meta.coverageDescription)$("notice").textContent+=` · ${meta.coverageDescription}`;
   const chain=[];
   for(let row=meta; row; row=state.data.maps[row.parent]) chain.unshift(button(row.name,()=>selectMap(row.id)));
   $("breadcrumb").replaceChildren(...chain);
@@ -114,7 +119,7 @@ function draw(fit){
     stabilization:"#5c8350","combat-containment":"#ce783e",primary:"#c37a1b",secondary:"#5964a6",outer:"#39867e"};
   for(const f of Object.values(catalog())){
     const p=f.properties;
-    if(!f.geometry || p.mapId!==state.id || (!enabled("proposed") && p.placementStatus==="proposed")
+    if(!matchesDiscovery(p) || !f.geometry || p.mapId!==state.id || (!enabled("proposed") && p.placementStatus==="proposed")
        || (!enabled("historical") && p.atlasStatus==="historical"))continue;
     const filter=categoryLayer[p.category]||p.category;
     if(filters[filter]&&!enabled(filter) || p.engineeringGroup&&!enabled("engineering"))continue;
@@ -161,6 +166,13 @@ function draw(fit){
       }
     }
   }
+  if(meta.completenessStatus==="unplaced"){
+    const entries=Object.values(catalog()).filter(f=>f.properties.mapId===state.id);
+    $("annotations").hidden=false;
+    $("annotations").append(element("p",entries.length ?
+      `Unplaced records: ${entries.map(f=>f.properties.name).join(", ")}` :
+      `Known location: ${meta.name}. A site outline remains unavailable.`));
+  }
   for(const leg of state.route?.legs || [])if(leg.mapId===state.id && leg.geometry){
     L.polyline(leg.geometry.coordinates.map(point),{color:"#ba621b",weight:5}).addTo(layers);
   }
@@ -178,7 +190,7 @@ function inspect(id,recenter=true){
   const list=element("dl","");
   for(const [key,value] of [["Category",p.category],["Map",state.data.maps[p.mapId]?.name],
     ["Parent region",catalog()[p.parentRegion]?.properties.name],["Coordinates",f.geometry?.type==="Point"?f.geometry.coordinates.join(", "):f.geometry?.type || "Unplaced"],
-    ["Placement",p.placementStatus],["Existence",p.existenceStatus],["Discovery",p.discoveryStatus],
+    ["Placement",p.placementStatus],["Existence",p.existenceStatus],["Discovery",p.discoveryStatus],["Visit",p.visitStatus],["Exploration",p.explorationStatus],
     ["Ownership",p.ownershipStatus||p.ownerRef],["Engineering group",p.engineeringGroup],["Inspection note",p.note]]){
     if(value)list.append(element("dt",key),element("dd",value));
   }
@@ -194,6 +206,7 @@ function inspect(id,recenter=true){
   for(const row of (state.data.relationships||[]).filter(r=>[r.origin,r.destination].includes(id))){
     detail.append(element("p",`${row.status} · ${row.qualifier}`));
   }
+  for(const row of p.discoveryEvidence || [])detail.append(element("p",`${row.qualifier} · ${row.source}`));
   for(const path of new Set([p.entityRef,...p.sources].filter(Boolean))){
     const link=element("a",path);
     link.href=`https://github.com/Taifinkaba/shadows-over-vellorin/blob/main/${path}`;
@@ -202,11 +215,19 @@ function inspect(id,recenter=true){
   }
   detail.append(button("Set as origin",()=>$("origin").value=id),button("Set as destination",()=>$("destination").value=id));
 }
+function matchesDiscovery(p){
+  const filter=$("discovery-filter").value;
+  const visited=["historically-visited","currently-occupied"].includes(p.visitStatus);
+  return filter==="all" || filter==="visited"&&visited ||
+    filter==="known"&&!visited&&["historically-known","discovered"].includes(p.discoveryStatus) ||
+    filter==="partial"&&p.discoveryStatus==="partially-explored" ||
+    filter==="unverified"&&p.discoveryStatus==="unverified";
+}
 function search(){
   const q=$("search").value.toLowerCase().trim();
   const rows=q?Object.values(catalog()).filter(f=>{
     const p=f.properties;
-    return [f.id,p.name,p.category,p.parentRegion,state.data.maps[p.mapId]?.name,...(p.aliases||[])]
+    return matchesDiscovery(p) && [f.id,p.name,p.category,p.parentRegion,state.data.maps[p.mapId]?.name,...(p.aliases||[])]
       .filter(Boolean).some(value=>value.toLowerCase().includes(q));
   }).slice(0,15):[];
   $("results").replaceChildren(...rows.map(f=>button(f.properties.name,()=>inspect(f.id))));
@@ -219,7 +240,7 @@ function download(name,data){
 async function plan(kind){
   const result=$("route-result");
   try{
-    const data=await api(kind,{from:$("origin").value,to:$("destination").value,mode:$("mode").value,optimize:$("optimize").value});
+    const data=await api(kind,{from:$("origin").value,to:$("destination").value,mode:$("mode").value,optimize:$("optimize").value,planning:$("planning").checked?"1":"0"});
     if(kind==="route"){
       state.route=data;draw(false);
       const path=data.legs.map(leg=>leg.to);
@@ -231,6 +252,7 @@ async function plan(kind){
   } catch(error){result.textContent=error.message;}
 }
 $("search").addEventListener("input",search);
+$("discovery-filter").addEventListener("change",()=>{search();draw(false);});
 $("draft").addEventListener("change",()=>{state.route=null;refresh().catch(showError);});
 $("edition").addEventListener("change",()=>{
   state.route=null;
@@ -254,11 +276,20 @@ $("inspect-group").addEventListener("click",async()=>{
   $("group").value=group;
   const deps=state.data.dependencies?.[group] || [];
   if(deps.length)$("notice").textContent+=` · Approval prerequisites: ${deps.join(", ")}`;
+  const scope=state.data.approvalScopes?.[group];
+  if(scope)$("notice").textContent+=` · ${scope.scope} ${scope.limits}`;
 });
 $("approval").addEventListener("click",()=>{
   const {featureId,...checkpoint}=state.data.checkpoint;
   download("worldforge-approval-request.json",{proposalId:state.data.proposalId,revision:state.data.revision,
     groups:[$("group").value],status:"requested",approvalRef:"",checkpoint});
 });
+for(const [id,status] of [["request-changes","changes-requested"],["defer","deferred"]]){
+  $(id).addEventListener("click",()=>{
+    const {featureId,...checkpoint}=state.data.checkpoint;
+    download("worldforge-review-feedback.json",{proposalId:state.data.proposalId,revision:state.data.revision,
+      groups:[$("group").value],status,reason:$("feedback").value,checkpoint,permanentApproval:false});
+  });
+}
 function showError(error){$("notice").textContent=error.message;}
 refresh().catch(showError);

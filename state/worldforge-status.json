@@ -1,10 +1,13 @@
 {
   "schemaVersion": 1,
-  "proposalId": "year860-worldforge-v2",
+  "proposalId": "year860-worldforge-v2.1",
   "proposalStatus": "pending-player-approval",
   "catalog": "maps/catalog.json",
-  "proposal": "maps/proposals/year860-worldforge-v2.json",
-  "review": "maps/proposals/year860-worldforge-v2-geography-review.md",
+  "proposal": "maps/proposals/year860-worldforge-v2.1.json",
+  "review": "maps/proposals/year860-worldforge-v2.1-final-approval-review.md",
   "checkpointSource": "state/checkpoint.json",
-  "reconciliation": "maps/proposals/year860-worldforge-v2-reconciliation.json"
+  "reconciliation": "maps/proposals/year860-worldforge-v2.1-discovery-reconciliation.json",
+  "revision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "approvalRequest": "maps/proposals/year860-worldforge-v2.1-approval-request.json",
+  "mapCoverage": "maps/reports/year860-worldforge-v2.1-map-coverage.json"
 }

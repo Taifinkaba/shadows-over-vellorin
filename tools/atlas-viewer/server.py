@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
-from worldforge import journey, load_atlas, player_export, straight_line
+from worldforge import ACTIVE_EDITION, journey, load_atlas, player_export, straight_line
 
 STATIC={
     "/": (HERE/"index.html","text/html"),
@@ -42,9 +42,9 @@ class Handler(BaseHTTPRequestHandler):
         if target.path in {"/api/atlas","/api/route","/api/distance"}:
             try:
                 data=player_export(load_atlas(query.get("draft")=="1",
-                    edition=query.get("edition","year860-worldforge-v2")))
+                    edition=query.get("edition",ACTIVE_EDITION)))
                 if target.path=="/api/route":
-                    data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"))
+                    data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"),planning=query.get("planning")=="1")
                 elif target.path=="/api/distance":
                     data=straight_line(data,query["from"],query["to"])
                 return self.send(200,"application/json",json.dumps(data,ensure_ascii=False).encode())

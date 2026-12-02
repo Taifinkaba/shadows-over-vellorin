@@ -1,7 +1,7 @@
 """Query Worldforge locations, distances, routes, and checkpoint state as JSON."""
 import argparse
 import json
-from worldforge import EDITIONS, journey, load_atlas, locate, player_export, straight_line
+from worldforge import ACTIVE_EDITION, EDITIONS, journey, load_atlas, locate, player_export, straight_line
 
 
 def main():
@@ -9,8 +9,9 @@ def main():
     parser.add_argument("action", choices=["distance","route","location","maps","checkpoint"])
     parser.add_argument("--from", dest="origin")
     parser.add_argument("--to", dest="destination")
+    parser.add_argument("--planning",action="store_true",help="Allow approved physical alignments with unverified access")
     parser.add_argument("--draft", action="store_true")
-    parser.add_argument("--edition",choices=EDITIONS,default="year860-worldforge-v2")
+    parser.add_argument("--edition",choices=EDITIONS,default=ACTIVE_EDITION)
     parser.add_argument("--mode", default="walking")
     parser.add_argument("--optimize", choices=["distance","time","mana","cost"],default="distance")
     parser.add_argument("--format",choices=["json"],default="json")
@@ -18,7 +19,7 @@ def main():
     data=player_export(load_atlas(args.draft,edition=args.edition))
     try:
         if args.action=="route":
-            result=journey(data,args.origin or "",args.destination or "",args.mode,args.optimize)
+            result=journey(data,args.origin or "",args.destination or "",args.mode,args.optimize,planning=args.planning)
         elif args.action=="distance":
             result=straight_line(data,args.origin or "",args.destination or "")
         elif args.action=="location":

@@ -1,0 +1,660 @@
+{
+  "revision": "f15cce35d58ef0420934a45cb90047b58c1682f7077dfe561fe5e88ffd2dc50e",
+  "comparison": [
+    {
+      "id": "route-ashvale-eastrun",
+      "origin": "ashvale-estate",
+      "destination": "eastrun",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "entities/locations/route-ashvale-eastrun.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "unknown",
+            "minimum": 120,
+            "maximum": null,
+            "unit": "minutes",
+            "qualifier": "A little over two hours; mode unspecified; 120 is a strict lower bound, not an exact duration.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "a little over two hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 7.39834563766817,
+      "v21Kilometers": 7.39834563766817,
+      "exampleWalkingHours": 1.8495864094170424,
+      "exampleWagonHours": 1.6440768083707045,
+      "exampleWagonMovementDays": 0.20550960104633806
+    },
+    {
+      "id": "route-ashvale-estate-ashvale-lodge",
+      "origin": "ashvale-estate",
+      "destination": "ashvale-lodge",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-ashvale-estate-ashvale-lodge.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 6.083518728272395,
+      "v21Kilometers": 6.083518728272394,
+      "exampleWalkingHours": 1.5208796820680985,
+      "exampleWagonHours": 1.3518930507271987,
+      "exampleWagonMovementDays": 0.16898663134089983
+    },
+    {
+      "id": "route-blackthorn-watch-blackthorn-north-waystation",
+      "origin": "blackthorn-watch",
+      "destination": "blackthorn-north-waystation",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-blackthorn-watch-blackthorn-north-waystation.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 38.46377050958697,
+      "v21Kilometers": 38.46377050958697,
+      "exampleWalkingHours": 9.615942627396743,
+      "exampleWagonHours": 8.547504557685993,
+      "exampleWagonMovementDays": 1.0684380697107492
+    },
+    {
+      "id": "route-brackenford-cottage",
+      "origin": "brackenford",
+      "destination": "briarstone-cottage",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "entities/locations/route-brackenford-cottage.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 8,
+            "maximum": 8,
+            "unit": "minutes",
+            "qualifier": "Approximately8 minutes from village center; not from village boundary.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~8 minutes walk from village center"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 0.6000000000000227,
+      "v21Kilometers": 0.6000000000000227,
+      "exampleWalkingHours": 0.15000000000000568,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-caelthorne-ashvale-estate",
+      "origin": "caelthorne",
+      "destination": "ashvale-estate",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-ashvale-estate.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 91.09855484844195,
+      "v21Kilometers": 91.09855484844195,
+      "exampleWalkingHours": 22.774638712110487,
+      "exampleWagonHours": 20.244123299653765,
+      "exampleWagonMovementDays": 2.5305154124567206
+    },
+    {
+      "id": "route-caelthorne-blackthorn-watch",
+      "origin": "caelthorne",
+      "destination": "blackthorn-watch",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-blackthorn-watch.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 4,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 150.66074565036322,
+      "v21Kilometers": 150.66074565036322,
+      "exampleWalkingHours": 37.665186412590806,
+      "exampleWagonHours": 33.48016570008072,
+      "exampleWagonMovementDays": 4.18502071251009
+    },
+    {
+      "id": "route-caelthorne-briarfall-crossing",
+      "origin": "caelthorne",
+      "destination": "briarfall-crossing",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-briarfall-crossing.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 1,
+            "maximum": 2,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 105.41328800719617,
+      "v21Kilometers": 105.41328800719617,
+      "exampleWalkingHours": 26.353322001799043,
+      "exampleWagonHours": 23.42517511271026,
+      "exampleWagonMovementDays": 2.9281468890887825
+    },
+    {
+      "id": "route-caelthorne-eastrun",
+      "origin": "caelthorne",
+      "destination": "eastrun",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-eastrun.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 2,
+            "maximum": 3,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 100.66936362716375,
+      "v21Kilometers": 100.66936362716375,
+      "exampleWalkingHours": 25.167340906790937,
+      "exampleWagonHours": 22.37096969492528,
+      "exampleWagonMovementDays": 2.79637121186566
+    },
+    {
+      "id": "route-caelthorne-elyndor",
+      "origin": "caelthorne",
+      "destination": "elyndor",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-elyndor.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": null,
+      "v21Kilometers": null,
+      "exampleWalkingHours": null,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-caelthorne-frostmarch",
+      "origin": "caelthorne",
+      "destination": "frostmarch",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-frostmarch.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": null,
+      "v21Kilometers": null,
+      "exampleWalkingHours": null,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-caelthorne-frostspire-peaks",
+      "origin": "caelthorne",
+      "destination": "frostspire-peaks",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-frostspire-peaks.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 7,
+            "maximum": 12,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 295.0271147303731,
+      "v21Kilometers": 295.0271147303731,
+      "exampleWalkingHours": 73.75677868259328,
+      "exampleWagonHours": 65.56158105119403,
+      "exampleWagonMovementDays": 8.195197631399253
+    },
+    {
+      "id": "route-caelthorne-ironhollow-hold",
+      "origin": "caelthorne",
+      "destination": "ironhollow-hold",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-ironhollow-hold.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 4,
+            "maximum": 6,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 201.88548009927288,
+      "v21Kilometers": 201.88548009927288,
+      "exampleWalkingHours": 50.47137002481822,
+      "exampleWagonHours": 44.863440022060644,
+      "exampleWagonMovementDays": 5.6079300027575805
+    },
+    {
+      "id": "route-caelthorne-mount-vaelspire",
+      "origin": "caelthorne",
+      "destination": "mount-vaelspire",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-mount-vaelspire.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 242.4951621311517,
+      "v21Kilometers": 242.4951621311517,
+      "exampleWalkingHours": 60.62379053278792,
+      "exampleWagonHours": 53.887813806922594,
+      "exampleWagonMovementDays": 6.735976725865324
+    },
+    {
+      "id": "route-caelthorne-rivermere",
+      "origin": "caelthorne",
+      "destination": "rivermere",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-rivermere.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 3,
+            "maximum": 5,
+            "unit": "days",
+            "qualifier": "One-way laden wagon, ordinary weather; rest schedule not specified. Not convertible to an exact hourly distance.",
+            "basis": "proposed-estimate"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 199.36150827095264,
+      "v21Kilometers": 199.36150827095264,
+      "exampleWalkingHours": 49.84037706773816,
+      "exampleWagonHours": 44.30255739354503,
+      "exampleWagonMovementDays": 5.537819674193129
+    },
+    {
+      "id": "route-eastrun-briarfall",
+      "origin": "eastrun",
+      "destination": "briarfall-crossing",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "entities/locations/route-eastrun-briarfall.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "walking",
+            "minimum": 180,
+            "maximum": 180,
+            "unit": "minutes",
+            "qualifier": "Approximately three hours; approximation, not exact survey.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/eastrun.md",
+            "source_quote": "walking route to Briarfall Crossing ~three hours"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 12.71904820162566,
+      "v21Kilometers": 12.71904820162566,
+      "exampleWalkingHours": 3.179762050406415,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-eastrun-greyhaven-mill",
+      "origin": "eastrun",
+      "destination": "greyhaven-mill",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-mill.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 38.130297180668734,
+      "v21Kilometers": 38.130297180668734,
+      "exampleWalkingHours": 9.532574295167183,
+      "exampleWagonHours": 8.473399373481941,
+      "exampleWagonMovementDays": 1.0591749216852426
+    },
+    {
+      "id": "route-eastrun-greyhaven-valley",
+      "origin": "eastrun",
+      "destination": "greyhaven-valley",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-eastrun-greyhaven-valley.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 42.05899173217242,
+      "v21Kilometers": 42.05899173217242,
+      "exampleWalkingHours": 10.514747933043106,
+      "exampleWagonHours": 9.346442607149427,
+      "exampleWagonMovementDays": 1.1683053258936784
+    },
+    {
+      "id": "route-elyndor-woodland-passage",
+      "origin": "elyndor",
+      "destination": "vellorin",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-elyndor-woodland-passage.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": null,
+      "v21Kilometers": null,
+      "exampleWalkingHours": null,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-northern-marches-frostmarch",
+      "origin": "northern-marches",
+      "destination": "frostmarch",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-northern-marches-frostmarch.md"
+      ],
+      "historicalEvidence": {
+        "durations": [],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": null,
+      "v21Kilometers": null,
+      "exampleWalkingHours": null,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-waystation-brackenford",
+      "origin": "blackthorn-north-waystation",
+      "destination": "brackenford",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "entities/locations/route-waystation-brackenford.md"
+      ],
+      "historicalEvidence": {
+        "durations": [
+          {
+            "mode": "wagon",
+            "minimum": 35,
+            "maximum": 35,
+            "unit": "minutes",
+            "qualifier": "Approximately35 minutes by wagon; source estimate.",
+            "basis": "historical-report",
+            "source_ref": "entities/locations/brackenford.md",
+            "source_quote": "~35 minutes by wagon"
+          }
+        ],
+        "distance": null,
+        "reverse_status": "PROPOSED"
+      },
+      "v2Kilometers": 2.983959380190814,
+      "v21Kilometers": 2.983959380190814,
+      "exampleWalkingHours": null,
+      "exampleWagonHours": 0.6631020844868476,
+      "exampleWagonMovementDays": 0.08288776056085595
+    },
+    {
+      "id": "route-vaelspire-caelthorne-expedition",
+      "origin": "mount-vaelspire",
+      "destination": "caelthorne",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "changes/chronicles/year853-day52.md"
+      ],
+      "historicalEvidence": {
+        "note": "Reported itinerary; seven days included contracts, rest and resupply."
+      },
+      "v2Kilometers": 249.63800855230102,
+      "v21Kilometers": 249.63800855230102,
+      "exampleWalkingHours": 62.409502138075254,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-caelthorne-westbridge-expedition",
+      "origin": "caelthorne",
+      "destination": "westbridge",
+      "direction": "forward",
+      "verification": "historical",
+      "available": false,
+      "sources": [
+        "changes/chronicles/year853-day52.md"
+      ],
+      "historicalEvidence": {
+        "note": "Reported itinerary; seven days included contracts, rest and resupply."
+      },
+      "v2Kilometers": 117.16319185136524,
+      "v21Kilometers": 117.16319185136524,
+      "exampleWalkingHours": 29.29079796284131,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    },
+    {
+      "id": "route-eastrun-caelthorne-review",
+      "origin": "eastrun",
+      "destination": "caelthorne",
+      "direction": "forward",
+      "verification": "proposed",
+      "available": false,
+      "sources": [
+        "entities/locations/route-caelthorne-eastrun.md"
+      ],
+      "historicalEvidence": {
+        "note": "Reverse direction is a distinct proposal sharing the forward corridor design."
+      },
+      "v2Kilometers": 100.66936362716375,
+      "v21Kilometers": 100.66936362716375,
+      "exampleWalkingHours": 25.167340906790937,
+      "exampleWagonHours": null,
+      "exampleWagonMovementDays": null
+    }
+  ],
+  "assumptions": {
+    "walkingKph": 4,
+    "wagonKph": 4.5,
+    "wagonMovingHoursPerDay": 8
+  },
+  "westbridgeItinerary": {
+    "sequence": [
+      "mount-vaelspire",
+      "caelthorne",
+      "westbridge"
+    ],
+    "reportedIntervalDays": 7,
+    "includes": [
+      "travel",
+      "contracts",
+      "supplies",
+      "overnight rest"
+    ],
+    "pointToPointDuration": null,
+    "source": "changes/chronicles/year853-day52.md"
+  },
+  "historicalEvidence": [
+    {
+      "destination": "northern-vault-district",
+      "estimate": "3–5 days",
+      "direction": "north",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "stoneveil-ranges",
+      "estimate": "5–8 days",
+      "direction": "west",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "elderwood-forest",
+      "estimate": "4–7 days",
+      "direction": "southwest",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "withered-vale",
+      "estimate": "6–9 days",
+      "direction": "south",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "emberwastes",
+      "estimate": "10–16 days",
+      "direction": "southwest",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    },
+    {
+      "destination": "whiteglass-pass",
+      "estimate": null,
+      "direction": "northern approaches",
+      "source": "archive/legacy-modules/world/03-3-world-map-and-regions.md",
+      "classification": "archival prospective estimates",
+      "routeAvailable": false
+    }
+  ]
+}

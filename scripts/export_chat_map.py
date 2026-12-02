@@ -4,15 +4,25 @@ import json
 from pathlib import Path
 
 if __package__:
-    from .worldforge import EDITIONS, MAPS, load_atlas, player_export, read
+    from .worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
 else:
-    from worldforge import EDITIONS, MAPS, load_atlas, player_export, read
+    from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, load_atlas, player_export, read
+
+
+VIEWS={
+    "vellorin-political":("vellorin",{"land","territory","administrative","unresolved","capital","city","settlement"}),
+    "vellorin-physical":("vellorin",{"land","terrain","elevation","forest","river","water","lake","mountain"}),
+    "vellorin-transport":("vellorin",{"land","river","water","city","settlement","capital","property"}),
+    "estate-ownership":("therons-commercial-estate",{"owned","expansion","property"}),
+    "evergreen-trail":("therons-commercial-estate",{"owned","terrain","trail","property","river"}),
+}
 
 
 def map_export(data,map_id):
     meta=data["maps"][map_id]
     features=[{"id":f["id"],"geometry":f["geometry"],**{k:p[k] for k in
                 ("name","category","placementStatus","existenceStatus","discoveryStatus","ownershipStatus","engineeringGroup",
+                 *(("visitStatus","explorationStatus","discoveryEvidence") if data["proposalId"]==ACTIVE_EDITION else ()) ,
                  "parentRegion","localMapId","entityRef","sources","note","establishedAcres") if k in p}}
               for f in data["features"].values() if (p:=f["properties"])["mapId"]==map_id]
     ids={map_id,*[f["id"] for f in features]}
@@ -28,10 +38,23 @@ def map_export(data,map_id):
                 checkpoint=marker,relatedMaps=related,legend=read(MAPS/"legend.json"))
 
 
+def export_view(data,ident):
+    if ident not in VIEWS:
+        return map_export(data,ident)
+    map_id,categories=VIEWS[ident]
+    view=map_export(data,map_id)
+    view["viewId"]=ident
+    view["features"]=[f for f in view["features"] if f["category"] in categories
+                      or view["checkpoint"] and f["id"]==view["checkpoint"]["featureId"]]
+    if ident!="vellorin-transport":
+        view["routes"]=[]
+    return view
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--map",dest="map_id")
-    parser.add_argument("--edition",choices=EDITIONS,default="year860-worldforge-v2")
+    parser.add_argument("--edition",choices=EDITIONS,default=ACTIVE_EDITION)
     parser.add_argument("--draft",action="store_true")
     parser.add_argument("--generate",action="store_true",help="Regenerate files for all frames in maps/exports/chat.")
     args=parser.parse_args()
@@ -41,13 +64,16 @@ def main():
         target.mkdir(parents=True,exist_ok=True)
         # The suffix keeps an approved export from overwriting the design-review edition.
         suffix="-draft" if args.draft else ""
-        for ident in data["maps"]:
-            (target/f"{ident}{suffix}.json").write_text(json.dumps(map_export(data,ident),ensure_ascii=False,separators=(",",":"))+"\n")
+        views=VIEWS if args.edition==ACTIVE_EDITION else {}
+        for ident in [*data["maps"],*views]:
+            (target/f"{ident}{suffix}.json").write_text(json.dumps(export_view(data,ident),ensure_ascii=False,separators=(",",":"))+"\n")
         index={key:{"name":m["name"],"parent":m["parent"],"file":f"{key}{suffix}.json"}
                for key,m in data["maps"].items()}
+        index.update({key:{"name":key.replace("-"," ").title(),"parent":mid,"file":f"{key}{suffix}.json"}
+                      for key,(mid,_) in views.items()})
         (target/f"map-index{suffix}.json").write_text(json.dumps(index,ensure_ascii=False,indent=2)+"\n")
-    elif args.map_id in data["maps"]:
-        print(json.dumps(map_export(data,args.map_id),ensure_ascii=False,separators=(",",":")))
+    elif args.map_id in data["maps"] or args.map_id in VIEWS and args.edition==ACTIVE_EDITION:
+        print(json.dumps(export_view(data,args.map_id),ensure_ascii=False,separators=(",",":")))
     else:
         parser.error("Supply a registered --map ID or use --generate")
 

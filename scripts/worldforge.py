@@ -10,7 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 MAPS = ROOT / "maps"
 PROPOSAL = MAPS / "proposals/year860-worldforge-v1.json"
 V2 = MAPS / "proposals/year860-worldforge-v2.json"
-EDITIONS = {"year860-worldforge-v1": PROPOSAL, "year860-worldforge-v2": V2}
+V21 = MAPS / "proposals/year860-worldforge-v2.1.json"
+ACTIVE_EDITION = "year860-worldforge-v2.1"
+EDITIONS = {"year860-worldforge-v1": PROPOSAL, "year860-worldforge-v2": V2, ACTIVE_EDITION: V21}
 MILE_METERS = 1609.344
 STATUS = {"historical","proposed","approved-design","surveyed","approximate","unknown"}
 
@@ -126,13 +128,39 @@ def check_dependencies(proposal, groups):
 def edition_inputs(edition):
     if edition not in EDITIONS:
         raise ValueError(f"Unknown map edition: {edition}")
-    data=read(MAPS/"catalog.json")
     proposal=read(EDITIONS[edition])
-    for key,rows in proposal.get("updates",{}).items():
-        data[key].update(rows)
-    for route in proposal.get("retiredRoutes",[]):
-        del data["routes"][route]
+    if edition==ACTIVE_EDITION:
+        dependencies={
+            "maps/catalog.json", "maps/proposals/year860-worldforge-v2.json",
+            "scripts/worldforge.py", "scripts/approve_geography.py",
+            "maps/schemas/approval.schema.json",
+        }
+        if set(proposal.get("inputs",{}))!=dependencies or any(
+            revision(ROOT/path)!=checksum for path,checksum in proposal["inputs"].items()
+        ):
+            raise ValueError("V2.1 approval inputs changed; create a new reviewed revision")
+        data,parent=edition_inputs("year860-worldforge-v2")
+        proposal={**parent,**proposal,"groups":parent["groups"]}
+        for ident,meta in proposal["mapMetadata"].items():
+            data["maps"][ident].update(meta)
+        for ident,props in proposal["historicalMetadata"].items():
+            data["features"][ident]["properties"].update(props)
+    else:
+        data=read(MAPS/"catalog.json")
+        for key,rows in proposal.get("updates",{}).items():
+            data[key].update(rows)
+        for route in proposal.get("retiredRoutes",[]):
+            del data["routes"][route]
     return data,proposal
+
+
+def attachment_status(meta, approvals, draft):
+    attachment=meta.get("parentAttachment")
+    if not attachment:
+        return "unmeasured" if meta["parent"] else "not-applicable"
+    if set(attachment["requires"])<=set(approvals):
+        return "approved-design"
+    return "proposed" if draft else "unapproved"
 
 
 def load_atlas(draft=False, *, private_catalog=None, edition="year860-worldforge-v1"):
@@ -155,6 +183,27 @@ def load_atlas(draft=False, *, private_catalog=None, edition="year860-worldforge
                     raise ValueError(f"Proposal may not overwrite established placement: {ident}")
                 item["geometry"]=geometry
                 props.update(placementStatus=status,proposalGroup=name,approvalRef=approvals.get(name))
+    if edition==ACTIVE_EDITION:
+        group_for_map={mid:name for name,members in groups.items() for mid in members if mid!="vellorin"}
+        for mid,meta in data["maps"].items():
+            relevant={group_for_map[mid]} if mid in group_for_map else {"landmass","borders","terrain","settlements","transport"}
+            effective=sorted(relevant&approvals.keys())
+            meta["geographyApprovalStatus"]=(
+                "approved-design" if set(effective)==relevant else "partially-approved" if effective else "pending")
+            meta["physicalScaleStatus"]=meta["scale"]["status"] if meta["scale"] else (
+                "unmeasured" if meta["coordinateSystem"]=="cartesian" else "not-applicable")
+            meta["parentAttachmentStatus"]=attachment_status(meta,approvals,draft)
+            attachment=meta.pop("parentAttachment",None)
+            if attachment and meta["parentAttachmentStatus"]=="approved-design":
+                meta["anchor"]=attachment["transform"]
+            elif attachment and draft:
+                meta["proposedAnchor"]=attachment["transform"]
+        data["approvalScopes"]=proposal["approvalScopes"]
+        for feature in data["features"].values():
+            props=feature["properties"]
+            props.setdefault("visitStatus","unknown")
+            props.setdefault("explorationStatus","unverified")
+            props.setdefault("existenceStatus","unresolved" if props.get("atlasStatus")=="unverified" else "confirmed")
     if private_catalog:
         if Path(private_catalog).resolve().is_relative_to(ROOT):
             raise ValueError("Private overlays must be outside the public checkout")
@@ -168,6 +217,11 @@ def load_atlas(draft=False, *, private_catalog=None, edition="year860-worldforge
     checkpoint=read(ROOT/"state/checkpoint.json")
     current=next((ident for ident,f in data["features"].items()
                   if checkpoint["location"].split(",")[0].strip()==f["properties"]["name"]),None)
+    if edition==ACTIVE_EDITION:
+        for ident,feature in data["features"].items():
+            props=feature["properties"]
+            if props["visitStatus"]=="currently-occupied" and ident!=current:
+                props["visitStatus"]="historically-visited"
     data.update(checkpoint={**{key:checkpoint[key] for key in ("date","time","location","status")},"featureId":current},
                 revision=revision(EDITIONS[edition]),proposalId=proposal["id"],groups=list(groups),
                 groupMaps={name:list(entries) for name,entries in groups.items()},draft=draft)
@@ -188,6 +242,8 @@ def player_export(data):
     for row in clean["maps"].values():
         if row["parent"] not in clean["maps"]:
             row["parent"]=None
+            for key in ("anchor","proposedAnchor"):
+                row.pop(key,None)
         for key in ("entryIds","exitIds"):
             row[key]=[i for i in row[key] if i in clean["features"]]
     for row in clean["features"].values():
@@ -199,8 +255,48 @@ def player_export(data):
             p.pop("localMapId",None)
     clean["groupMaps"]={group:[map_id for map_id in ids if map_id in clean["maps"]]
                         for group,ids in clean["groupMaps"].items()}
-    clean["relationships"]=[row for row in clean.get("relationships",[]) if row.get("visibility","player")=="player"
+    clean["relationships"]=[row for row in clean.get("relationships",[]) if row.get("visibility","player")=="player" and row.get("discoveryStatus")!="undiscovered"
                              and row["origin"] in clean["features"] and row["destination"] in clean["features"]]
+    if data.get("proposalId")==ACTIVE_EDITION:
+        protected_sources=set()
+        restricted_ids=set()
+        for key in ("maps","features","routes","gateways"):
+            for ident,row in data[key].items():
+                if ident not in clean[key] or key=="gateways" and row["status"]=="restricted":
+                    restricted_ids.add(ident)
+                    props=row.get("properties",row)
+                    protected_sources.update(p for p in [props.get("entityRef"),*props.get("sources",[])] if p)
+        # Exclude reference paths associated with hidden records, even if a public
+        # row repeats the same path or includes it in a nested evidence entry.
+        def public_source(path):
+            return (isinstance(path,str) and not path.startswith("/")
+                    and (ROOT/path).resolve().is_relative_to(ROOT)
+                    and (ROOT/path).is_file() and path not in protected_sources)
+        for listing in [*map(dict.values,(clean[key] for key in ("maps","features","routes","gateways"))),clean["relationships"]]:
+            for row in listing:
+                props=row.get("properties",row)
+                for key in ("gmNotes","privateNotes","restrictedSources","privateDescription"):
+                    props.pop(key,None)
+                if "sources" in props:
+                    props["sources"]=[p for p in props["sources"] if public_source(p)]
+                if props.get("entityRef") and not public_source(props["entityRef"]):
+                    props["entityRef"]=None
+                if "discoveryEvidence" in props:
+                    props["discoveryEvidence"]=[r for r in props["discoveryEvidence"] if public_source(r["source"])]
+        clean["gateways"]={i:r for i,r in clean["gateways"].items() if r["status"]!="restricted"}
+        def scrub(value):
+            if isinstance(value,dict):
+                if value.get("visibility") in {"gm","restricted"} or (
+                    isinstance(value.get("source_ref"),str) and not public_source(value["source_ref"])):
+                    return None
+                return {key:cleaned for key,item in value.items() if not key.startswith(("private","gmNotes","restrictedSources"))
+                        and ((cleaned:=scrub(item)) is not None or item is None)}
+            if isinstance(value,list):
+                return [cleaned for item in value if (cleaned:=scrub(item)) is not None or item is None]
+            if isinstance(value,str) and any(token in value for token in restricted_ids|protected_sources):
+                return None
+            return value
+        clean=scrub(clean)
     clean["annotations"]=[a for a in clean["annotations"] if a["visibility"]=="player"
                           and a["mapId"] in clean["maps"]]
     if clean["checkpoint"]["featureId"] not in clean["features"]:
@@ -239,7 +335,7 @@ def straight_line(data,origin,destination):
     return {"meters":meters,"miles":meters/MILE_METERS,"mapId":map_id,"draft":data["draft"]}
 
 
-def journey(data, origin,destination,mode="walking",optimize="distance",conditions=None):
+def journey(data, origin,destination,mode="walking",optimize="distance",conditions=None,*,planning=False):
     """Plan without moving a character. Unknown weights are never treated as zero."""
     if optimize not in {"distance","time","mana","cost"} or mode not in data["profiles"]:
         raise ValueError("Unknown optimization or transportation profile")
@@ -251,14 +347,15 @@ def journey(data, origin,destination,mode="walking",optimize="distance",conditio
         raise ValueError("Invalid travel conditions")
     a,b=locate(data,origin),locate(data,destination)
     profile=data["profiles"][mode]
-    eligible=mode in {"walking","gateway"} or mode in conditions.get("availableModes",[]) or data["draft"]
+    eligible=mode in {"walking","gateway"} or mode in conditions.get("availableModes",[]) or data["draft"] or planning
     speed=profile["speedKph"] or (profile.get("draftSpeedKph") if data["draft"] else None)
     graph={}
     for row in [*data["routes"].values(),*data["gateways"].values()]:
         physical="mapId" in row
         if physical:
             if (not eligible or mode not in row["modes"] or not row["geometry"] or row["status"] in {"locked","inaccessible"}
-                or (not data["draft"] and (not row["available"] or row["status"]!="verified"))):
+                or (not data["draft"] and (not row["available"] or row["status"]!="verified")
+                    and not (planning and row.get("placementStatus") in {"approved-design","surveyed","historical"}))):
                 continue
             scale=physical_scale(data,row["mapId"])
             meters=route_units(row["geometry"])*scale if scale else None
@@ -268,7 +365,10 @@ def journey(data, origin,destination,mode="walking",optimize="distance",conditio
                 continue
             meters,seconds=row["distanceMeters"],row["seconds"]
         estimates=dict(distance=meters,time=seconds,mana=row["mana"],cost=row["cost"])
-        leg={**row,"meters":meters,"seconds":seconds,"transition":not physical}
+        leg={**row,"meters":meters,"seconds":seconds,"transition":not physical,
+             "scaleStatus":data["maps"][row["mapId"]].get("physicalScaleStatus",
+                   (data["maps"][row["mapId"]]["scale"] or {}).get("status","unmeasured")) if physical else "not-applicable",
+             "operationalStatus":row["status"],"accessVerified":row["available"] and row["status"]=="verified"}
         for start,end in [(row["origin"],row["destination"])]+(
             [(row["destination"],row["origin"])] if row["bidirectional"] else []):
             graph.setdefault(start,[]).append((end,estimates[optimize],{**leg,"from":start,"to":end}))
@@ -290,14 +390,23 @@ def journey(data, origin,destination,mode="walking",optimize="distance",conditio
     legs=search(False)
     if legs is None:
         legs=search(True)
+    context=dict(origin=a,destination=b,revision=data["revision"],edition=data["proposalId"],
+                 mode=mode,draft=data["draft"],planningOnly=planning or data["draft"],
+                 assumptions=dict(speedKph=speed,speedStatus="proposed" if speed and not profile["speedKph"] else
+                                  "established" if speed else "unknown",hoursPerDay=daily,weatherLoadMultiplier=factor,
+                                  preparationSeconds=conditions.get("preparationSeconds",0),
+                                  cooldownSeconds=conditions.get("cooldownSeconds",0)))
     if legs is None:
-        return {"status":"unavailable","legs":[],"reason":"No eligible route in this edition and mode."}
+        return dict(context,status="unavailable",legs=[],routeIds=[],reason="No eligible route in this edition and mode.")
     def total(key):
         return None if any(row[key] is None for row in legs) else sum(row[key] for row in legs)
     seconds=total("seconds")
     elapsed=None if seconds is None else seconds+overhead+max(0,math.ceil(seconds/(daily*3600))-1)*(24-daily)*3600
-    incomplete=any(value is None for value in (total("meters"),seconds,total("mana"),total("cost")))
-    return dict(status="incomplete" if incomplete else "estimated",draft=data["draft"],mode=mode,
-                optimization=optimize,legs=legs,meters=total("meters"),seconds=elapsed,
+    incomplete=any(not leg["accessVerified"] for leg in legs) or any(value is None for value in (total("meters"),seconds,total("mana"),total("cost")))
+    return dict(context,status="incomplete" if incomplete else "estimated",
+                optimization=optimize,legs=legs,routeIds=[leg["id"] for leg in legs],
+                meters=total("meters"),physicalMeters=sum(leg["meters"] for leg in legs if not leg["transition"])
+                if all(leg["meters"] is not None for leg in legs if not leg["transition"]) and any(not leg["transition"] for leg in legs) else None,
+                movementSeconds=seconds,restSeconds=None if seconds is None else elapsed-seconds-overhead,seconds=elapsed,
                 mana=total("mana"),cost=total("cost"),requirements=sorted({req for leg in legs for req in leg["requirements"]}),
                 note="Check actual access, conditions, transport and resources. No campaign action is executed.")

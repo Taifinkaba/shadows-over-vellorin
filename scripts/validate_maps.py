@@ -10,12 +10,12 @@ from jsonschema import Draft202012Validator
 from shapely.geometry import shape
 
 if __package__:
-    from .worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
+    from .worldforge import ACTIVE_EDITION, MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
 else:
-    from worldforge import MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
+    from worldforge import ACTIVE_EDITION, MAPS, ROOT, PROPOSAL, STATUS, approved, edition_inputs, load_atlas, player_export, read
 
 
-DISCOVERY={"unverified","discovered","undiscovered","partially-explored"}
+DISCOVERY={"unverified","discovered","undiscovered","partially-explored","historically-known"}
 GEOMETRIES={"Point":0,"MultiPoint":1,"LineString":1,"MultiLineString":2,"Polygon":2,"MultiPolygon":3}
 
 
@@ -156,13 +156,19 @@ def validate(edition="year860-worldforge-v1"):
     else:
         from render_maps import suite
     directory=MAPS/"generated"
-    if edition.endswith("-v2"):
+    if not edition.endswith("-v1"):
         if __package__:
             from .validate_worldforge_v2 import validate_v2
         else:
             from validate_worldforge_v2 import validate_v2
         validate_v2(draft,shapes)
-        directory=directory/"v2"
+        directory=directory/edition.rsplit("-",1)[1]
+        if edition==ACTIVE_EDITION:
+            if __package__:
+                from .validate_worldforge_v21 import validate_v21
+            else:
+                from validate_worldforge_v21 import validate_v21
+            validate_v21(draft)
     for name,body in suite(edition).items():
         path=directory/f"{name}.svg"
         require(path.read_text()==body,f"Stale generated map {name}; rerun renderer")
@@ -176,6 +182,7 @@ if __name__=="__main__":
     try:
         print("V1",validate())
         print("V2",validate("year860-worldforge-v2"))
+        print("V2.1",validate(ACTIVE_EDITION))
     except Exception as error:
         print(f"Worldforge validation failed: {error}",file=sys.stderr)
         sys.exit(1)

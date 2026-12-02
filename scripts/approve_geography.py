@@ -2,7 +2,7 @@
 import argparse
 import json
 from pathlib import Path
-from worldforge import EDITIONS, MAPS, approved, check_dependencies, edition_inputs, load_atlas
+from worldforge import ACTIVE_EDITION, EDITIONS, MAPS, approved, check_dependencies, edition_inputs, load_atlas
 
 
 def main():
@@ -12,7 +12,7 @@ def main():
     parser.add_argument("--group",action="append",required=True)
     parser.add_argument("--revision",required=True)
     parser.add_argument("--approval-ref",help="Explicit player approval message or decision reference")
-    parser.add_argument("--edition",choices=EDITIONS,default="year860-worldforge-v2")
+    parser.add_argument("--edition",choices=EDITIONS,default=ACTIVE_EDITION)
     parser.add_argument("--reason",help="Review feedback for rejection or requested changes")
     args=parser.parse_args()
     data=load_atlas(True,edition=args.edition)
@@ -32,6 +32,9 @@ def main():
         args.approval_ref=args.approval_ref.strip()
         if not args.approval_ref:
             parser.error("Approval evidence cannot be empty")
+        if args.edition==ACTIVE_EDITION:
+            from validate_maps import validate
+            validate(args.edition)
     elif args.output.resolve().parent==(MAPS/"approvals").resolve():
         parser.error("Review feedback must be stored outside the applied approvals directory")
     if args.action in {"reject","request-changes"} and not (args.reason or "").strip():
