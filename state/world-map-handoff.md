@@ -21,3 +21,7 @@ The player reviewed and accepted Living Atlas v1.0. Project Worldforge’s initi
 Future expansion comes through campaign discoveries and authorized geographical proposals. Visual improvements are released as separately versioned cartographic editions.
 
 Use the [generated file index](../maps/generated/cartography/v1.0/asset-index.json) for the exact SVG and PNG. For an interactive reconstruction, retrieve one frame with `python scripts/export_chat_map.py --cartography --map FRAME` and apply its shared symbols, labels and layer order. Open the Ashvale inset when world-scale names are crowded. Continue using the live checkpoint and keep decoration separate from geography and Theron’s knowledge.
+
+## Year 861 played travel
+
+[Wandering travel observations](/entities/mechanics/year-861-travel-observations.md) record played connections and observed times. The [current checkpoint](checkpoint.json) is on a local track outside Silverbrook. Visited locations are searchable in the geographic directory, with unsurveyed coordinates left unknown. Worldforge V2.1 and the Living Atlas retain their existing surveyed layers.

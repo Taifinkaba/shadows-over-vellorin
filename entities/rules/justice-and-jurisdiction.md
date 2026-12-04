@@ -4,6 +4,7 @@ type: rules
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/justice-courts-prisons-design.md
 - archive/legacy-modules/world/04-4-government-law-and-justice.md
 - entities/mechanics/prisoner-custody.md
@@ -2245,3 +2246,7 @@ The schema block specifies fields, not current cases. Future approved events go 
 ## Phase 2 legal approval scope
 
 The original top-level PROPOSED process/taxonomy records remain a dated baseline. approved_legal_design now owns approved fictional procedures, offenses and conditional realm/business rules; it does not enact a historical statute or appoint a court. Existing authority/custody/evidence/finance records retain precedence and all actual event slots remain empty. No historical gap or judgment is filled. Facility design approval alone cannot satisfy the existing validate_transfer operational/authority checks.
+
+## Year 861 · Silverbrook roadside evidence
+
+- [Stolen Beekeeping Supplies](/entities/quests/wg-sb-861-101-001.md)

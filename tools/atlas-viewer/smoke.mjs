@@ -20,8 +20,8 @@ try {
   const errors=[];
   page.on("pageerror",error=>errors.push(error.message));
   await page.goto(base);
-  await page.waitForFunction(()=>document.querySelector("#checkpoint").textContent.includes("23:58"));
-  assert.match(await page.locator("#checkpoint").textContent(),/Ashvale Grand Arena/);
+  await page.waitForFunction(()=>document.querySelector("#checkpoint").textContent.includes("09:35"));
+  assert.match(await page.locator("#checkpoint").textContent(),/Eastern woodland track outside Silverbrook/);
   assert.equal(await page.locator("#draft").isChecked(),false);
   await page.locator("#theme").selectOption("sovereign");
   await page.waitForFunction(()=>getComputedStyle(document.querySelector("#map")).backgroundColor==="rgb(181, 202, 212)");

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -632,3 +633,24 @@ Ordinary discount is now40%. Preserve every listed established spell cost and fu
 ## Update — Year 848 Suncrest 4 Day 124, 01:45
 
 This expedition confirms Shadow Mantle16MP and Umbral Murmur9MP used for non-attacking Blackscale intimidation. Earlier369→400 recovery and those costs already yielded375MP. One Mental Probe on Corven cost13MP; resisted connection ended, surface thoughts only, no memory extraction/alteration. Then10 uninterrupted minutes of Assimilation II restored24 personal MP:375−13+24=386. Other historical expenditure details remain unknown; do not double-discount or infer free Rune Barrier casting from missing older logs.
+
+## Wandering-arc spell costs
+
+## Established spell and ability costs
+
+Preserve current canonical spell records.
+
+Relevant costs:
+
+- Ward Sense: 5 MP.
+- Air Sense: 5 MP.
+- Fresh Air: 7 MP.
+- Air Pressure Control: 25 MP.
+- Atmospheric Restoration: 55 MP.
+- Air Cushion: 9 MP.
+- Minor Restoration: 11 MP.
+- Rune Barrier: 9 MP.
+- Greater Rune Barrier: 28 MP.
+- Shadow Mantle: 16 MP.
+- Umbral Murmur: 9 MP.
+- Spatial Step: 9 MP, voluntarily unused for ordinary travel.

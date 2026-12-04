@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class FestivalFinanceTests(unittest.TestCase):
     def test_report_projects_actual_cash_and_receipts(self):
         report = financial_report(ROOT)
-        self.assertEqual(report['cash_position']['controlled']['amount_cp'], 55868800)
+        self.assertEqual(report['cash_position']['controlled']['amount_cp'], 55818800)
         self.assertIn('player-approved later endpoint', report['cash_position']['controlled']['status'])
         self.assertEqual(report['income_statement']['actual_received_revenue']['amount_cp'], 96697250)
         self.assertEqual(report['income_statement']['actual_paid_expenses']['amount_cp'], 123587250)

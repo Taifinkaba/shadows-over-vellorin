@@ -4,6 +4,7 @@ type: rules
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/dungeon-exploration-registry-design.md
 - entities/mechanics/shady-salvage.md
 - entities/mechanics/seven-bells-inventory.md
@@ -195,3 +196,10 @@ A site-related contract must resolve through contract-registry to its original i
   }
 }
 ```
+
+## Year 861 · Year 861 exploration limits
+
+- [`hollowfang`](/entities/locations/hollowfang.md)
+- [`sunken-bell-tower`](/entities/locations/sunken-bell-tower.md)
+- [`forgotten-tollhouse`](/entities/locations/forgotten-tollhouse.md)
+- [`lockhaven-abandoned-waterworks`](/entities/locations/lockhaven-abandoned-waterworks.md)

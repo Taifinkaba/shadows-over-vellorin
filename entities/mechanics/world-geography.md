@@ -4,6 +4,8 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days001-078-wandering-bard.md
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -955,7 +957,425 @@ The following single JSON block owns directory membership and containment edges.
       "kind": "unknown",
       "classification": "CONFIRMED CANON",
       "parents": []
+    },
+    {
+      "id": "willowbrook",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "briarford",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "alderwick",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "reedmere",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "lanterns-refuge",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lake-aldermere",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hawthorn",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "bramblehaven",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "whispering-woods",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "hollowfang",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "rivergate",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "sunken-bell-tower",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "forgotten-tollhouse",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "lockhaven",
+      "kind": "settlement",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "lockhaven-turning-wheel-inn",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-copperwheel-workshop",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-ink-timber-printing-house",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-quiet-oar-tavern",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-canal-gardens",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-southern-sluice",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-abandoned-waterworks",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-northern-mill-district",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-freight-docks",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lockhaven-eastern-maintenance-channel",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lockhaven",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-honeycomb-hearth-inn",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-honeyroot-gardens",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-eastern-woodland-trail",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-outlying-hive-gardens",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-ravine-rescue-site",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silverbrook-eastern-woodland-track",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "silverbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copper-kettle",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "willowbrook",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stone-tankard",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "briarford",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lake-aldermere",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "watchers-isle",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "lake-aldermere",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rootbound-passage",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "whispering-woods",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chamber-of-voices",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "rootbound-passage",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "door-of-remembrance",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "rootbound-passage",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivergate-abandoned-net-shed",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "rivergate",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year861-days001-078-wandering-bard.md"
+          ]
+        }
+      ]
     }
   ]
 }
 ```
+
+## Year 861 · Wandering geography
+
+- [`year-861-travel-observations`](/entities/mechanics/year-861-travel-observations.md)

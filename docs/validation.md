@@ -351,3 +351,7 @@ one gross reward and one commission per paid contract, plus itemized expenses.
 The separate academy ledger preserves the historical 10% window and accounts
 for the four contracts at the prospective 25% tithe. The validator recomputes
 the independent cash, allocations and per-student distributions.
+
+## Year 861 wandering-arc validation
+
+The Day 102 checkpoint is validated against the archived Year 860 close. The validator checks stat and reservoir continuity, current equipped Defense, public identity, captaincy, the unresolved roadside encounter, and the independent domestic, reserve and personal-purse reconciliations. Travel directory links marked `OBSERVED IN PLAY` support local containment without asserting a surveyed route or realm affiliation.

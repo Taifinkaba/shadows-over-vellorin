@@ -6132,6 +6132,1674 @@
       "tags": [
         "year860"
       ]
+    },
+    {
+      "id": "garrun-flintbeard",
+      "type": "characters",
+      "title": "Garrun Flintbeard",
+      "path": "entities/characters/garrun-flintbeard.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "veyla-thornroot",
+      "type": "characters",
+      "title": "Veyla Thornroot",
+      "path": "entities/characters/veyla-thornroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "fenn-quickwhistle",
+      "type": "characters",
+      "title": "Fenn Quickwhistle",
+      "path": "entities/characters/fenn-quickwhistle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "iselle-moonbrook",
+      "type": "characters",
+      "title": "Iselle Moonbrook",
+      "path": "entities/characters/iselle-moonbrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "elira-dawnpetal",
+      "type": "characters",
+      "title": "Elira Dawnpetal",
+      "path": "entities/characters/elira-dawnpetal.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "dagna-hearthbell",
+      "type": "characters",
+      "title": "Dagna Hearthbell",
+      "path": "entities/characters/dagna-hearthbell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "seraphine-mossveil",
+      "type": "characters",
+      "title": "Seraphine Mossveil",
+      "path": "entities/characters/seraphine-mossveil.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "tessa",
+      "type": "characters",
+      "title": "Tessa",
+      "path": "entities/characters/tessa.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "rhea-ironvale",
+      "type": "characters",
+      "title": "Rhea Ironvale",
+      "path": "entities/characters/rhea-ironvale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "brom-granitehide",
+      "type": "characters",
+      "title": "Brom Granitehide",
+      "path": "entities/characters/brom-granitehide.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "kaelen-swiftbranch",
+      "type": "characters",
+      "title": "Kaelen Swiftbranch",
+      "path": "entities/characters/kaelen-swiftbranch.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "nerissa-emberveil",
+      "type": "characters",
+      "title": "Nerissa Emberveil",
+      "path": "entities/characters/nerissa-emberveil.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "amara-softstep",
+      "type": "characters",
+      "title": "Amara Softstep",
+      "path": "entities/characters/amara-softstep.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "nolan-bellwick",
+      "type": "characters",
+      "title": "Nolan Bellwick",
+      "path": "entities/characters/nolan-bellwick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "mirelle-tidebrook",
+      "type": "characters",
+      "title": "Mirelle Tidebrook",
+      "path": "entities/characters/mirelle-tidebrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "haldren-keelwright",
+      "type": "characters",
+      "title": "Haldren Keelwright",
+      "path": "entities/characters/haldren-keelwright.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lysandra-reedfin",
+      "type": "characters",
+      "title": "Lysandra Reedfin",
+      "path": "entities/characters/lysandra-reedfin.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "corvin-ashfeather",
+      "type": "characters",
+      "title": "Corvin Ashfeather",
+      "path": "entities/characters/corvin-ashfeather.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hester-valegrain",
+      "type": "characters",
+      "title": "Hester Valegrain",
+      "path": "entities/characters/hester-valegrain.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "bressa-millstone",
+      "type": "characters",
+      "title": "Bressa Millstone",
+      "path": "entities/characters/bressa-millstone.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "tinkara-brasswick",
+      "type": "characters",
+      "title": "Tinkara Brasswick",
+      "path": "entities/characters/tinkara-brasswick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "osric-paperwell",
+      "type": "characters",
+      "title": "Osric Paperwell",
+      "path": "entities/characters/osric-paperwell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "mireya-willowmist",
+      "type": "characters",
+      "title": "Mireya Willowmist",
+      "path": "entities/characters/mireya-willowmist.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "sylwen-honeyroot",
+      "type": "characters",
+      "title": "Sylwen Honeyroot",
+      "path": "entities/characters/sylwen-honeyroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "crossroads-company",
+      "type": "factions",
+      "title": "Crossroads Company",
+      "path": "entities/factions/crossroads-company.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "iron-vultures",
+      "type": "factions",
+      "title": "Iron Vultures",
+      "path": "entities/factions/iron-vultures.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "darric-voss",
+      "type": "characters",
+      "title": "Darric Voss",
+      "path": "entities/characters/darric-voss.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "brugan-stonejaw",
+      "type": "characters",
+      "title": "Brugan Stonejaw",
+      "path": "entities/characters/brugan-stonejaw.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "selka-veyne",
+      "type": "characters",
+      "title": "Selka Veyne",
+      "path": "entities/characters/selka-veyne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "neris-blackthread",
+      "type": "characters",
+      "title": "Neris Blackthread",
+      "path": "entities/characters/neris-blackthread.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "bram",
+      "type": "characters",
+      "title": "Bram",
+      "path": "entities/characters/bram.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "nell",
+      "type": "characters",
+      "title": "Nell",
+      "path": "entities/characters/nell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hilda",
+      "type": "characters",
+      "title": "Hilda",
+      "path": "entities/characters/hilda.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "oswin",
+      "type": "characters",
+      "title": "Oswin",
+      "path": "entities/characters/oswin.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "rowenna",
+      "type": "characters",
+      "title": "Rowenna",
+      "path": "entities/characters/rowenna.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "cedric",
+      "type": "characters",
+      "title": "Cedric",
+      "path": "entities/characters/cedric.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "brakka",
+      "type": "characters",
+      "title": "Brakka",
+      "path": "entities/characters/brakka.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "tobias",
+      "type": "characters",
+      "title": "Tobias",
+      "path": "entities/characters/tobias.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "ilyan",
+      "type": "characters",
+      "title": "Ilyan",
+      "path": "entities/characters/ilyan.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "grommel",
+      "type": "characters",
+      "title": "Grommel",
+      "path": "entities/characters/grommel.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "edmund-quillbrook",
+      "type": "characters",
+      "title": "Edmund Quillbrook",
+      "path": "entities/characters/edmund-quillbrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "borin-stringwright",
+      "type": "characters",
+      "title": "Borin Stringwright",
+      "path": "entities/characters/borin-stringwright.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "vespera-amberveil",
+      "type": "characters",
+      "title": "Vespera Amberveil",
+      "path": "entities/characters/vespera-amberveil.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "merrick-copperwell",
+      "type": "characters",
+      "title": "Merrick Copperwell",
+      "path": "entities/characters/merrick-copperwell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "darrin-stoneweaver",
+      "type": "characters",
+      "title": "Darrin Stoneweaver",
+      "path": "entities/characters/darrin-stoneweaver.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "barrow",
+      "type": "creatures",
+      "title": "Barrow",
+      "path": "entities/creatures/barrow.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hollowfang-stalker",
+      "type": "creatures",
+      "title": "Hollowfang Stalker",
+      "path": "entities/creatures/hollowfang-stalker.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hollowfang-broodguard",
+      "type": "creatures",
+      "title": "Hollowfang Broodguard",
+      "path": "entities/creatures/hollowfang-broodguard.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "deepstone-burrower",
+      "type": "creatures",
+      "title": "Deepstone Burrower",
+      "path": "entities/creatures/deepstone-burrower.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "river-gnawer",
+      "type": "creatures",
+      "title": "River Gnawer",
+      "path": "entities/creatures/river-gnawer.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "marshback-crawler",
+      "type": "creatures",
+      "title": "Marshback Crawler",
+      "path": "entities/creatures/marshback-crawler.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "stoneback-scuttler",
+      "type": "creatures",
+      "title": "Stoneback Scuttler",
+      "path": "entities/creatures/stoneback-scuttler.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "thornback-boar",
+      "type": "creatures",
+      "title": "Thornback Boar",
+      "path": "entities/creatures/thornback-boar.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "ironclaw-crustacean",
+      "type": "creatures",
+      "title": "Ironclaw Crustacean",
+      "path": "entities/creatures/ironclaw-crustacean.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "canal-pincer",
+      "type": "creatures",
+      "title": "Canal Pincer",
+      "path": "entities/creatures/canal-pincer.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "greater-millborer",
+      "type": "creatures",
+      "title": "Greater Millborer",
+      "path": "entities/creatures/greater-millborer.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lesser-millborer",
+      "type": "creatures",
+      "title": "Lesser Millborer",
+      "path": "entities/creatures/lesser-millborer.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "brambleback-forager",
+      "type": "creatures",
+      "title": "Brambleback Forager",
+      "path": "entities/creatures/brambleback-forager.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "willowbrook",
+      "type": "locations",
+      "title": "Willowbrook",
+      "path": "entities/locations/willowbrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "briarford",
+      "type": "locations",
+      "title": "Briarford",
+      "path": "entities/locations/briarford.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "alderwick",
+      "type": "locations",
+      "title": "Alderwick",
+      "path": "entities/locations/alderwick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "reedmere",
+      "type": "locations",
+      "title": "Reedmere",
+      "path": "entities/locations/reedmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lanterns-refuge",
+      "type": "locations",
+      "title": "Lantern’s Refuge",
+      "path": "entities/locations/lanterns-refuge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hawthorn",
+      "type": "locations",
+      "title": "Hawthorn",
+      "path": "entities/locations/hawthorn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "bramblehaven",
+      "type": "locations",
+      "title": "Bramblehaven",
+      "path": "entities/locations/bramblehaven.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "whispering-woods",
+      "type": "locations",
+      "title": "Whispering Woods",
+      "path": "entities/locations/whispering-woods.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "hollowfang",
+      "type": "locations",
+      "title": "Hollowfang",
+      "path": "entities/locations/hollowfang.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "rivergate",
+      "type": "locations",
+      "title": "Rivergate",
+      "path": "entities/locations/rivergate.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "sunken-bell-tower",
+      "type": "locations",
+      "title": "Sunken Bell Tower",
+      "path": "entities/locations/sunken-bell-tower.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "forgotten-tollhouse",
+      "type": "locations",
+      "title": "Forgotten Tollhouse",
+      "path": "entities/locations/forgotten-tollhouse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven",
+      "type": "locations",
+      "title": "Lockhaven",
+      "path": "entities/locations/lockhaven.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-turning-wheel-inn",
+      "type": "locations",
+      "title": "Turning Wheel Inn",
+      "path": "entities/locations/lockhaven-turning-wheel-inn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-copperwheel-workshop",
+      "type": "locations",
+      "title": "Copperwheel Workshop",
+      "path": "entities/locations/lockhaven-copperwheel-workshop.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-ink-timber-printing-house",
+      "type": "locations",
+      "title": "Ink & Timber Printing House",
+      "path": "entities/locations/lockhaven-ink-timber-printing-house.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-quiet-oar-tavern",
+      "type": "locations",
+      "title": "Quiet Oar Tavern",
+      "path": "entities/locations/lockhaven-quiet-oar-tavern.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-canal-gardens",
+      "type": "locations",
+      "title": "Canal Gardens",
+      "path": "entities/locations/lockhaven-canal-gardens.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-southern-sluice",
+      "type": "locations",
+      "title": "Southern Sluice",
+      "path": "entities/locations/lockhaven-southern-sluice.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-abandoned-waterworks",
+      "type": "locations",
+      "title": "Abandoned Waterworks",
+      "path": "entities/locations/lockhaven-abandoned-waterworks.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-northern-mill-district",
+      "type": "locations",
+      "title": "Northern Mill District",
+      "path": "entities/locations/lockhaven-northern-mill-district.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-freight-docks",
+      "type": "locations",
+      "title": "Freight Docks",
+      "path": "entities/locations/lockhaven-freight-docks.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lockhaven-eastern-maintenance-channel",
+      "type": "locations",
+      "title": "Eastern Maintenance Channel",
+      "path": "entities/locations/lockhaven-eastern-maintenance-channel.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-honeycomb-hearth-inn",
+      "type": "locations",
+      "title": "Honeycomb Hearth Inn",
+      "path": "entities/locations/silverbrook-honeycomb-hearth-inn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-honeyroot-gardens",
+      "type": "locations",
+      "title": "Honeyroot Gardens",
+      "path": "entities/locations/silverbrook-honeyroot-gardens.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-eastern-woodland-trail",
+      "type": "locations",
+      "title": "Eastern Woodland Trail",
+      "path": "entities/locations/silverbrook-eastern-woodland-trail.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-outlying-hive-gardens",
+      "type": "locations",
+      "title": "Outlying Hive Gardens",
+      "path": "entities/locations/silverbrook-outlying-hive-gardens.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-ravine-rescue-site",
+      "type": "locations",
+      "title": "Ravine Rescue Site",
+      "path": "entities/locations/silverbrook-ravine-rescue-site.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "silverbrook-eastern-woodland-track",
+      "type": "locations",
+      "title": "Eastern Woodland Track",
+      "path": "entities/locations/silverbrook-eastern-woodland-track.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "copper-kettle",
+      "type": "locations",
+      "title": "Copper Kettle",
+      "path": "entities/locations/copper-kettle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "stone-tankard",
+      "type": "locations",
+      "title": "Stone Tankard",
+      "path": "entities/locations/stone-tankard.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "year-861-travel-observations",
+      "type": "mechanics",
+      "title": "Year 861 travel observations",
+      "path": "entities/mechanics/year-861-travel-observations.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "darker-world-simulation",
+      "type": "rules",
+      "title": "Darker World Simulation",
+      "path": "entities/rules/darker-world-simulation.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "road-encounter-system",
+      "type": "rules",
+      "title": "Road Encounter System",
+      "path": "entities/rules/road-encounter-system.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "black-guild-classification",
+      "type": "rules",
+      "title": "Black Guild Classification",
+      "path": "entities/rules/black-guild-classification.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "campaign-npc-independence",
+      "type": "rules",
+      "title": "Campaign NPC Independence",
+      "path": "entities/rules/campaign-npc-independence.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "guild-contract-risks",
+      "type": "rules",
+      "title": "Guild Contract Risks",
+      "path": "entities/rules/guild-contract-risks.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "campaign-faction-clocks",
+      "type": "rules",
+      "title": "Campaign Faction Clocks",
+      "path": "entities/rules/campaign-faction-clocks.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "combat-consequences",
+      "type": "rules",
+      "title": "Combat Consequences",
+      "path": "entities/rules/combat-consequences.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "concurrent-operations",
+      "type": "rules",
+      "title": "Concurrent Operations",
+      "path": "entities/rules/concurrent-operations.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "year-861-wandering-funds",
+      "type": "mechanics",
+      "title": "Year 861 wandering funds",
+      "path": "entities/mechanics/year-861-wandering-funds.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "traveling-botanical-collection",
+      "type": "mechanics",
+      "title": "Traveling Botanical Collection",
+      "path": "entities/mechanics/traveling-botanical-collection.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "duskiel-music-registry",
+      "type": "mechanics",
+      "title": "Duskiel Music Registry",
+      "path": "entities/mechanics/duskiel-music-registry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wandering-instruments-and-equipment",
+      "type": "items",
+      "title": "Wandering Instruments and Equipment",
+      "path": "entities/items/wandering-instruments-and-equipment.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "songs-along-the-road",
+      "type": "mechanics",
+      "title": "Songs Along the Road",
+      "path": "entities/mechanics/songs-along-the-road.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "a-wanderers-guide-to-the-continent",
+      "type": "mechanics",
+      "title": "A Wanderer's Guide to the Continent",
+      "path": "entities/mechanics/a-wanderers-guide-to-the-continent.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "friends-of-lanterns-refuge",
+      "type": "mechanics",
+      "title": "Friends of Lantern's Refuge",
+      "path": "entities/mechanics/friends-of-lanterns-refuge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "crowns-coins-crooked-kings",
+      "type": "mechanics",
+      "title": "Crowns, Coins & Crooked Kings",
+      "path": "entities/mechanics/crowns-coins-crooked-kings.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "copperwheel-musical-instruments",
+      "type": "mechanics",
+      "title": "Copperwheel Musical Instruments",
+      "path": "entities/mechanics/copperwheel-musical-instruments.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "the-wandering-tankard",
+      "type": "quests",
+      "title": "The Wandering Tankard",
+      "path": "entities/quests/the-wandering-tankard.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-rg-861-064-001",
+      "type": "quests",
+      "title": "Sunken Bell Tower",
+      "path": "entities/quests/wg-rg-861-064-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-rg-861-074-001",
+      "type": "quests",
+      "title": "Forgotten Tollhouse",
+      "path": "entities/quests/wg-rg-861-074-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-rg-861-076-001",
+      "type": "quests",
+      "title": "Damaged Fishing Equipment",
+      "path": "entities/quests/wg-rg-861-076-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-rg-861-076-002",
+      "type": "quests",
+      "title": "Merchant Escort to Lockhaven",
+      "path": "entities/quests/wg-rg-861-076-002.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-lh-861-081-001",
+      "type": "quests",
+      "title": "Abandoned Waterworks Survey",
+      "path": "entities/quests/wg-lh-861-081-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-lh-861-084-001",
+      "type": "quests",
+      "title": "Missing Canal Barge",
+      "path": "entities/quests/wg-lh-861-084-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-lh-861-086-001",
+      "type": "quests",
+      "title": "Creatures Beneath the Mill",
+      "path": "entities/quests/wg-lh-861-086-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-lh-861-089-001",
+      "type": "quests",
+      "title": "Canal Freight Escort",
+      "path": "entities/quests/wg-lh-861-089-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-lh-861-092-001",
+      "type": "quests",
+      "title": "Merchant Escort to Silverbrook",
+      "path": "entities/quests/wg-lh-861-092-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-sb-861-097-001",
+      "type": "quests",
+      "title": "Trouble Among the Hives",
+      "path": "entities/quests/wg-sb-861-097-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-sb-861-099-001",
+      "type": "quests",
+      "title": "The Missing Gatherer",
+      "path": "entities/quests/wg-sb-861-099-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "wg-sb-861-101-001",
+      "type": "quests",
+      "title": "Stolen Beekeeping Supplies",
+      "path": "entities/quests/wg-sb-861-101-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "abandoned-net-shed",
+      "type": "quests",
+      "title": "Abandoned Net Shed",
+      "path": "entities/quests/abandoned-net-shed.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "missing-cargo-crate",
+      "type": "quests",
+      "title": "Missing Cargo Crate",
+      "path": "entities/quests/missing-cargo-crate.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "trouble-in-the-reedbeds",
+      "type": "quests",
+      "title": "Trouble in the Reedbeds",
+      "path": "entities/quests/trouble-in-the-reedbeds.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "marna-reedwhistle",
+      "type": "characters",
+      "title": "Marna Reedwhistle",
+      "path": "entities/characters/marna-reedwhistle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "orrik-deepwater",
+      "type": "characters",
+      "title": "Orrik Deepwater",
+      "path": "entities/characters/orrik-deepwater.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "astrid-timberhall",
+      "type": "characters",
+      "title": "Astrid Timberhall",
+      "path": "entities/characters/astrid-timberhall.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "pippa-cogwhistle",
+      "type": "characters",
+      "title": "Pippa Cogwhistle",
+      "path": "entities/characters/pippa-cogwhistle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "maelis-inkweaver",
+      "type": "characters",
+      "title": "Maelis Inkweaver",
+      "path": "entities/characters/maelis-inkweaver.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "thoren-oakhand",
+      "type": "characters",
+      "title": "Thoren Oakhand",
+      "path": "entities/characters/thoren-oakhand.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "elspeth-bramblehaven",
+      "type": "characters",
+      "title": "Elspeth",
+      "path": "entities/characters/elspeth-bramblehaven.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "vareth",
+      "type": "characters",
+      "title": "Vareth",
+      "path": "entities/characters/vareth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "elyra",
+      "type": "characters",
+      "title": "Elyra",
+      "path": "entities/characters/elyra.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "korran",
+      "type": "characters",
+      "title": "Korran",
+      "path": "entities/characters/korran.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "lake-aldermere",
+      "type": "locations",
+      "title": "Lake Aldermere",
+      "path": "entities/locations/lake-aldermere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "watchers-isle",
+      "type": "locations",
+      "title": "Watcher’s Isle",
+      "path": "entities/locations/watchers-isle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "rootbound-passage",
+      "type": "locations",
+      "title": "Rootbound Passage",
+      "path": "entities/locations/rootbound-passage.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "chamber-of-voices",
+      "type": "locations",
+      "title": "Chamber of Voices",
+      "path": "entities/locations/chamber-of-voices.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "door-of-remembrance",
+      "type": "locations",
+      "title": "Door of Remembrance",
+      "path": "entities/locations/door-of-remembrance.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
+    },
+    {
+      "id": "rivergate-abandoned-net-shed",
+      "type": "locations",
+      "title": "Abandoned Net Shed",
+      "path": "entities/locations/rivergate-abandoned-net-shed.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year861",
+        "wandering-bard"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

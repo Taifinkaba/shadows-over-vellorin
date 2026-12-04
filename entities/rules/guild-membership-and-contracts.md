@@ -4,6 +4,7 @@ type: rules
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/guild-concord-contracts-design.md
 - entities/factions/wayfarers-guild.md
 - entities/factions/dragon-slayer-academy.md
@@ -240,3 +241,7 @@ Public lookup views contain ordinary services and proposals only. No hidden moti
 ## Phase 2 professional approval scope
 
 approved_professional_rules adds prospective professional rules and dues, without altering original rank owners, licenses, membership records or contracts. Traveling membership is not combat rank. Association design classes are not actual registration, suspension or banning decisions. Actual future agreements need willing parties, competence, lawful scope, finite resources and original contract/finance owners. All new event slots are empty.
+
+## Year 861 · Contract risk and rank
+
+- [`guild-contract-risks`](/entities/rules/guild-contract-risks.md)

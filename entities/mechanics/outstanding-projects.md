@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -295,3 +296,11 @@ Latest expedition report supersedes earlier pending states where explicit: Astra
 ## Year 853 session
 
 The [Sovereign Thought Acceleration](sovereign-thought-acceleration.md) research is accepted for investigation. Anti-aging and Vital Continuity remain incomplete. Eclipse Sovereigns regulator refinements remain pending; the current configuration and relationship to the original blades require reconciliation. See the [verification queue](../../state/open-verifications.md).
+
+## Year 861 · Day 305 review
+
+- `the-wandering-tankard`
+
+## Scheduled Day 305 review
+
+[The Wandering Tankard](/entities/quests/the-wandering-tankard.md). Review scheduled for Year 861 Day 305. Purchases, permit adoption and financial commitments require later authorization.

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -433,3 +434,27 @@ Standing rule now **Spirit Mana Assimilation II:24 personal MP per uninterrupted
 ## Year-end tournament and chamber practice
 
 Theron used Raze and Aegis to study observed patterns and simulate possible counters before bouts. Analysis is finite and fallible, and defense follows existing mechanics. Caelrix remains independent at bond 5/5. The Nexus remains finite at 156/180 MP. The Time Chamber and constructs grant no free casting, mana or unrestricted temporal control.
+
+## Wandering-arc ability readings
+
+Chronos Eye 5/5:
+
+Activation 120 MP plus 20 MP per active second.
+
+Ten-minute cooldown.
+
+Maximum established foresight horizon thirty seconds and twenty branches.
+
+Do not make it omniscient.
+
+Sovereign Thought Acceleration 5/5:
+
+Sixfold acceleration, 40 MP, ten-minute cooldown.
+
+Sovereign Passive Mana Assimilation 5/5:
+
+Up to 54 personal MP per actual eligible second, constrained by missing capacity and environmental availability.
+
+Do not refill independent device reservoirs, companions or stored items through this passive.
+
+Preserve established Life Steal, assimilation, celestial physiology, transformation and spell limitations.

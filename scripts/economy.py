@@ -224,7 +224,7 @@ def validate_economy(root, records, require, repository_file, unique_json):
 def financial_report(root):
     ledger_ref='state/finance-ledger.json'
     ledger=json.loads((root/ledger_ref).read_text())
-    if type(ledger.get('schema_version')) is int and ledger['schema_version'] in (3,4,5,6,7,8,9,10,11,12,13,14):
+    if type(ledger.get('schema_version')) is int and ledger['schema_version'] in (3,4,5,6,7,8,9,10,11,12,13,14,15):
         historical_ref=ledger['historical_day156_ref']
         historical=json.loads((root/historical_ref).read_text())
         result=_legacy_financial_report(root,historical,historical_ref)
@@ -233,7 +233,7 @@ def financial_report(root):
         stamp=' '.join(filter(None, (ledger['as_of']['date'], ledger['as_of']['time'])))
         def current(v,pointer,status):return amount(v,ledger_ref+'#'+pointer,'Controlled funds; current subaccount ownership requires verified funding evidence',status,None if provisional else stamp)
         old_accounts=result['cash_position']['accounts'];c=ledger['controlled_cash'];m=ledger['commitments']
-        later_endpoint = ledger['schema_version'] in (6,7,8,9,10,11,12,13,14)
+        later_endpoint = ledger['schema_version'] in (6,7,8,9,10,11,12,13,14,15)
         provisional = ledger.get('endpoint', {}).get('classification') == 'PROVISIONAL PLAYED ENDPOINT'
         working_treasury = ledger.get('endpoint', {}).get('classification') == 'PLAYER-CORRECTED WORKING TREASURY'
         cash_status = ('player-corrected controlled working funds' if working_treasury else
@@ -254,7 +254,23 @@ def financial_report(root):
         result['reconciliation']={'endpoint':ledger['endpoint'],('reconciled_endpoint_bridge' if ledger['schema_version'] in (4,5) else 'unexplained_endpoint_bridge'):ledger['bridge'],'actual_transaction_count':len(ledger['transactions']),'current_cash':current(c['total_cp'],'/controlled_cash/total_cp',cash_status),'qualification':'Bridge is a disclosure, not an event, expense or account assignment; historical arc remains unchanged.'}
         if working_treasury:
             result['reconciliation']['working_funds_comparison'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
-        if ledger['schema_version'] in (12,13,14):
+        if ledger['schema_version'] == 15:
+            result['reconciliation']['year861_domestic_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
+            result['reconciliation']['qualification'] = ledger['qualification']
+            position = result['cash_position']
+            position['committed_unpaid'] = current(
+                ledger['year860_domestic_allocations_cp']['healing_springs_commitment'],
+                '/year860_domestic_allocations_cp/healing_springs_commitment',
+                'Standing Healing Springs commitment; no later settlement verified')
+            position['uncommitted'] = amount(
+                None, ledger_ref+'#/controlled_cash/allocation_status', 'Ashvale domestic',
+                'Internal withdrawal allocation unverified')
+            for ident in ('earned-personal-purse', 'original-emergency-reserve'):
+                position[ident] = amount(
+                    ledger['wandering_accounts'][ident]['balance_cp'],
+                    ledger_ref+'#/wandering_accounts/'+ident+'/balance_cp', 'Duskiel',
+                    'Independent of domestic treasury and company property', stamp)
+        elif ledger['schema_version'] in (12,13,14):
             window = 'year860' if ledger['schema_version'] in (13,14) else 'year859'
             result['reconciliation'][window+'_domestic_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
             result['reconciliation']['qualification'] = ledger['qualification']
@@ -276,7 +292,7 @@ def financial_report(root):
         elif ledger['schema_version'] in (8,9,10):
             result['reconciliation']['year853_cash_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
             result['reconciliation']['qualification'] = 'Bridge summarizes Year 853 postings. Historical cash gaps retain their original treatment.'
-        if ledger['schema_version'] in (7,8,9,10,11,12,13,14):
+        if ledger['schema_version'] in (7,8,9,10,11,12,13,14,15):
             result['reconciliation']['historical_suncrest262_ref'] = ledger['historical_suncrest262_ref']
             result['five_part_completed_projects'] = ledger['completed_projects']
         if later_endpoint:

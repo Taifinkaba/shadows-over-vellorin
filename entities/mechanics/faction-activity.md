@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/npc-autonomy-framework-maintenance.md
 - state/checkpoint.json
 - entities/mechanics/outstanding-projects.md
@@ -95,3 +96,9 @@ Do not copy concealed leadership, undiscovered criminal operations, intentions, 
   "automatic_activity": false
 }
 ```
+
+## Year 861 · Darker-world simulation
+
+- [`darker-world-simulation`](/entities/rules/darker-world-simulation.md)
+- [`campaign-faction-clocks`](/entities/rules/campaign-faction-clocks.md)
+- [`black-guild-classification`](/entities/rules/black-guild-classification.md)

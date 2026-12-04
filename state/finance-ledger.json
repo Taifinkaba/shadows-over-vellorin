@@ -1,15 +1,15 @@
 {
-  "schema_version": 14,
+  "schema_version": 15,
   "as_of": {
-    "date": "Year 860 Day 365",
-    "annual_day": 365,
+    "date": "Year 861 Day 102",
+    "annual_day": 102,
     "season": null,
-    "time": "23:58",
-    "location": "Ashvale Grand Arena, Theron's Commercial Estate",
+    "time": "09:35",
+    "location": "Eastern woodland track outside Silverbrook",
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year860-day365-eternal-legacy.md",
-  "qualification": "Authorized milestones do not establish transaction-level evidence for the unitemized remainder.",
+  "source": "changes/chronicles/year861-days079-102-wandering-bard.md",
+  "qualification": "Domestic cash reflects the recorded departure withdrawal. Earlier internal allocations and unitemized purse activity retain their historical qualifications.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,21 +18,21 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 860 Day 365",
-      "annual_day": 365,
+      "date": "Year 861 Day 102",
+      "annual_day": 102,
       "season": null,
-      "time": "23:58",
-      "location": "Ashvale Grand Arena, Theron's Commercial Estate",
+      "time": "09:35",
+      "location": "Eastern woodland track outside Silverbrook",
       "session_status": "ENDED"
     },
-    "total_cp": 55868800,
-    "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
+    "total_cp": 55818800,
+    "source_ref": "changes/chronicles/year861-days079-102-wandering-bard.md",
     "classification": "PLAYER-APPROVED PLAYED ENDPOINT"
   },
   "bridge": {
-    "opening_cp": 65505300,
-    "closing_cp": 55868800,
-    "net_change_cp": -9636500
+    "opening_cp": 55868800,
+    "closing_cp": 55818800,
+    "net_change_cp": -50000
   },
   "account_verifications": [],
   "transactions": [
@@ -4054,12 +4054,25 @@
       "account_id": null,
       "advance": false,
       "source_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+    },
+    {
+      "id": "year861-departure-withdrawal",
+      "event": "Wandering departure",
+      "amount_cp": 50000,
+      "cash_effect_cp": -50000,
+      "direction": "outflow",
+      "kind": "transfer",
+      "status": "transferred",
+      "date": "Year 861 Day 1",
+      "account_id": null,
+      "source_ref": "changes/chronicles/year861-days001-078-wandering-bard.md",
+      "destination_account_id": "original-emergency-reserve"
     }
   ],
   "controlled_cash": {
-    "total_cp": 55868800,
+    "total_cp": 55818800,
     "accounts": [],
-    "allocation_status": "Player-approved closing allocation; earlier subaccounts unverified."
+    "allocation_status": "Domestic endpoint after withdrawal. Internal debit allocation unverified."
   },
   "commitments": {
     "expansion_committed_cp": 37700000,
@@ -4223,7 +4236,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year860-day60-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year860-day365-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -4446,5 +4459,132 @@
     "year860-celestial-ark-final-payment",
     "year860-farewell-supplies"
   ],
-  "year860_unitemized_pre_settlement_change_cp": -34615000
+  "year860_unitemized_pre_settlement_change_cp": -34615000,
+  "wandering_accounts": {
+    "original-emergency-reserve": {
+      "opening_transfer_cp": 50000,
+      "balance_cp": 42420,
+      "requires_player_authorization": true,
+      "purchases_cp": {
+        "barrow": 6000,
+        "tack": 500,
+        "rations": 350,
+        "feed": 210,
+        "wolf-mask": 40,
+        "hooded-cowl": 80,
+        "guitar": 400
+      }
+    },
+    "earned-personal-purse": {
+      "balance_cp": 11291,
+      "period_end_anchors_cp": {
+        "15/16": 651,
+        "36": 2981,
+        "44": 4941,
+        "47": 5671,
+        "48/49": 5781,
+        "53": 6101,
+        "56": 6541,
+        "57": 6691,
+        "62": 7531,
+        "64": 6901,
+        "65": 7001,
+        "66": 7101,
+        "67": 7401,
+        "68": 7331,
+        "69": 7511,
+        "70": 7691,
+        "72": 8141,
+        "73": 8311,
+        "74": 8151,
+        "75": 8401,
+        "76": 8471,
+        "78": 8851,
+        "80": 9151,
+        "83": 9811,
+        "85": 9251,
+        "88": 9751,
+        "91": 9751,
+        "95": 10271,
+        "97": 10601,
+        "100": 11161,
+        "102": 11291
+      },
+      "period_activity": {
+        "79–80": {
+          "income_cp": 720,
+          "expenses_cp": 420
+        },
+        "81–83": {
+          "income_cp": 980,
+          "expenses_cp": 320
+        },
+        "84–85": {
+          "income_cp": 850,
+          "expenses_cp": 1410
+        },
+        "86–88": {
+          "income_cp": 1180,
+          "expenses_cp": 680
+        },
+        "89–91": {
+          "income_cp": 710,
+          "expenses_cp": 710
+        },
+        "92–95": {
+          "income_cp": 800,
+          "expenses_cp": 280
+        },
+        "96–97": {
+          "income_cp": 600,
+          "expenses_cp": 270
+        },
+        "98–100": {
+          "income_cp": 970,
+          "expenses_cp": 410
+        },
+        "101–102": {
+          "income_cp": 320,
+          "expenses_cp": 190
+        }
+      },
+      "day_101_102_detail_cp": {
+        "hair-comb-sale": 80,
+        "crafting-wood": -30,
+        "performance": 240,
+        "reservoir-materials": -60,
+        "accommodation": -100
+      }
+    },
+    "independent-holdings": {
+      "crossroads-company": {
+        "cash_cp": null,
+        "active_sponsor_deposit_cp": 800,
+        "personal_cash": false
+      },
+      "songs-along-the-road": {
+        "last_reported_cash_cp": 4660,
+        "production_obligation_cp": 360
+      },
+      "a-wanderers-guide-to-the-continent": {
+        "last_reported_gross_cp": 2850,
+        "disbursed": false
+      },
+      "friends-of-lanterns-refuge": {
+        "restricted_fund_cp": 2100
+      },
+      "crowns-coins-crooked-kings": {
+        "report_day": 96,
+        "cash_cp": 2860,
+        "debt_cp": 0
+      },
+      "copperwheel-musical-instruments": {
+        "report_day": 96,
+        "duskiel_undisbursed_royalty_cp": 180
+      },
+      "dsi": {
+        "ledger_ref": "state/dsi-finance-ledger.json"
+      }
+    }
+  }
 }

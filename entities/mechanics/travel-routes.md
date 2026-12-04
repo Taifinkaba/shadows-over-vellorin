@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/world-geography-travel-design.md
 - archive/legacy-modules/codex/04-system-4-geography-travel-atlas.md
@@ -85,3 +86,7 @@ Routing only: follow each ID through index.json. Road entities are the sole owne
   ]
 }
 ```
+
+## Year 861 · Played route observations
+
+- [`year-861-travel-observations`](/entities/mechanics/year-861-travel-observations.md)

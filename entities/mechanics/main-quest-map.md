@@ -142,6 +142,86 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "year860-continuing-investigations",
       "source_ref": "entities/quests/year860-continuing-investigations.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "the-wandering-tankard",
+      "source_ref": "entities/quests/the-wandering-tankard.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-rg-861-064-001",
+      "source_ref": "entities/quests/wg-rg-861-064-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-rg-861-074-001",
+      "source_ref": "entities/quests/wg-rg-861-074-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-rg-861-076-001",
+      "source_ref": "entities/quests/wg-rg-861-076-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-rg-861-076-002",
+      "source_ref": "entities/quests/wg-rg-861-076-002.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-lh-861-081-001",
+      "source_ref": "entities/quests/wg-lh-861-081-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-lh-861-084-001",
+      "source_ref": "entities/quests/wg-lh-861-084-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-lh-861-086-001",
+      "source_ref": "entities/quests/wg-lh-861-086-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-lh-861-089-001",
+      "source_ref": "entities/quests/wg-lh-861-089-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-lh-861-092-001",
+      "source_ref": "entities/quests/wg-lh-861-092-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-sb-861-097-001",
+      "source_ref": "entities/quests/wg-sb-861-097-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-sb-861-099-001",
+      "source_ref": "entities/quests/wg-sb-861-099-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-sb-861-101-001",
+      "source_ref": "entities/quests/wg-sb-861-101-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "abandoned-net-shed",
+      "source_ref": "entities/quests/abandoned-net-shed.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "missing-cargo-crate",
+      "source_ref": "entities/quests/missing-cargo-crate.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "trouble-in-the-reedbeds",
+      "source_ref": "entities/quests/trouble-in-the-reedbeds.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",
