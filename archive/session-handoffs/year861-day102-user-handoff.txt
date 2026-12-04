@@ -1,0 +1,2638 @@
+# SHADOWS OVER VELLORIN
+# CODEX IMPLEMENTATION — THE WANDERING BARD
+## Year 861, Days 1–102
+
+---
+
+## 1. Implementation objective
+
+Update the existing Shadows Over Vellorin repository to incorporate the complete played Year 861 wandering bard arc through Day 102, 9:35 AM.
+
+Repository:
+https://github.com/Taifinkaba/shadows-over-vellorin
+
+The current repository checkpoint remains Year 860, Day 365, 23:58, at the Ashvale Grand Arena.
+
+The new checkpoint supersedes that endpoint without deleting or rewriting its historical record.
+
+Do not advance gameplay. Do not resolve the current confrontation. Do not generate new faction activity, encounters, rewards, purchases, relationships or discoveries during implementation.
+
+### Required initial reading
+
+- AGENTS.md
+- index.json
+- state/checkpoint.json
+- state/next-chat-handoff.md
+- state/open-verifications.md
+- state/finance-ledger.json
+- state/world-map-handoff.md
+- state/worldforge-status.json
+- docs/narration-format.md
+- changes/chronicles/year860-day365-eternal-legacy.md
+- entities/mechanics/theron-skills.md
+- entities/mechanics/theron-abilities.md
+- entities/mechanics/theron-spells.md
+- entities/mechanics/party-finances.md
+- entities/mechanics/economy-accounting.md
+- entities/mechanics/outstanding-projects.md
+- entities/mechanics/contract-registry.md
+- entities/mechanics/guild-network.md
+- entities/mechanics/faction-activity.md
+- entities/mechanics/illicit-commerce-design.md
+- entities/rules/npc-autonomy-and-time.md
+- entities/rules/travel-procedure.md
+- entities/rules/guild-membership-and-contracts.md
+- entities/rules/justice-and-jurisdiction.md
+- entities/rules/dungeon-exploration.md
+- entities/mechanics/world-geography.md
+- entities/mechanics/travel-routes.md
+- archive/legacy-modules/codex/03-system-3-quests-consequences-faction-clocks.md
+
+Retrieve other original entity owners as needed.
+
+Use established repository schemas, naming conventions, validation procedures and source ownership. Extend existing authoritative records rather than creating competing ledgers, registries or checkpoints.
+
+This handoff distinguishes played events, approved new rules, proposed designs and unresolved matters.
+
+---
+
+# 2. NEW CURRENT CHECKPOINT
+
+| Field | Value |
+|---|---|
+| Year | 861 |
+| Annual day | 102 |
+| Time | 09:35 |
+| Location | Eastern woodland track outside Silverbrook |
+| Status | ENDED |
+| Resume state | Active hostile confrontation |
+| Active contract | WG-SB-861-101-001 |
+| Active party | Crossroads Company |
+| Party captain | Garrun Flintbeard |
+| Public player identity | Duskiel |
+| True player identity | Theron Ashvale / Blackscale |
+| Next action | Await player choice |
+
+Five armed individuals have confronted the party while the company is investigating missing beekeeping supplies and assisting an injured courier.
+
+The group demanded thirteen gold: two gold per person for six travelers and one gold for Barrow.
+
+A claimed Wayfarers credential is visible on one offender but has not been authenticated.
+
+The hostile leader has drawn his sword and ordered Duskiel to surrender his weapon.
+
+Garrun has raised his shield and instructed Veyla to stand beside him, Elira to protect the courier and Iselle to prepare.
+
+Fenn has drawn his bow.
+
+Duskiel has not drawn his sword.
+
+No combat round, attack, surrender, arrest or payment has occurred.
+
+---
+
+# 3. PLAYER CHARACTER CONTINUITY
+
+## Theron Ashvale
+
+- Elf male.
+- Age 25, preserved.
+- Height 5 feet 5 inches.
+- Weight 400 pounds.
+- Heavyset.
+- True general level 16.
+- True adventurer rank S+.
+- Public adventurer rank E.
+- Public identity Duskiel.
+- Blackscale identity concealed.
+- Not a Dragon Slayer.
+- False Dragon and established celestial transformations remain separate from Dragon Slayer mechanics.
+
+| Resource | Current |
+|---|---:|
+| HP | 5,426/5,426 |
+| Personal MP | 7,180/7,180 |
+| Base DEF | 52 |
+| Currently equipped DEF | 52 |
+| STR | 33 |
+| DEX | 33 |
+| CON | 38 |
+| INT | 33 |
+| WIS | 30 |
+| CHA | 21 |
+| Unspent attribute points | 0 |
+
+Preserve outstanding Level 13 and Level 16 reward reconciliations. Do not issue unsupported rewards.
+
+## Wandering identity and restrictions
+
+Theron voluntarily departed his former lifestyle to travel without a predetermined destination.
+
+He uses ordinary clothing, a hooded cowl, a wolf mask with a hinged mouth section, a mundane sword and musical instruments.
+
+He suppresses his mana presence using existing concealment mastery.
+
+No Spatial Step or personal flight for ordinary travel during this arc.
+
+Preserve actual magical abilities. Concealment is a player lifestyle choice, not a reduction of power.
+
+He travels using ordinary roads, horses, wagons, ferries and ships.
+
+## Equipment custody
+
+Do not treat the following as currently equipped or carried in ordinary public inventory:
+
+- Nexus XIX.
+- Sovereign Eclipse IV.
+- Black and White Runeblades IX.
+- Blackscale Sovereign Regalia IX.
+- Former Blackscale mask.
+- Former S+ Guild identification.
+
+The equipment left behind remains protected through its existing ownership and custody records.
+
+Preserve the established separate reservoirs and former equipped DEF contributions. Do not merge stored item mana into personal mana.
+
+Infinite Vault V retains its established capacity and independent 40,000 MP reservoir. Current occupancy must not be invented. Living plants are maintained in real cultivation containers, not stored in the Vault.
+
+## Inner Sanctuary
+
+Raze and Aegis retain established capabilities, personalities and autonomous operation.
+
+They have private mental spaces, training facilities and observational access according to the established Inner Sanctuary arrangement.
+
+They should not interrupt every ordinary social interaction with commentary.
+
+No independent body control. Emergency warnings and established protective intervention remain available when justified.
+
+Caelrix and other bonded spirits retain their previously established statuses. Their independent choices following Theron's offer of freedom require actual evidence.
+
+---
+
+# 4. PERMANENT GAME RULES — APPROVED CHANGES
+
+## 4.1 Darker world simulation
+
+Effective Year 861, Day 101.
+
+The player explicitly approved the following settings:
+
+| Simulation dimension | Intensity |
+|---|---:|
+| Road danger | 3/5 |
+| Criminal organizations | 4/5 |
+| Corruption and betrayal | 3/5 |
+| NPC independence | 5/5 |
+| Combat difficulty | 3/5 |
+| Dark subject matter | 3/5 |
+| Consequences and persistence | 4/5 |
+
+These are persistent campaign configuration values.
+
+They must survive session transitions and future GPT handoffs.
+
+The settings govern pacing and simulation emphasis, not arbitrary numerical changes to existing character statistics.
+
+The world must include ordinary unpleasant people, hostile adventurers, rival organizations, corrupt officials, criminal schemes, dangerous roads and meaningful consequences.
+
+Do not make every encounter friendly, every employer honest or every contract successful.
+
+Maintain peaceful moments, music, romance, craftsmanship, ordinary life and beneficial encounters alongside darker developments.
+
+Do not artificially weaken Theron or inflate all enemies to his true power level.
+
+No retroactive crimes or fabricated historical suffering.
+
+## 4.2 Road encounter system
+
+Approved d20 encounter table:
+
+| Adjusted roll | Encounter |
+|---|---|
+| 1–2 | Severe hostile encounter |
+| 3–5 | Bandits, hostile adventurers or criminal activity |
+| 6–8 | Dangerous creatures |
+| 9–11 | Suspicious travelers or environmental hazards |
+| 12–14 | Merchants, refugees or ordinary travelers |
+| 15–17 | Uneventful travel |
+| 18–19 | Beneficial discovery |
+| 20 | Rare opportunity or unusual encounter |
+
+Regional modifiers:
+
+| Regional condition | Modifier |
+|---|---:|
+| Protected city roads | +4 |
+| Regularly patrolled trade roads | +2 |
+| Ordinary countryside | 0 |
+| Unpatrolled woodland | −2 |
+| Known criminal territory | −4 |
+| Lawless or contested territory | −6 |
+
+Clamp adjusted result between 1 and 20.
+
+Apply the system once per meaningful travel segment. Do not roll separately for every minor movement.
+
+Establish regional conditions using actual information and geographic evidence.
+
+Night travel, visible valuables, recent conflict and patrol availability can influence encounter suitability. No additional fixed numerical modifiers have yet been approved for these circumstances.
+
+Encounter results require plausible local context, finite actors and player agency.
+
+An encounter with criminal activity can be direct, witnessed, discovered through evidence or learned through survivors.
+
+Do not predetermine that all encounters target Theron.
+
+First played application:
+
+- Year 861 Day 102.
+- Silverbrook eastern woodland track.
+- Raw roll 6.
+- Unpatrolled woodland modifier −2.
+- Adjusted result 4.
+- Criminal activity encountered.
+
+## 4.3 Black Guilds
+
+Black Guild is an umbrella term for organizations knowingly engaged in criminal or malicious conduct.
+
+It is not a racial classification, a single united organization or proof of guilt for every alleged member.
+
+Supported categories include:
+
+- Dark adventuring guilds.
+- Thieves' guilds.
+- Assassin organizations.
+- Criminal mercenary companies.
+- Predatory merchant organizations.
+- Forbidden magical societies.
+- Corrupted branches of legitimate guilds.
+
+Each operational faction requires actual personnel, motives, resources, territory or presence, knowledge, rivalries, objectives and limitations.
+
+Use existing criminal faction designs before creating redundant replacements.
+
+Existing approved-design entities:
+
+| Faction | Existing regional association or context |
+|---|---|
+| Gilded Hand | Valedorn; extortion and commercial fraud |
+| Thornless Circle | Elyndor; restricted woodland commodities |
+| Black Pick Syndicate | Ironhollow Holds; unlawful material commerce |
+| Sable Current | Retrieve existing owner |
+| Red Antler Brotherhood | Frostmarch; raiding and extortion |
+| Veiled Coin Exchange | Retrieve existing owner |
+| Broken Seal Society | Retrieve existing owner |
+| Nightglass Circle | Retrieve existing owner |
+
+These entities already exist as approved designs. Do not recreate them.
+
+Consult their actual files before operationalizing them.
+
+An approved design is not evidence of active membership, territory, offenses or secret operations.
+
+Do not automatically assign the Silverbrook offenders or Iron Vultures to one of these factions.
+
+Preserve the existing Crown Black Ledger, Wardens, Northern Provisioning Consortium and other historical organizations.
+
+Avoid collective guilt.
+
+## 4.4 NPC independence and personality diversity
+
+Approved NPC independence intensity: 5/5.
+
+NPCs must have independent ambitions, schedules, finances, interests, obligations and judgment.
+
+They may disagree, refuse, leave, negotiate, compete, deceive, betray, fail or act independently.
+
+Not all NPCs need to be admirable or cooperative.
+
+Support personalities such as arrogant adventurers, greedy merchants, dishonest employers, jealous competitors, corrupt officials, hostile citizens, cowardly combatants, cynical veterans and morally conflicted criminals.
+
+An unpleasant individual is not automatically a criminal.
+
+Existing companions must not be arbitrarily rewritten as traitors merely to increase drama.
+
+Preserve meaningful relationship development and character consistency.
+
+Use credible travel and communication before bringing distant NPCs together.
+
+Adult romantic encounters require mutual willingness. Preserve existing relationship agreements and lack of exclusivity where established.
+
+Do not make every interested NPC automatically accept advances.
+
+## 4.5 Guild contracts and failure
+
+Public contract rank represents the assessed or advertised difficulty, not guaranteed actual danger.
+
+Contracts may contain incomplete information, mistaken assessments, deliberate omissions, fraudulent claims, competing interests or unexpected complications.
+
+Possible outcomes:
+
+- Completion.
+- Partial completion.
+- Failure.
+- Withdrawal.
+- Disputed payment.
+- Client breach.
+- Revised scope.
+- Reassessment of danger.
+- Legal investigation.
+- Loss of equipment.
+- Injury or death.
+- Rival party involvement.
+
+No automatic success or guaranteed payment.
+
+Determine whether the reward is funded and what evidence the sponsor requires.
+
+Public rank advancement requires actual assessment and approval.
+
+Do not automatically promote an adventurer based solely on a fixed contract count.
+
+Preserve distinctions among combat strength, public Guild license, professional skill and contract difficulty.
+
+## 4.6 Faction clocks
+
+Restore the original faction-clock approach.
+
+New criminal developments should advance through supported independent actions, including potential:
+
+1. Local presence.
+2. Growing influence.
+3. Criminal operations.
+4. Institutional interference.
+5. Consolidation.
+6. Major operation.
+
+This six-stage model is a reusable design example, not a mandatory universal progression or active quest.
+
+Clock progress requires time, resources, motives, opportunity and information.
+
+Clocks may stall, regress or end through intervention, internal failure or independent action by other people.
+
+Do not advance every clock simply because a day passed.
+
+Do not reveal undiscovered faction plans to the player.
+
+Record actual triggers and consequences in original faction and quest owners.
+
+## 4.7 Combat changes
+
+Restore varied, consequential combat.
+
+Enemies may miss, retreat, surrender, negotiate, deceive or adapt to circumstances.
+
+Intelligent enemies may use coordinated tactics and legitimate established magic.
+
+Party members can experience injury, equipment damage, resource depletion and death when supported by actual combat.
+
+Resolve attacks through the existing combat mechanics, including relevant d20 rolls, defense, modifiers and damage.
+
+Do not narrate guaranteed hits merely to accelerate encounters.
+
+Public threat ranks are approximate assessments until supported by evidence.
+
+Do not generate unnecessary opponents capable of matching Theron's true S+ strength.
+
+Preserve his actual ability to conceal, defend, intervene or use overwhelming force when chosen.
+
+Garrun independently determines his company's tactics, retreat decisions and contract management.
+
+Duskiel is an ordinary member of the company.
+
+## 4.8 Parallel operations
+
+The player uses option E to combine compatible activities.
+
+This means actual concurrent execution, not sequentially performing every option and charging additional elapsed days.
+
+Examples:
+
+- Merchants print and sell books while Duskiel undertakes contracts.
+- Workshop employees manufacture devices while inventors travel.
+- Duskiel uses established Independent Dual-Mind for mental design work while riding.
+- Companions discuss compatible research while traveling.
+- Physical construction occurs only when tools, materials, labor and time are available.
+
+Do not double-count elapsed time.
+
+Do not make one person perform two incompatible physical tasks simultaneously.
+
+Do not make independent production or research automatically successful.
+
+## 4.9 Narration and player agency
+
+Preserve the original presentation style.
+
+Every meaningful scene should have its in-world date, time and location.
+
+Use attributed dialogue, including Duskiel's responses during routine conversations.
+
+Duskiel's ordinary personality is observant, reserved, dryly humorous, calculating and occasionally playful.
+
+Do not have NPCs speak endlessly while Duskiel remains silent.
+
+Do not decide major moral choices, identity revelations, irreversible commitments or significant expenditures without authorization.
+
+Standard choices:
+
+- A through D: distinct meaningful options.
+- E: combine compatible objectives when possible.
+
+Use independently expandable trackers for detailed finances, research, inventory, relationships and investigations.
+
+Keep combat decision points interactive.
+
+Check actual repository records before each future gameplay continuation.
+
+---
+
+# 5. ECONOMY AND OWNERSHIP RULES
+
+Currency:
+
+- 1 GP = 10 SP = 100 CP.
+- 1 SP = 10 CP.
+- Store exact financial values as integer copper.
+
+Maintain distinct accounts:
+
+1. Ashvale domestic treasury.
+2. Duskiel's original emergency reserve.
+3. Duskiel's earned personal purse.
+4. Crossroads Company property and shared contract proceeds.
+5. Individually owned businesses.
+6. Jointly owned businesses.
+7. Separate royalties and restricted obligations.
+8. Independent DSI accounts and student funds.
+
+Do not merge them into one spendable player balance.
+
+Original departure withdrawal: 500 GP from domestic funds.
+
+Remaining original reserve: 424 GP 2 SP.
+
+Current earned personal purse: 112 GP 9 SP 1 CP.
+
+The emergency reserve requires explicit player authorization for ordinary spending.
+
+The Ashvale domestic treasury was reduced from the Year 860 closing allocation of 558,688 GP to 558,188 GP by the departure withdrawal. Preserve known internal allocations and their existing source qualifications.
+
+DSI remains independent. Preserve its separate funds and unknown later performance.
+
+Crossroads Company divides authorized net party rewards equally among six members.
+
+Garrun manages this company's contracts.
+
+Theron's historical estate expedition rule assigning party proceeds to his treasury does not apply to the independently managed Crossroads Company.
+
+No automatic personal ownership of salvage.
+
+No double-counting sold materials or business proceeds.
+
+---
+
+# 6. YEAR 861 — EARLIER WANDERING ARC CHRONOLOGY
+
+## Days 1–15: Departure and traveling musician
+
+Theron leaves the Ashvale lifestyle behind.
+
+Tomas receives management instructions granting ordinary management authority, with department heads forming the management council. Family succession arrangements apply conditionally if Theron never returns.
+
+No unsupported acknowledgment or delivery date should be inferred.
+
+Theron leaves his former equipment and identity behind and departs anonymously.
+
+Purchases from original 500 GP withdrawal:
+
+| Item | Cost |
+|---|---:|
+| Horse Barrow | 60 GP |
+| Tack | 5 GP |
+| Rations | 3 GP 5 SP |
+| Feed | 2 GP 1 SP |
+| Wolf mask | 4 SP |
+| Hooded cowl | 8 SP |
+| Guitar | 4 GP |
+| Total | 75 GP 8 SP |
+
+Original emergency reserve remaining: 424 GP 2 SP.
+
+Early destinations and contacts:
+
+- Willowbrook: Bram, Nell, Hilda and Oswin.
+- Copper Kettle.
+- Rowenna, adult half-orc acquaintance.
+- Cedric's caravan.
+- Brakka, Tobias, Sera, Ilyan and Grommel.
+- Briarford: Stone Tankard, Dagna Hearthbell.
+- Alderwick: Edmund Quillbrook, Borin Stringwright, Vespera Amberveil and Merrick Copperwell.
+
+New ordinary sword purchased for 8 GP through earned travel proceeds.
+
+Early performances, repair work, caravan employment, botanical discoveries and publication arrangements established.
+
+First publication: Songs Along the Road, Volume I.
+
+Day 15 combined historical cash reading: 430 GP 7 SP 1 CP. Subsequent separation establishes earned purse of 6 GP 5 SP 1 CP and original reserve of 424 GP 2 SP.
+
+Do not count the reserve twice.
+
+## Days 16–24: Reedmere and Lantern's Refuge
+
+Arrives in Reedmere.
+
+Contacts:
+
+- Marna Reedwhistle, firbolg innkeeper.
+- Orrik Deepwater, dwarf fisherman.
+- Tessa, tabaxi traveling companion.
+
+Fishing competition:
+
+- Orrik: 16.2 lb, first place, 10 GP.
+- Duskiel: 13.8 lb, second place, 5 GP.
+- Tessa: 11.6 lb, third place, 2 GP.
+
+Exploration of Watcher's Isle and Lantern's Refuge on Lake Aldermere.
+
+Inscription:
+
+“Let no soul perish beneath a storm while this flame still burns.”
+
+Community restoration initiative established.
+
+Estimated restoration cost: 60 GP.
+
+Benefit proceeds: 24 GP 4 SP gross, 3 GP 4 SP expenses, 21 GP net.
+
+Friends of Lantern's Refuge controls the 21 GP fund.
+
+Orrik coordinates, Marna serves as treasurer, Tessa assists transportation, and Duskiel is a volunteer.
+
+Do not assign the fund to Duskiel or claim completed restoration.
+
+## Days 25–36: Hawthorn and independent guide enterprise
+
+Travel with Tessa to Hawthorn.
+
+Contacts:
+
+- Astrid Timberhall.
+- Pippa Cogwhistle.
+- Maelis Inkweaver.
+- Thoren Oakhand.
+
+Joint travel and botanical guide developed with Sera and Ilyan.
+
+Title: A Wanderer's Guide to the Continent, Volume I — Through Fields and Waters.
+
+32 pages, six chapters.
+
+First production: 18 copies.
+
+Printing and proof cost: 22 GP 5 SP, divided equally among three owners.
+
+Four reference copies and fourteen retail copies.
+
+Ilyan manages the enterprise, Sera handles botanical content, Astrid handles distribution and Maelis handles printing.
+
+Do not treat joint income as wholly Duskiel's.
+
+Songs Along the Road continues independently through Alderwick.
+
+## Days 36–47: Bramblehaven and Whispering Woods
+
+Contacts:
+
+- Elspeth, satyr innkeeper.
+- Vareth, lizardfolk cultivator.
+- Elyra, elf instrument maker.
+- Korran, half-orc woodland contact.
+
+Woodland contracts and ancient passage exploration.
+
+Discoveries include:
+
+- Rootbound Passage.
+- Chamber of Voices.
+- Six covenant tablets.
+- Sustainable woodland access, shelter, harvesting and dispute traditions.
+- Four resonators with G-D-A-E relationship.
+- Door of Remembrance.
+- Activation phrase: “In harmony, remember.”
+
+Korran's phrase: “Where roots remember, song remains.”
+
+Original historical objects remain protected.
+
+Copies and scholarly information may be retained as actually obtained.
+
+Whisper of the Greenwood, a seven-string lyre, purchased for 2 GP 3 SP.
+
+Plant specimens entrusted to Sera for continuing cultivation. Custody is not an automatic title transfer.
+
+Day 47 closing purse: 56 GP 7 SP 1 CP.
+
+First songbook cash at this point: 44 GP 8 SP, with two copies remaining and 27 lifetime sales.
+
+## Days 48–57: Hollowfang expedition
+
+Duskiel registers a new public F Rank Guild identity.
+
+Card ID: WG-BH-861-048-017.
+
+Registration fee: 5 SP.
+
+Old S+ identification remains at Ashvale.
+
+Duskiel joins Rhea Ironvale's independent expedition as support personnel, not captain.
+
+Support agreement: 8 SP per day, with agreed bonus and provided accommodation, meals and animal care.
+
+Party:
+
+- Rhea Ironvale.
+- Brom Granitehide.
+- Kaelen Swiftbranch.
+- Nerissa Emberveil.
+- Amara Softstep.
+- Nolan Bellwick.
+- Duskiel, temporary support.
+
+Hollowfang creature encounters:
+
+- Hollowfang Stalker, C Rank, HP 28, DEF 15.
+- Hollowfang Broodguard, B Rank, HP 62, DEF 23.
+- Deepstone Burrower, A Rank, HP 140, DEF 30.
+
+Day 54: Rhea orders withdrawal from the Deepstone Burrower encounter.
+
+Theron secretly uses Chronos Eye for four seconds, costing 200 MP, to prevent Kaelen's fatal danger. Do not claim the A Rank monster was defeated.
+
+Other discreet magic includes Ward Sense and Air Sense. Reconcile exact cast counts against individual played records.
+
+Day 56: Expedition survey completion, one B Rank support commendation.
+
+Support wages: nine days at 8 SP, plus 2 GP bonus.
+
+Party salvage remains party-owned.
+
+Day 56 purse: 65 GP 4 SP 1 CP.
+
+Day 57: Darrin Stoneweaver contact; independent guide sales report of 28 GP 5 SP gross.
+
+Guide proceeds are joint and undisbursed.
+
+Day 57 purse: 66 GP 9 SP 1 CP.
+
+## Days 58–69: Rivergate and Sunken Bell Tower
+
+Travel to Rivergate with Rhea's party.
+
+New support agreement: 1 GP/day, agreed bonus, sponsor-provided provisions and feed.
+
+Contacts:
+
+- Mirelle Tidebrook, triton innkeeper.
+- Haldren Keelwright, minotaur shipbuilder.
+- Lysandra Reedfin, sea elf aquatic expedition guide.
+
+Sunken Bell Tower contract:
+
+WG-RG-861-064-001, B Rank, 85 GP reward.
+
+Rhea manages the expedition.
+
+The 85 GP reward and recovered materials belong to her party's contract accounting.
+
+Duskiel receives only his agreed support wages and bonus.
+
+Underwater discoveries:
+
+- Submerged settlement.
+- Repeating flood-warning bell.
+- Damaged runic control.
+- Isolated operating lever.
+- No unsupported artifact removal.
+
+Aquatic Flight Adaptation and Breathstone Engineering progressed through actual training.
+
+Breathstone II provides twelve minutes of ordinary underwater breathing assistance when appropriately charged.
+
+Do not make it an infinite oxygen source.
+
+Aquatic adaptation initially tested under measured freshwater conditions.
+
+Extreme ocean depths and unrestricted high-speed underwater travel remain unverified.
+
+Day 67: Second B Rank support commendation; purse 74 GP 1 CP.
+
+Day 68–69: Further aquatic research, crafting and companionship.
+
+Alternative adventuring parties were considered but not joined.
+
+Day 69 purse: 75 GP 1 SP 1 CP.
+
+## Days 70–78: Formation of Crossroads Company
+
+Day 70: Abandoned Net Shed, F Rank, 2 GP 5 SP party reward. Two River Gnawers defeated. Personal share 5 SP.
+
+Day 71: Missing Cargo Crate, F Rank, 3 GP party reward. Mislabeling resolved; personal share 6 SP. Breathstone Engineering reaches 5/5.
+
+Day 72: Trouble in the Reedbeds, E Rank, 5 GP reward plus 6 GP salvage. Five-person personal share 2 GP 2 SP. Three Marshback Crawlers defeated. Aquatic Flight Adaptation reaches 5/5.
+
+Day 73–74: Healer interviews. Elira Dawnpetal joins as sixth equal member. Corvin Ashfeather is not recruited.
+
+Rhea's party departs Rivergate toward Stoneford on Day 74.
+
+Day 75: Forgotten Tollhouse, E Rank, WG-RG-861-074-001.
+
+- Reward 6 GP.
+- Two Stoneback Scuttlers defeated.
+- Accessible rooms surveyed.
+- Cellar remains unopened due to damaged support.
+- Protected documents and seal remain in place.
+- 4 GP 8 SP salvage revenue.
+- 6 SP medical expense.
+- 10 GP 2 SP distributable.
+- Six equal shares of 1 GP 7 SP.
+
+Crossroads Company name accepted.
+
+Garrun is captain.
+
+Emblem proposed, not purchased.
+
+Day 76: Duskiel and Fenn pass practical Guild assessments and advance F to E Rank.
+
+Day 76: Damaged Fishing Equipment, F Rank, WG-RG-861-076-001. Reward 1 GP 2 SP. Personal share 2 SP.
+
+Day 77–78: Merchant Escort to Lockhaven, E Rank, WG-RG-861-076-002.
+
+- Reward 18 GP.
+- Six equal shares of 3 GP.
+- Employer Hester Valegrain.
+- Two-day wagon journey.
+- One Thornback Boar killed; another escapes.
+- Two tusks and one hide retained by party.
+- No casualties.
+
+Lockhaven arrival Day 78, 3:20 PM.
+
+Turning Wheel Inn, owned by Bressa Millstone, becomes local accommodation.
+
+Day 78 closing purse: 88 GP 5 SP 1 CP.
+
+Six completed personal Guild contracts under Duskiel, three registered monster kills and two support commendations.
+
+---
+
+# 7. YEAR 861 — LOCKHAVEN AND SILVERBROOK CHRONOLOGY
+
+## Days 79–80: Operation The Turning Wheel
+
+Tinkara Brasswick introduced at Copperwheel Workshop.
+
+Duskiel and Fenn construct Stringbox I.
+
+Four strings, fixed peg cylinder, hand-cranked, simple repeating phrase.
+
+Total construction 2 GP, equal contributions and ownership.
+
+Mechanical Musical Engineering reaches 2/5.
+
+Osric Paperwell introduced at Ink & Timber Printing House.
+
+New songbook proof commissioned for 3 SP.
+
+Lockbell Sedge acquired for 5 SP.
+
+Thornback salvage sold for 3 GP total, personal share 5 SP.
+
+Two Broodguard claw fragments become decorative cloak clasps.
+
+Fittings 4 SP, sale 1 GP 2 SP.
+
+Day 80: Jammed Southern Sluice.
+
+WG-LH-861-079-001, E Rank.
+
+Sponsor Lockhaven Canal Authority; supervisor Bertram Lockwood.
+
+Reward 9 GP, personal share 1 GP 5 SP.
+
+Broken paddle and bent guide fitting repaired. Three successful test cycles.
+
+Iselle expends 7 MP.
+
+Stringbox reliability improved to ten successful repeated cycles.
+
+Key-Harp, Wheel-Lute, portable Bellows Organ and adjustable growing containers conceptualized.
+
+Day 80 closing purse: 91 GP 5 SP 1 CP.
+
+## Days 81–83: Operation Water & Wonder
+
+Stringbox II receives removable cylinders.
+
+Two tested musical motifs; twenty consecutive rotations each.
+
+Upgrade 8 SP, personal share 4 SP.
+
+Mechanical Musical Engineering reaches 3/5.
+
+Second songbook proof accepted.
+
+Traveling Garden I constructed for 6 SP.
+
+Adjustable water levels and mechanical float.
+
+One Stalker bone bookmark crafted and sold for 8 SP; fittings 2 SP.
+
+### Abandoned Waterworks Survey
+
+WG-LH-861-081-001, D Rank.
+
+Reward 32 GP.
+
+Shared supplies 2 SP.
+
+Personal share 5 GP 3 SP.
+
+Travel two hours estimated, actual outbound two hours fifteen minutes.
+
+Accessible sections:
+
+- Intake hall.
+- Wheel chamber.
+- Control room.
+- Workshop.
+
+Restricted pump chamber entrance inspected.
+
+Lower stairs remain unexplored.
+
+Dangerous support beams and standing water prevent further entry.
+
+Creatures defeated:
+
+| Creature | Rank | HP | DEF |
+|---|---|---:|---:|
+| Ironclaw Crustacean | D | 42 | 18 |
+| Canal Pincer | E | 24 | 12 |
+
+Ironclaw claw attack 2d6+3, shell bash 1d8+3.
+
+Canal Pincer claw 1d8+2, bash 1d6+2.
+
+Duskiel defeats Canal Pincer for fourth registered kill.
+
+Garrun suffers 7 HP injury and is restored by Elira.
+
+Recovered party materials:
+
+- Three Ironclaw shell sections.
+- Two Ironclaw pincers.
+- One Ironclaw core.
+- Two Canal Pincer shell sections.
+- Two Canal Pincer claws.
+- One Canal Pincer core.
+
+Duskiel records reduction gears, governor, float valve, clutch assembly and timing cam.
+
+Installed machinery remains sponsor property.
+
+Personal magic: Ward Sense twice, Air Sense once, 15 MP total, recovered.
+
+Copperveil Moss: one living sample with permission.
+
+Day 83 closing purse: 98 GP 1 SP 1 CP.
+
+## Days 84–85: Operation Songs of Industry
+
+Second songbook production batch I approved.
+
+8 standard and 4 illustrated copies.
+
+9 GP 2 SP production cost, paid in two installments of 4 GP 6 SP.
+
+Bressa becomes distributor at 10% actual sales commission.
+
+Wheel-Lute I constructed, total 3 GP 6 SP, personal contribution 1 GP 8 SP.
+
+Stringbox III receives governor and reduction gearing, personal contribution 3 SP.
+
+Mechanical Musical Engineering reaches 4/5.
+
+Traveling Garden II receives two-liter gravity-fed replenishment reservoir, 5 SP cost.
+
+Waterworks salvage sold for 9 GP; personal share 1 GP 5 SP.
+
+Belt clasp constructed from one Stalker bone and one Marshback plate.
+
+Fittings 3 SP, sale 1 GP 1 SP.
+
+### Missing Canal Barge
+
+WG-LH-861-084-001, E Rank.
+
+Reward 12 GP, personal share 2 GP.
+
+Missing vessel recovered from maintenance channel.
+
+Two crew members accounted for.
+
+One crew member restored by Elira for 6 HP at 10 MP.
+
+No monsters or cargo losses.
+
+First three second-songbook copies sold: two standard, one illustrated.
+
+Gross 8 GP; commission 8 SP; business cash 7 GP 2 SP.
+
+Day 85 closing purse: 92 GP 5 SP 1 CP.
+
+## Days 86–88: Operation Rivers of Invention
+
+Copperwheel Musical Instruments pilot agreement established.
+
+Tinkara funds two Stringbox III commercial units.
+
+Retail 6 GP each.
+
+Estimated production cost 3 GP 2 SP.
+
+Combined inventor royalty 8 SP per completed sale, split equally.
+
+Design ownership remains Duskiel and Fenn.
+
+Portable Key-Harp I constructed: eight C-major keys and strings, polyphonic.
+
+Total 4 GP 2 SP; personal share 2 GP 1 SP.
+
+Two return mechanisms initially unreliable.
+
+Letters dispatched for 3 SP:
+
+- Vespera: first songbook report.
+- Ilyan: joint guide report.
+- Mirelle: forwarding correspondence.
+
+Traveling Garden III constructed, additional 1 GP 2 SP.
+
+Three growing chambers with independent drainage.
+
+Broodguard claw tuning-peg handle crafted: fittings 2 SP, sale 1 GP 1 SP.
+
+### Creatures Beneath the Mill
+
+WG-LH-861-086-001, D Rank.
+
+Reward 24 GP.
+
+Three creatures defeated:
+
+- Greater Millborer: D Rank, HP 48, DEF 19, mandibles 2d8+3, body slam 1d8+4.
+- Two Lesser Millborers: E Rank, HP 20 each, DEF 11, bite 1d8+1, foreleg 1d6+2.
+
+Duskiel defeats Greater Millborer.
+
+First registered D Rank kill under Duskiel.
+
+Garrun injured for 9 HP; Veyla injured for 11 HP.
+
+Elira restores both.
+
+Recovered materials sold for 6 GP.
+
+30 GP distributable, personal share 5 GP.
+
+Rhythm Engine concept developed from observed grain-measuring cams.
+
+Day 88 second songbook cumulative stock sold: five standard, two illustrated.
+
+Business cash: 16 GP 2 SP.
+
+First commercial Stringbox sold. Duskiel royalty account 4 SP.
+
+Elira and Duskiel share their first mutually desired intimate evening.
+
+Day 88 closing purse: 97 GP 5 SP 1 CP.
+
+## Days 89–91: Operation The Music of Progress
+
+Rhythm Engine I constructed.
+
+Three drums, bronze chime, two rhythm cylinders.
+
+Total 2 GP 4 SP, personal contribution 1 GP 2 SP.
+
+Key-Harp return mechanisms repaired, personal cost 2 SP.
+
+Bellows Organ I commissioned.
+
+Thirteen chromatic keys, air-driven reeds and manual bellows.
+
+Total 4 GP 8 SP, personal contribution 2 GP 4 SP.
+
+Both pilot Stringboxes sold. Duskiel royalty account 8 SP.
+
+Two accompaniment cylinder pairs authorized.
+
+Combined royalty 2 SP per sold pair, split equally.
+
+Hydromantic Restoration Theory begins at 1/5.
+
+Traveling Garden transport protection improved, cost 8 SP.
+
+Day 89: Duskiel discusses nonexclusive intentions with Elira. She requests honesty.
+
+Mireya Willowmist introduced at Quiet Oar Tavern.
+
+Adult half-elf bookbinder, age 29, employed by Osric.
+
+Mutually desired casual encounter. No permanent romantic commitment.
+
+### Canal Freight Escort
+
+WG-LH-861-089-001, E Rank.
+
+Two-day delivery circuit, reward 15 GP, personal share 2 GP 5 SP.
+
+Towpath obstruction and damaged rope-guide resolved.
+
+Iselle uses Water Bind, 10 MP.
+
+No combat or injuries.
+
+Day 91: Bellows Organ completed, all thirteen notes playable; minor air leak remains.
+
+Final Stalker bone bookmark: sale 9 SP, fittings 2 SP.
+
+Second songbook cumulative stock sold: seven standard, three illustrated.
+
+Business cash 23 GP 4 SP.
+
+Day 91 closing purse: 97 GP 5 SP 1 CP.
+
+## Days 92–95: Operation Roads Beyond the Water
+
+All five mechanical instrument families undergo successful final workshop tests.
+
+Bellows Organ repaired.
+
+Personal repair cost 3 SP.
+
+Mechanical Musical Engineering reaches 5/5.
+
+Clockwork Ensemble Concept II: temporary mechanical coupling synchronizes Stringbox and Rhythm Engine.
+
+Durable portable coupling and autonomous motor remain unfinished.
+
+First batch of second songbook sells out.
+
+Gross 32 GP, commission 3 GP 2 SP, business cash 28 GP 8 SP.
+
+Historical production plus proof costs 9 GP 5 SP.
+
+Cumulative first batch profit 19 GP 3 SP.
+
+Limited automatic reprinting agreement established:
+
+- 8 standard and 4 illustrated copies.
+- Retail 2 GP and 4 GP.
+- 10% distributor commission.
+- Maximum 9 GP 2 SP production cost.
+- Previous batch must sell out.
+- Minimum 3 GP uncommitted reserve.
+- Business funds only.
+- No new publications or altered lyrics without approval.
+
+Batch II deposit 4 GP 6 SP paid.
+
+Cash remaining 24 GP 2 SP, outstanding obligation 4 GP 6 SP.
+
+Copperwheel agreement expanded:
+
+- Maximum four Stringbox III units per batch.
+- Maximum four accompaniment cylinder pairs per batch.
+- Tinkara funds production.
+- Duskiel and Fenn each receive 4 SP per Stringbox and 1 SP per cylinder pair.
+- Existing designs remain jointly owned.
+- New instrument designs require separate agreement.
+
+First pilot cylinder pair sold. Duskiel royalty account 9 SP.
+
+Hydromantic Restoration Theory reaches 2/5.
+
+Final Broodguard claw fragment becomes book clasp: fittings 3 SP, sale 9 SP.
+
+Mail forwarding arrangement with Bressa costs 2 SP.
+
+### Merchant Escort to Silverbrook
+
+WG-LH-861-092-001, E Rank.
+
+Three-day wagon journey.
+
+Reward 21 GP, personal share 3 GP 5 SP.
+
+All provisions and Barrow feed sponsor supplied.
+
+Day 94: Roadside Lavenderbell plant discovered, three mature seeds collected with permission.
+
+Fallen tree causes forty-minute delay.
+
+No injuries.
+
+New original composition #39: Leave the Lantern Burning.
+
+Day 95: Silverbrook arrival, 3:30 PM.
+
+Silverbrook uses existing approved settlement design: Bee Gardens, Herb Lane, Timber Common.
+
+Do not replace its existing identity or claim a precise realm affiliation.
+
+Honeycomb Hearth Inn established through played visit as separate from Honeycomb Bench and Green Spoon Hearth.
+
+Sylwen Honeyroot introduced.
+
+Day 95 closing purse: 102 GP 7 SP 1 CP.
+
+## Days 96–97: Operation Songs of the Greenwood
+
+Mobile tavern researched but not purchased.
+
+See deferred project and proposed licensing system below.
+
+Beekeeping and pollination study with Sylwen.
+
+Beeswax block 2 SP, Honeyleaf seeds 3 SP.
+
+Three seeds retained.
+
+Two Air Pressure Control trials, 25 MP each, rotate an experimental air turbine.
+
+50 MP expended and recovered.
+
+No autonomous magical motor established.
+
+### Trouble Among the Hives
+
+WG-SB-861-097-001, E Rank.
+
+Reward 12 GP, personal share 2 GP.
+
+Two Brambleback Foragers defeated.
+
+Each E Rank, HP 25, DEF 13, claw 1d8+2.
+
+Duskiel defeats one.
+
+Elira's ward absorbs 9 damage.
+
+Party suffers no injury.
+
+Two hides and four claws retained for later sale.
+
+Hive fence repaired with sponsor supplies.
+
+Four wooden honey dippers crafted.
+
+Wood 2 SP, sale 6 SP.
+
+New song #40: Where the Honeyflowers Grow.
+
+Day 97 closing purse: 106 GP 1 CP.
+
+## Days 98–100: Operation The Wandering Road
+
+Wandering Tankard project deferred until Day 305 by direct player instruction.
+
+Brambleback salvage sold for 3 GP, personal share 5 SP.
+
+Two wooden hair combs crafted, materials 3 SP, sale 8 SP.
+
+Arcane Instrument Drive Prototype I develops functional air turbine, gears and shared transmission.
+
+Mechanical materials 4 SP.
+
+Two Air Pressure Control trials cost 50 MP, recovered.
+
+Arcane Musical Engineering reaches 2/5.
+
+Hydromantic Restoration Theory reaches 3/5.
+
+Brief resonance stabilization through moving water demonstrated; restorative transfer remains unverified.
+
+### The Missing Gatherer
+
+WG-SB-861-099-001, E Rank.
+
+Reward 18 GP, personal share 3 GP.
+
+Herbalist discovered alive on ravine ledge.
+
+Elira uses Field Stabilization 7 MP and Healing Weave 18 MP to restore 16 HP.
+
+Rescue completed.
+
+No combat.
+
+Silverpetal Balm: one living cutting acquired with permission.
+
+Day 100: Mireya arrives independently for Osric's commercial bookbinding and packaging assignment.
+
+Estimated three-day visit, subject to commercial work.
+
+She delivers actual business reports prepared on Day 96.
+
+Second songbook report:
+
+- Batch II balance paid.
+- Three standard and one illustrated copy sold.
+- New gross 10 GP.
+- New commission 1 GP.
+- Business cash 28 GP 6 SP.
+- No outstanding production debt.
+- Remaining inventory five standard, three illustrated.
+
+Copperwheel report:
+
+- Two additional Stringboxes sold.
+- One additional original pilot cylinder pair sold.
+- Duskiel's royalty account increases by 9 SP to 1 GP 8 SP.
+
+Mireya and Duskiel reunite privately on Day 100.
+
+Mutually desired casual encounter, no future commitments.
+
+Day 100 closing purse: 111 GP 6 SP 1 CP.
+
+## Days 101–102: Beneath the Pleasant Surface
+
+Darker-world mechanics take effect.
+
+Day 101, 7:40 AM: Iron Vultures introduced.
+
+Darric Voss refuses inn payment initially, insults Fenn and challenges Duskiel verbally.
+
+Selka encourages him to pay.
+
+Garrun supports the company without escalating to violence.
+
+Darric pays 5 SP and leaves with his companions.
+
+No criminal affiliation established.
+
+Day 101: Guild receptionist reserves E Rank merchant escort for Iron Vultures despite Crossroads eligibility and merchant's earlier interest.
+
+Observed favoritism. Actual corruption unproven.
+
+Garrun independently selects Stolen Beekeeping Supplies.
+
+Day 101: Arcane Instrument Drive reservoir trial.
+
+Small mana-bearing crystal and fittings cost 6 SP.
+
+20 MP successfully introduced.
+
+Entire 20 MP discharges during eight seconds of musical output.
+
+Crystal now empty at 0/20 MP.
+
+Personal mana recovered.
+
+Arcane Musical Engineering reaches 3/5.
+
+Day 102, 8:00 AM: Company departs along unpatrolled eastern woodland track.
+
+Encounter roll 6, modifier −2, adjusted result 4.
+
+9:20 AM: Damaged delivery handcart discovered. Opened containers, broken wheel, scattered contents, tracks from at least four people.
+
+Injured courier found alive.
+
+Elira expends 17 MP:
+
+- Field Stabilization 7 MP.
+- Gentle Restoration 10 MP.
+- 11 HP restored.
+
+Courier reports assault by people claiming Guild authority and demanding a road fee.
+
+9:35 AM: Five armed individuals confront party.
+
+One visibly displays a claimed Guild card.
+
+Demand: thirteen gold.
+
+Hostile leader draws sword after injured courier is recognized.
+
+Garrun prepares company defense.
+
+END SESSION at this exact point.
+
+---
+
+# 8. PERSONAL FINANCE RECONCILIATION
+
+Use these period-end balances as supported reconciliation points.
+
+| Day | Earned purse |
+|---|---:|
+| 15/16 | 6 GP 5 SP 1 CP |
+| 36 | 29 GP 8 SP 1 CP |
+| 44 | 49 GP 4 SP 1 CP |
+| 47 | 56 GP 7 SP 1 CP |
+| 48/49 | 57 GP 8 SP 1 CP |
+| 53 | 61 GP 1 CP |
+| 56 | 65 GP 4 SP 1 CP |
+| 57 | 66 GP 9 SP 1 CP |
+| 62 | 75 GP 3 SP 1 CP |
+| 64 | 69 GP 1 CP |
+| 65 | 70 GP 1 CP |
+| 66 | 71 GP 1 CP |
+| 67 | 74 GP 1 CP |
+| 68 | 73 GP 3 SP 1 CP |
+| 69 | 75 GP 1 SP 1 CP |
+| 70 | 76 GP 9 SP 1 CP |
+| 72 | 81 GP 4 SP 1 CP |
+| 73 | 83 GP 1 SP 1 CP |
+| 74 | 81 GP 5 SP 1 CP |
+| 75 | 84 GP 1 CP |
+| 76 | 84 GP 7 SP 1 CP |
+| 78 | 88 GP 5 SP 1 CP |
+| 80 | 91 GP 5 SP 1 CP |
+| 83 | 98 GP 1 SP 1 CP |
+| 85 | 92 GP 5 SP 1 CP |
+| 88 | 97 GP 5 SP 1 CP |
+| 91 | 97 GP 5 SP 1 CP |
+| 95 | 102 GP 7 SP 1 CP |
+| 97 | 106 GP 1 CP |
+| 100 | 111 GP 6 SP 1 CP |
+| 102 | 112 GP 9 SP 1 CP |
+
+Detailed recent ledger in GP notation:
+
+| Period | Income | Expenses | Net |
+|---|---:|---:|---:|
+| 79–80 | 7.20 | 4.20 | +3.00 |
+| 81–83 | 9.80 | 3.20 | +6.60 |
+| 84–85 | 8.50 | 14.10 | −5.60 |
+| 86–88 | 11.80 | 6.80 | +5.00 |
+| 89–91 | 7.10 | 7.10 | 0 |
+| 92–95 | 8.00 | 2.80 | +5.20 |
+| 96–97 | 6.00 | 2.70 | +3.30 |
+| 98–100 | 9.70 | 4.10 | +5.60 |
+| 101–102 | 3.20 | 1.90 | +1.30 |
+
+The most recent period contains:
+
+- Hair comb sales 8 SP.
+- Crafting wood 3 SP expense.
+- Day 101 performance receipts 2 GP 4 SP.
+- Reservoir materials 6 SP expense.
+- Day 101 accommodation 1 GP expense.
+
+Closing personal purse: 11,291 CP.
+
+Emergency reserve: 42,420 CP.
+
+These two accounts remain separate.
+
+Earlier period-end figures are reconciliation anchors. Where detailed historical transaction components are incomplete, use source records and open verification rather than inventing balancing entries.
+
+---
+
+# 9. CROSSROADS COMPANY
+
+Six members. Independent captain Garrun Flintbeard.
+
+All ordinary contract and tactical leadership belongs to Garrun.
+
+Duskiel is a member, not owner, commanding officer or sole financier.
+
+## Garrun Flintbeard
+
+Dwarf male, 62.
+
+4'5", 183 lb, stocky.
+
+Chest/waist/hips 46/40/42 inches. Shoulders 19, inseam 23, hand 6.9.
+
+Ruddy skin, bald head, dark red beard, brown eyes, bass voice.
+
+D Rank, Level 2.
+
+STR 17, DEX 10, CON 17, INT 12, WIS 13, CHA 11.
+
+HP 54/54, MP 35/35, DEF 17 natural / 24 equipped.
+
+Battleaxe 1d8+3, chainmail +5 DEF, shield +2.
+
+Skills: axe 4/5, armor 4/5, blacksmithing 3/5, defense 3/5, dungeon exploration 3/5.
+
+Abilities:
+
+- Reinforced Cleave: 10 MP, additional 1d6 damage.
+- Stone Guard: 8 MP, absorbs 10 frontal damage over 20 seconds.
+
+Dependable, blunt and patient. Formerly left a reckless adventuring party.
+
+Ambition: Reopen his late father's forge.
+
+## Veyla Thornroot
+
+Half-orc female, 27.
+
+6'1", 209 lb, broad muscular build.
+
+Bust/waist/hips 43/36/42. Shoulders 20, inseam 34, hand 8.2.
+
+Olive skin, black braided ponytail, copper eyes, small tusks, eyebrow scar, alto voice.
+
+E Rank, Level 2.
+
+STR 16, DEX 11, CON 16, INT 10, WIS 12, CHA 13.
+
+HP 42/42, MP 30/30, DEF 15/22.
+
+Longsword 1d8+2, shield +3, leather armor +4.
+
+Skills: sword 3/5, shield 3/5, conditioning 4/5, reinforcement 1/5, dungeon exploration 1/5.
+
+Abilities:
+
+- Braced Guard: 6 MP, absorbs 8 frontal damage over 20 seconds.
+- Heavy Strike: 8 MP, additional 1d4 damage.
+
+Straightforward, humorous and protective.
+
+Ambition: Support her parents' farm.
+
+## Fenn Quickwhistle
+
+Goblin male, 24.
+
+3'8", 64 lb, wiry.
+
+Chest/waist/hips 27/24/27. Shoulders 11, inseam 19, hand 4.9.
+
+Moss-green skin, messy brown hair, yellow eyes, chipped tooth, tenor voice.
+
+E Rank, Level 1.
+
+STR 7, DEX 17, CON 10, INT 14, WIS 13, CHA 12.
+
+HP 22/22, MP 25/25, DEF 8/11.
+
+Shortbow 1d6+1, dagger 1d4, leather armor +3, locksmith equipment.
+
+Skills: stealth 3/5, traps 3/5, mechanisms 2/5, archery 2/5, tracking 1/5.
+
+Quiet Footfall: 5 MP, silent movement for 30 seconds.
+
+Inventive, excitable, occasionally nervous.
+
+Former locksmith. Ambition: Become a dungeon surveyor.
+
+Joint inventor and equal owner of five mechanical instruments.
+
+Do not automatically copy Duskiel's engineering mastery onto Fenn.
+
+## Iselle Moonbrook
+
+High elf female, 41.
+
+5'2", 113 lb, slender, small bust.
+
+Bust/waist/hips 30/25/31. Shoulders 13, inseam 28, hand 6.3.
+
+Fair freckled skin, silver-blond hair, blue-gray eyes, soprano voice.
+
+E Rank, Level 2.
+
+STR 7, DEX 12, CON 10, INT 18, WIS 15, CHA 14.
+
+HP 29/29, MP 80/80, DEF 9/12.
+
+Staff 1d6, robes +3, spellbook and focus.
+
+Skills: hydromancy 4/5, magical control 3/5, efficiency 2/5, concentration 3/5, defense 1/5.
+
+Spells:
+
+- Water Bolt: 7 MP, 2d6 damage, 40 ft.
+- Water Bind: 10 MP, restraint up to 10 seconds.
+- Ripple Shield: 12 MP, absorbs 10 over 30 seconds.
+- Water Purification: 8 MP, limited ordinary contaminants.
+
+Reserved scholar.
+
+Ambition: Develop and publish hydromantic restoration research.
+
+No functional healing spell unlocked.
+
+## Elira Dawnpetal
+
+Firbolg female, 34.
+
+7'0", 263 lb, tall soft pear-shaped body.
+
+Bust/waist/hips 43/37/49. Shoulders 20, inseam 39, hand 9.
+
+Pale lavender-gray skin, long auburn braid, moss-green eyes, broad bovine ears, rounded nose, contralto voice.
+
+E Rank, Level 2.
+
+STR 12, DEX 10, CON 14, INT 15, WIS 18, CHA 14.
+
+HP 37/37, MP 68/85 at current checkpoint, DEF 10/13.
+
+Staff 1d6, padded vest +3 DEF, herbal kit.
+
+Skills: restoration 3/5, medicine 4/5, herbs 4/5, protection 2/5, concentration 3/5, dungeon exploration 1/5.
+
+Spells:
+
+- Gentle Restoration: 10 MP, up to 11 HP, touch.
+- Field Stabilization: 7 MP, stabilization without HP restoration.
+- Healing Weave: 18 MP, restores up to 18 HP over 30 seconds.
+- Verdant Ward: 12 MP, absorbs 10 damage over 30 seconds.
+- Herbal Diagnosis: 5 MP, accessible symptoms.
+
+Patient, shy and protective.
+
+Former rural shelter assistant.
+
+Ambition: Discover and study medicinal plants across the continent.
+
+Romantic companion of Duskiel. Nonexclusive intentions discussed on Day 89. Preserve her independent preferences.
+
+## Current party readiness
+
+| Member | HP | MP |
+|---|---:|---:|
+| Garrun | 54/54 | 35/35 |
+| Veyla | 42/42 | 30/30 |
+| Fenn | 22/22 | 25/25 |
+| Iselle | 29/29 | 80/80 |
+| Elira | 37/37 | 68/85 |
+| Duskiel | 5,426/5,426 | 7,180/7,180 |
+
+Barrow is present.
+
+No combat expenditure since the roadside confrontation began.
+
+---
+
+# 10. OTHER NPC AND PARTY REGISTRIES
+
+Preserve earlier wandering NPCs, relationships and last verified locations.
+
+Important profiles:
+
+## Dagna Hearthbell
+
+Dwarf female, 48.
+
+4'8", 218 lb, 52/43/53 measurements.
+
+HP 42, DEF 11.
+
+Stone Tankard proprietor, Briarford.
+
+Adult casual romantic acquaintance.
+
+## Seraphine Mossveil, called Sera
+
+Dryad female, 56.
+
+5'9", 124 lb, 31/25/34 measurements.
+
+HP 35, DEF 10.
+
+Botanist and one-third guide enterprise owner.
+
+Maintains entrusted botanical specimens.
+
+## Tessa
+
+Tabaxi female, 31.
+
+5'6", 142 lb, 33/28/38 measurements.
+
+HP 36, DEF 10.
+
+Former traveling companion, associated with Reedmere and Lantern's Refuge.
+
+## Rhea Ironvale
+
+Human female, 39, A Rank, Level 4.
+
+HP 82, MP 95, DEF 22/31.
+
+Independent former expedition captain.
+
+## Brom Granitehide
+
+Dwarf male, 94, B+ Rank, Level 4.
+
+HP 96, MP 55, DEF 25/34.
+
+Shield and hammer specialist.
+
+## Kaelen Swiftbranch
+
+Elf male, 32, B Rank, Level 3.
+
+HP 56, MP 65, DEF 17/21.
+
+Archer and scout.
+
+## Nerissa Emberveil
+
+Tiefling female, 28, B+ Rank, Level 4.
+
+HP 48, MP 150, DEF 13/19.
+
+Fire mage. Prior adult romantic acquaintance.
+
+## Amara Softstep
+
+Halfling female, 36, B Rank, Level 3.
+
+HP 45, MP 125, DEF 12/18.
+
+Restoration specialist. Prior adult romantic acquaintance.
+
+## Nolan Bellwick
+
+Human male, 22, F Rank, Level 1.
+
+HP 24, MP 20, DEF 8.
+
+Support personnel.
+
+Rhea's party departed Rivergate toward Stoneford on Day 74.
+
+Do not infer present locations, recovery, relationship changes or successful missions without reports.
+
+## Mirelle Tidebrook
+
+Triton female, 44.
+
+5'11", 178 lb, 38/32/37 measurements.
+
+HP 38, DEF 11.
+
+Rivergate innkeeper and correspondence contact.
+
+## Haldren Keelwright
+
+Minotaur male, 58.
+
+7'9", 412 lb.
+
+HP 76, DEF 14.
+
+Shipbuilder, carpentry and waterproofing 5/5, navigation 4/5.
+
+## Lysandra Reedfin
+
+Sea elf female, 67, B Rank, Level 3.
+
+5'7", 146 lb.
+
+HP 61, MP 90, DEF 16/20.
+
+Aquatic expedition specialist.
+
+## Corvin Ashfeather
+
+Avian male, 31, D Rank, Level 2.
+
+5'9", 133 lb.
+
+HP 43, MP 105, DEF 13/17.
+
+Healer candidate not recruited.
+
+## Hester Valegrain
+
+Human female, 47.
+
+5'8", 196 lb, broad apple-shaped build.
+
+44/42/43 measurements.
+
+HP 34, DEF 10.
+
+Merchant employer for Lockhaven escort.
+
+## Bressa Millstone
+
+Minotaur female, 49.
+
+7'4", 352 lb, broad strong build.
+
+57/51/55 measurements. Shoulders 25, inseam 40, hand 10.3, horn span 27.
+
+Dark chestnut fur, black braid, brown eyes, deep contralto.
+
+HP 58, DEF 13.
+
+STR 19, DEX 10, CON 17, INT 13, WIS 15, CHA 17.
+
+Hospitality 5/5, cooking 4/5, business 4/5, brewing 3/5.
+
+Turning Wheel Inn proprietor and second songbook distributor.
+
+## Tinkara Brasswick
+
+Gnome female, 42.
+
+3'9", 89 lb, compact rounded build.
+
+33/31/36 measurements. Shoulders 12.5, inseam 20, hand 5.3.
+
+Copper-red curly hair, fair freckles, green eyes, brass spectacles, energetic soprano.
+
+HP 27, DEF 9.
+
+STR 9, DEX 18, CON 13, INT 19, WIS 15, CHA 14.
+
+Mechanical engineering 5/5, precision metalworking 5/5, instrument construction 4/5, carpentry 4/5, trade 3/5.
+
+Copperwheel Workshop owner and independent manufacturing partner.
+
+## Osric Paperwell
+
+Middle-aged human printer.
+
+Ink & Timber Printing House.
+
+Printing master and production contractor for second songbook.
+
+Additional physical and combat data unassessed.
+
+## Mireya Willowmist
+
+Half-elf female, 29.
+
+5'3", 147 lb, soft pear-shaped body.
+
+Bust/waist/hips 33/29/42.
+
+Shoulders 14, inseam 28, hand 6.4.
+
+Warm brown freckled skin, shoulder-length dark auburn hair, gray-green eyes, quiet mezzo-soprano voice.
+
+HP 28, DEF 8, MP unassessed.
+
+STR 8, DEX 14, CON 12, INT 15, WIS 15, CHA 13.
+
+Bookbinding 4/5, paper crafting 4/5, illustration 3/5, accounting 2/5.
+
+Reserved, affectionate, easily flustered.
+
+Ambition: Own a bookbinding shop with a reading room.
+
+Works for Osric.
+
+Adult casual companion, prior encounters Days 89 and 100.
+
+Currently visiting Silverbrook for commercial work. Last verified Day 101. Actual departure not yet established.
+
+## Sylwen Honeyroot
+
+Wood elf female, 83.
+
+5'8", 136 lb, slender long-limbed build.
+
+31/27/35 measurements.
+
+Copper-brown hair, amber eyes.
+
+HP 33, DEF 9.
+
+STR 9, DEX 15, CON 13, INT 16, WIS 18, CHA 14.
+
+Beekeeping 5/5, cultivation 5/5, herbal preparation 4/5, foraging 4/5.
+
+Patient, observant and quietly humorous.
+
+Ambition: Cultivate rare regional pollinators.
+
+## Iron Vultures
+
+Newly encountered registered adventuring company.
+
+| Member | Race | Public rank | Role |
+|---|---|---|---|
+| Darric Voss | Human | C | Captain, swordsman |
+| Brugan Stonejaw | Orc | D | Heavy warrior |
+| Selka Veyne | Tiefling | D | Combat mage |
+| Neris Blackthread | Half-elf | D | Scout |
+
+Individual combat statistics, histories and actual affiliations are unassessed.
+
+Observed behavior:
+
+- Darric displays arrogance and hostility toward Fenn and Duskiel.
+- Brugan gives Veyla a hostile stare.
+- Selka encourages Darric to settle his inn bill.
+- Neris remains quiet.
+
+No confirmed criminal affiliation.
+
+Preserve distinctions among individual behavior, suspicion and proven offenses.
+
+---
+
+# 11. SKILL AND MAGIC REGISTRY
+
+Do not replace existing Theron skills.
+
+Add the following progression records:
+
+| Skill | Current mastery |
+|---|---:|
+| Mechanical Musical Engineering | 5/5 |
+| Arcane Musical Engineering | 3/5 |
+| Hydromantic Restoration Theory | 3/5 |
+| Breathstone Engineering | 5/5 |
+| Aquatic Flight Adaptation | 5/5 |
+
+## Mechanical Musical Engineering
+
+- 2/5: Day 79, initial Stringbox construction.
+- 3/5: Day 81, removable cylinders and reliability testing.
+- 4/5: Day 84, sustained-string instruments and regulated playback.
+- 5/5: Day 92, successful reliability tests across five instrument families.
+
+Mastery applies to established mechanical instrument families.
+
+Does not provide automatic expertise in every imaginable machine.
+
+## Arcane Musical Engineering
+
+- Preliminary air-drive trials Day 96.
+- 2/5 Day 98, synchronized air-driven mechanical transmission.
+- 3/5 Day 101, first charged reservoir prototype.
+
+Current reservoir:
+
+20 MP maximum observed capacity.
+
+Current charge 0 MP.
+
+20 MP produced eight seconds of music.
+
+No independent regeneration, optimized discharge or automatic power source established.
+
+Do not award 4/5 or 5/5 before further testing.
+
+## Hydromantic Restoration Theory
+
+- 1/5 Day 89.
+- 2/5 Day 92.
+- 3/5 Day 98.
+
+Water purification, circulation and temporary magical resonance demonstrated.
+
+Actual transfer of effective restoration energy remains unverified.
+
+No new healing spell, healing potion or unlimited healing water unlocked.
+
+## Breathstone Engineering
+
+Mastered through finite reservoir and underwater breathing trials.
+
+Breathstone II currently 12/12 minutes.
+
+Ordinary air supply and pressure management remain distinct.
+
+Fresh Air circulates available breathable air; it does not independently create unlimited oxygen.
+
+## Aquatic Flight Adaptation
+
+Mastered through freshwater trials.
+
+Preserve existing celestial physiology and movement abilities.
+
+No unsupported claim of unlimited ocean-depth pressure tolerance for other characters or equipment.
+
+## Established spell and ability costs
+
+Preserve current canonical spell records.
+
+Relevant costs:
+
+- Ward Sense: 5 MP.
+- Air Sense: 5 MP.
+- Fresh Air: 7 MP.
+- Air Pressure Control: 25 MP.
+- Atmospheric Restoration: 55 MP.
+- Air Cushion: 9 MP.
+- Minor Restoration: 11 MP.
+- Rune Barrier: 9 MP.
+- Greater Rune Barrier: 28 MP.
+- Shadow Mantle: 16 MP.
+- Umbral Murmur: 9 MP.
+- Spatial Step: 9 MP, voluntarily unused for ordinary travel.
+
+Chronos Eye 5/5:
+
+Activation 120 MP plus 20 MP per active second.
+
+Ten-minute cooldown.
+
+Maximum established foresight horizon thirty seconds and twenty branches.
+
+Do not make it omniscient.
+
+Sovereign Thought Acceleration 5/5:
+
+Sixfold acceleration, 40 MP, ten-minute cooldown.
+
+Sovereign Passive Mana Assimilation 5/5:
+
+Up to 54 personal MP per actual eligible second, constrained by missing capacity and environmental availability.
+
+Do not refill independent device reservoirs, companions or stored items through this passive.
+
+Preserve established Life Steal, assimilation, celestial physiology, transformation and spell limitations.
+
+---
+
+# 12. INVENTION AND EQUIPMENT REGISTRY
+
+## Personal instruments
+
+1. Acoustic guitar.
+2. Lute.
+3. Whisper of the Greenwood, seven-string lyre.
+4. Whistle.
+5. Frame drum.
+
+## Joint instruments
+
+Equal ownership between Duskiel and Fenn.
+
+| Instrument | Current state |
+|---|---|
+| Stringbox III | Four strings, removable melody cylinders, regulated tempo |
+| Wheel-Lute I | Four strings, two melody and two drone strings, eight keys |
+| Portable Key-Harp I | Eight notes in C major, repaired return mechanisms |
+| Rhythm Engine I | Three drums, bronze chime, two rhythm cylinders |
+| Bellows Organ I | Thirteen chromatic keys, manual bellows, repaired air leak |
+
+Total available instruments: ten.
+
+Do not create separate duplicate inventory items for prior versions of upgraded prototypes.
+
+## Other inventions
+
+- Clockwork Ensemble Concept II: temporary synchronized mechanical coupling successfully demonstrated.
+- Arcane Instrument Drive Prototype I: working air-driven turbine and shared transmission.
+- Reservoir Trial I: 0/20 MP, eight-second tested output.
+- Autonomous magical motor: unfinished.
+- Traveling Garden III: modular three-compartment cultivation system.
+- Breathstone II: 12/12 minutes.
+
+## Traveling Garden III
+
+One combined physical asset, evolved from previous versions.
+
+Three distinct growing chambers:
+
+- Damp soil: Amberfin Root.
+- Wetland: Lockbell Sedge.
+- Aquatic: Moonwater Blossom.
+
+Existing two-liter replenishment reservoir attached to wetland compartment.
+
+Independent drainage.
+
+No infinite water or automatic plant growth.
+
+Waterproof fittings and protective transport dividers installed.
+
+## Remaining personal crafting inventory
+
+- Stalker bone fragments: 0.
+- Broodguard claw fragments: 0.
+- Marshback plate fragments: 0.
+- Stoneback guitar pick: 1.
+- Stoneback tool sheath: 1.
+- Beeswax: one small block.
+- Arcane crystal reservoir: one.
+- Other existing ordinary travel equipment and supplies retained according to source records.
+
+Barrow remains personally owned.
+
+No second or third horse purchased.
+
+No tavern wagon purchased.
+
+## Party-owned salvage
+
+One older damaged Stoneback fragment remains unsold.
+
+All previously sold Brambleback, Ironclaw, Canal Pincer, Thornback and Millborer materials must not reappear in personal or party inventory.
+
+---
+
+# 13. BOTANICAL REGISTRY
+
+Living specimens must have physical cultivation, storage, water, appropriate substrate and transport arrangements.
+
+Do not store living specimens in the Infinite Vault.
+
+Current traveling collection:
+
+| Species | Quantity |
+|---|---|
+| Silverpetal Balm | One living cutting |
+| Honeyleaf | Three seeds |
+| Lavenderbell | Three seeds |
+| Copperveil Moss | One living sample |
+| Lockbell Sedge | One rooted specimen |
+| Dawnwillow Herb | Two seeds |
+| Glassvein Fern | One cutting |
+| Moonwater Blossom | One rooted specimen |
+| Amberfin Root | One specimen |
+| Silverbark Moss | One living sample |
+| Blueveil Algae | One sample |
+| Riverglass Reed | Three cuttings and one bundle |
+| Silvercurrent Moss | One sample |
+| Pearlwater Lily | One rooted specimen |
+
+Earlier specimens entrusted to Sera:
+
+- Silvervein.
+- Riverlace.
+- Ironbark Moss.
+- Frostmint.
+- Lanternbell.
+- Spring Pearlwort.
+- Mistblossom.
+- Dusklily.
+- Shadebloom.
+- Amberroot.
+- Dewleaf.
+
+Preserve original quantities and custody evidence.
+
+Do not double-count those specimens as traveling with Duskiel.
+
+Traditional medicinal uses do not establish proven magical effects.
+
+---
+
+# 14. MUSIC REGISTRY
+
+Total established repertoire: forty songs.
+
+Preserve earlier original compositions and their actual arrangements.
+
+| No. | Song |
+|---:|---|
+| 1 | Misty Mountains |
+| 2 | The Wild Rover |
+| 3 | The Copper Kettle |
+| 4 | The Rattlin' Bog |
+| 5 | Drunken Sailor |
+| 6 | Whiskey in the Jar |
+| 7 | Golden Harvest |
+| 8 | Beneath the Willow Tree |
+| 9 | The Miller's Daughter |
+| 10 | Hammer and Hearth |
+| 11 | The Stone Tankard |
+| 12 | Wandering Heart |
+| 13 | Forty Years at the Hearth |
+| 14 | The Copper Lantern |
+| 15 | The Silver Lute |
+| 16 | When Silver Waters Rise |
+| 17 | Fisherman's Fortune |
+| 18 | Keep the Lantern Burning |
+| 19 | Pull Together, Carry Home |
+| 20 | The People Along the Way |
+| 21 | Hands That Shape the World |
+| 22 | Beneath the Greenwood Boughs |
+| 23 | Where the Greenwood Sleeps |
+| 24 | Confluence of Voices |
+| 25 | Bring Them Home |
+| 26 | Where the River Carries Me |
+| 27 | Beside Quiet Water |
+| 28 | Where the Crossroads Meet |
+| 29 | A Sparrow in the Treasury |
+| 30 | The Crown Beneath the Dust |
+| 31 | Until the Last Lantern |
+| 32 | The Throne Was Never Mine |
+| 33 | Tin Cups and Golden Fools |
+| 34 | The Smith, the Scribe and the Sailor |
+| 35 | The Honest Man's Hunger |
+| 36 | Turn the Master's Wheel |
+| 37 | The Chancellor's Shadow |
+| 38 | The Jester's Dilemma |
+| 39 | Leave the Lantern Burning |
+| 40 | Where the Honeyflowers Grow |
+
+Earlier song titles must be reconciled against their original composition records before normalizing spellings.
+
+Do not invent missing lyrics.
+
+Distinguish traditional/external repertoire from original fictional compositions and licensed publication material.
+
+Songs 29–38 are original in-world compositions, not reproduced modern copyrighted lyrics.
+
+## Crowns, Coins & Crooked Kings arrangements
+
+| Song | Key | Tempo | Meter | Verse chords | Chorus chords |
+|---|---|---:|---|---|---|
+| Sparrow in Treasury | Am | 112 | 4/4 | Am Dm Am E7 | F C Dm E7 |
+| Crown Beneath Dust | G | 104 | 4/4 | Em C G D | Em C G D |
+| Last Lantern | D | 120 | 6/8 | D G Bm A | G D A Bm |
+| Throne Never Mine | Em | 78 | 4/4 | Em Am C B7 | C Am Em B7 |
+| Tin Cups | D | 92 | 4/4 | D G D A | Bm G D A |
+| Smith, Scribe, Sailor | G | 124 | 6/8 | G D C G | Em C G D |
+| Honest Man's Hunger | Am | 98 | 4/4 | Am C G E7 | Dm Am E7 Am |
+| Master's Wheel | Em | 132 | 4/4 | Em G Am B7 | C D Em Em |
+| Chancellor's Shadow | Dm | 76 | 4/4 | Dm Bb Gm A7 | Bb Gm Dm A7 |
+| Jester's Dilemma | Gm | 116 | 2/4 | Gm Cm D7 Gm | Bb F Cm D7 |
+
+Retain the full established compositions in the song registry where source lyrics are available.
+
+## Song 39 — Leave the Lantern Burning
+
+G major, 6/8, 96 BPM.
+
+Verse: G – Em – C – D.
+
+Chorus: C – G – D – G.
+
+The wheel may turn without my hand,
+The mill may greet the dawn,
+The songs I leave in distant inns,
+May linger when I'm gone.
+
+Leave the lantern burning bright,
+Let the road run wild and free,
+Though the morning calls me onward,
+There's a song where I used to be.
+
+Let the seeds become a garden,
+Let the friends I made remain,
+And should our wandering paths converge,
+We'll share a song again.
+
+## Song 40 — Where the Honeyflowers Grow
+
+D major, 6/8, 104 BPM.
+
+Verse: D – G – D – A.
+
+Chorus: G – D – Bm – A.
+
+Let the morning find the meadow,
+Let the bees awaken slow,
+There's a kindness in the woodland,
+Where the honeyflowers grow.
+
+Leave the noise of distant cities,
+Leave the silver bells behind,
+There are sweeter things than riches,
+For a wandering heart to find.
+
+---
+
+# 15. INDEPENDENT BUSINESS ENTERPRISES
+
+## Songs Along the Road
+
+Owner: Duskiel.
+
+Manager: Vespera Amberveil.
+
+Printer: Edmund Quillbrook.
+
+Earlier distribution contacts include Tobias and Borin.
+
+Standard retail 2 GP, illustrated retail 4 GP.
+
+10% actual-sales commission.
+
+Limited self-financing reprinting authority under prior agreement.
+
+Last known report:
+
+- Business cash 46 GP 6 SP.
+- Outstanding production obligation 3 GP 6 SP.
+- Uncommitted funds 43 GP.
+
+Current later performance unknown.
+
+Update requested Day 86; no received reply at current checkpoint.
+
+## A Wanderer's Guide to the Continent
+
+One-third ownership each:
+
+- Duskiel.
+- Sera.
+- Ilyan.
+
+Ilyan manages, Sera supplies botanical expertise, Astrid handles distribution, Maelis prints.
+
+Last received gross sales report 28 GP 5 SP.
+
+Do not present gross receipts as Duskiel's personal available balance.
+
+Volume II research material delivered earlier. No unsupported new printing.
+
+## Friends of Lantern's Refuge
+
+Separate community project.
+
+Fund 21 GP.
+
+Estimated restoration cost 60 GP.
+
+Independent community ownership.
+
+No automatic restoration progress.
+
+## Crowns, Coins & Crooked Kings
+
+Sole owner Duskiel.
+
+Ten original compositions, songs 29–38.
+
+32-page publication.
+
+Printer Osric Paperwell.
+
+Distributor Bressa Millstone.
+
+10% actual sales commission.
+
+Standing renewal authority established Day 92.
+
+Last verified report Day 96, delivered Day 100:
+
+- Cash 28 GP 6 SP.
+- Debt 0.
+- Batch I sold out.
+- Batch II five standard and three illustrated copies remain.
+
+No personal withdrawals.
+
+## Copperwheel Musical Instruments
+
+Design co-owners: Duskiel and Fenn.
+
+Manufacturer: Tinkara.
+
+Initial pilot two Stringboxes sold.
+
+Renewable authorized production batch maximum four Stringboxes and four cylinder pairs.
+
+Tinkara funds manufacture and handles service.
+
+Per-sale royalties:
+
+- Stringbox: 4 SP each to Duskiel and Fenn.
+- Cylinder pair: 1 SP each to Duskiel and Fenn.
+
+Last verified Day 96 report, delivered Day 100:
+
+- Four commercial Stringboxes sold cumulatively.
+- Two original pilot cylinder pairs sold cumulatively.
+- Duskiel's accumulated royalty balance 1 GP 8 SP.
+
+Additional production status unknown.
+
+All other instrument families remain outside standing manufacturing rights.
+
+---
+
+# 16. DEFERRED PROJECT — THE WANDERING TANKARD
+
+Direct player instruction: Place mobile tavern project on the to-do list sixty days before year-end.
+
+Year length: 365 days.
+
+Review date: Year 861 Day 305.
+
+Current checkpoint Day 102, leaving 203 in-world days before review.
+
+Do not pursue, purchase, license or prioritize the project before that date unless the player changes the schedule.
+
+This is a future review objective, not an automated purchase order.
+
+## Proposed startup costs
+
+| Item | Cost |
+|---|---:|
+| Two trained draft horses | 100 GP |
+| Used covered wagon | 42 GP |
+| Pair harness and tack | 8 GP |
+| Serving counter, shelves and barrel restraints | 6 GP |
+| Proposed annual mobile beverage permit | 5 GP |
+| Proposed first local endorsement | 1 GP |
+| Opening beverage and snack stock | 5 GP 4 SP |
+| Seven days' care for two additional horses | 4 GP 2 SP |
+| Total estimated investment | 171 GP 6 SP |
+
+Recommended available capital: approximately 190–200 GP including operating buffer.
+
+Transport offer is historical and conditional.
+
+Must recheck availability and prices on Day 305.
+
+No deposit, loan, purchase or construction completed.
+
+Barrow remains a separate riding horse.
+
+## Existing economy references
+
+Archived riding horse: 50–100 GP.
+
+Archived wagon: 35–80 GP.
+
+Approved prospective local wagon hire: 8 SP/day excluding driver and feed.
+
+Approved horse stabling/feed reference: 3 SP/day.
+
+Archived bridge toll: 2–8 SP per wagon.
+
+Proposed draft horse estimate: 45–70 GP each.
+
+Do not turn archived or proposed bands into enacted universal tariffs.
+
+## Proposed beverage licensing system
+
+Not yet approved for implementation as enacted law.
+
+Retain as a design proposal for Day 305 review.
+
+| License | Proposed annual fee |
+|---|---:|
+| Fixed alehouse permit | 2 GP |
+| Fixed tavern permit | 5 GP |
+| Traveling victualler permit | 5 GP |
+| Wholesale merchant permit | 8 GP |
+| Brewing permit | 6 GP |
+| Distilling permit | 10 GP |
+
+Additional proposals:
+
+- Local market endorsement: 1 GP for up to seven days.
+- Temporary festival endorsement: 5 SP/day.
+- Optional traveling merchant membership: 2 GP/year under existing professional membership reference.
+
+Requirements:
+
+- Verified jurisdiction.
+- Operator and vehicle registration.
+- Safe food and beverage storage.
+- Clean serving equipment.
+- Lawful suppliers.
+- Local trading permission.
+- Adult customer eligibility.
+- Inventory and financial records.
+- Renewal and lawful review procedures.
+
+No universal cross-border recognition.
+
+No issued license or fee posting.
+
+## Indicative Silverbrook wholesale survey
+
+Per measured serving:
+
+| Product | Bulk cost CP | Suggested retail CP |
+|---|---:|---:|
+| Common ale | 2 | 5 |
+| Apple cider | 3 | 6 |
+| Honey mead | 5 | 10 |
+| Common spirits | 7 | 14 |
+| Bread portion | 2 | 4 |
+| Cheese portion | 3 | 6 |
+| Honey-oat cake | 3 | 6 |
+| Roasted nuts | 2 | 4 |
+
+At twenty servings of each item:
+
+- 160 total servings.
+- Stock cost 5 GP 4 SP.
+- Potential gross revenue 11 GP.
+- Potential gross margin 5 GP 6 SP before operating costs.
+
+No stock purchased.
+
+## Future sourcing research
+
+Silverbrook: honey, mead and honey cakes.
+
+Eastrun: grain, bread, agricultural staples, possible direct breweries, horses and feed.
+
+Lockhaven: freight distribution, barrels and metal fittings.
+
+Rivermere: dried and salted fish.
+
+Briarfall Crossing: wagon building and repair, timber services.
+
+Windmere: prospective cheese and pastoral products.
+
+Relevant existing designs:
+
+- Bushel and Bridle.
+- Oat Crown Yard.
+- Copper Hoop Yard.
+- Honeycomb Bench.
+- Green Spoon Hearth.
+- Leafmark Yard.
+
+Cheapest continent-wide beverage supplier remains unknown.
+
+---
+
+# 17. GEOGRAPHY AND MAP UPDATES
+
+Preserve Worldforge V2.1 and Living Atlas 1.0.
+
+Do not overwrite their established geography or invent coordinates.
+
+Wandering travel sequence:
+
+Ashvale departure → Willowbrook → Briarford → Alderwick → Reedmere → Hawthorn → Bramblehaven → Hollowfang → Bramblehaven → Rivergate → Sunken Bell Tower → Rivergate → Forgotten Tollhouse → Lockhaven → Silverbrook.
+
+Register played connections and observed journey times separately from surveyed canonical routes.
+
+New or newly visited location records require evidence classification.
+
+Lockhaven locations:
+
+- Turning Wheel Inn.
+- Copperwheel Workshop.
+- Ink & Timber Printing House.
+- Quiet Oar Tavern.
+- Canal gardens.
+- Southern sluice.
+- Abandoned Waterworks.
+- Northern mill district.
+- Freight docks.
+- Eastern maintenance channel.
+
+Silverbrook locations:
+
+- Bee Gardens.
+- Herb Lane.
+- Timber Common.
+- Honeycomb Hearth Inn.
+- Honeyroot Gardens.
+- Eastern woodland trail.
+- Outlying hive gardens.
+- Ravine rescue site.
+- Eastern woodland track.
+
+Existing approved Silverbrook features retain their original owners.
+
+Map the newly observed local sections schematically if supported by repository conventions.
+
+Do not equate an approximate local schematic with a surveyed continental map.
+
+Do not place unknown sites arbitrarily just to complete atlas coverage.
+
+---
+
+# 18. ACTIVE QUEST AND CRIME RECORD
+
+## WG-SB-861-101-001
+
+Stolen Beekeeping Supplies.
+
+E Rank.
+
+8 GP verified sponsor deposit.
+
+Sponsor: Silverbrook beekeepers.
+
+Captain: Garrun Flintbeard.
+
+Active.
+
+Evidence:
+
+- Damaged delivery handcart.
+- Broken wheel.
+- Opened and scattered cargo containers.
+- Tracks of at least four people.
+- Injured courier.
+- Courier testimony of forced toll and assault.
+- Directly witnessed thirteen-gold demand by five armed individuals.
+- One visible claimed Guild credential.
+- Hostile leader drawing sword.
+
+Unknown:
+
+- Actual identities.
+- Actual Guild card authenticity.
+- True ranks and abilities.
+- Criminal faction affiliation.
+- Location of missing supplies.
+- Connection, if any, to Iron Vultures or receptionist.
+- Number of other possible offenders.
+
+No arrests, kills, salvage recovery or contract settlement.
+
+Do not conflate victim testimony with a completed judicial finding.
+
+---
+
+# 19. OUTSTANDING OBJECTIVES AND VERIFICATIONS
+
+- Current roadside confrontation unresolved.
+- Missing beekeeping supplies not recovered.
+- Courier requires further assessment.
+- Iron Vultures criminal affiliation unknown.
+- Guild receptionist's favoritism observed, corruption unproven.
+- Forgotten Tollhouse cellar remains unexplored.
+- Lower Lockhaven waterworks remains restricted and unexplored.
+- Autonomous arcane instrument motor unfinished.
+- Hydromantic healing energy transfer unverified.
+- First songbook enterprise updated report outstanding.
+- Joint guide enterprise updated report outstanding.
+- Remote business performance after Day 96 unknown.
+- Mireya's departure from Silverbrook not established.
+- Wandering Tankard deferred to Day 305.
+- Original Level 13 and 16 rewards unresolved.
+- Earlier Ashvale, dragon, Worldroot, academy and cosmic obligations retain existing owner records.
+- Do not manufacture distant reports about family, estates, spirits or DSI.
+
+---
+
+# 20. IMPLEMENTATION AND VALIDATION
+
+Update appropriate existing files and add new entities according to repository architecture.
+
+Required areas:
+
+- Historical chronicle covering Year 861.
+- Current checkpoint.
+- Next-chat handoff.
+- Open verifications.
+- Finance ledger.
+- Character and creature registries.
+- Guild contracts and public identity records.
+- Item and invention records.
+- Botanical registry.
+- Music and publication records.
+- Independent business owners.
+- Travel observations and location records.
+- Faction and criminal activity records.
+- Approved campaign settings.
+- Road encounter rules.
+- Narration and parallel-operation rules.
+- Scheduled objectives.
+- Index and cross-references.
+
+Use a dated chronicle or several appropriately scoped chronicles rather than one unwieldy duplicate state file.
+
+Preserve historical events and source qualifications.
+
+All approved rules must be explicitly distinguished from proposed designs.
+
+Retain existing artwork and artwork approval rules. Do not generate fictional asset paths or treat uncreated artwork as present.
+
+For future character artwork, preserve varied species, heights, body shapes, builds, proportions, occupations, ages and individual distinguishing features.
+
+Run repository validation and applicable tests.
+
+Verify:
+
+1. Exactly one authoritative current checkpoint.
+2. Session remains ENDED at Day 102, 09:35.
+3. Current confrontation remains unresolved.
+4. Exact personal purse 11,291 CP.
+5. Separate original reserve 42,420 CP.
+6. No duplicated assets, animals, salvage or business revenue.
+7. No unsupported rank or stat advancements.
+8. All seven approved darker-world settings present.
+9. d20 encounter table and regional modifiers preserved.
+10. Black Guild classification integrated without duplicating eight existing criminal faction designs.
+11. Garrun's independence and Duskiel's non-leadership preserved.
+12. Wandering Tankard scheduled for Day 305, with no financial commitments.
+13. Proposed beverage licensing not mistaken for enacted tariffs.
+14. No campaign advancement during implementation.
+
+Report completed file changes, validation results and any unresolved source reconciliation separately.
+
+END IMPLEMENTATION HANDOFF.
