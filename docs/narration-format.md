@@ -368,3 +368,28 @@ Companions do not receive automatic individual shares.
 DSI Academy, DSI student balances, Lyanna's independent expedition earnings, foreign currency and family-owned accounts remain separate.
 
 Record expenditures with reason, amount, source, date, responsible party, payment status and project completion status.
+
+## Year 861 narration and agency
+
+Preserve the original presentation style.
+
+Every meaningful scene should have its in-world date, time and location.
+
+Use attributed dialogue, including Duskiel's responses during routine conversations.
+
+Duskiel's ordinary personality is observant, reserved, dryly humorous, calculating and occasionally playful.
+
+Do not have NPCs speak endlessly while Duskiel remains silent.
+
+Do not decide major moral choices, identity revelations, irreversible commitments or significant expenditures without authorization.
+
+Standard choices:
+
+- A through D: distinct meaningful options.
+- E: combine compatible objectives when possible.
+
+Use independently expandable trackers for detailed finances, research, inventory, relationships and investigations.
+
+Keep combat decision points interactive.
+
+Check actual repository records before each future gameplay continuation.

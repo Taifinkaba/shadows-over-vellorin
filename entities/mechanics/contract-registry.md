@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year852-day365-end-session.md
 - changes/chronicles/year848-day196-end-session.md
@@ -197,3 +198,21 @@ Routing only; no copied rewards/statuses or second quest ledger. Known contract 
 ```
 
 The Year 852 entries route four completed funded expedition contracts. [Session evidence](../../changes/chronicles/year852-day365-end-session.md#completed-guild-missions)
+
+## Year 861 contract routes
+
+- [Sunken Bell Tower](/entities/quests/wg-rg-861-064-001.md) · `WG-RG-861-064-001`
+- [Forgotten Tollhouse](/entities/quests/wg-rg-861-074-001.md) · `WG-RG-861-074-001`
+- [Damaged Fishing Equipment](/entities/quests/wg-rg-861-076-001.md) · `WG-RG-861-076-001`
+- [Merchant Escort to Lockhaven](/entities/quests/wg-rg-861-076-002.md) · `WG-RG-861-076-002`
+- [Abandoned Waterworks Survey](/entities/quests/wg-lh-861-081-001.md) · `WG-LH-861-081-001`
+- [Missing Canal Barge](/entities/quests/wg-lh-861-084-001.md) · `WG-LH-861-084-001`
+- [Creatures Beneath the Mill](/entities/quests/wg-lh-861-086-001.md) · `WG-LH-861-086-001`
+- [Canal Freight Escort](/entities/quests/wg-lh-861-089-001.md) · `WG-LH-861-089-001`
+- [Merchant Escort to Silverbrook](/entities/quests/wg-lh-861-092-001.md) · `WG-LH-861-092-001`
+- [Trouble Among the Hives](/entities/quests/wg-sb-861-097-001.md) · `WG-SB-861-097-001`
+- [The Missing Gatherer](/entities/quests/wg-sb-861-099-001.md) · `WG-SB-861-099-001`
+- [Stolen Beekeeping Supplies](/entities/quests/wg-sb-861-101-001.md) · `WG-SB-861-101-001`
+- [Abandoned Net Shed](/entities/quests/abandoned-net-shed.md)
+- [Missing Cargo Crate](/entities/quests/missing-cargo-crate.md)
+- [Trouble in the Reedbeds](/entities/quests/trouble-in-the-reedbeds.md)

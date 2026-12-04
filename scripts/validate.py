@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+WANDERING_BARD_SOURCE = "changes/chronicles/year861-days079-102-wandering-bard.md"
 ETERNAL_LEGACY_SOURCE = "changes/chronicles/year860-day365-eternal-legacy.md"
 WORLDROOT_SOURCE = "changes/chronicles/year860-day60-worldroot-equilibrium.md"
 BEYOND_SOURCE = "changes/chronicles/year859-day74-beyond-the-veil.md"
@@ -153,9 +154,9 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    eternal_legacy = v6 and state.get("source") == ETERNAL_LEGACY_SOURCE
-    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE}
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE}
+    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -227,8 +228,8 @@ def validate_state(state):
             require(resources["equipped_defense"] == stats["defense"] + bonus,
                     "resources: equipped Defense must equal permanent base plus equipment bonus")
         for field in ("chronos_eye_locked", "dragon_slayer_locked"):
-            require(resources[field] is (not eternal_legacy or field == "dragon_slayer_locked"),
-                    f"resources: {field} differs from the adopted ruling" if eternal_legacy
+            require(resources[field] is (not late_campaign or field == "dragon_slayer_locked"),
+                    f"resources: {field} differs from the adopted ruling" if late_campaign
                     else f"resources: {field} must remain locked by player ruling")
     else:
         require(sum(v for k, v in balances.items() if k != "total_gp_sp") == balances["total_gp_sp"],
@@ -326,6 +327,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state['source'] == WANDERING_BARD_SOURCE:
+        if __package__:
+            from .session_wandering_bard import validate_finances
+        else:
+            from session_wandering_bard import validate_finances
+        return validate_finances(root, state, ledger)
     if state['source'] == ETERNAL_LEGACY_SOURCE:
         if __package__:
             from .session_eternal_legacy import validate_finances

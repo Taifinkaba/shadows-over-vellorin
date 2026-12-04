@@ -1,3 +1,7 @@
+# Year 861 Days 1–102 · The Wandering Bard
+
+Adopted the played departure, road jobs, inventions, independent businesses, and Crossroads contracts. The current checkpoint ends before any combat on Day 102. See [Days 1–78](/changes/chronicles/year861-days001-078-wandering-bard.md) and [Days 79–102](/changes/chronicles/year861-days079-102-wandering-bard.md).
+
 # Year 860 Day 365 — The Eternal Legacy
 
 Adopted the approved year-end checkpoint, independent academy report, finance reconciliation, chronicles, equipment and progression. Campaign time is frozen at 23:58. [Chronicle](/changes/chronicles/year860-day365-eternal-legacy.md).

@@ -2,6 +2,7 @@ from case_support import isolated_case, validate_scope
 """Government design approval must not become exercised power or historical custody."""
 import copy
 import hashlib
+from snapshot_helpers import WANDERING_BARD_REVISIONS
 import json
 from pathlib import Path
 import re
@@ -161,7 +162,8 @@ class GovernmentDesignTests(unittest.TestCase):
             f=json.loads((ROOT/'tests/fixtures/phase2-03-preservation.json').read_text())
             pass  # Whole-file fingerprints are centralized in test_preservation.
             for path,revision in f['authorized_owner_revisions'].items():
-                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),revision['after_sha256'],path)
+                allowed = WANDERING_BARD_REVISIONS.get(path, revision)
+                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(), allowed['after_sha256'], path)
                 self.assertNotEqual(revision['before_sha256'],revision['after_sha256'])
             for path,old in f['legacy_legal_payloads'].items():
                 now=json.loads(re.search(r'```json\n(.*?)\n```',(ROOT/path).read_text(),re.S)[1])

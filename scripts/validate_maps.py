@@ -150,7 +150,11 @@ def validate(edition="year860-worldforge-v1"):
     for row in draft["annotations"]:
         require(row["id"] not in features and row["visibility"]=="player","Annotation leaked or became a map point")
         sources(row)
-    require(player_export(draft)["checkpoint"] is not None,"Checkpoint unavailable")
+    checkpoint = draft["checkpoint"]
+    if checkpoint["featureId"] is not None:
+        require(player_export(draft)["checkpoint"] is not None, "Mapped checkpoint unavailable")
+    else:
+        require(bool(checkpoint["location"]) and bool(checkpoint["date"]), "Unmapped checkpoint unavailable")
     if __package__:
         from .render_maps import suite
     else:

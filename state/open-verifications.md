@@ -408,3 +408,24 @@ Day472 [source](../archive/session-handoffs/year847-day472-user-handoff.txt) sup
 - Reconcile donor-level historical scale quantities against subsequent use; do not credit duplicate inventory. See [design evidence ledger](../archive/design-proposals/dragon-registry-overhaul.md#donor-materials-recovered-from-year-857-handoff).
 - Confirm actual ages, current whereabouts, actual full-power combat readings, transformations, individual disciple assignments and approved spell mastery separately from prospective designs.
 - New gnome and aquatic beastfolk designs remain proposals; artwork pending. No additional friendly roster members inferred.
+
+## Year 861 Day 102
+
+- Current roadside confrontation unresolved.
+- Missing beekeeping supplies not recovered.
+- Courier requires further assessment.
+- Iron Vultures criminal affiliation unknown.
+- Guild receptionist's favoritism observed, corruption unproven.
+- Forgotten Tollhouse cellar remains unexplored.
+- Lower Lockhaven waterworks remains restricted and unexplored.
+- Autonomous arcane instrument motor unfinished.
+- Hydromantic healing energy transfer unverified.
+- First songbook enterprise updated report outstanding.
+- Joint guide enterprise updated report outstanding.
+- Remote business performance after Day 96 unknown.
+- Mireya's departure from Silverbrook not established.
+- Wandering Tankard deferred to Day 305.
+- Original Level 13 and 16 rewards unresolved.
+- Earlier Ashvale, dragon, Worldroot, academy and cosmic obligations retain existing owner records.
+- Earlier purse anchors are supported without a complete line-item cash bridge. The internal domestic account charged for the 500 GP withdrawal is unspecified.
+- Day 101–102 aggregate income and expenses reconcile with the five recorded details. Earlier transaction gaps remain qualified.

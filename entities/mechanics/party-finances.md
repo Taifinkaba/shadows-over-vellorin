@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -26,7 +27,7 @@ source_refs:
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
 checkpoint_values:
-  money.total_gp_sp: "558688gp"
+  money.total_gp_sp: "558188gp"
   money.provisional_historic_gp_sp: "9gp 1sp 14cp"
   money.office_petty_gp_sp: "6gp 4sp"
 ---
@@ -499,3 +500,7 @@ The [ledger](../../state/finance-ledger.json) records 5,345 gp working funds, +3
 ## Year 853 session
 
 The [controlled ledger](../../state/finance-ledger.json) reconciles 5,146 gp opening cash, 267,924 gp net festival profit and the 1,200 gp founder transfer to 271,870 gp. Carry forward exclusions and the already settled commitments. The academy holds its own funds. No companion distributions or unitemized travel and ordinary operations are posted.
+
+## Year 861 account custody
+
+[Wandering funds](/entities/mechanics/year-861-wandering-funds.md). Ashvale domestic cash is 558,188 GP. Duskiel’s earned purse and original emergency reserve are separate. Crossroads property, business cash, royalties, and DSI remain independently accounted for.

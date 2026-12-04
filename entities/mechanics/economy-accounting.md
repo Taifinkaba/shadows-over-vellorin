@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year852-day1-end-session.md
 - changes/chronicles/phase2-06-economic-approval.md
 - changes/chronicles/economy-framework-maintenance.md
@@ -306,3 +307,11 @@ Dungeon salvage remains governed by PR 5 recovery evidence, finite availability,
 ## Year-end event fee
 
 For the Day 365 Grand Festival of the Year’s End, the 25% fee on verified event operating profit replaces the ordinary 22% gross-sales commission for affected sales. Vendor gross of 2,400 gp less 1,200 gp eligible costs yields 1,200 gp operating profit, a 300 gp estate fee and 900 gp retained merchant profit. Vendor gross remains merchant property. The [ledger](../../state/finance-ledger.json) records only the estate fee.
+
+## Year 861 · Wandering account boundaries
+
+- `year-861-wandering-funds`
+
+## Cash routing
+
+[Account ownership and separation](/entities/mechanics/year-861-wandering-funds.md)

@@ -4,6 +4,7 @@ type: rules
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/world-geography-travel-design.md
 - archive/legacy-modules/codex/04-system-4-geography-travel-atlas.md
 - entities/mechanics/theron-spells.md
@@ -37,3 +38,8 @@ Maintenance procedure; no active journey or automatic spending. It preserves the
 - **Blocked road?** Preserve position, offer documented alternatives and player decisions; record any approved prospective bypass.
 
 Attribute dialogue and use independently closed functioning disclosures for long itinerary/supply tables per docs/narration-format.md. Do not expose GM-only locations or hidden dungeon entrances merely because index retrieval found them.
+
+## Year 861 · Road encounters
+
+- [`road-encounter-system`](/entities/rules/road-encounter-system.md)
+- [`year-861-travel-observations`](/entities/mechanics/year-861-travel-observations.md)

@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/phase2-02-settlement-approval.md
 - archive/legacy-modules/world/03-3-world-map-and-regions.md
 ---
@@ -221,3 +222,7 @@ This is approved fictional design. Historical personnel and events keep their or
   }
 }
 ```
+
+## Year 861 wandering arc
+
+Played visit in the Year 861 wandering arc. See the dated chronicle for observations and access restrictions. Continental coordinates and unsurveyed connections remain unverified.

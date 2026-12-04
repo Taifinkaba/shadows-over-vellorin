@@ -46,7 +46,7 @@ class WorldforgeV21Tests(unittest.TestCase):
         self.assertEqual(props("sevenfold-haven")["visitStatus"],"never-visited")
         self.assertEqual(props("dunmere")["existenceStatus"],"historical-design")
         self.assertEqual(props("dunmere")["discoveryStatus"],"unverified")
-        self.assertEqual(props("ashvale-grand-arena")["visitStatus"],"currently-occupied")
+        self.assertEqual(props("ashvale-grand-arena")["visitStatus"],"historically-visited")
         self.assertEqual(props("first-citadel")["placementStatus"],"proposed")
         for ident in ("tiravel","first-citadel","eastrun","dunmere"):
             self.assertTrue(props(ident)["discoveryEvidence"])
@@ -134,7 +134,7 @@ class WorldforgeV21Tests(unittest.TestCase):
         view=export_view(wf.player_export(self.draft),"estate-ownership")
         self.assertEqual(view["revision"],self.draft["revision"])
         self.assertEqual(view["map"]["completenessStatus"],"detailed")
-        self.assertEqual(view["checkpoint"]["featureId"],"ashvale-grand-arena")
+        self.assertIsNone(view["checkpoint"])
         effective=export_view(wf.player_export(self.effective),"vellorin-transport")
         self.assertTrue(any(row["geometry"] is not None for row in effective["routes"]))
         self.assertTrue(all(row.get("placementStatus")!="proposed" for row in effective["routes"]))

@@ -101,7 +101,12 @@ def validate_geography(root, records, require, repository_file, unique_json):
                     'travel: invalid containment parent')
             require(parent not in parent_ids, 'travel: duplicate containment parent')
             parent_ids.add(parent)
-            classify(edge['classification'], geographic=True)
+            if edge['classification'] == 'OBSERVED IN PLAY':
+                require(node['classification'] == 'CONFIRMED CANON'
+                        and nodes[parent]['classification'] in {'CONFIRMED CANON', 'APPROVED DESIGN'},
+                        'travel: observed containment requires played location and established parent')
+            else:
+                classify(edge['classification'], geographic=True)
             refs(edge['source_refs'], 'world-geography')
             if edge['classification'] == 'APPROVED DESIGN':
                 require(node['classification'] != 'PROPOSED' and nodes[parent]['classification'] != 'PROPOSED'

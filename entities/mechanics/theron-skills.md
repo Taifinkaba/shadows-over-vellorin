@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -247,3 +248,78 @@ Spirit Mana Assimilation II mastered through repeated supervised dual-mind paral
 ## Through Year 852 Day 1
 
 Controlled instruction with Maeryn and cooperating independent dragons improved practical swordsmanship, counters and defensive decisions. Draconic Resonance remains 3/5. Training and chamber time conferred no new mechanical statistic, level, rank, spell or ability unlock.
+
+## Certified wandering-arc training
+
+# 11. SKILL AND MAGIC REGISTRY
+
+Do not replace existing Theron skills.
+
+Add the following progression records:
+
+| Skill | Current mastery |
+|---|---:|
+| Mechanical Musical Engineering | 5/5 |
+| Arcane Musical Engineering | 3/5 |
+| Hydromantic Restoration Theory | 3/5 |
+| Breathstone Engineering | 5/5 |
+| Aquatic Flight Adaptation | 5/5 |
+
+## Mechanical Musical Engineering
+
+- 2/5: Day 79, initial Stringbox construction.
+- 3/5: Day 81, removable cylinders and reliability testing.
+- 4/5: Day 84, sustained-string instruments and regulated playback.
+- 5/5: Day 92, successful reliability tests across five instrument families.
+
+Mastery applies to established mechanical instrument families.
+
+Does not provide automatic expertise in every imaginable machine.
+
+## Arcane Musical Engineering
+
+- Preliminary air-drive trials Day 96.
+- 2/5 Day 98, synchronized air-driven mechanical transmission.
+- 3/5 Day 101, first charged reservoir prototype.
+
+Current reservoir:
+
+20 MP maximum observed capacity.
+
+Current charge 0 MP.
+
+20 MP produced eight seconds of music.
+
+No independent regeneration, optimized discharge or automatic power source established.
+
+Do not award 4/5 or 5/5 before further testing.
+
+## Hydromantic Restoration Theory
+
+- 1/5 Day 89.
+- 2/5 Day 92.
+- 3/5 Day 98.
+
+Water purification, circulation and temporary magical resonance demonstrated.
+
+Actual transfer of effective restoration energy remains unverified.
+
+No new healing spell, healing potion or unlimited healing water unlocked.
+
+## Breathstone Engineering
+
+Mastered through finite reservoir and underwater breathing trials.
+
+Breathstone II currently 12/12 minutes.
+
+Ordinary air supply and pressure management remain distinct.
+
+Fresh Air circulates available breathable air; it does not independently create unlimited oxygen.
+
+## Aquatic Flight Adaptation
+
+Mastered through freshwater trials.
+
+Preserve existing celestial physiology and movement abilities.
+
+No unsupported claim of unlimited ocean-depth pressure tolerance for other characters or equipment.

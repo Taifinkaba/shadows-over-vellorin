@@ -47,8 +47,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200,mime,path.read_bytes())
         if target.path in {"/api/atlas","/api/route","/api/distance","/api/scene"}:
             try:
-                data=player_export(load_atlas(query.get("draft")=="1",
-                    edition=query.get("edition",ACTIVE_EDITION)))
+                atlas=load_atlas(query.get("draft")=="1", edition=query.get("edition",ACTIVE_EDITION))
+                data=player_export(atlas)
                 if target.path=="/api/route":
                     data=journey(data,query["from"],query["to"],query.get("mode","walking"),query.get("optimize","distance"),planning=query.get("planning")=="1")
                 elif target.path=="/api/distance":
@@ -62,6 +62,10 @@ class Handler(BaseHTTPRequestHandler):
                                selected=query.get("selected"),
                                label_ids=set(query["labels"].split(",")) if "labels" in query else None)
                 else:
+                    checkpoint=atlas["checkpoint"]
+                    if (checkpoint["featureId"] is None
+                            and checkpoint["location"] == "Eastern woodland track outside Silverbrook"):
+                        data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}
                     data["approvedGroups"]=sorted(approved(*edition_inputs(data["proposalId"])))
                 return self.send(200,"application/json",json.dumps(data,ensure_ascii=False).encode())

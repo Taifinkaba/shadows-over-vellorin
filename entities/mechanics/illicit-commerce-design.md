@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/phase2-04-guild-underworld-approval.md
 ---
 
@@ -181,3 +182,7 @@ Safe economic contexts and an empty prospective template only. No functioning ma
   "automatic_postings": false
 }
 ```
+
+## Year 861 · Black Guild classification
+
+- [`black-guild-classification`](/entities/rules/black-guild-classification.md)

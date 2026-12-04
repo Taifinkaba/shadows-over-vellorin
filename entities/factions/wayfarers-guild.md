@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year853-day52.md
 - changes/chronicles/year852-day365-end-session.md
 - changes/chronicles/year848-suncrest262-end-session.md
@@ -1650,3 +1651,7 @@ Both new contracts are recorded in the registry below. Gross rewards and deducti
 ## Year 852 completed expedition contracts
 
 The four funded contracts are completed and paid. The existing ledger owns the net receipts, and the employer and judicial details remain scoped to the played outcomes. [Session evidence](../../changes/chronicles/year852-day365-end-session.md#completed-guild-missions)
+
+## Bramblehaven registration and Year 861 contracts
+
+Duskiel registered at F Rank on Day 48 on card `WG-BH-861-048-017`, for 50 CP. Duskiel and Fenn earned E Rank by practical assessment on Day 76. True S+ credential remains at Ashvale. Current contract: [Stolen Beekeeping Supplies](/entities/quests/wg-sb-861-101-001.md). Other played notices are linked in the [contract registry](/entities/mechanics/contract-registry.md).

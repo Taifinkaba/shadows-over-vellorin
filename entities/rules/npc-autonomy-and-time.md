@@ -4,6 +4,7 @@ type: rules
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/phase2-07-autonomy-approval.md
 - changes/chronicles/npc-autonomy-framework-maintenance.md
 - state/checkpoint.json
@@ -239,3 +240,9 @@ Alpha remains the separate larger independent unbound Frostfang alpha wolf; Shad
 Faction decisions require actual members/leadership, resources, location, consent, opportunity and evidence; the interests list activates no proposed criminal group, secret leader or operation. Government/settlement decisions use PR2 services and PR3 actual jurisdiction, with finite public works, lawful disputes, negotiations, appointments, investigations and community responses only through supported events. No title confers office, and existing Brackenford officials/businesses remain intact. PR4 guild/Concord membership is voluntary; no enrollment/election/assessment occurs here. PR6 ownership, labor, inventory, transport, contracts and actual payment evidence constrain every economic action; no independent initiative generates free funds, stock, wages, taxes, construction or assets.
 
 Pacing selects relevant, consequential supported developments within elapsed time and information availability, with existing obligations, proximity and narrative importance informing presentation rather than causing events. Not every action needs narration; important developments reach Theron only by credible observation, witness, delivered message or investigation. Offscreen independent outcomes are not automatic player knowledge. Keep private GM outcomes, confidential informants, hidden plans/identities, unrevealed betrayals and conspiracies outside this public framework; no secret payload or visibility change is authorized.
+
+## Year 861 · Autonomy and clocks
+
+- [`campaign-npc-independence`](/entities/rules/campaign-npc-independence.md)
+- [`campaign-faction-clocks`](/entities/rules/campaign-faction-clocks.md)
+- [`concurrent-operations`](/entities/rules/concurrent-operations.md)

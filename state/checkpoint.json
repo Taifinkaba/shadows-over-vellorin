@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
-  "date": "Year 860 Day 365",
-  "time": "23:58",
-  "location": "Ashvale Grand Arena, Theron's Commercial Estate",
+  "date": "Year 861 Day 102",
+  "time": "09:35",
+  "location": "Eastern woodland track outside Silverbrook",
   "theron": {
     "hp": 5426,
     "hp_max": 5426,
@@ -20,10 +20,10 @@
     "unspent_attributes": 0
   },
   "money": {
-    "total_gp_sp": "558688gp",
+    "total_gp_sp": "558188gp",
     "provisional_historic_gp_sp": "9gp 1sp 14cp",
     "office_petty_gp_sp": "6gp 4sp",
-    "allocation_status": "Player-approved closing allocation; earlier subaccounts unverified.",
+    "allocation_status": "Ashvale domestic cash after the 500 GP withdrawal. See the separate road accounts in the finance ledger.",
     "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
     "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
   },
@@ -32,24 +32,25 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year860-day365-eternal-legacy.md",
+  "source": "changes/chronicles/year861-days079-102-wandering-bard.md",
   "context": {
-    "safety": "Theron alone in the empty arena with Nexus and Eclipse. Final lantern extinguished. Await player initiation.",
-    "companions_present": [],
+    "safety": "Unresolved armed confrontation. Duskiel has not drawn his sword. Await player choice.",
+    "companions_present": [
+      "garrun-flintbeard",
+      "veyla-thornroot",
+      "fenn-quickwhistle",
+      "iselle-moonbrook",
+      "elira-dawnpetal",
+      "barrow"
+    ],
     "party_roles": {
-      "maeryn-sol": "Close combat and field partner",
-      "aric-ashvale": "Swordsmanship and investigation",
-      "lyra-moonvale": "Research, evidence and archives",
-      "garrick-vale": "Security, logistics and recovery",
-      "nyx-thorne": "Tracking and animal coordination"
+      "garrun-flintbeard": "Independent captain",
+      "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
     },
     "projects": {
-      "next_playable": "Session ended; no next operation selected.",
-      "controlled_treasury": "558,688 GP domestic including 1,510 GP purse.",
-      "equipment": "Nexus XIX, Eclipse IV, paired IX blades, Vault V, Regalia IX. Integration mastery 3/5.",
-      "advancement": "General Level 16; Level 13 and 16 reward reconciliations pending.",
-      "worldroot": "Original paired cores at Stage III. Sevenfold authentication 4/7.",
-      "estate": "Original consolidated development portfolio completed. Healing Springs remains committed."
+      "next_playable": "Await player choice in active contract WG-SB-861-101-001.",
+      "wandering_tankard": "Review scheduled Year 861 Day 305 with no commitment.",
+      "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -59,13 +60,13 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "See state/open-verifications.md. No next operation authorized."
+      "Claimed Guild credential unauthenticated. Missing supplies and offender identities unknown."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 237,
+    "equipped_defense": 52,
     "bracers_defense_bonus": null,
     "staff_mp": 100000,
     "staff_mp_max": 100000,
@@ -105,14 +106,12 @@
         "max": 250
       }
     },
-    "equipped_defense_contributions": {
-      "blackscale-sovereign-regalia": 185
-    }
+    "equipped_defense_contributions": {}
   },
   "calendar": {
     "season": null,
-    "annual_day": 365,
-    "historical_label": "Player-approved closing endpoint. Seasonal label unverified."
+    "annual_day": 102,
+    "historical_label": "Played endpoint. Season unverified."
   },
   "custody": {
     "reviewed": 4,
@@ -125,16 +124,16 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year860-day60.json",
+    "adoption_source_ref": "changes/chronicles/year861-days079-102-wandering-bard.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year860-day365.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "VERIFIED CLOSING SCENE",
-      "evidence_ref": "changes/chronicles/year860-day365-eternal-legacy.md"
+      "status": "Verified unresolved confrontation",
+      "evidence_ref": "changes/chronicles/year861-days079-102-wandering-bard.md"
     },
     "current_equipment": {
-      "status": "CERTIFIED LISTED CONFIGURATION",
-      "evidence_ref": "changes/chronicles/year860-day365-eternal-legacy.md",
+      "status": "Mundane wandering equipment. Ashvale equipment charges are last recorded readings.",
+      "evidence_ref": "changes/chronicles/year861-days001-078-wandering-bard.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
@@ -203,6 +202,21 @@
       "original_runeblade_stage": 3,
       "equipment_integration_mastery": 3,
       "next_operation": null
+    },
+    "wandering_bard": {
+      "public_identity": "Duskiel",
+      "public_rank": "E",
+      "active_contract": "WG-SB-861-101-001",
+      "captain_id": "garrun-flintbeard",
+      "party_id": "crossroads-company",
+      "combat_started": false,
+      "mana_suppression_active": true,
+      "ashvale_equipment_equipped": false,
+      "encounter_roll": 6,
+      "regional_modifier": -2,
+      "adjusted_roll": 4,
+      "offenders": 5,
+      "demand_cp": 1300
     }
   }
 }

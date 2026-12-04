@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/guild-concord-contracts-design.md
 - entities/factions/wayfarers-guild.md
 - entities/factions/dragon-slayer-academy.md
@@ -590,3 +591,7 @@ Routing/classification authority only. Canon profiles and contracts belong to th
 ## Phase 2 approved design routing
 
 The original archived rows are a dated source crosswalk. approved_design_index now promotes those same six concepts to one authoritative entity each, without creating a second identity. It separately routes eight criminal designs and prospective ten-settlement links. The old branch and confirmed-owner fields remain unchanged. No new membership, current supplier, route, actual branch or crime is established.
+
+## Year 861 observed Guild activity
+
+[Wayfarers’ Guild](/entities/factions/wayfarers-guild.md) records the new public credential and contract routes. The claimed credential on the Silverbrook woodland track is unauthenticated.

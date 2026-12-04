@@ -1,33 +1,15 @@
-# Next-chat handoff — Year 860 Day 365
+# Next-chat handoff — Year 861 Day 102
 
-**ENDED · 23:58 | Ashvale Grand Arena, Theron’s Commercial Estate.** Await player initiation. No next operation was selected.
+**ENDED · 09:35 | Eastern woodland track outside Silverbrook.** Await player choice.
 
-Theron stands in the empty arena with Nexus and Eclipse. The festival has concluded and the final lantern has gone out. Keep the exact endpoint when the player returns.
+Five armed individuals demand 13 GP from six travelers and Barrow. One displays a claimed Guild credential. The leader has drawn his sword and ordered Duskiel to surrender his weapon. Garrun raises his shield, orders Veyla beside him, asks Elira to protect the courier and directs Iselle to prepare. Fenn has drawn his bow. Duskiel’s sword remains sheathed. No combat round, payment, arrest or surrender has occurred.
 
-| Reading | Current |
-|---|---|
-| Identity | Theron Ashvale, Blackscale, male elf, 5 ft 5 in, 400 lb, heavyset |
-| Progression | S+ Guild rank, general level 16, Dragon Slayer uninitiated |
-| HP / personal MP | 5,426/5,426 HP and 7,180/7,180 MP |
-| Attributes | STR 33, DEX 33, CON 38, INT 33, WIS 30, CHA 21 |
-| DEF / buffer | Natural 52, equipped 237, armor buffer 2,500/2,500 |
-| Effects | Mana suppression active, transformation and Chronos Eye inactive |
-| Certifications | Celestial Blessing V, original Runeblade awakening III, integration 3/5 |
+The company is investigating [Stolen Beekeeping Supplies](/entities/quests/wg-sb-861-101-001.md), E Rank, with an 8 GP sponsor deposit. The courier is alive. Elira spent 17 MP and restored 11 HP before the confrontation. Offender identities, credential authenticity and any Iron Vultures connection remain unknown. The first [road encounter](/entities/rules/road-encounter-system.md) rolled 6 with an unpatrolled woodland modifier of −2, for a result of 4.
 
-Independent reservoirs are full on the listed equipment: Nexus XIX 100,000 MP, Eclipse IV 100,000 MP, Black and White Runeblade IX 8,000 MP each, Infinite Vault V 40,000 MP. Total 256,000 MP. Other historical protective and vehicle charges remain unverified. Preserve Caelrix and Nyxara’s individual limits.
+Duskiel is publicly E Rank under card WG-BH-861-048-017. He is an ordinary member of the [Crossroads Company](/entities/factions/crossroads-company.md), led by Garrun Flintbeard. True identity Theron Ashvale / Blackscale remains concealed. He is an S+ adventurer at general Level 16, with 5,426/5,426 HP, 7,180/7,180 personal MP, 52 base and equipped DEF, and STR 33, DEX 33, CON 38, INT 33, WIS 30, CHA 21. He uses mundane road travel, with no Spatial Step or personal flight for ordinary travel. Keep mana suppression, the Inner Sanctuary, separate equipment reservoirs and the existing Dragon Slayer lock.
 
-Domestic treasury **558,688 GP**: 145,500 protected, 20,000 Healing Springs, 391,678 uncommitted central, 1,510 purse. Foreign **18,600 AC**. Independent Day 326 figures: DSI **78,522 GP 5 SP**, students **374,630 GP 5 SP**. The 56,000 GP festival reconciliation is included. The original 377,000 GP development commitments are closed.
+Earned purse **112 GP 9 SP 1 CP**. Original emergency reserve **424 GP 2 SP**. Domestic treasury **558,188 GP**. Party proceeds, businesses, royalties and DSI remain separate. The [Wandering Tankard](/entities/quests/the-wandering-tankard.md) is scheduled for review on Day 305. Beverage licensing remains proposed.
 
-Maeryn won the Grand Adventurer Championship. Vaeltharion won the Grand Dragon Championship. Theron and Aelunara share the Magical Free-for-All title. Theron’s villain performance was deliberate theatre. Preserve his reserved, calculating, dryly sarcastic characterization and player control over consequential choices.
+Apply the seven approved [darker-world settings](/entities/rules/darker-world-simulation.md) and the [narration rules](/docs/narration-format.md). Preserve independent NPC decisions, concurrent compatible actions and interactive combat. Consult the checkpoint and evidence before continuing.
 
-Alpha, Shade, Ember (historically Frostmoon), Aurelion, Astraea and Glaciera have independent lives and voluntary access to estate care. Astraea and Glaciera departed after the fireworks. Visiting dragons may go home. Verify current locations before placing anyone in a scene. Nyx oversees sanctuary care.
-
-Tomas and Elowra administer the estate. Cassian commands the completed Ark. The Botanical Division operates under Eryndra and Sylmerath. Beren and Maeryn lead the independent DSI in Greyhaven Valley. Solmira and Vaelora voluntarily maintain their respective systems. Review the estate record for the remaining autonomous assignments.
-
-Open leads include the Fifth Bell and Seven Bindings; Verdant Refuge exchange; Ivory Expanse repositories; Sevenfold Haven (4/7); Living Dimensional Anchors (3/5); Outer Silence and Unmaking Presence; Aetherion and Elaris reports; and outstanding historical and numerical reconciliations. Use the verification queue for exact boundaries.
-
-[Checkpoint](checkpoint.json) · [Chronicle](/changes/chronicles/year860-day365-eternal-legacy.md) · [Finance ledger](finance-ledger.json) · [Independent academy ledger](dsi-finance-ledger.json) · [Verification queue](open-verifications.md) · [Narration rules](/docs/narration-format.md).
-
-## Historical handoffs
-
-[Year 860 Day 60 and earlier](/archive/checkpoints/year860-day60-handoff.md).
+[Checkpoint](checkpoint.json) · [Finance ledger](finance-ledger.json) · [Verification queue](open-verifications.md) · [Days 1–78](/changes/chronicles/year861-days001-078-wandering-bard.md) · [Days 79–102](/changes/chronicles/year861-days079-102-wandering-bard.md) · [Year 860 closing handoff](/archive/checkpoints/year860-day365-handoff.md)

@@ -4,9 +4,9 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 860 Day 365"
-  time: "23:58"
-  location: "Ashvale Grand Arena, Theron's Commercial Estate"
+  date: "Year 861 Day 102"
+  time: "09:35"
+  location: "Eastern woodland track outside Silverbrook"
   status: "ENDED"
   theron.hp: 5426
   theron.hp_max: 5426
@@ -22,7 +22,7 @@ checkpoint_values:
   theron.wis: 30
   theron.cha: 21
   theron.unspent_attributes: 0
-  resources.equipped_defense: 237
+  resources.equipped_defense: 52
   resources.bracers_defense_bonus: null
   resources.staff_mp: 100000
   resources.staff_mp_max: 100000
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -549,6 +550,51 @@ Blackscale remains an elven Battlemage and Advanced Runecrafter, S+ Level 6, wit
 
 Mutual friendship was established with [Rhavoryx](../creatures/rhavoryx.md) and [Sylmerath](../creatures/sylmerath.md). Both retain autonomy and offered voluntary assistance.
 
+## Year 861 wandering identity
+
+## Wandering identity and restrictions
+
+Theron voluntarily departed his former lifestyle to travel without a predetermined destination.
+
+He uses ordinary clothing, a hooded cowl, a wolf mask with a hinged mouth section, a mundane sword and musical instruments.
+
+He suppresses his mana presence using existing concealment mastery.
+
+No Spatial Step or personal flight for ordinary travel during this arc.
+
+Preserve actual magical abilities. Concealment is a player lifestyle choice, not a reduction of power.
+
+He travels using ordinary roads, horses, wagons, ferries and ships.
+
+## Equipment custody
+
+Do not treat the following as currently equipped or carried in ordinary public inventory:
+
+- Nexus XIX.
+- Sovereign Eclipse IV.
+- Black and White Runeblades IX.
+- Blackscale Sovereign Regalia IX.
+- Former Blackscale mask.
+- Former S+ Guild identification.
+
+The equipment left behind remains protected through its existing ownership and custody records.
+
+Preserve the established separate reservoirs and former equipped DEF contributions. Do not merge stored item mana into personal mana.
+
+Infinite Vault V retains its established capacity and independent 40,000 MP reservoir. Current occupancy must not be invented. Living plants are maintained in real cultivation containers, not stored in the Vault.
+
+## Inner Sanctuary
+
+Raze and Aegis retain established capabilities, personalities and autonomous operation.
+
+They have private mental spaces, training facilities and observational access according to the established Inner Sanctuary arrangement.
+
+They should not interrupt every ordinary social interaction with commentary.
+
+No independent body control. Emergency warnings and established protective intervention remain available when justified.
+
+Caelrix and other bonded spirits retain their previously established statuses. Their independent choices following Theron's offer of freedom require actual evidence.
+
 ## Character sheet
 
 ```yaml
@@ -573,7 +619,7 @@ character_sheet:
   mp: 7180
   mp_max: 7180
   defense: 52
-  equipped_defense: 237
+  equipped_defense: 52
   str: 33
   dex: 33
   con: 38
@@ -602,15 +648,13 @@ character_sheet:
   - Celestial Blessing Stage V
   - Original Runeblade Awakening Stage III
   equipment:
-  - Sovereign Regalia IX
-  - Sovereign Nexus XIX
-  - Sovereign Eclipse IV
-  - Black Runeblade IX
-  - White Runeblade IX
+  - Ordinary clothing and hooded cowl
+  - Hinged wolf mask
+  - Mundane sword
+  - Traveling musical instruments
   - Infinite Vault V
-  - Echoes of the Fallen
-  mount: null
-  personal_cash: null
+  mount: Barrow
+  personal_cash: 112 GP 9 SP 1 CP earned; 424 GP 2 SP original emergency reserve
   relationships:
     father: aric-ashvale
     sister: lyanna-ashvale
@@ -619,21 +663,16 @@ character_sheet:
     mother: therons-mother
   assessment: General level 16. Level 13 historical and level 16 numerical rewards
     remain open.
-  recorded_context: Year 860 Day 365, 23:58 at Ashvale Grand Arena. Suppression active;
-    transformation inactive.
+  recorded_context: Year 861 Day 102 at 09:35. Unresolved confrontation outside Silverbrook.
+    Mana suppression active. Ashvale equipment reservoirs are last-recorded charges.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
   equipment_refs:
-  - blackscale-sovereign-regalia
-  - sovereign-nexus
-  - sovereign-eclipse
-  - black-runeblade
-  - white-runeblade
+  - wandering-instruments-and-equipment
   - sovereign-infinite-vault-i
-  - echoes-of-the-fallen
   resources:
-    equipped_defense: 237
+    equipped_defense: 52
     bracers_defense_bonus: null
     staff_mp: 100000
     staff_mp_max: 100000
