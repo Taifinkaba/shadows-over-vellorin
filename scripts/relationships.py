@@ -206,3 +206,16 @@ def assess_group(group, membership, observations, campaign_date):
         sources.extend(observation["source_refs"])
     return {**group, "attributes": attributes, "field_trial_refs": list(dict.fromkeys(sources)),
             "last_assessed_at": campaign_date}
+
+
+def after_scene(stamp, scene):
+    """Compare known date parts without pretending an unknown hour is midnight."""
+    stamp_minutes = campaign_minutes(stamp)
+    scene_minutes = campaign_minutes(scene)
+    if stamp is None or scene is None:
+        return False
+    stamp_day = (stamp["year"], stamp["day"])
+    scene_day = (scene["year"], scene["day"])
+    if stamp_day != scene_day:
+        return stamp_day > scene_day
+    return stamp_minutes is not None and scene_minutes is not None and stamp_minutes > scene_minutes

@@ -7,11 +7,11 @@ from jsonschema import Draft202012Validator
 
 if __package__:
     from .validate import read_json, repository_file
-    from .relationships import ATTRIBUTES, DOMAINS, ROMANTIC, TIERS, bounds, campaign_minutes, eligible, require, score
+    from .relationships import ATTRIBUTES, DOMAINS, ROMANTIC, TIERS, after_scene, bounds, campaign_minutes, eligible, require, score
     from .relationship_events import COLLECTIONS, replay_relationship_events, validate_detail
 else:
     from validate import read_json, repository_file
-    from relationships import ATTRIBUTES, DOMAINS, ROMANTIC, TIERS, bounds, campaign_minutes, eligible, require, score
+    from relationships import ATTRIBUTES, DOMAINS, ROMANTIC, TIERS, after_scene, bounds, campaign_minutes, eligible, require, score
     from relationship_events import COLLECTIONS, replay_relationship_events, validate_detail
 
 STORE = "state/relationships"
@@ -87,7 +87,7 @@ def validate_direction(direction, participants, profiles, roles):
         score(value, 0, 100)
 
 
-def load_store(root):
+def load_store(root, *, as_of=None):
     root = Path(root)
     entities = {entry["id"]: entry for entry in read_json(root / "index.json")["entries"]}
     registry = read_json(root / STORE / "registry.json")
@@ -171,6 +171,10 @@ def load_store(root):
         for value in group["attributes"].values():
             score(value, 0, 100)
         campaign_minutes(group["last_assessed_at"])
+    if as_of is not None:
+        selected = {key: value for key, value in events.items() if not after_scene(value["occurred_at"], as_of)}
+        current = replay_relationship_events(records, selected.values())
+        events = selected
     return registry, profiles, current, events, groups
 
 

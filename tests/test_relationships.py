@@ -199,6 +199,12 @@ class RelationshipRepositoryTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "hidden|private"):
                 audit_public(value, ROOT)
 
+    def test_later_ledger_effects_are_excluded_from_earlier_context(self):
+        first_meeting = {"year": 861, "day": 88, "time": "12:00"}
+        context = build_relationship_context(ROOT, "duskiel", ["elira-dawnpetal"], "player", first_meeting)
+        self.assertFalse(context["panels"]["Agreements and promises"])
+        self.assertFalse(context["panels"]["Relationship history"])
+
     def test_group_field_evidence_and_departures(self):
         group = self.groups["crossroads-company"]
         original = deepcopy(group)

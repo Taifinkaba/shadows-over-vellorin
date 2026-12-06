@@ -8,10 +8,10 @@ import sys
 from typing import Protocol
 
 if __package__:
-    from .relationships import campaign_minutes, describe_attribute, evaluate_sentiment_expiration, relationship_review, require
+    from .relationships import after_scene, describe_attribute, evaluate_sentiment_expiration, relationship_review, require
     from .validate_relationships import load_store
 else:
-    from relationships import campaign_minutes, describe_attribute, evaluate_sentiment_expiration, relationship_review, require
+    from relationships import after_scene, describe_attribute, evaluate_sentiment_expiration, relationship_review, require
     from validate_relationships import load_store
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,7 +45,7 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
     if knowledge_scope == "authorized-gm":
         require(private_storage is not None, "authorized private relationship storage unavailable")
         return private_storage.authorized_context(actor_id, tuple(participant_refs), campaign_date)
-    registry, profiles, current, events, groups = load_store(root)
+    registry, profiles, current, events, groups = load_store(root, as_of=campaign_date)
     index = json.loads((Path(root) / "index.json").read_text())
     names = {e["id"]: e["title"] for e in index["entries"]
              if e["type"] in {"characters", "creatures"} and e["visibility"] != "gm-secret"}
@@ -55,7 +55,6 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
     summary = {name: [] for name in CATEGORIES}
     summary.update({name: [] for name in ("Current sentiments", "Agreements and promises", "Relationship history", "Group cohesion")})
     descriptions, profile_summary = [], []
-    now = campaign_minutes(campaign_date)
     for ident in sorted(relevant - {actor_id}):
         profile = profiles.get(ident)
         if profile and visible(profile) and profile["visibility"] != "suspected":
@@ -97,7 +96,7 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
         history = [{"description": readable(events[ident], "description"), "date": events[ident]["occurred_at"],
                     "source_refs": events[ident]["source_refs"]}
                    for ident in record["event_refs"] if visible(events[ident]) and
-                   not after_scene(events[ident]["occurred_at"], campaign_date, now)]
+                   not after_scene(events[ident]["occurred_at"], campaign_date)]
         for entry in history[-3:]:
             date = entry["date"]
             date_label = f'Year {date["year"]}, Day {date["day"]} · ' if date else ""
@@ -111,17 +110,6 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
     return {"profiles": profile_summary, "relationships": descriptions, "panels": summary,
             "player_agency": "Use observable actions and explicit player statements. NPC judgment remains independent."}
 
-
-
-def after_scene(stamp, campaign_date, now):
-    if stamp is None or campaign_date is None:
-        return False
-    event_day = stamp["year"], stamp["day"]
-    scene_day = campaign_date["year"], campaign_date["day"]
-    if event_day != scene_day:
-        return event_day > scene_day
-    actual = campaign_minutes(stamp)
-    return actual is not None and now is not None and actual > now
 
 
 def render_relationship_panels(panels):
