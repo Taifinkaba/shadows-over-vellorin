@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-shade--theron-ashvale",
+  "participants": [
+    "shade",
+    "theron-ashvale"
+  ],
+  "relationship_categories": [
+    "companionship"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-shade--theron-ashvale-theron-ashvale-bonded-wolf",
+      "participants": [
+        "shade",
+        "theron-ashvale"
+      ],
+      "type": "bonded-wolf",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as bonded wolf.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/theron-ashvale.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "shade",
+      "perception_id": "perception-theron-ashvale--shade",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as bonded wolf.",
+          "source_refs": [
+            "entities/characters/theron-ashvale.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "shade",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-shade--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/theron-ashvale.md"
+  ],
+  "verification_status": "source-supported"
+}

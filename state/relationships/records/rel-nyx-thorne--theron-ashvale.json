@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-nyx-thorne--theron-ashvale",
+  "participants": [
+    "nyx-thorne",
+    "theron-ashvale"
+  ],
+  "relationship_categories": [
+    "adventuring"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-nyx-thorne--theron-ashvale-theron-ashvale-expedition-ally",
+      "participants": [
+        "nyx-thorne",
+        "theron-ashvale"
+      ],
+      "type": "expedition-ally",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Established independent main expedition companion.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+        "entities/characters/nyx-thorne.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "nyx-thorne",
+      "perception_id": "perception-theron-ashvale--nyx-thorne",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Established independent main expedition companion.",
+          "source_refs": [
+            "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+            "entities/characters/nyx-thorne.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "nyx-thorne",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-nyx-thorne--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+    "entities/characters/nyx-thorne.md"
+  ],
+  "verification_status": "source-supported"
+}

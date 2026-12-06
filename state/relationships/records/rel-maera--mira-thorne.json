@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-maera--mira-thorne",
+  "participants": [
+    "maera",
+    "mira-thorne"
+  ],
+  "relationship_categories": [
+    "family"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-maera--mira-thorne-mira-thorne-guardian",
+      "participants": [
+        "maera",
+        "mira-thorne"
+      ],
+      "type": "guardian",
+      "source_id": "mira-thorne",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as guardian.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/mira-thorne.md"
+      ],
+      "visibility": "player_known"
+    },
+    {
+      "id": "rel-maera--mira-thorne-maera-ward",
+      "participants": [
+        "maera",
+        "mira-thorne"
+      ],
+      "type": "ward",
+      "source_id": "maera",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as ward.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/maera.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "mira-thorne",
+      "target_ref": "maera",
+      "perception_id": "perception-mira-thorne--maera",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as guardian.",
+          "source_refs": [
+            "entities/characters/mira-thorne.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "maera",
+      "target_ref": "mira-thorne",
+      "perception_id": "perception-maera--mira-thorne",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as ward.",
+          "source_refs": [
+            "entities/characters/maera.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/mira-thorne.md",
+    "entities/characters/maera.md"
+  ],
+  "verification_status": "source-supported"
+}

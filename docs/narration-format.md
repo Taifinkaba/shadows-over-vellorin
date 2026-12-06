@@ -397,3 +397,7 @@ Check actual repository records before each future gameplay continuation.
 ## Population and appearance
 
 Apply the [population diversity rules](/entities/rules/population-diversity.md) when preparing civilian, adventuring and hostile groups. Use known individual anatomy, professions and abilities. Preserve character agency and approved artwork.
+
+## Relationship disclosure
+
+Show only meaningful, player-known developments in scene prose. Use the [relationship workflow](relationship-gm-workflow.md) to generate independent, initially closed disclosures for personal, party, family, romantic, professional, and companion relationships, sentiments, agreements, history and group cohesion.

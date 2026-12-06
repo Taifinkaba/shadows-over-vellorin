@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-aurelith--vaeltharion",
+  "participants": [
+    "aurelith",
+    "vaeltharion"
+  ],
+  "relationship_categories": [
+    "social"
+  ],
+  "formal_statuses": [],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "vaeltharion",
+      "target_ref": "aurelith",
+      "perception_id": "perception-vaeltharion--aurelith",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Voluntary reunion and shared gathering.",
+          "source_refs": [
+            "entities/creatures/vaeltharion.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "aurelith",
+      "target_ref": "vaeltharion",
+      "perception_id": "perception-aurelith--vaeltharion",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/creatures/vaeltharion.md"
+  ],
+  "verification_status": "source-supported"
+}

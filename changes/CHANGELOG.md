@@ -1,3 +1,7 @@
+# Vellorin Living Relationships System
+
+Adopted the [relationship mechanics and migration](/changes/chronicles/vellorin-living-relationships-system.md). Campaign time remains frozen.
+
 # Year 862 Day 61 · The Kingdom of Hidden Treasures
 
 Adopted the played Caelthorne close, independent purse reconciliation, property, contracts, recovery, Legion and tested research. Registered population and lineage guidance separately from fully specified or certified mechanics. [Chronicle](/changes/chronicles/year862-day61-hidden-treasures.md).

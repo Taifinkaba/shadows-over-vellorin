@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-theron-ashvale--tomas",
+  "participants": [
+    "theron-ashvale",
+    "tomas"
+  ],
+  "relationship_categories": [
+    "professional"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-theron-ashvale--tomas-theron-ashvale-estate-steward",
+      "participants": [
+        "theron-ashvale",
+        "tomas"
+      ],
+      "type": "estate-steward",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Tomas has independent authority for ordinary estate operations within sourced limits.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/tomas.md",
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "tomas",
+      "perception_id": "perception-theron-ashvale--tomas",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Tomas has independent authority for ordinary estate operations within sourced limits.",
+          "source_refs": [
+            "entities/characters/tomas.md",
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "tomas",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-tomas--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/tomas.md",
+    "changes/chronicles/year862-day61-hidden-treasures.md"
+  ],
+  "verification_status": "source-supported"
+}

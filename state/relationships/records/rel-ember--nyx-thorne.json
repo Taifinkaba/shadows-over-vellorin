@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-ember--nyx-thorne",
+  "participants": [
+    "ember",
+    "nyx-thorne"
+  ],
+  "relationship_categories": [
+    "companionship"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-ember--nyx-thorne-nyx-thorne-bonded-wolf",
+      "participants": [
+        "ember",
+        "nyx-thorne"
+      ],
+      "type": "bonded-wolf",
+      "source_id": "nyx-thorne",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as bonded wolf.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/nyx-thorne.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "nyx-thorne",
+      "target_ref": "ember",
+      "perception_id": "perception-nyx-thorne--ember",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as bonded wolf.",
+          "source_refs": [
+            "entities/characters/nyx-thorne.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "ember",
+      "target_ref": "nyx-thorne",
+      "perception_id": "perception-ember--nyx-thorne",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/nyx-thorne.md"
+  ],
+  "verification_status": "source-supported"
+}

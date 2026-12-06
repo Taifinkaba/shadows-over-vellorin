@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-barrow--duskiel",
+  "participants": [
+    "barrow",
+    "duskiel"
+  ],
+  "relationship_categories": [
+    "companionship"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-barrow--duskiel-duskiel-animal-companion",
+      "participants": [
+        "barrow",
+        "duskiel"
+      ],
+      "type": "animal-companion",
+      "source_id": "duskiel",
+      "status": "recorded",
+      "terms": "Personal traveling horse and equipment carrier. Follow Barrow's carrying and welfare limits.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/creatures/barrow.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "duskiel",
+      "target_ref": "barrow",
+      "perception_id": "perception-duskiel--barrow",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [
+        {
+          "description": "Personal traveling horse and equipment carrier. Follow Barrow's carrying and welfare limits.",
+          "source_refs": [
+            "entities/creatures/barrow.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "barrow",
+      "target_ref": "duskiel",
+      "perception_id": "perception-barrow--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/creatures/barrow.md"
+  ],
+  "verification_status": "source-supported"
+}

@@ -75,3 +75,5 @@ Remaining unknowns include specific requestors/acceptance, present remote locati
 ## Approved Phase 2 PR7 public autonomy designs
 
 [PR7 review](phase2-07-review.md) inventories eight character designs, the extended existing autonomy procedure, finite causal/schedule/knowledge boundaries and the audited regression consolidation. Reuse Elowen, Cassian, Aveline, Durnek and Selene; new Liora, Orrin and Mira Hearthwick are distinct approved designs, not actual appointments, holdings, encounters, relationships or sightings. All preceding Chunk8 statements describe that maintenance baseline; PR7's six authorized owner revisions preserve every older structured field. Alpha and Shade remain distinct and unchanged. The public framework contains no secret motivations/outcomes, automatic schedules/events or campaign progression.
+
+The [relationship autonomy rule](/entities/rules/relationship-autonomy.md) routes sourced social opportunities and reviews into authorized gameplay.

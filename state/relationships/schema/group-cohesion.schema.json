@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "group-cohesion",
+  "description": "VLRS version 1. Repository publication applies additional privacy and evidence checks.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "membership_source_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessed_members": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "attributes": {
+      "type": "object"
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "weaknesses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "unresolved_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "field_trial_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "last_assessed_at": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "year": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "day": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 365
+            },
+            "time": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+            }
+          },
+          "required": [
+            "year",
+            "day",
+            "time"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "visibility": {
+      "enum": [
+        "player_known",
+        "observed",
+        "suspected",
+        "hidden"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "group_id",
+    "membership_source_ref",
+    "assessed_members",
+    "attributes",
+    "strengths",
+    "weaknesses",
+    "unresolved_conflicts",
+    "field_trial_refs",
+    "last_assessed_at",
+    "source_refs",
+    "visibility"
+  ],
+  "additionalProperties": false
+}

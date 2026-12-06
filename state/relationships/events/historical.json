@@ -1,0 +1,132 @@
+[
+  {
+    "schema_version": 1,
+    "event_id": "history-elira-duskiel-861-089",
+    "relationship_id": "rel-duskiel--elira-dawnpetal",
+    "direction_ref": null,
+    "event_type": "boundary-discussion",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 861,
+      "day": 89,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Nonexclusive intentions discussed. Elira requests honesty.",
+    "resolution": {
+      "method": "historical-evidence",
+      "outcome": "recorded",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year861-days079-102-wandering-bard.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "agreements",
+        "before_status": null,
+        "value": {
+          "id": "elira-duskiel-day89-discussion",
+          "participants": [
+            "duskiel",
+            "elira-dawnpetal"
+          ],
+          "domain": "romantic-exclusivity",
+          "terms": "Duskiel discussed nonexclusive intentions. Elira requested honesty. Mutual terms and exact wording remain unverified.",
+          "status": "intentions-discussed",
+          "accepted_by": [],
+          "established_at": {
+            "year": 861,
+            "day": 89,
+            "time": null
+          },
+          "scope": "Day 89 discussion",
+          "conditions": [],
+          "amendments": [],
+          "termination_conditions": [],
+          "source_refs": [
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "history-elira-duskiel-862-053",
+    "relationship_id": "rel-duskiel--elira-dawnpetal",
+    "direction_ref": null,
+    "event_type": "shared-activity",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 53,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "The outing and dinner strengthened affection, familiarity and trust qualitatively. A picnic was suggested.",
+    "resolution": {
+      "method": "historical-evidence",
+      "outcome": "recorded",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-day61-hidden-treasures.md"
+    ],
+    "supersedes_event_id": null
+  },
+  {
+    "schema_version": 1,
+    "event_id": "history-fenn-duskiel-workshop",
+    "relationship_id": "rel-duskiel--fenn-quickwhistle",
+    "direction_ref": null,
+    "event_type": "professional-cooperation",
+    "classification": "historical",
+    "occurred_at": null,
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Fenn may use the workshop when Duskiel is home. Exact date within Days 40–42 remains unverified.",
+    "resolution": {
+      "method": "historical-evidence",
+      "outcome": "recorded",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-day61-hidden-treasures.md"
+    ],
+    "supersedes_event_id": null
+  },
+  {
+    "schema_version": 1,
+    "event_id": "history-crossroads-toll-station",
+    "relationship_id": "rel-duskiel--garrun-flintbeard",
+    "direction_ref": null,
+    "event_type": "shared-combat",
+    "classification": "historical",
+    "occurred_at": null,
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Crossroads worked under Garrun during the Day 58–61 toll-station contract. Closing readiness recovered.",
+    "resolution": {
+      "method": "historical-evidence",
+      "outcome": "recorded",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-day61-hidden-treasures.md"
+    ],
+    "supersedes_event_id": null
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-dagna-hearthbell--duskiel",
+  "participants": [
+    "dagna-hearthbell",
+    "duskiel"
+  ],
+  "relationship_categories": [
+    "romance"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-dagna-hearthbell--duskiel-duskiel-casual-romantic-acquaintance",
+      "participants": [
+        "dagna-hearthbell",
+        "duskiel"
+      ],
+      "type": "casual-romantic-acquaintance",
+      "source_id": "duskiel",
+      "status": "recorded",
+      "terms": "Recorded casual romantic acquaintance.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/dagna-hearthbell.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "duskiel",
+      "target_ref": "dagna-hearthbell",
+      "perception_id": "perception-duskiel--dagna-hearthbell",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Recorded casual romantic acquaintance.",
+          "source_refs": [
+            "entities/characters/dagna-hearthbell.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "dagna-hearthbell",
+      "target_ref": "duskiel",
+      "perception_id": "perception-dagna-hearthbell--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/dagna-hearthbell.md"
+  ],
+  "verification_status": "source-supported"
+}

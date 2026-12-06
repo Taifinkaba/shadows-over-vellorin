@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-duskiel--mavena-voss",
+  "participants": [
+    "duskiel",
+    "mavena-voss"
+  ],
+  "relationship_categories": [
+    "professional"
+  ],
+  "formal_statuses": [],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "duskiel",
+      "target_ref": "mavena-voss",
+      "perception_id": "perception-duskiel--mavena-voss",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Documented salvage intelligence.",
+          "source_refs": [
+            "entities/characters/mavena-voss.md",
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "mavena-voss",
+      "target_ref": "duskiel",
+      "perception_id": "perception-mavena-voss--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/mavena-voss.md",
+    "changes/chronicles/year862-day61-hidden-treasures.md"
+  ],
+  "verification_status": "source-supported"
+}

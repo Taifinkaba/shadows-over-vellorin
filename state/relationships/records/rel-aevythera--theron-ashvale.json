@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-aevythera--theron-ashvale",
+  "participants": [
+    "aevythera",
+    "theron-ashvale"
+  ],
+  "relationship_categories": [
+    "magical"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-aevythera--theron-ashvale-theron-ashvale-dragon-mentor",
+      "participants": [
+        "aevythera",
+        "theron-ashvale"
+      ],
+      "type": "dragon-mentor",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Chronos Eye mentorship. Distinct from Aeloryn.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/creatures/aeloryn.md",
+        "entities/creatures/aevythera.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "aevythera",
+      "perception_id": "perception-theron-ashvale--aevythera",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Chronos Eye mentorship. Distinct from Aeloryn.",
+          "source_refs": [
+            "entities/creatures/aeloryn.md",
+            "entities/creatures/aevythera.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "aevythera",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-aevythera--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/creatures/aeloryn.md",
+    "entities/creatures/aevythera.md"
+  ],
+  "verification_status": "source-supported"
+}

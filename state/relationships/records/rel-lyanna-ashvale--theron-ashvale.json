@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-lyanna-ashvale--theron-ashvale",
+  "participants": [
+    "lyanna-ashvale",
+    "theron-ashvale"
+  ],
+  "relationship_categories": [
+    "family"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-lyanna-ashvale--theron-ashvale-theron-ashvale-sister",
+      "participants": [
+        "lyanna-ashvale",
+        "theron-ashvale"
+      ],
+      "type": "sister",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as sister.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/theron-ashvale.md"
+      ],
+      "visibility": "player_known"
+    },
+    {
+      "id": "rel-lyanna-ashvale--theron-ashvale-lyanna-ashvale-brother",
+      "participants": [
+        "lyanna-ashvale",
+        "theron-ashvale"
+      ],
+      "type": "brother",
+      "source_id": "lyanna-ashvale",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as brother.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/lyanna-ashvale.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "lyanna-ashvale",
+      "perception_id": "perception-theron-ashvale--lyanna-ashvale",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as sister.",
+          "source_refs": [
+            "entities/characters/theron-ashvale.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "lyanna-ashvale",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-lyanna-ashvale--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as brother.",
+          "source_refs": [
+            "entities/characters/lyanna-ashvale.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/theron-ashvale.md",
+    "entities/characters/lyanna-ashvale.md"
+  ],
+  "verification_status": "source-supported"
+}

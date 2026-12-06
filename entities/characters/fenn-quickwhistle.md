@@ -46,6 +46,8 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 ```yaml
 character_sheet:
+  social_profile_ref: state/relationships/profiles.json
+  relationship_registry_ref: state/relationships/registry.json
   abilities: []
   age: 24
   aliases: []

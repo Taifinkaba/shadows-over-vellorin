@@ -30,3 +30,9 @@ Duskiel is a member, not owner, commanding officer or sole financier.
 These live public ranks supersede earlier E-rank repository sheets; recover promotion provenance before assigning dates. Garrun and Veyla C, Fenn/Iselle/Elira D. No new reassessment has yet occurred. Routine C contracts, D for worthwhile work, B only appropriately prepared or joint. Do not lower company workload to Duskiel's E card. Garrun chooses contracts, tactics, expenses, and company equipment; six equal shares. No automatic transfer of company revenue to Theron.
 
 [Company wagon](/entities/items/crossroads-expedition-wagon.md) · [Contract registry](/entities/mechanics/contract-registry.md)
+
+## VLRS membership references
+
+garrun-flintbeard veyla-thornroot fenn-quickwhistle iselle-moonbrook elira-dawnpetal duskiel
+
+[Group cohesion](/entities/mechanics/group-cohesion.md) uses these faction-owned member references. Garrun remains captain.

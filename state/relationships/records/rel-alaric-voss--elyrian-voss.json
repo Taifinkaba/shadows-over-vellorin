@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-alaric-voss--elyrian-voss",
+  "participants": [
+    "alaric-voss",
+    "elyrian-voss"
+  ],
+  "relationship_categories": [
+    "family"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-alaric-voss--elyrian-voss-elyrian-voss-younger-brother",
+      "participants": [
+        "alaric-voss",
+        "elyrian-voss"
+      ],
+      "type": "younger-brother",
+      "source_id": "elyrian-voss",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as younger brother.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/elyrian-voss.md"
+      ],
+      "visibility": "player_known"
+    },
+    {
+      "id": "rel-alaric-voss--elyrian-voss-alaric-voss-older-brother",
+      "participants": [
+        "alaric-voss",
+        "elyrian-voss"
+      ],
+      "type": "older-brother",
+      "source_id": "alaric-voss",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as older brother.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/alaric-voss.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "elyrian-voss",
+      "target_ref": "alaric-voss",
+      "perception_id": "perception-elyrian-voss--alaric-voss",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as younger brother.",
+          "source_refs": [
+            "entities/characters/elyrian-voss.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "alaric-voss",
+      "target_ref": "elyrian-voss",
+      "perception_id": "perception-alaric-voss--elyrian-voss",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as older brother.",
+          "source_refs": [
+            "entities/characters/alaric-voss.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/elyrian-voss.md",
+    "entities/characters/alaric-voss.md"
+  ],
+  "verification_status": "source-supported"
+}

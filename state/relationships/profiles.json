@@ -1,0 +1,312 @@
+[
+  {
+    "schema_version": 1,
+    "character_id": "elira-dawnpetal",
+    "tracking_level": 3,
+    "personality_traits": [
+      "patient",
+      "shy",
+      "protective"
+    ],
+    "core_values": [],
+    "interests": [
+      "medicinal plants"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Study medicinal plants across the continent."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Former rural shelter assistant.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/elira-dawnpetal.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "garrun-flintbeard",
+    "tracking_level": 4,
+    "personality_traits": [
+      "dependable",
+      "blunt",
+      "patient"
+    ],
+    "core_values": [],
+    "interests": [
+      "smithing"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Reopen his late father's forge."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Previously left a reckless adventuring party.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/garrun-flintbeard.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "fenn-quickwhistle",
+    "tracking_level": 3,
+    "personality_traits": [
+      "inventive",
+      "excitable",
+      "occasionally nervous"
+    ],
+    "core_values": [],
+    "interests": [
+      "mechanical instruments"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Become a dungeon surveyor."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Former locksmith and joint inventor.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/fenn-quickwhistle.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "veyla-thornroot",
+    "tracking_level": 3,
+    "personality_traits": [
+      "straightforward",
+      "humorous",
+      "protective"
+    ],
+    "core_values": [],
+    "interests": [],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Support her parents' farm."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": null,
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/veyla-thornroot.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "iselle-moonbrook",
+    "tracking_level": 3,
+    "personality_traits": [
+      "reserved",
+      "scholarly"
+    ],
+    "core_values": [],
+    "interests": [
+      "hydromancy"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": null,
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/iselle-moonbrook.md"
+    ]
+  }
+]
