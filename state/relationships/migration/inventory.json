@@ -1,0 +1,6508 @@
+[
+  {
+    "entity_id": "theron-ashvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/theron-ashvale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aeloryn--theron-ashvale",
+      "rel-aevythera--theron-ashvale",
+      "rel-alpha--theron-ashvale",
+      "rel-aric-ashvale--theron-ashvale",
+      "rel-caelan-ashvale--theron-ashvale",
+      "rel-caelrix--theron-ashvale",
+      "rel-garrick-vale--theron-ashvale",
+      "rel-lyanna-ashvale--theron-ashvale",
+      "rel-lyra-moonvale--theron-ashvale",
+      "rel-nyx-thorne--theron-ashvale",
+      "rel-shade--theron-ashvale",
+      "rel-theron-ashvale--therons-mother",
+      "rel-theron-ashvale--tomas",
+      "rel-theron-ashvale--vaeltharion"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 4
+  },
+  {
+    "entity_id": "garrick-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/garrick-vale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alpha--garrick-vale",
+      "rel-garrick-vale--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "nyx-thorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nyx-thorne.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alpha--nyx-thorne",
+      "rel-ember--nyx-thorne",
+      "rel-nyx-thorne--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "lyra-moonvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lyra-moonvale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alpha--lyra-moonvale",
+      "rel-lyra-moonvale--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "aric-ashvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aric-ashvale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aric-ashvale--lyanna-ashvale",
+      "rel-aric-ashvale--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "lyanna-ashvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lyanna-ashvale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aric-ashvale--lyanna-ashvale",
+      "rel-caelan-ashvale--lyanna-ashvale",
+      "rel-lyanna-ashvale--theron-ashvale",
+      "rel-lyanna-ashvale--therons-mother"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "caelan-ashvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/caelan-ashvale.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-caelan-ashvale--lyanna-ashvale",
+      "rel-caelan-ashvale--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "mara-vey",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mara-vey.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tomas",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tomas.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-theron-ashvale--tomas"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 4
+  },
+  {
+    "entity_id": "aldric-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aldric-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "malrec",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/malrec.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corven",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corven.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "shade",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/shade.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-shade--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [
+      "Older 5/5 magical bond readings are historical. Latest owner reports 3/5."
+    ],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "ember",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/ember.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-ember--nyx-thorne"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [
+      "Keep Ember and Frostmoon distinct pending original identity evidence."
+    ],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "alpha",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/alpha.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alpha--garrick-vale",
+      "rel-alpha--lyra-moonvale",
+      "rel-alpha--nyx-thorne",
+      "rel-alpha--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "frostmoon",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/frostmoon.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aurelion",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aurelion.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hounds-tomas",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hounds-tomas.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bracken",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/bracken.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "morrow",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/morrow.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaeltharion",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vaeltharion.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aurelith--vaeltharion",
+      "rel-tharosyn--vaeltharion",
+      "rel-theron-ashvale--vaeltharion"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 4
+  },
+  {
+    "entity_id": "wardens",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/wardens.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "crown-black-ledger",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/crown-black-ledger.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/bren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elias-renn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elias-renn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mira-thorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mira-thorne.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-maera--mira-thorne"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "maera",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maera.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-maera--mira-thorne"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "master-beren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/master-beren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rellan-sorn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rellan-sorn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "varric-dellen",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/varric-dellen.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corvin-halbrecht",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corvin-halbrecht.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "roderic-mael",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/roderic-mael.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "karel",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/karel.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marcell-duren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marcell-duren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "dragon-slayer-academy",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/dragon-slayer-academy.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "northern-provisioning-consortium",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/northern-provisioning-consortium.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "wayfarers-guild",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/wayfarers-guild.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "caldra-venn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/caldra-venn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edran-vell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edran-vell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sera-dovain",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sera-dovain.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corvin-hale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corvin-hale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "severin-valcrest",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/severin-valcrest.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elian-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elian-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "caelrix",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/caelrix.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-caelrix--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 4
+  },
+  {
+    "entity_id": "aeloryn",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aeloryn.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aeloryn--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "frost",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/frost.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "perrin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/perrin.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "dask",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/dask.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corven-north-return-house",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corven-north-return-house.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sella",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sella.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orenic",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orenic.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "return-custodian-seven",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/return-custodian-seven.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mira-lodge-helper",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mira-lodge-helper.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "joren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/joren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elsi",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elsi.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "dalmor",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/dalmor.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "halvek",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/halvek.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hessa-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/hessa-vale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orven-pell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orven-pell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vennick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vennick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "osric",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/osric.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "halden-marr",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/halden-marr.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "serrik-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/serrik-vale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "therons-mother",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/therons-mother.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-lyanna-ashvale--therons-mother",
+      "rel-theron-ashvale--therons-mother"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "maelor-thane",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maelor-thane.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edrick-sorn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edrick-sorn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "halric-dene",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/halric-dene.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "varian-morthal",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/varian-morthal.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corvin-dareth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corvin-dareth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selvar-renn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selvar-renn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "damaris-keld",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/damaris-keld.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "oren-veyl",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/oren-veyl.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "evara-holt",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/evara-holt.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elsbeth-marrin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elsbeth-marrin.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "borin-emberhand",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/borin-emberhand.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mara-fenwick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mara-fenwick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "seren-willowmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/seren-willowmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "harlan-wicks",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/harlan-wicks.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ressa-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ressa-vale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "alda-perrin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/alda-perrin.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alda-perrin--corin"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "corin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corin.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alda-perrin--corin"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "continental-guild-concord",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/continental-guild-concord.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elowen-marcrest",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elowen-marcrest.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cassian-thornmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/cassian-thornmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "durnek-stonevein",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/durnek-stonevein.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selene-harrow",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selene-harrow.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aveline-hartwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aveline-hartwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ironhand-smiths-compact",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/ironhand-smiths-compact.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "circle-of-seven-lamps",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/circle-of-seven-lamps.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "scribes-collegium",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/scribes-collegium.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "river-charter-league",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/river-charter-league.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "greenward-covenant",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/greenward-covenant.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "stonewatch-wardens",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/stonewatch-wardens.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "gilded-hand",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/gilded-hand.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "thornless-circle",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/thornless-circle.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "black-pick-syndicate",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/black-pick-syndicate.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sable-current",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/sable-current.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "red-antler-brotherhood",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/red-antler-brotherhood.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "veiled-coin-exchange",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/veiled-coin-exchange.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "broken-seal-society",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/broken-seal-society.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nightglass-circle",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/nightglass-circle.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "liora-thistlebloom",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/liora-thistlebloom.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orrin-valecrest",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orrin-valecrest.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mira-hearthwick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mira-hearthwick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "kaela",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kaela.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-duskiel--kaela"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "gorren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/gorren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nessa",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nessa.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "talia-fen",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/talia-fen.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rowan-hale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rowan-hale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bramble",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/bramble.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cinder",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/cinder.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "flint",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/flint.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "willow",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/willow.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "dalen-reed",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/dalen-reed.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sera-willow",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sera-willow.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tobin-marsh",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tobin-marsh.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elowen-briar",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elowen-briar.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "perrin-oak",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/perrin-oak.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "faye-linden",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/faye-linden.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edran-valeth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edran-valeth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "severin-aulcrest",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/severin-aulcrest.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "maerith-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maerith-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darian-kestrel",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darian-kestrel.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aurelith",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aurelith.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aurelith--vaeltharion"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "tharosyn",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/tharosyn.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-tharosyn--vaeltharion"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "maeryn-sol",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maeryn-sol.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elyrian-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elyrian-voss.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alaric-voss--elyrian-voss"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "alaric-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/alaric-voss.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-alaric-voss--elyrian-voss"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "ilyssara",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/ilyssara.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aethren",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aethren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vharos",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vharos.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "dragon-humanoid-forms",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/dragon-humanoid-forms.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "gareth-vaelwright",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/gareth-vaelwright.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "teren-vhal",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/teren-vhal.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marek-dorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marek-dorne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cedric-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/cedric-vale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "lethara-mossveil",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lethara-mossveil.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brom-ironroot",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/brom-ironroot.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marielle-fenwick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marielle-fenwick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aren-duskwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aren-duskwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rhea-thornfield",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rhea-thornfield.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rhavoryx",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/rhavoryx.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sylmerath",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/sylmerath.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ser-aldren-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ser-aldren-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "seren-veylor",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/seren-veylor.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ilyr-varess",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ilyr-varess.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cassian-veyrath",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/cassian-veyrath.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "crescent-concord",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/crescent-concord.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "alden-brook",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/alden-brook.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selene-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selene-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "kieran-holt",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kieran-holt.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "iris-stone",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/iris-stone.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "fenrick-ashwood",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/fenrick-ashwood.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "garran-flint",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/garran-flint.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elara-wren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elara-wren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "soren-ashford",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/soren-ashford.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sovereign-fellowship",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/sovereign-fellowship.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sovereign-research-consortium",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/sovereign-research-consortium.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "riven-ashford",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/riven-ashford.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selene-brookward",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selene-brookward.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darian-mossvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darian-mossvale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elira-dawnfield",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elira-dawnfield.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [
+      "Do not combine Dawnfield and Dawnpetal records."
+    ],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ilyana-merrowind",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ilyana-merrowind.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elian-crestwater",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elian-crestwater.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sera-windweft",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sera-windweft.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orien-valewick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orien-valewick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mereth-willowmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mereth-willowmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sereneth-windmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sereneth-windmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elowen-vareth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elowen-vareth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elowen-whitestone",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elowen-whitestone.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aldric-fairborne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aldric-fairborne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marianne-goldmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marianne-goldmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darius-seabrook",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darius-seabrook.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cassian-stormward",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/cassian-stormward.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "valerius-ironwake",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/valerius-ironwake.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elara-mooncrest",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elara-mooncrest.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "kaelen-stormtide",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kaelen-stormtide.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "roderick-blackwater",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/roderick-blackwater.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mira-seawind",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mira-seawind.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darian-saltblade",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darian-saltblade.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "alistair-blacktide",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/alistair-blacktide.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elric-windborne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elric-windborne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "helena-saltmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/helena-saltmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rennic-valewater",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rennic-valewater.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "isera-dawnreef",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/isera-dawnreef.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "maelis-starweave",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maelis-starweave.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ormund-rootbinder",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ormund-rootbinder.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edric-hawthorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edric-hawthorne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "seraphine",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/seraphine.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "veyrathion",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/veyrathion.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "iskalyth",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/iskalyth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ignivar",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/ignivar.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "somnerys",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/somnerys.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "eryndra",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/eryndra.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nerathys",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/nerathys.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "caerunth",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/caerunth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "thundrakar",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/thundrakar.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "terragorn",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/terragorn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaeloria",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vaeloria.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nocthyr",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/nocthyr.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elowra-fairmont",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elowra-fairmont.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aevythera",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aevythera.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-aevythera--theron-ashvale"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "vaelastrion",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vaelastrion.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elarathys",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/elarathys.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nihilvar",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/nihilvar.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "arcanthys",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/arcanthys.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elyndraveth",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/elyndraveth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "astraea",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/astraea.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "glaciera",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/glaciera.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "serathiel-vaenor",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/serathiel-vaenor.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aelith-vaenor",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aelith-vaenor.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elder-vaessara",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elder-vaessara.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelor-thalannis",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vaelor-thalannis.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elyssandra-thalor",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elyssandra-thalor.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orathen",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orathen.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nyxara",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nyxara.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv001",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv001.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv002",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv002.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv003",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv003.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv004",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv004.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv005",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv005.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hv006",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hv006.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "guardian-construct",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/guardian-construct.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "reflection-construct",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/reflection-construct.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aetherion-civic-administration",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/aetherion-civic-administration.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elarian-enclave",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/elarian-enclave.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darius-stoneheart",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darius-stoneheart.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selene-nightwhisper",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selene-nightwhisper.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "gorath-ironbane",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/gorath-ironbane.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelorian-starweaver",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vaelorian-starweaver.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelkorath",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vaelkorath.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aelithyra",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/aelithyra.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "seyrath",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/seyrath.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sovereign-botanical-division",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/sovereign-botanical-division.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelzoryn",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/vaelzoryn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "oruneth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/oruneth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aelunara",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aelunara.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "asterion",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/asterion.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elaranth-vaeloren",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elaranth-vaeloren.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "solmira",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/solmira.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelora",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vaelora.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "primordial-crownbeast",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/primordial-crownbeast.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "primordial-dreadwing",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/primordial-dreadwing.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rift-stalker",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/rift-stalker.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "crystal-ravager",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/crystal-ravager.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "storm-devourer",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/storm-devourer.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "abyssal-venom-serpent",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/abyssal-venom-serpent.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "eternal-cinder",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/eternal-cinder.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rootbreaker-titan",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/rootbreaker-titan.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nightveil-predator",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/nightveil-predator.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "verdant-regenerator",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/verdant-regenerator.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "emerald-bastion",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/emerald-bastion.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "phasescale-serpent",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/phasescale-serpent.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ashen-sunbird",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/ashen-sunbird.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "verdant-monarch",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/verdant-monarch.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "astral-sailray",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/astral-sailray.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "voidcoil-serpent",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/voidcoil-serpent.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "stellar-lantern",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/stellar-lantern.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "asteroidback-colossus",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/asteroidback-colossus.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "garrun-flintbeard",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/garrun-flintbeard.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "sourced qualitative profile",
+    "relationship_records": [
+      "rel-duskiel--garrun-flintbeard",
+      "rel-elira-dawnpetal--garrun-flintbeard",
+      "rel-fenn-quickwhistle--garrun-flintbeard",
+      "rel-garrun-flintbeard--iselle-moonbrook",
+      "rel-garrun-flintbeard--veyla-thornroot"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 4
+  },
+  {
+    "entity_id": "veyla-thornroot",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/veyla-thornroot.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "sourced qualitative profile",
+    "relationship_records": [
+      "rel-garrun-flintbeard--veyla-thornroot"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "fenn-quickwhistle",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/fenn-quickwhistle.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "sourced qualitative profile",
+    "relationship_records": [
+      "rel-duskiel--fenn-quickwhistle",
+      "rel-fenn-quickwhistle--garrun-flintbeard"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "iselle-moonbrook",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/iselle-moonbrook.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "sourced qualitative profile",
+    "relationship_records": [
+      "rel-garrun-flintbeard--iselle-moonbrook"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "elira-dawnpetal",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elira-dawnpetal.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "sourced qualitative profile",
+    "relationship_records": [
+      "rel-duskiel--elira-dawnpetal",
+      "rel-elira-dawnpetal--garrun-flintbeard"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [
+      "Day 89 exact agreement terms require the original discussion. Distinct from Dawnfield."
+    ],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "dagna-hearthbell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/dagna-hearthbell.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-dagna-hearthbell--duskiel"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "seraphine-mossveil",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/seraphine-mossveil.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tessa",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tessa.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rhea-ironvale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rhea-ironvale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brom-granitehide",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/brom-granitehide.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "kaelen-swiftbranch",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kaelen-swiftbranch.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nerissa-emberveil",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nerissa-emberveil.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "amara-softstep",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/amara-softstep.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nolan-bellwick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nolan-bellwick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mirelle-tidebrook",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mirelle-tidebrook.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "haldren-keelwright",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/haldren-keelwright.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "lysandra-reedfin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lysandra-reedfin.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "corvin-ashfeather",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/corvin-ashfeather.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hester-valegrain",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/hester-valegrain.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bressa-millstone",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/bressa-millstone.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tinkara-brasswick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tinkara-brasswick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "osric-paperwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/osric-paperwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mireya-willowmist",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mireya-willowmist.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-duskiel--mireya-willowmist"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "sylwen-honeyroot",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sylwen-honeyroot.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "crossroads-company",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/crossroads-company.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "iron-vultures",
+    "type": "factions",
+    "inspected": true,
+    "source_refs": [
+      "entities/factions/iron-vultures.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darric-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darric-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brugan-stonejaw",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/brugan-stonejaw.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selka-veyne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selka-veyne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "neris-blackthread",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/neris-blackthread.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bram",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/bram.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hilda",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/hilda.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "oswin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/oswin.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rowenna",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rowenna.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cedric",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/cedric.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brakka",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/brakka.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tobias",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tobias.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ilyan",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/ilyan.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "grommel",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/grommel.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edmund-quillbrook",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edmund-quillbrook.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "borin-stringwright",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/borin-stringwright.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vespera-amberveil",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vespera-amberveil.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "merrick-copperwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/merrick-copperwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "darrin-stoneweaver",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/darrin-stoneweaver.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "barrow",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/barrow.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-barrow--duskiel"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 3
+  },
+  {
+    "entity_id": "hollowfang-stalker",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hollowfang-stalker.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "hollowfang-broodguard",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/hollowfang-broodguard.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "deepstone-burrower",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/deepstone-burrower.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "river-gnawer",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/river-gnawer.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marshback-crawler",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/marshback-crawler.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "stoneback-scuttler",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/stoneback-scuttler.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "thornback-boar",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/thornback-boar.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "ironclaw-crustacean",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/ironclaw-crustacean.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "canal-pincer",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/canal-pincer.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "greater-millborer",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/greater-millborer.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "lesser-millborer",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/lesser-millborer.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brambleback-forager",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/brambleback-forager.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marna-reedwhistle",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marna-reedwhistle.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orrik-deepwater",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orrik-deepwater.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "astrid-timberhall",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/astrid-timberhall.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "pippa-cogwhistle",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/pippa-cogwhistle.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "maelis-inkweaver",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maelis-inkweaver.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "thoren-oakhand",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/thoren-oakhand.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elspeth-bramblehaven",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elspeth-bramblehaven.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vareth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vareth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "elyra",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/elyra.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "korran",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/korran.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "maren-holt",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maren-holt.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "aldren-vale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/aldren-vale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edran-holt",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edran-holt.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "rusk-price-of-protection",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/rusk-price-of-protection.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "harl-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/harl-voss.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "merek-vane",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/merek-vane.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sella-marrick",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sella-marrick.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "tamsin-reed",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/tamsin-reed.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nerissa-hale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nerissa-hale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "oren-marshwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/oren-marshwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edmund-wicker",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edmund-wicker.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "helena-wickford",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/helena-wickford.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "berrik-stonehand",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/berrik-stonehand.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-berrik-stonehand--duskiel"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "kell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marissa-gant",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marissa-gant.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "varric-dorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/varric-dorne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "osvan-greythorne",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/osvan-greythorne.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orveth-malrec",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orveth-malrec.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "brond-ashfinger",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/brond-ashfinger.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "velithra-nox",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/velithra-nox.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-duskiel--velithra-nox"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "gribble-coppertooth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/gribble-coppertooth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mavena-voss",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/mavena-voss.md"
+    ],
+    "relationship_evidence": "sourced pointers and/or played evidence",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [
+      "rel-duskiel--mavena-voss"
+    ],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "partially-migrated",
+    "tracking_level": 2
+  },
+  {
+    "entity_id": "krag-ironrein",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/krag-ironrein.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "flint-crossroads",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/flint-crossroads.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "bramble-crossroads",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/bramble-crossroads.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "cinder-salvage-horse",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/cinder-salvage-horse.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "onyx-salvage-horse",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/onyx-salvage-horse.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "mist-salvage-horse",
+    "type": "creatures",
+    "inspected": true,
+    "source_refs": [
+      "entities/creatures/mist-salvage-horse.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edrin-mosswell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edrin-mosswell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nerissa-vellastral",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nerissa-vellastral.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selwyn-ashmere",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selwyn-ashmere.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "borin-saltbeard",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/borin-saltbeard.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "marra-tideforge",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/marra-tideforge.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "lysara-deepcurrent",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lysara-deepcurrent.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "maera-stormwake",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/maera-stormwake.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "selka-moonstitch",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/selka-moonstitch.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "kaelen-thousand-faces",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/kaelen-thousand-faces.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "orwin-tidepage",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/orwin-tidepage.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "oswald-greyfin",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/oswald-greyfin.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nahara-silverstep",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nahara-silverstep.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "amirah-duskwind",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/amirah-duskwind.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "zahir-al-rih",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/zahir-al-rih.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "nhal-sereth",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/nhal-sereth.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "vaelis-moonborn",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/vaelis-moonborn.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "seraphyra-eternal-question",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/seraphyra-eternal-question.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "sareth-receptionist",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/sareth-receptionist.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "lethariel-willowheart",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/lethariel-willowheart.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "harun-brassscale",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/harun-brassscale.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  },
+  {
+    "entity_id": "edric-wagonwell",
+    "type": "characters",
+    "inspected": true,
+    "source_refs": [
+      "entities/characters/edric-wagonwell.md"
+    ],
+    "relationship_evidence": "reference pending review",
+    "social_profile_evidence": "no qualified profile extracted",
+    "relationship_records": [],
+    "unsupported_fields": [
+      "current assessment"
+    ],
+    "conflicts": [],
+    "verification_status": "unassessed",
+    "tracking_level": 1
+  }
+]

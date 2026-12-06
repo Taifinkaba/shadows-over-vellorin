@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-theron-ashvale--therons-mother",
+  "participants": [
+    "theron-ashvale",
+    "therons-mother"
+  ],
+  "relationship_categories": [
+    "family"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-theron-ashvale--therons-mother-theron-ashvale-mother",
+      "participants": [
+        "theron-ashvale",
+        "therons-mother"
+      ],
+      "type": "mother",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as mother.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/theron-ashvale.md"
+      ],
+      "visibility": "player_known"
+    },
+    {
+      "id": "rel-theron-ashvale--therons-mother-therons-mother-children",
+      "participants": [
+        "theron-ashvale",
+        "therons-mother"
+      ],
+      "type": "children",
+      "source_id": "therons-mother",
+      "status": "recorded",
+      "terms": "Character record identifies the counterpart as children.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/therons-mother.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "therons-mother",
+      "perception_id": "perception-theron-ashvale--therons-mother",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as mother.",
+          "source_refs": [
+            "entities/characters/theron-ashvale.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "therons-mother",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-therons-mother--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Character record identifies the counterpart as children.",
+          "source_refs": [
+            "entities/characters/therons-mother.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/theron-ashvale.md",
+    "entities/characters/therons-mother.md"
+  ],
+  "verification_status": "source-supported"
+}

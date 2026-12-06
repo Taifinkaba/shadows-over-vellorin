@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-duskiel--fenn-quickwhistle",
+  "participants": [
+    "duskiel",
+    "fenn-quickwhistle"
+  ],
+  "relationship_categories": [
+    "professional"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-duskiel--fenn-quickwhistle-duskiel-joint-inventor",
+      "participants": [
+        "duskiel",
+        "fenn-quickwhistle"
+      ],
+      "type": "joint-inventor",
+      "source_id": "duskiel",
+      "status": "recorded",
+      "terms": "Joint invention history and existing ownership terms are controlled by the individual business and item owners.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/fenn-quickwhistle.md",
+        "changes/chronicles/year861-days079-102-wandering-bard.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "duskiel",
+      "target_ref": "fenn-quickwhistle",
+      "perception_id": "perception-duskiel--fenn-quickwhistle",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Joint invention history and existing ownership terms are controlled by the individual business and item owners.",
+          "source_refs": [
+            "entities/characters/fenn-quickwhistle.md",
+            "changes/chronicles/year861-days079-102-wandering-bard.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "fenn-quickwhistle",
+      "target_ref": "duskiel",
+      "perception_id": "perception-fenn-quickwhistle--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/fenn-quickwhistle.md",
+    "changes/chronicles/year861-days079-102-wandering-bard.md"
+  ],
+  "verification_status": "source-supported"
+}

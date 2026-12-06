@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-fenn-quickwhistle--garrun-flintbeard",
+  "participants": [
+    "fenn-quickwhistle",
+    "garrun-flintbeard"
+  ],
+  "relationship_categories": [
+    "adventuring"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-fenn-quickwhistle--garrun-flintbeard-garrun-flintbeard-party-captain",
+      "participants": [
+        "fenn-quickwhistle",
+        "garrun-flintbeard"
+      ],
+      "type": "party-captain",
+      "source_id": "garrun-flintbeard",
+      "status": "recorded",
+      "terms": "Garrun independently leads the company's ordinary field and business decisions.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/factions/crossroads-company.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "garrun-flintbeard",
+      "target_ref": "fenn-quickwhistle",
+      "perception_id": "perception-garrun-flintbeard--fenn-quickwhistle",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Garrun independently leads the company's ordinary field and business decisions.",
+          "source_refs": [
+            "entities/factions/crossroads-company.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "fenn-quickwhistle",
+      "target_ref": "garrun-flintbeard",
+      "perception_id": "perception-fenn-quickwhistle--garrun-flintbeard",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/factions/crossroads-company.md"
+  ],
+  "verification_status": "source-supported"
+}

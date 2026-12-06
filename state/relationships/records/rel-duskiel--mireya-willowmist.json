@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-duskiel--mireya-willowmist",
+  "participants": [
+    "duskiel",
+    "mireya-willowmist"
+  ],
+  "relationship_categories": [
+    "social"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-duskiel--mireya-willowmist-duskiel-casual-companion",
+      "participants": [
+        "duskiel",
+        "mireya-willowmist"
+      ],
+      "type": "casual-companion",
+      "source_id": "duskiel",
+      "status": "recorded",
+      "terms": "Historical adult casual companionship. No exclusivity or current contact inferred.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "entities/characters/mireya-willowmist.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "duskiel",
+      "target_ref": "mireya-willowmist",
+      "perception_id": "perception-duskiel--mireya-willowmist",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [
+        {
+          "description": "Historical adult casual companionship. No exclusivity or current contact inferred.",
+          "source_refs": [
+            "entities/characters/mireya-willowmist.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "mireya-willowmist",
+      "target_ref": "duskiel",
+      "perception_id": "perception-mireya-willowmist--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "entities/characters/mireya-willowmist.md"
+  ],
+  "verification_status": "source-supported"
+}

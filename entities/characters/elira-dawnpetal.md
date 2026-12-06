@@ -54,6 +54,8 @@ The Day 53 outing and dinner strengthened affection, familiarity and trust. No n
 
 ```yaml
 character_sheet:
+  social_profile_ref: state/relationships/profiles.json
+  relationship_registry_ref: state/relationships/registry.json
   abilities: []
   age: 34
   aliases: []

@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "social-profile",
+  "description": "VLRS version 1. Repository publication applies additional privacy and evidence checks.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tracking_level": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "personality_dimensions": {
+      "type": "object"
+    },
+    "gift_preferences": {
+      "type": "object"
+    },
+    "romantic_preferences": {
+      "type": "object"
+    },
+    "romantic_eligibility": {
+      "enum": [
+        "unassessed",
+        "ineligible",
+        "verified-adult-sapient"
+      ]
+    },
+    "eligibility_source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "compatibility_preferences": {
+      "type": "object"
+    },
+    "compatibility_traits": {
+      "type": "object"
+    },
+    "verification_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "visibility": {
+      "enum": [
+        "player_known",
+        "observed",
+        "suspected",
+        "hidden"
+      ]
+    },
+    "personality_traits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "core_values": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "hobbies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "likes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "dislikes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "fears": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "ambitions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "dealbreakers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "conversation_preferences": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "lifestyle_preferences": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "social_needs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "communication_style": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "conflict_style": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "emotional_expression": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "humor_style": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "context": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "character_id",
+    "tracking_level",
+    "personality_dimensions",
+    "gift_preferences",
+    "romantic_preferences",
+    "romantic_eligibility",
+    "eligibility_source_refs",
+    "compatibility_preferences",
+    "compatibility_traits",
+    "verification_status",
+    "source_refs",
+    "visibility"
+  ],
+  "additionalProperties": false
+}

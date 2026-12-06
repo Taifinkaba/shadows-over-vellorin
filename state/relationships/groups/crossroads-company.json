@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "group_id": "crossroads-company",
+  "membership_source_ref": "entities/factions/crossroads-company.md",
+  "assessed_members": [
+    "garrun-flintbeard",
+    "veyla-thornroot",
+    "fenn-quickwhistle",
+    "iselle-moonbrook",
+    "elira-dawnpetal",
+    "duskiel"
+  ],
+  "attributes": {
+    "battlefield_coordination": null,
+    "conflict_management": null,
+    "leadership_confidence": null,
+    "morale": null,
+    "professional_trust": null,
+    "social_cohesion": null
+  },
+  "strengths": [
+    "Observed coordinated field roles under Garrun."
+  ],
+  "weaknesses": [],
+  "unresolved_conflicts": [],
+  "field_trial_refs": [
+    "changes/chronicles/year862-day61-hidden-treasures.md"
+  ],
+  "last_assessed_at": null,
+  "source_refs": [
+    "entities/factions/crossroads-company.md",
+    "changes/chronicles/year862-day61-hidden-treasures.md"
+  ],
+  "visibility": "player_known"
+}

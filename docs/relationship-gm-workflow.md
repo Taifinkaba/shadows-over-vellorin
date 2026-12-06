@@ -1,0 +1,12 @@
+# Relationship workflow for play
+
+1. Read the authoritative checkpoint and identify the authorized scene. Resolve the participant IDs and public perceptions. Select relevant existing character, faction, lineage and magical owners.
+2. Retrieve public scene context with `python scripts/relationship_context.py duskiel elira-dawnpetal` or open the relevant record links manually. Use `--panels` for a compatible Markdown renderer. Load individual character profiles as needed. Store any hidden information only with an authorized external provider.
+3. Consider personalities, motives, observations, sentiments, boundaries and actual circumstances. Preserve travel, available funds, species maturity, communications, and existing obligations. NPCs can pursue their own relationships and may refuse opportunities. Keep unspoken player emotions under player control.
+4. Roleplay the outcome. Use existing Charisma, Insight, Performance, Persuasion, Deception or relevant experience for uncertainty. An outcome can affect credibility or a first impression. Consent, ownership, loyalty, departure and magical abilities depend on actual decisions and authority.
+5. During authorized play, adjudicate relevant development once and record evidence. Keep a favorable event, an irritated memory and a disputed promise independent where all apply. Report established visible changes compactly. A prior relationship score never decides medical aid, sacrifice or aggression by itself.
+6. At END SESSION, reconcile relationship changes alongside the existing campaign handoff. Append reviewed events and link existing transfers once. Run `python scripts/validate_relationships.py`, `python scripts/validate.py`, and the repository test suite. Capture unresolved differences for later verification. Use historical evidence to correct an entry with compensating changes.
+
+Review anniversary, communication, reconciliation and promise windows through campaign timestamps. Allow offscreen developments only when actually adjudicated in authorized play. Read-only review can surface expiring memories and upcoming obligations. Simulated time never changes external relationship timers.
+
+The optional private storage protocol requires explicit authorization and a real external provider. The public CLI uses player-visible context only. Keep hidden claims out of indexed files, public exports and HTML. Disclosure controls organize already-filtered text.

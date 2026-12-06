@@ -44,3 +44,7 @@ def validate_sheet(root, path, ident, require, repository_file, load_yaml):
     require(isinstance(refs, list) and refs, f'{ident}: character sheet sources required')
     for ref in refs:
         repository_file(root, ref, f'{ident} character sheet source_refs')
+
+    for field in ("social_profile_ref", "relationship_registry_ref"):
+        if field in sheet:
+            repository_file(root, sheet[field], f"{ident} {field}")

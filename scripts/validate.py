@@ -626,6 +626,16 @@ def validate(root):
             from species_registry import validate_species
         validate_species(root, records, require, repository_file, unique_json)
 
+    if "relationship-registry" in records:
+        if __package__:
+            from .validate_relationships import load_store
+        else:
+            from validate_relationships import load_store
+        try:
+            load_store(root)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise ValidationError(f"VLRS: {exc}") from exc
+
     archive_path = repository_file(root, idx["archive_index"], "index.archive_index")
     legacy = read_json(archive_path)
     keys(legacy, {"schema_version", "modules"}, "archive index")

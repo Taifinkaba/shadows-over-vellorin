@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-alpha--theron-ashvale",
+  "participants": [
+    "alpha",
+    "theron-ashvale"
+  ],
+  "relationship_categories": [
+    "companionship"
+  ],
+  "formal_statuses": [
+    {
+      "id": "rel-alpha--theron-ashvale-theron-ashvale-independent-companion",
+      "participants": [
+        "alpha",
+        "theron-ashvale"
+      ],
+      "type": "independent-companion",
+      "source_id": "theron-ashvale",
+      "status": "recorded",
+      "terms": "Alpha historically accompanied the expedition and remains independent.",
+      "established_at": null,
+      "ended_at": null,
+      "source_refs": [
+        "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+        "entities/creatures/alpha.md"
+      ],
+      "visibility": "player_known"
+    }
+  ],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "theron-ashvale",
+      "target_ref": "alpha",
+      "perception_id": "perception-theron-ashvale--alpha",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [
+        {
+          "description": "Alpha historically accompanied the expedition and remains independent.",
+          "source_refs": [
+            "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+            "entities/creatures/alpha.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "alpha",
+      "target_ref": "theron-ashvale",
+      "perception_id": "perception-alpha--theron-ashvale",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [
+        "attraction",
+        "romance"
+      ],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "archive/legacy-modules/people/08-vii-npc-relationship-information-graph.md",
+    "entities/creatures/alpha.md"
+  ],
+  "verification_status": "source-supported"
+}

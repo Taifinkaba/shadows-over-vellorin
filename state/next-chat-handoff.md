@@ -89,3 +89,7 @@ D. Life Beyond the Shadows — C and suitable B contracts under Garrun, Fenn tra
 E. Operation Fortune Beyond the Veil — combine compatible objectives, independent criminal financial investigation, black market contacts, Legion growth and research. No option has been chosen yet.
 
 Await START SESSION or player-selected action.
+
+## Living relationships
+
+Before a relevant conversation, retrieve the [relationship context](/docs/relationship-gm-workflow.md) for the participants and perceived identities. Adjudicate NPC choices independently. At END SESSION, record grounded changes through the relationship ledger. Day 89 precise agreement terms remain open.

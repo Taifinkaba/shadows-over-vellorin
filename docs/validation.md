@@ -361,3 +361,5 @@ The Day 102 checkpoint is validated against the archived Year 860 close. The val
 Checkpoint6 preserves the confirmed closing resources and historical equipment readings. Ledger16 reconciles the earned purse from the played 66,365 CP Day 9 anchor across six periods. It carries historical domestic and DSI records separately and preserves the previous checkpoint and ledger in archive. The gap before the Day 9 anchor creates no posting.
 
 The lineage validator checks unique IDs and aliases, evidence links, classification, and independent existence, anatomy, abilities, certification, population and culture fields. A proposed culture cannot confer innate abilities. Published research suggestions confer no numerical modifiers.
+
+Run `python scripts/validate_relationships.py` for schema, public knowledge, faction membership and replay validation. Run `python scripts/migrate_relationships.py` for the initial evidence inventory.

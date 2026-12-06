@@ -435,3 +435,9 @@ Day472 [source](../archive/session-handoffs/year847-day472-user-handoff.txt) sup
 Historical verification entries above retain their original scope. Additional open items include earlier Y861 D103–365 complete source/financial bridge and older legion IDs/stats; exact guild contract/kill counts and public rank promotion dates; level13/16 rewards; Gloomfang/Vanguard II/Silkweaver and others historical XP; exact current residual stock after12.8 sale; freight wagon remaining repair costs and animal claim/assessment statuses; exact toll-station receiving officer/receipt; unresolved Merek cash chests, 600GP expectation vs200 paid, Gilded Hand reserve and Factor net wealth; eleven district prisoners verdict unknown; Orveth disappearance; dimensional capacity/anchor living transport untested; innate resistance interactions and new defensive formulas not universally established; mana bridge not fully logged; wager dispute; outstanding earlier investigations, DSI accounts, estate reports, beverage licensing and scheduled Wandering Tankard status. Do not re-award or silently resolve these. Verify missing sources before claiming full historical implementation.
 
 [Played bridge and chronology](/changes/chronicles/year862-day61-hidden-treasures.md). The Day 9 purse anchor is an unposted adoption. The prior Silverbrook encounter has no independently verified contract resolution.
+
+## Relationship verifications
+
+- Recover original Day 89 wording and mutual terms for Elira Dawnpetal and Duskiel. The verified discussion records nonexclusive intentions and a request for honesty.
+- Preserve unassessed historical scores, unresolved identity evidence for Ember and Frostmoon, and individual adult eligibility reviews. See the [migration inventory](/state/relationships/migration/inventory.json).
+- An authorized external provider is needed for hidden relationship records.

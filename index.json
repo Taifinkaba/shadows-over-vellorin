@@ -8723,6 +8723,102 @@
         "year862-day61",
         "historical-bridge"
       ]
+    },
+    {
+      "id": "living-relationship-system",
+      "type": "rules",
+      "title": "Living relationship system",
+      "path": "entities/rules/living-relationship-system.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "relationship-autonomy",
+      "type": "rules",
+      "title": "Relationship autonomy",
+      "path": "entities/rules/relationship-autonomy.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "relationship-registry",
+      "type": "mechanics",
+      "title": "Relationship registry",
+      "path": "entities/mechanics/relationship-registry.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "relationship-progression",
+      "type": "mechanics",
+      "title": "Relationship progression",
+      "path": "entities/mechanics/relationship-progression.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "relationship-compatibility",
+      "type": "mechanics",
+      "title": "Relationship compatibility",
+      "path": "entities/mechanics/relationship-compatibility.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "relationship-sentiments",
+      "type": "mechanics",
+      "title": "Relationship sentiments",
+      "path": "entities/mechanics/relationship-sentiments.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "social-profile-registry",
+      "type": "mechanics",
+      "title": "Social profile registry",
+      "path": "entities/mechanics/social-profile-registry.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
+    },
+    {
+      "id": "group-cohesion",
+      "type": "mechanics",
+      "title": "Group cohesion",
+      "path": "entities/mechanics/group-cohesion.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "relationships",
+        "vlrs"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

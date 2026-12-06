@@ -1,0 +1,93 @@
+{
+  "source_ref": "changes/chronicles/vellorin-living-relationships-system.md",
+  "revisions": {
+    ".github/workflows/validate.yml": {
+      "before_sha256": "ab461d91587bb8c8fecc2c820a8a7eceda924daf949f5fcca1fb1c6e1c6f2215",
+      "after_sha256": "578bc8cfd1179c5b8177e8db79a8cea0f6511f19cf7093cd8d255355df359cb7"
+    },
+    "README.md": {
+      "before_sha256": "46e62f413537e7c340299ce6e72ec814d2fe3a6c775747f779ae3eaa9dda75f5",
+      "after_sha256": "b54b8c9d2304ec7363dc6b22279e69a32bb6ed4234fc297f3dfc2a448a09ca07"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "262e7e8da86312880d6685ec852c18a813640e49014293bd370328e1538c24a9",
+      "after_sha256": "7bfae3b172b7d4b72acf26b95e8ad852131c547d5542eca67fed0a19ebf8ab5b"
+    },
+    "docs/game-master-operating-manual.md": {
+      "before_sha256": "f0e097a09b5e45ff27cf83274b3d8414e7ab2f80909e7b470e438a9fa80ab73f",
+      "after_sha256": "6b2259ff75f9a51e9009830215c6683cc631e2c2a1245c9d860c9bf84abd6d7f"
+    },
+    "docs/narration-format.md": {
+      "before_sha256": "b4ae037d6a22ea7f432f1a22b6a3bb69af25f7c1d13ad51438e382597d17d8ee",
+      "after_sha256": "4dba275699e2429804f6646062d538367bcc9fddef94fd28683ea53f355d0bcb"
+    },
+    "docs/npc-autonomy-and-world-events.md": {
+      "before_sha256": "0a9b9a5d8e00190e719e20570e1620f1be282fa87bab7a2520b4d479bda3796d",
+      "after_sha256": "0e0a62ab8270c0201fb3624fa4ec45a1ad0fd76c4de1125576614228a751b8f5"
+    },
+    "docs/validation.md": {
+      "before_sha256": "1f3a288ebdd6a74c61f1ef8579a2b36a031b0acb586d7e0c71650e0929ea1de3",
+      "after_sha256": "4d35a0ce09c77f68815fe85e37690df4a5808d1f62b378e982ade26bcd521db8"
+    },
+    "entities/characters/elira-dawnpetal.md": {
+      "before_sha256": "f19bfa8dc11e2a45bab7b7215d0a7411e1186eeba770f692a41ca056867bae94",
+      "after_sha256": "ad5c357a61f035a8156635142c4d9d4d40bb88d5f2c397a581d0361e4e7f8b21"
+    },
+    "entities/characters/fenn-quickwhistle.md": {
+      "before_sha256": "96422793857c251f36855d837f403cefbb47c0308febe7fd40799c64eeb07930",
+      "after_sha256": "9fd21ecf82512c5568a348d903f4b341bd6fef4f616eccdbb80df678fe5c53a8"
+    },
+    "entities/characters/garrun-flintbeard.md": {
+      "before_sha256": "8fe5e25819a87f09a9416627b5570a4b896be56fd6a23ba6f5b4fb458bf7c359",
+      "after_sha256": "6ce55ed20dc78c86352549d301e05e86aad8ef13fc1af3e237b1f799416fa46c"
+    },
+    "entities/characters/iselle-moonbrook.md": {
+      "before_sha256": "99953a90528814800105e306c53b586ad4a6ac25f689516fa1baa159196d6912",
+      "after_sha256": "5ac4c3234b279cae2bb8e90914b301a29d709091348267ff5edb3b13f240e2ae"
+    },
+    "entities/characters/veyla-thornroot.md": {
+      "before_sha256": "00cb3f3fc67ed6c28e016eba5133875ca96f2d091d48665f955704e50f972e23",
+      "after_sha256": "39b8bbee075071f0c283e3b9ebf42cb03d373b1b5989dc9e06eb36d87fddfd58"
+    },
+    "entities/factions/crossroads-company.md": {
+      "before_sha256": "9711785d5e12dc58e8720d18bb693b7577944ab16eca9e9fc4747bdf446bf169",
+      "after_sha256": "7e4fed9b27840fb424da27b8068407941e6e2443dd1845120de95fca522df103"
+    },
+    "index.json": {
+      "before_sha256": "aa450f67834ed6571f96b9418d28ae481a0cbd333f52c06b4fe57759e88b0844",
+      "after_sha256": "07e546487ffabaa9cbddbb81b1252ec9e4ac0d9920695932fa22d7d136eef0b7"
+    },
+    "requirements-dev.txt": {
+      "before_sha256": "0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a",
+      "after_sha256": "a25155d17c235bf2cb3eaf9394b2aeef3e888cd47b542ee66f42a8e53b45a336"
+    },
+    "scripts/character_sheets.py": {
+      "before_sha256": "479ce49303075fdeb2ff72194966c79383933f0da2e62d98e2d8638e63ec3772",
+      "after_sha256": "42d02e43e65b599a05e9af53edf29b9799cb6ff2f56bb4c3d5ee7d1dbd0de787"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "cb0586a2f731576228f9c27acf4f838b285c4df25ea05c9e61fe15f25be8f3de",
+      "after_sha256": "579ebfff8ba031eb2b468f58905e1eb6c24c4b3cba080405b8a35d241a910db4"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "f0b85c6c8d079ca6683684cd1b061c65abfe9470aca7ab616cd3546b248c7856",
+      "after_sha256": "ccbb510056d8645ffbb8d492368ccf979219b0e8da2b67323430bed60a9fbf31"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "784e702ff810ec458aeb850c51819a8b82320f5bc064e036c4ae67d84690d377",
+      "after_sha256": "853985162d73c33c795581bf1e7ed1fb1eedb4110034a3bc68af0f9a19a911ce"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "cc37af9484ef7394de45198d274487a7b89e0272831f5ae5ad2b1af143850b22",
+      "after_sha256": "995abc005c21e87a6fa39d89d083eea4588a90bc5a06d6da2e3a39b4fd902223"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "cba0ce841fb63d4bcd2ad3ae2bd91bb8dd086d6c76da68adb28373252e6faf57",
+      "after_sha256": "3a306d67b1fefb50ff6c018ce0aa26773c339d2f7394c14ec635379749b93d9a"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "7ff8cb88a52b6c4214b1720b5bb066b2a24163bc75114e1aa0f2d7775cc504ad",
+      "after_sha256": "eb81acced9838e71cfcceab72a7060ee2754a1bad7582625b15cdd91d9aa8fc1"
+    }
+  }
+}
