@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -17,7 +18,7 @@ Bust/waist/hips 43/36/42. Shoulders 20, inseam 34, hand 8.2.
 
 Olive skin, black braided ponytail, copper eyes, small tusks, eyebrow scar, alto voice.
 
-E Rank, Level 2.
+C Rank, Level 2.
 
 STR 16, DEX 11, CON 16, INT 10, WIS 12, CHA 13.
 
@@ -35,6 +36,10 @@ Abilities:
 Straightforward, humorous and protective.
 
 Ambition: Support her parents' farm.
+
+## Year 862 Day 61 adoption
+
+Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
 ## Character sheet
 
@@ -61,7 +66,7 @@ character_sheet:
   mp_max: 30
   name: Veyla Thornroot
   personal_cash: null
-  rank: E
+  rank: C
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
   role: null

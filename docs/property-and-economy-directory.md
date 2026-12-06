@@ -63,3 +63,7 @@ Chunk7 changes no existing entity, state or archive bytes. The preservation fixt
 ## Approved Phase 2 economic procedures
 
 [PR 6 review and authority map](phase2-06-review.md) describes finite business cycles, fourteen-sector integration, property/employment/logistics evidence and the five-part read-only report. Existing owners contain the procedures; this directory is not another ledger or tariff. Prices/wages remain in service-price-references; the confirmed10% scoped service adjustment has UNKNOWN original tariff bases/effective date and does not replace the22% eligible merchant commission. No event or automatic posting occurs.
+
+## Caelthorne residence
+
+[Chandler’s House](/entities/locations/chandlers-house.md) owns the deed, restoration and assessment details. Its cash events and the separate road purse are recorded in the [finance ledger](/state/finance-ledger.json).

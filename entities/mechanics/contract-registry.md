@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year852-day365-end-session.md
@@ -179,6 +180,22 @@ Routing only; no copied rewards/statuses or second quest ledger. Known contract 
     {
       "contract_id": "WG-860-193",
       "owner_entity_id": "wayfarers-guild"
+    },
+    {
+      "contract_id": "WG-CT-862-025-001",
+      "owner_entity_id": "wg-ct-862-025-001"
+    },
+    {
+      "contract_id": "WG-CT-862-040-001",
+      "owner_entity_id": "wg-ct-862-040-001"
+    },
+    {
+      "contract_id": "WG-CT-862-051-001",
+      "owner_entity_id": "wg-ct-862-051-001"
+    },
+    {
+      "contract_id": "WG-CT-862-058-001",
+      "owner_entity_id": "wg-ct-862-058-001"
     }
   ],
   "dungeon_contract_kinds": [
@@ -216,3 +233,7 @@ The Year 852 entries route four completed funded expedition contracts. [Session 
 - [Abandoned Net Shed](/entities/quests/abandoned-net-shed.md)
 - [Missing Cargo Crate](/entities/quests/missing-cargo-crate.md)
 - [Trouble in the Reedbeds](/entities/quests/trouble-in-the-reedbeds.md)
+
+## Year 862 Day 61 adoption
+
+Caelthorne settlements: [Textile escort](/entities/quests/wg-ct-862-025-001.md), [Missing freight documents](/entities/quests/wg-ct-862-040-001.md), [Freight-yard reptiles](/entities/quests/wg-ct-862-051-001.md), [Abandoned toll station merchant attacks](/entities/quests/wg-ct-862-058-001.md).

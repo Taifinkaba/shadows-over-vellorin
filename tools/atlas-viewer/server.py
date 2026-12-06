@@ -64,7 +64,10 @@ class Handler(BaseHTTPRequestHandler):
                 else:
                     checkpoint=atlas["checkpoint"]
                     if (checkpoint["featureId"] is None
-                            and checkpoint["location"] == "Eastern woodland track outside Silverbrook"):
+                            and checkpoint["location"] in {
+                                "Eastern woodland track outside Silverbrook",
+                                "Chandler's House, Caelthorne",
+                            }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}
                     data["approvedGroups"]=sorted(approved(*edition_inputs(data["proposalId"])))

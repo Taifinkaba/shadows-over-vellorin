@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
@@ -654,3 +655,7 @@ Relevant costs:
 - Shadow Mantle: 16 MP.
 - Umbral Murmur: 9 MP.
 - Spatial Step: 9 MP, voluntarily unused for ordinary travel.
+
+## Year 862 Day 61 adoption
+
+[Sovereign defense and spatial research](/entities/mechanics/sovereign-defense-and-spatial-research.md) owns the newly tested limits, costs, observed resistances and mastery tracks. [Shadow Legion](/entities/mechanics/shadow-legion.md) owns the current roster and advancement evidence.

@@ -345,14 +345,23 @@ def validate_guilds(root, records, require, repository_file, unique_json):
     shape(registry,'schema_version contracts dungeon_contract_kinds automatic_financial_postings','contract routing')
     require(registry['automatic_financial_postings'] is False, 'guilds: automatic financial postings forbidden')
     require(isinstance(registry['contracts'],list), 'guilds: invalid contract routing')
+    played_quest_routes = {
+        f"WG-CT-862-{day}-001" for day in ("025", "040", "051", "058")
+        if f"wg-ct-862-{day}-001" in records
+    }
     seen=set()
     for entry in registry['contracts']:
         shape(entry,'contract_id owner_entity_id','contract pointer')
         require(isinstance(entry['contract_id'],str) and entry['contract_id'] not in seen, 'guilds: duplicate contract pointer')
         seen.add(entry['contract_id'])
-        ref(entry['owner_entity_id'],{'factions'})
-        require(entry['owner_entity_id']=='wayfarers-guild', 'guilds: contract owner cannot be replaced')
-    require(seen==set(contracts), 'guilds: contract routing coverage mismatch')
+        if entry["contract_id"] in played_quest_routes:
+            ref(entry["owner_entity_id"], {"quests"})
+            require(entry["owner_entity_id"] == entry["contract_id"].lower(),
+                    "guilds: played quest contract owner differs")
+        else:
+            ref(entry['owner_entity_id'],{'factions'})
+            require(entry['owner_entity_id']=='wayfarers-guild', 'guilds: contract owner cannot be replaced')
+    require(seen == set(contracts) | played_quest_routes, 'guilds: contract routing coverage mismatch')
     strings(registry['dungeon_contract_kinds'],'dungeon contract kinds')
     require(set(registry['dungeon_contract_kinds'])=={'exploration','rescue','monster-removal','artifact-recovery','survey','escort','mapping','hazard-containment','salvage','research'},
             'guilds: missing dungeon integration categories')

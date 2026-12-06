@@ -7800,6 +7800,929 @@
         "year861",
         "wandering-bard"
       ]
+    },
+    {
+      "id": "wg-ct-862-025-001",
+      "type": "quests",
+      "title": "Textile escort",
+      "path": "entities/quests/wg-ct-862-025-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "wg-ct-862-040-001",
+      "type": "quests",
+      "title": "Missing freight documents",
+      "path": "entities/quests/wg-ct-862-040-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "wg-ct-862-051-001",
+      "type": "quests",
+      "title": "Freight-yard reptiles",
+      "path": "entities/quests/wg-ct-862-051-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "wg-ct-862-058-001",
+      "type": "quests",
+      "title": "Abandoned toll station merchant attacks",
+      "path": "entities/quests/wg-ct-862-058-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "sovereign-defense-and-spatial-research",
+      "type": "mechanics",
+      "title": "Sovereign defense and spatial research",
+      "path": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "shadow-legion",
+      "type": "mechanics",
+      "title": "Shadow Legion",
+      "path": "entities/mechanics/shadow-legion.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "chandlers-house",
+      "type": "locations",
+      "title": "Chandler's House",
+      "path": "entities/locations/chandlers-house.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "hollow-exchange",
+      "type": "locations",
+      "title": "Hollow Exchange",
+      "path": "entities/locations/hollow-exchange.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "blackbriar-freight",
+      "type": "locations",
+      "title": "Blackbriar Freight & Mercantile",
+      "path": "entities/locations/blackbriar-freight.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "orveth-malrec-laboratory",
+      "type": "locations",
+      "title": "Orveth Malrec's laboratory",
+      "path": "entities/locations/orveth-malrec-laboratory.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "caelthorne-abandoned-toll-station",
+      "type": "locations",
+      "title": "Caelthorne abandoned toll station",
+      "path": "entities/locations/caelthorne-abandoned-toll-station.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "south-gate-market",
+      "type": "locations",
+      "title": "South Gate Market",
+      "path": "entities/locations/south-gate-market.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "caelthorne-weavers-lane",
+      "type": "locations",
+      "title": "Weavers Lane",
+      "path": "entities/locations/caelthorne-weavers-lane.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "south-gate-communal-garden",
+      "type": "locations",
+      "title": "South Gate communal garden",
+      "path": "entities/locations/south-gate-communal-garden.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "greyhook-quarry",
+      "type": "locations",
+      "title": "Greyhook Quarry",
+      "path": "entities/locations/greyhook-quarry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "broken-lantern-depot",
+      "type": "locations",
+      "title": "Broken Lantern Depot",
+      "path": "entities/locations/broken-lantern-depot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "red-fen-encampment",
+      "type": "locations",
+      "title": "Red Fen Encampment",
+      "path": "entities/locations/red-fen-encampment.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "ashen-mill",
+      "type": "locations",
+      "title": "Ashen Mill",
+      "path": "entities/locations/ashen-mill.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "old-bellfoundry",
+      "type": "locations",
+      "title": "Old Bellfoundry",
+      "path": "entities/locations/old-bellfoundry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "mourning-crypt",
+      "type": "locations",
+      "title": "Mourning Crypt",
+      "path": "entities/locations/mourning-crypt.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "operation-the-aftermath",
+      "type": "quests",
+      "title": "Operation The Aftermath",
+      "path": "entities/quests/operation-the-aftermath.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "inc-wb-862-005-001",
+      "type": "quests",
+      "title": "Price of Protection",
+      "path": "entities/quests/inc-wb-862-005-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "maren-holt",
+      "type": "characters",
+      "title": "Maren Holt",
+      "path": "entities/characters/maren-holt.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "aldren-vale",
+      "type": "characters",
+      "title": "Aldren Vale",
+      "path": "entities/characters/aldren-vale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "edran-holt",
+      "type": "characters",
+      "title": "Edran Holt",
+      "path": "entities/characters/edran-holt.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "rusk-price-of-protection",
+      "type": "characters",
+      "title": "Rusk",
+      "path": "entities/characters/rusk-price-of-protection.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "harl-voss",
+      "type": "characters",
+      "title": "Harl Voss",
+      "path": "entities/characters/harl-voss.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "merek-vane",
+      "type": "characters",
+      "title": "Merek Vane",
+      "path": "entities/characters/merek-vane.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "sella-marrick",
+      "type": "characters",
+      "title": "Sella Marrick",
+      "path": "entities/characters/sella-marrick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "tamsin-reed",
+      "type": "characters",
+      "title": "Tamsin Reed",
+      "path": "entities/characters/tamsin-reed.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "nerissa-hale",
+      "type": "characters",
+      "title": "Nerissa Hale",
+      "path": "entities/characters/nerissa-hale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "oren-marshwell",
+      "type": "characters",
+      "title": "Oren Marshwell",
+      "path": "entities/characters/oren-marshwell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "edmund-wicker",
+      "type": "characters",
+      "title": "Edmund Wicker",
+      "path": "entities/characters/edmund-wicker.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "helena-wickford",
+      "type": "characters",
+      "title": "Helena Wickford",
+      "path": "entities/characters/helena-wickford.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "berrik-stonehand",
+      "type": "characters",
+      "title": "Berrik Stonehand",
+      "path": "entities/characters/berrik-stonehand.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "kell",
+      "type": "characters",
+      "title": "Kell",
+      "path": "entities/characters/kell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "marissa-gant",
+      "type": "characters",
+      "title": "Marissa Gant",
+      "path": "entities/characters/marissa-gant.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "varric-dorne",
+      "type": "characters",
+      "title": "Varric Dorne",
+      "path": "entities/characters/varric-dorne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "osvan-greythorne",
+      "type": "characters",
+      "title": "Osvan Greythorne",
+      "path": "entities/characters/osvan-greythorne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "orveth-malrec",
+      "type": "characters",
+      "title": "Orveth Malrec",
+      "path": "entities/characters/orveth-malrec.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "brond-ashfinger",
+      "type": "characters",
+      "title": "Brond Ashfinger",
+      "path": "entities/characters/brond-ashfinger.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "velithra-nox",
+      "type": "characters",
+      "title": "Velithra Nox",
+      "path": "entities/characters/velithra-nox.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "gribble-coppertooth",
+      "type": "characters",
+      "title": "Gribble Coppertooth",
+      "path": "entities/characters/gribble-coppertooth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "mavena-voss",
+      "type": "characters",
+      "title": "Mavena Voss",
+      "path": "entities/characters/mavena-voss.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "krag-ironrein",
+      "type": "characters",
+      "title": "Krag Ironrein",
+      "path": "entities/characters/krag-ironrein.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "crossroads-expedition-wagon",
+      "type": "items",
+      "title": "Crossroads Expedition Wagon",
+      "path": "entities/items/crossroads-expedition-wagon.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "crossroads-spare-axle",
+      "type": "items",
+      "title": "Crossroads spare axle",
+      "path": "entities/items/crossroads-spare-axle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "salvage-cart-i",
+      "type": "items",
+      "title": "Salvage Cart I",
+      "path": "entities/items/salvage-cart-i.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "salvage-freight-wagon-i",
+      "type": "items",
+      "title": "Salvage Freight Wagon I",
+      "path": "entities/items/salvage-freight-wagon-i.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "salvage-covered-wagon-ii",
+      "type": "items",
+      "title": "Salvage Covered Wagon II",
+      "path": "entities/items/salvage-covered-wagon-ii.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "salvage-cart-ii",
+      "type": "items",
+      "title": "Salvage Cart II",
+      "path": "entities/items/salvage-cart-ii.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "flint-crossroads",
+      "type": "creatures",
+      "title": "Flint",
+      "path": "entities/creatures/flint-crossroads.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "bramble-crossroads",
+      "type": "creatures",
+      "title": "Bramble",
+      "path": "entities/creatures/bramble-crossroads.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "cinder-salvage-horse",
+      "type": "creatures",
+      "title": "Cinder",
+      "path": "entities/creatures/cinder-salvage-horse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "onyx-salvage-horse",
+      "type": "creatures",
+      "title": "Onyx",
+      "path": "entities/creatures/onyx-salvage-horse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "mist-salvage-horse",
+      "type": "creatures",
+      "title": "Mist",
+      "path": "entities/creatures/mist-salvage-horse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "year862-salvage-stock",
+      "type": "items",
+      "title": "Year 862 recovered stock",
+      "path": "entities/items/year862-salvage-stock.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "duskiel-research-collection",
+      "type": "items",
+      "title": "Duskiel research collection",
+      "path": "entities/items/duskiel-research-collection.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "last-encore",
+      "type": "items",
+      "title": "Last Encore",
+      "path": "entities/items/last-encore.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "species-and-lineage-registry",
+      "type": "mechanics",
+      "title": "Species and lineage registry",
+      "path": "entities/mechanics/species-and-lineage-registry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "population-diversity",
+      "type": "rules",
+      "title": "Population diversity",
+      "path": "entities/rules/population-diversity.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61"
+      ]
+    },
+    {
+      "id": "edrin-mosswell",
+      "type": "characters",
+      "title": "Edrin Mosswell",
+      "path": "entities/characters/edrin-mosswell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "nerissa-vellastral",
+      "type": "characters",
+      "title": "Nerissa Vellastral",
+      "path": "entities/characters/nerissa-vellastral.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "selwyn-ashmere",
+      "type": "characters",
+      "title": "Selwyn Ashmere",
+      "path": "entities/characters/selwyn-ashmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "borin-saltbeard",
+      "type": "characters",
+      "title": "Borin Saltbeard",
+      "path": "entities/characters/borin-saltbeard.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "marra-tideforge",
+      "type": "characters",
+      "title": "Marra Tideforge",
+      "path": "entities/characters/marra-tideforge.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "lysara-deepcurrent",
+      "type": "characters",
+      "title": "Lysara Deepcurrent",
+      "path": "entities/characters/lysara-deepcurrent.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "maera-stormwake",
+      "type": "characters",
+      "title": "Maera Stormwake",
+      "path": "entities/characters/maera-stormwake.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "selka-moonstitch",
+      "type": "characters",
+      "title": "Selka Moonstitch",
+      "path": "entities/characters/selka-moonstitch.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "kaelen-thousand-faces",
+      "type": "characters",
+      "title": "Kaelen",
+      "path": "entities/characters/kaelen-thousand-faces.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "orwin-tidepage",
+      "type": "characters",
+      "title": "Orwin Tidepage",
+      "path": "entities/characters/orwin-tidepage.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "oswald-greyfin",
+      "type": "characters",
+      "title": "Oswald Greyfin",
+      "path": "entities/characters/oswald-greyfin.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "nahara-silverstep",
+      "type": "characters",
+      "title": "Nahara Silverstep",
+      "path": "entities/characters/nahara-silverstep.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "amirah-duskwind",
+      "type": "characters",
+      "title": "Amirah Duskwind",
+      "path": "entities/characters/amirah-duskwind.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "zahir-al-rih",
+      "type": "characters",
+      "title": "Zahir al-Rih",
+      "path": "entities/characters/zahir-al-rih.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "nhal-sereth",
+      "type": "characters",
+      "title": "Nhal’Sereth",
+      "path": "entities/characters/nhal-sereth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "vaelis-moonborn",
+      "type": "characters",
+      "title": "Vaelis Moonborn",
+      "path": "entities/characters/vaelis-moonborn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "seraphyra-eternal-question",
+      "type": "characters",
+      "title": "Seraphyra",
+      "path": "entities/characters/seraphyra-eternal-question.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "sareth-receptionist",
+      "type": "characters",
+      "title": "Sareth",
+      "path": "entities/characters/sareth-receptionist.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "lethariel-willowheart",
+      "type": "characters",
+      "title": "Lethariel Willowheart",
+      "path": "entities/characters/lethariel-willowheart.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "harun-brassscale",
+      "type": "characters",
+      "title": "Harun Brassscale",
+      "path": "entities/characters/harun-brassscale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
+    },
+    {
+      "id": "edric-wagonwell",
+      "type": "characters",
+      "title": "Edric Wagonwell",
+      "path": "entities/characters/edric-wagonwell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day61",
+        "historical-bridge"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

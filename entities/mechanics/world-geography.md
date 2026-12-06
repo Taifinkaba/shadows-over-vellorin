@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days001-078-wandering-bard.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
@@ -1371,6 +1372,138 @@ The following single JSON block owns directory membership and containment edges.
           ]
         }
       ]
+    },
+    {
+      "id": "chandlers-house",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hollow-exchange",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blackbriar-freight",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orveth-malrec-laboratory",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "caelthorne-abandoned-toll-station",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "south-gate-market",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caelthorne-weavers-lane",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-gate-communal-garden",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-day61-hidden-treasures.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greyhook-quarry",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "broken-lantern-depot",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "red-fen-encampment",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "ashen-mill",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "old-bellfoundry",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "mourning-crypt",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
     }
   ]
 }

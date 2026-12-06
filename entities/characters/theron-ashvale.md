@@ -4,15 +4,15 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 861 Day 102"
-  time: "09:35"
-  location: "Eastern woodland track outside Silverbrook"
+  date: "Year 862 Day 61"
+  time: "20:45"
+  location: "Chandler's House, Caelthorne"
   status: "ENDED"
-  theron.hp: 5426
-  theron.hp_max: 5426
+  theron.hp: 5448
+  theron.hp_max: 5448
   theron.mp: 7180
   theron.mp_max: 7180
-  theron.defense: 52
+  theron.defense: 72
   theron.rank: "S+"
   theron.level: 16
   theron.str: 33
@@ -22,7 +22,7 @@ checkpoint_values:
   theron.wis: 30
   theron.cha: 21
   theron.unspent_attributes: 0
-  resources.equipped_defense: 52
+  resources.equipped_defense: 72
   resources.bracers_defense_bonus: null
   resources.staff_mp: 100000
   resources.staff_mp_max: 100000
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
@@ -595,6 +596,10 @@ No independent body control. Emergency warnings and established protective inter
 
 Caelrix and other bonded spirits retain their previously established statuses. Their independent choices following Theron's offer of freedom require actual evidence.
 
+## Year 862 Day 61 adoption
+
+Current natural and ordinary worn DEF 72, conditional 90 with Internal Mana Armor II inactive. Personal HP 5,448/5,448 and MP 7,180/7,180. Public Duskiel E, true S+, Level 16. Level 13/16 rewards still outstanding. See [checkpoint](/state/checkpoint.json) for current effects and [research](/entities/mechanics/sovereign-defense-and-spatial-research.md) for tested scope.
+
 ## Character sheet
 
 ```yaml
@@ -614,12 +619,12 @@ character_sheet:
   role: Battlemage, advanced runecrafter and Eighth Witness
   rank: S+
   level: 16
-  hp: 5426
-  hp_max: 5426
+  hp: 5448
+  hp_max: 5448
   mp: 7180
   mp_max: 7180
-  defense: 52
-  equipped_defense: 52
+  defense: 72
+  equipped_defense: 72
   str: 33
   dex: 33
   con: 38
@@ -654,7 +659,7 @@ character_sheet:
   - Traveling musical instruments
   - Infinite Vault V
   mount: Barrow
-  personal_cash: 112 GP 9 SP 1 CP earned; 424 GP 2 SP original emergency reserve
+  personal_cash: 422 GP 7 SP 8 CP earned; 424 GP 2 SP original emergency reserve
   relationships:
     father: aric-ashvale
     sister: lyanna-ashvale
@@ -663,7 +668,7 @@ character_sheet:
     mother: therons-mother
   assessment: General level 16. Level 13 historical and level 16 numerical rewards
     remain open.
-  recorded_context: Year 861 Day 102 at 09:35. Unresolved confrontation outside Silverbrook.
+  recorded_context: Year 862 Day 61 at 20:45. Chandler's House, Caelthorne. Session ended.
     Mana suppression active. Ashvale equipment reservoirs are last-recorded charges.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
@@ -672,7 +677,7 @@ character_sheet:
   - wandering-instruments-and-equipment
   - sovereign-infinite-vault-i
   resources:
-    equipped_defense: 52
+    equipped_defense: 72
     bracers_defense_bonus: null
     staff_mp: 100000
     staff_mp_max: 100000

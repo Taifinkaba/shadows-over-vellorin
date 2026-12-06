@@ -393,3 +393,7 @@ Use independently expandable trackers for detailed finances, research, inventory
 Keep combat decision points interactive.
 
 Check actual repository records before each future gameplay continuation.
+
+## Population and appearance
+
+Apply the [population diversity rules](/entities/rules/population-diversity.md) when preparing civilian, adventuring and hostile groups. Use known individual anatomy, professions and abilities. Preserve character agency and approved artwork.

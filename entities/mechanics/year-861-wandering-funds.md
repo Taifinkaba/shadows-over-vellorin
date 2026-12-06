@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -32,7 +33,7 @@ Original departure withdrawal: 500 GP from domestic funds.
 
 Remaining original reserve: 424 GP 2 SP.
 
-Current earned personal purse: 112 GP 9 SP 1 CP.
+Historical Year 861 Day 102 earned personal purse: 112 GP 9 SP 1 CP.
 
 The emergency reserve requires explicit player authorization for ordinary spending.
 
@@ -51,3 +52,7 @@ No automatic personal ownership of salvage.
 No double-counting sold materials or business proceeds.
 
 [Authoritative cash and account reconciliation](/state/finance-ledger.json).
+
+## Year 862 Day 61 adoption
+
+Earned purse 42,278 CP and emergency reserve 42,420 CP. Domestic 55,818,800 CP last reported. Six shares and separate company liabilities. [Ledger](/state/finance-ledger.json).

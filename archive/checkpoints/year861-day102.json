@@ -1,0 +1,222 @@
+{
+  "schema_version": 6,
+  "date": "Year 861 Day 102",
+  "time": "09:35",
+  "location": "Eastern woodland track outside Silverbrook",
+  "theron": {
+    "hp": 5426,
+    "hp_max": 5426,
+    "mp": 7180,
+    "mp_max": 7180,
+    "defense": 52,
+    "rank": "S+",
+    "level": 16,
+    "str": 33,
+    "dex": 33,
+    "con": 38,
+    "int": 33,
+    "wis": 30,
+    "cha": 21,
+    "unspent_attributes": 0
+  },
+  "money": {
+    "total_gp_sp": "558188gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Ashvale domestic cash after the 500 GP withdrawal. See the separate road accounts in the finance ledger.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "ENDED",
+  "source": "changes/chronicles/year861-days079-102-wandering-bard.md",
+  "context": {
+    "safety": "Unresolved armed confrontation. Duskiel has not drawn his sword. Await player choice.",
+    "companions_present": [
+      "garrun-flintbeard",
+      "veyla-thornroot",
+      "fenn-quickwhistle",
+      "iselle-moonbrook",
+      "elira-dawnpetal",
+      "barrow"
+    ],
+    "party_roles": {
+      "garrun-flintbeard": "Independent captain",
+      "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
+    },
+    "projects": {
+      "next_playable": "Await player choice in active contract WG-SB-861-101-001.",
+      "wandering_tankard": "Review scheduled Year 861 Day 305 with no commitment.",
+      "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "78522gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Year 860 Day 326 independent report; later settlement and legacy deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Claimed Guild credential unauthenticated. Missing supplies and offender identities unknown."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 52,
+    "bracers_defense_bonus": null,
+    "staff_mp": 100000,
+    "staff_mp_max": 100000,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": false,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    },
+    "aux_mana": {
+      "sovereign-eclipse": {
+        "current": 100000,
+        "max": 100000
+      },
+      "black-runeblade": {
+        "current": 8000,
+        "max": 8000
+      },
+      "white-runeblade": {
+        "current": 8000,
+        "max": 8000
+      },
+      "sovereign-infinite-vault-i": {
+        "current": 40000,
+        "max": 40000
+      },
+      "sovereign-heart-ii": {
+        "current": null,
+        "max": 250
+      }
+    },
+    "equipped_defense_contributions": {}
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 102,
+    "historical_label": "Played endpoint. Season unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYER-APPROVED PLAYED SESSION",
+    "adoption_source_ref": "changes/chronicles/year861-days079-102-wandering-bard.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year860-day365.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "Verified unresolved confrontation",
+      "evidence_ref": "changes/chronicles/year861-days079-102-wandering-bard.md"
+    },
+    "current_equipment": {
+      "status": "Mundane wandering equipment. Ashvale equipment charges are last recorded readings.",
+      "evidence_ref": "changes/chronicles/year861-days001-078-wandering-bard.md",
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": null,
+    "conditional_defense": null,
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 460,
+      "to_mp": 1200,
+      "difference_mp": 740,
+      "classification": "APPROVED CAPACITY PROGRESSION; detailed expenditure chronology incomplete",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    },
+    "day173_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 6000,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    },
+    "day74_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 16000,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
+    },
+    "boundary": {
+      "crossed": true,
+      "original_side_return_completed": true,
+      "protective_anchors": 7
+    },
+    "worldroot": {
+      "living_transit_completed": true,
+      "trials_completed": [
+        "guardian",
+        "reflection",
+        "equilibrium"
+      ],
+      "grimoires_copied": 12,
+      "stage_one_awakened": true,
+      "transformed": false,
+      "suppression_active": true,
+      "next_operation": null,
+      "physical_condition": "Excellent",
+      "mental_condition": "Excellent"
+    },
+    "year860_close": {
+      "armor_buffer": 2500,
+      "armor_buffer_max": 2500,
+      "transformed": false,
+      "suppression_active": true,
+      "chronos_eye_active": false,
+      "celestial_blessing_stage": 5,
+      "original_runeblade_stage": 3,
+      "equipment_integration_mastery": 3,
+      "next_operation": null
+    },
+    "wandering_bard": {
+      "public_identity": "Duskiel",
+      "public_rank": "E",
+      "active_contract": "WG-SB-861-101-001",
+      "captain_id": "garrun-flintbeard",
+      "party_id": "crossroads-company",
+      "combat_started": false,
+      "mana_suppression_active": true,
+      "ashvale_equipment_equipped": false,
+      "encounter_roll": 6,
+      "regional_modifier": -2,
+      "adjusted_roll": 4,
+      "offenders": 5,
+      "demand_cp": 1300
+    }
+  }
+}

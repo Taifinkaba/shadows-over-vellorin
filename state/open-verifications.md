@@ -429,3 +429,9 @@ Day472 [source](../archive/session-handoffs/year847-day472-user-handoff.txt) sup
 - Earlier Ashvale, dragon, Worldroot, academy and cosmic obligations retain existing owner records.
 - Earlier purse anchors are supported without a complete line-item cash bridge. The internal domestic account charged for the 500 GP withdrawal is unspecified.
 - Day 101–102 aggregate income and expenses reconcile with the five recorded details. Earlier transaction gaps remain qualified.
+
+## Year 862 Day 61
+
+Historical verification entries above retain their original scope. Additional open items include earlier Y861 D103–365 complete source/financial bridge and older legion IDs/stats; exact guild contract/kill counts and public rank promotion dates; level13/16 rewards; Gloomfang/Vanguard II/Silkweaver and others historical XP; exact current residual stock after12.8 sale; freight wagon remaining repair costs and animal claim/assessment statuses; exact toll-station receiving officer/receipt; unresolved Merek cash chests, 600GP expectation vs200 paid, Gilded Hand reserve and Factor net wealth; eleven district prisoners verdict unknown; Orveth disappearance; dimensional capacity/anchor living transport untested; innate resistance interactions and new defensive formulas not universally established; mana bridge not fully logged; wager dispute; outstanding earlier investigations, DSI accounts, estate reports, beverage licensing and scheduled Wandering Tankard status. Do not re-award or silently resolve these. Verify missing sources before claiming full historical implementation.
+
+[Played bridge and chronology](/changes/chronicles/year862-day61-hidden-treasures.md). The Day 9 purse anchor is an unposted adoption. The prior Silverbrook encounter has no independently verified contract resolution.
