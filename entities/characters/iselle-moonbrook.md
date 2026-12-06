@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -17,7 +18,7 @@ Bust/waist/hips 30/25/31. Shoulders 13, inseam 28, hand 6.3.
 
 Fair freckled skin, silver-blond hair, blue-gray eyes, soprano voice.
 
-E Rank, Level 2.
+D Rank, Level 2.
 
 STR 7, DEX 12, CON 10, INT 18, WIS 15, CHA 14.
 
@@ -39,6 +40,10 @@ Reserved scholar.
 Ambition: Develop and publish hydromantic restoration research.
 
 No functional healing spell unlocked.
+
+## Year 862 Day 61 adoption
+
+Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
 ## Character sheet
 
@@ -65,7 +70,7 @@ character_sheet:
   mp_max: 80
   name: Iselle Moonbrook
   personal_cash: null
-  rank: E
+  rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
   role: null

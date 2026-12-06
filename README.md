@@ -64,7 +64,7 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 ## Current checkpoint
 
-The campaign ended at **Year 861 Day 102, 9:35 AM** on the eastern woodland track outside Silverbrook, during an unresolved confrontation. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year861-days079-102-wandering-bard.md).
+The campaign ended at **Year 862 Day 61, 8:45 PM** at Chandler's House, Caelthorne. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year862-day61-hidden-treasures.md) · [Species and lineage registry](entities/mechanics/species-and-lineage-registry.md).
 
 ## Caveat
 This is a **curated entity extraction**, not a verified transcription of every historical chat message. The entity set covers major named people, creatures, places, items, quests, factions and core rules. Secondary locations and NPCs remain discoverable in the archived registry and can be promoted into entities on demand, with evidence.

@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { once } from "node:events";
 import { chromium } from "playwright";
 
 const server=spawn("python",["server.py","--port","0"],{stdio:["ignore","pipe","inherit"]});
+const checkpoint = JSON.parse(readFileSync(new URL("../../state/checkpoint.json", import.meta.url), "utf8"));
 let browser;
 try {
   const [address]=await Promise.race([
@@ -20,8 +21,8 @@ try {
   const errors=[];
   page.on("pageerror",error=>errors.push(error.message));
   await page.goto(base);
-  await page.waitForFunction(()=>document.querySelector("#checkpoint").textContent.includes("09:35"));
-  assert.match(await page.locator("#checkpoint").textContent(),/Eastern woodland track outside Silverbrook/);
+  await page.waitForFunction(time=>document.querySelector("#checkpoint").textContent.includes(time), checkpoint.time);
+  assert.ok((await page.locator("#checkpoint").textContent()).includes(checkpoint.location));
   assert.equal(await page.locator("#draft").isChecked(),false);
   await page.locator("#theme").selectOption("sovereign");
   await page.waitForFunction(()=>getComputedStyle(document.querySelector("#map")).backgroundColor==="rgb(181, 202, 212)");

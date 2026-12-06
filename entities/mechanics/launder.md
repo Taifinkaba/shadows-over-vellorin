@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 ---
@@ -17,3 +18,9 @@ Hollow annex: processing cost **1gp2sp** recorded. Coinage recovered **6gp8sp**,
 ## Update — Year 848 Suncrest 4 Day 124, 01:45
 
 No expedition sale, crafting clearance or new processing expense established. Seven Bells provisional items remain untested with ownership/custody flags in `seven-bells-inventory`; prior Hollow processing is historical, not a new deduction.
+
+## Year 862 Day 61 adoption
+
+- Launder is independent appraisal, cleaning, restoration, dismantling, storage, trade. Do not count appraisal as cash. Separate assets, cash and evidence. Raze selects useful stock for projects before sales. Recurring trade, no exclusive buyer.
+
+[Recovery stock](/entities/items/year862-salvage-stock.md) · [Cash ledger](/state/finance-ledger.json). Preserve historical custody and apply the later Shady Salvage claim ruling.

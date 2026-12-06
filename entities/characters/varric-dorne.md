@@ -1,0 +1,59 @@
+---
+id: varric-dorne
+type: characters
+status: canon
+visibility: gm-reference
+source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
+---
+
+# Varric Dorne
+
+Human proprietor of Blackbriar Freight & Mercantile, about 56. Other current readings unverified.
+
+## Character sheet
+
+```yaml
+character_sheet:
+  age: null
+  level: null
+  hp: null
+  hp_max: null
+  mp: null
+  mp_max: null
+  defense: null
+  equipped_defense: null
+  str: null
+  dex: null
+  con: null
+  int: null
+  wis: null
+  cha: null
+  unspent_attributes: null
+  id: varric-dorne
+  name: Varric Dorne
+  aliases: []
+  ancestry: Human
+  sex: male
+  role: Freight proprietor
+  rank: null
+  skills: []
+  abilities: []
+  equipment: []
+  mount: null
+  personal_cash: null
+  relationships: {}
+  assessment: Sourced character record. Unassessed fields remain unknown.
+  recorded_context: Human proprietor of Blackbriar Freight & Mercantile, about 56. Other current
+    readings unverified.
+  source_refs:
+  - changes/chronicles/year862-day61-hidden-treasures.md
+  character_design_profile:
+    appearance: Human proprietor of Blackbriar Freight & Mercantile, about 56. Other current readings
+      unverified.
+    wardrobe_and_props: Unreported.
+    practice_and_professional_skills: Freight proprietor
+  image_generator_prompt: Provisional medieval fantasy character reference for Varric Dorne. Follow
+    the established individual description in this record. Treat unspecified features and garments
+    as provisional.
+```

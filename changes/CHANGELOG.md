@@ -1,3 +1,7 @@
+# Year 862 Day 61 · The Kingdom of Hidden Treasures
+
+Adopted the played Caelthorne close, independent purse reconciliation, property, contracts, recovery, Legion and tested research. Registered population and lineage guidance separately from fully specified or certified mechanics. [Chronicle](/changes/chronicles/year862-day61-hidden-treasures.md).
+
 # Year 861 Days 1–102 · The Wandering Bard
 
 Adopted the played departure, road jobs, inventions, independent businesses, and Crossroads contracts. The current checkpoint ends before any combat on Day 102. See [Days 1–78](/changes/chronicles/year861-days001-078-wandering-bard.md) and [Days 79–102](/changes/chronicles/year861-days079-102-wandering-bard.md).

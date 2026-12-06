@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -17,11 +18,11 @@ Bust/waist/hips 43/37/49. Shoulders 20, inseam 39, hand 9.
 
 Pale lavender-gray skin, long auburn braid, moss-green eyes, broad bovine ears, rounded nose, contralto voice.
 
-E Rank, Level 2.
+D Rank, Level 2.
 
 STR 12, DEX 10, CON 14, INT 15, WIS 18, CHA 14.
 
-HP 37/37, MP 68/85 at current checkpoint, DEF 10/13.
+HP 37/37, MP 85/85, DEF 10/13.
 
 Staff 1d6, padded vest +3 DEF, herbal kit.
 
@@ -42,6 +43,12 @@ Former rural shelter assistant.
 Ambition: Discover and study medicinal plants across the continent.
 
 Romantic companion of Duskiel. Nonexclusive intentions discussed on Day 89. Preserve her independent preferences.
+
+## Year 862 Day 61 adoption
+
+Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
+
+The Day 53 outing and dinner strengthened affection, familiarity and trust. No numerical change was reported. Elira suggested a future picnic. [Firbolg individual reference](/entities/mechanics/species-and-lineage-registry.md).
 
 ## Character sheet
 
@@ -64,11 +71,11 @@ character_sheet:
   int: 15
   level: 2
   mount: null
-  mp: 68
+  mp: 85
   mp_max: 85
   name: Elira Dawnpetal
   personal_cash: null
-  rank: E
+  rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
   role: null

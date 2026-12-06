@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -17,7 +18,7 @@ Chest/waist/hips 27/24/27. Shoulders 11, inseam 19, hand 4.9.
 
 Moss-green skin, messy brown hair, yellow eyes, chipped tooth, tenor voice.
 
-E Rank, Level 1.
+D Rank, Level 1.
 
 STR 7, DEX 17, CON 10, INT 14, WIS 13, CHA 12.
 
@@ -36,6 +37,10 @@ Former locksmith. Ambition: Become a dungeon surveyor.
 Joint inventor and equal owner of five mechanical instruments.
 
 Do not automatically copy Duskiel's engineering mastery onto Fenn.
+
+## Year 862 Day 61 adoption
+
+Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
 ## Character sheet
 
@@ -62,7 +67,7 @@ character_sheet:
   mp_max: 25
   name: Fenn Quickwhistle
   personal_cash: null
-  rank: E
+  rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
   role: null

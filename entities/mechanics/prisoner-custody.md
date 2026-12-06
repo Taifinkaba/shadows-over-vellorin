@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
@@ -146,3 +147,7 @@ This extends this single custody owner with workflow and source routing, not new
   "automatic_custody_actions": false
 }
 ```
+
+## Year 862 Day 61 adoption
+
+See [Price of Protection](/entities/quests/inc-wb-862-005-001.md) for the eleven district transfers and [Abandoned toll station merchant attacks](/entities/quests/wg-ct-862-058-001.md) for the two separate surrenders. Outcomes remain open.

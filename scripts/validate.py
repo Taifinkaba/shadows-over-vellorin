@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+HIDDEN_TREASURES_SOURCE = "changes/chronicles/year862-day61-hidden-treasures.md"
 WANDERING_BARD_SOURCE = "changes/chronicles/year861-days079-102-wandering-bard.md"
 ETERNAL_LEGACY_SOURCE = "changes/chronicles/year860-day365-eternal-legacy.md"
 WORLDROOT_SOURCE = "changes/chronicles/year860-day60-worldroot-equilibrium.md"
@@ -154,9 +155,9 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
-    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE}
+    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -327,6 +328,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state["source"] == HIDDEN_TREASURES_SOURCE:
+        if __package__:
+            from .session_hidden_treasures import validate_finances
+        else:
+            from session_hidden_treasures import validate_finances
+        return validate_finances(root, state, ledger)
     if state['source'] == WANDERING_BARD_SOURCE:
         if __package__:
             from .session_wandering_bard import validate_finances
@@ -611,6 +618,13 @@ def validate(root):
         records[entry["id"]] = data
     actual = {p.relative_to(root).as_posix() for p in (root / "entities").rglob("*") if p.is_file()}
     require(actual == paths, f"entity/index coverage mismatch: unindexed={sorted(actual - paths)}, missing={sorted(paths - actual)}")
+
+    if "species-and-lineage-registry" in records:
+        if __package__:
+            from .species_registry import validate_species
+        else:
+            from species_registry import validate_species
+        validate_species(root, records, require, repository_file, unique_json)
 
     archive_path = repository_file(root, idx["archive_index"], "index.archive_index")
     legacy = read_json(archive_path)

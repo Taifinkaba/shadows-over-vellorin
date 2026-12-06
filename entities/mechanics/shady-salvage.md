@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year848-day196-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
@@ -17,7 +18,7 @@ source_refs:
 | `y848-d196-briarfall-shelter` — Briarfall abandoned loading shelter | Broken cargo fittings and storage racks | Surveyed. Salvage rights unverified. |
 | `y848-d196-briarfall-wreckage` — Briarfall streamside wreckage near an old crossing | Damaged cart components | Location noted. Detailed inspection pending. |
 
-Zero property recovered. Title and market value are unknown and no income was recorded. Earlier salvage sites and recoveries remain in the historical register below.
+At the Year 848 Day 196 survey, zero property was recovered. Title and market value are unknown and no income was recorded. Earlier salvage sites and recoveries remain in the historical register below.
 
 ## Earlier record
 
@@ -47,3 +48,13 @@ No sale, further recovery or exploration implied. Physical annex items remain re
 ## Update — Year 848 Suncrest 4 Day 124, 01:45
 
 Seven Bells receiving chambers, Northern Depository and North Return House investigated as recorded in `seven-bells-investigation`; not automatically identical to older Northwatch aqueduct. Current expedition stock/evidence occurs once in `seven-bells-inventory`. Do not add historical Hollow inventory to this batch without provenance reconciliation.
+
+## Year 862 Day 61 adoption
+
+- Shady Salvage: criminal association alone is NOT a bar to recovering or claiming loot. Weapons, armor, tools, loose currency, carts, wagons, horses, valuables, equipment from defeated criminals may be claimed, retained, repaired or sold. Distinguish identifiable third-party property, active evidence, protected historical objects, individual title/claims and contested ownership. The player decides what to do; world reactions/consequences are simulated. Do not manufacture lawful title, sale revenue or immunity; do not force all criminal-associated equipment into permanent segregation. Update older Shady Salvage/Launder language to reflect the player's later ruling, retaining historical custody records.
+
+
+- Legion recovery remains broad, not transport-only. Prioritize useful complete items and vehicles/animals but collect all valuable materials. Recover from personally completed sites AND recently completed missions/bounty sites of other parties (Operation The Aftermath). Hunting generally low yield unless equipment/rare materials/imprints; cleared criminal bases, abandoned industry, labs, ruins and failed expeditions high priority. Recent completion is a lead, not guaranteed loot or entire-site clearance. No respawn or duplicate stocks. Maintain actual site/time, batch, condition, custody, transport, expenses and disposition. Large items/animals require suitable handling and transport; distant teams travel, not instantaneous retrieval.
+
+
+[Recovery stock](/entities/items/year862-salvage-stock.md) · [Aftermath](/entities/quests/operation-the-aftermath.md). Eastrun camp was stripped on the revisit. Briarfall recovery is documented in the chronicle.

@@ -222,6 +222,36 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "trouble-in-the-reedbeds",
       "source_ref": "entities/quests/trouble-in-the-reedbeds.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-025-001",
+      "source_ref": "entities/quests/wg-ct-862-025-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-040-001",
+      "source_ref": "entities/quests/wg-ct-862-040-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-051-001",
+      "source_ref": "entities/quests/wg-ct-862-051-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-058-001",
+      "source_ref": "entities/quests/wg-ct-862-058-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "operation-the-aftermath",
+      "source_ref": "entities/quests/operation-the-aftermath.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "inc-wb-862-005-001",
+      "source_ref": "entities/quests/inc-wb-862-005-001.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

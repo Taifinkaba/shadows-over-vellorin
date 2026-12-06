@@ -1,14 +1,14 @@
 {
   "schema_version": 6,
-  "date": "Year 861 Day 102",
-  "time": "09:35",
-  "location": "Eastern woodland track outside Silverbrook",
+  "date": "Year 862 Day 61",
+  "time": "20:45",
+  "location": "Chandler's House, Caelthorne",
   "theron": {
-    "hp": 5426,
-    "hp_max": 5426,
+    "hp": 5448,
+    "hp_max": 5448,
     "mp": 7180,
     "mp_max": 7180,
-    "defense": 52,
+    "defense": 72,
     "rank": "S+",
     "level": 16,
     "str": 33,
@@ -23,7 +23,7 @@
     "total_gp_sp": "558188gp",
     "provisional_historic_gp_sp": "9gp 1sp 14cp",
     "office_petty_gp_sp": "6gp 4sp",
-    "allocation_status": "Ashvale domestic cash after the 500 GP withdrawal. See the separate road accounts in the finance ledger.",
+    "allocation_status": "Ashvale domestic last report only. See finance ledger for the separate earned purse and emergency reserve.",
     "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
     "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
   },
@@ -32,24 +32,17 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year861-days079-102-wandering-bard.md",
+  "source": "changes/chronicles/year862-day61-hidden-treasures.md",
   "context": {
-    "safety": "Unresolved armed confrontation. Duskiel has not drawn his sword. Await player choice.",
-    "companions_present": [
-      "garrun-flintbeard",
-      "veyla-thornroot",
-      "fenn-quickwhistle",
-      "iselle-moonbrook",
-      "elira-dawnpetal",
-      "barrow"
-    ],
+    "safety": "Session ended at home. No pending combat or selected action.",
+    "companions_present": [],
     "party_roles": {
       "garrun-flintbeard": "Independent captain",
       "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
     },
     "projects": {
-      "next_playable": "Await player choice in active contract WG-SB-861-101-001.",
-      "wandering_tankard": "Review scheduled Year 861 Day 305 with no commitment.",
+      "next_playable": "Await START SESSION or player selection in the next-chat handoff.",
+      "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
       "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
     },
     "academy": {
@@ -60,13 +53,15 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Claimed Guild credential unauthenticated. Missing supplies and offender identities unknown."
+      "Aftermath manor lead: exact location, date and access unknown.",
+      "Orveth Malrec whereabouts, Briarford verdicts, missing chests and toll-station receiving details unresolved.",
+      "Silverbrook contract disposition unrecovered. Preserve prior evidence."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 52,
+    "equipped_defense": 72,
     "bracers_defense_bonus": null,
     "staff_mp": 100000,
     "staff_mp_max": 100000,
@@ -110,7 +105,7 @@
   },
   "calendar": {
     "season": null,
-    "annual_day": 102,
+    "annual_day": 61,
     "historical_label": "Played endpoint. Season unverified."
   },
   "custody": {
@@ -124,20 +119,20 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year861-days079-102-wandering-bard.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year860-day365.json",
+    "adoption_source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year861-day102.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Verified unresolved confrontation",
-      "evidence_ref": "changes/chronicles/year861-days079-102-wandering-bard.md"
+      "status": "Duskiel at Chandler’s House. Party recovered. Individual closing locations unreported.",
+      "evidence_ref": "changes/chronicles/year862-day61-hidden-treasures.md"
     },
     "current_equipment": {
-      "status": "Mundane wandering equipment. Ashvale equipment charges are last recorded readings.",
-      "evidence_ref": "changes/chronicles/year861-days001-078-wandering-bard.md",
+      "status": "Ordinary road gear. Historical Ashvale charges are last readings and unavailable as wandering mana.",
+      "evidence_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
-    "conditional_defense": null,
+    "conditional_defense": 90,
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
@@ -206,17 +201,29 @@
     "wandering_bard": {
       "public_identity": "Duskiel",
       "public_rank": "E",
-      "active_contract": "WG-SB-861-101-001",
+      "active_contract": null,
       "captain_id": "garrun-flintbeard",
       "party_id": "crossroads-company",
       "combat_started": false,
       "mana_suppression_active": true,
       "ashvale_equipment_equipped": false,
-      "encounter_roll": 6,
-      "regional_modifier": -2,
-      "adjusted_roll": 4,
-      "offenders": 5,
-      "demand_cp": 1300
+      "residence_id": "chandlers-house",
+      "earned_purse_cp": 42278,
+      "emergency_reserve_cp": 42420,
+      "legion_total": 85,
+      "harvest_vitality": 23,
+      "harvest_threshold": 40,
+      "innate_physical_resistance_percent": 15,
+      "tested_direct_magic_resistance_percent": 5,
+      "internal_mana_armor_active": false,
+      "transformation_active": false,
+      "active_effects": [
+        "Empty Presence",
+        "Sovereign Harvest"
+      ],
+      "last_encore_integrity": 95,
+      "research_books": 45,
+      "botanical_specimens_last_count": 28
     }
   }
 }

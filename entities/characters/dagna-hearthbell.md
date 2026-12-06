@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -18,6 +19,10 @@ HP 42, DEF 11.
 Stone Tankard proprietor, Briarford.
 
 Adult casual romantic acquaintance.
+
+## Year 862 Day 61 adoption
+
+Dwarf woman, 48, 4 ft 8 in, 218 lb. Stone Tankard, Briarford. HP 42, DEF 11 recorded. Casual romantic acquaintance.
 
 ## Character sheet
 

@@ -355,3 +355,9 @@ the independent cash, allocations and per-student distributions.
 ## Year 861 wandering-arc validation
 
 The Day 102 checkpoint is validated against the archived Year 860 close. The validator checks stat and reservoir continuity, current equipped Defense, public identity, captaincy, the unresolved roadside encounter, and the independent domestic, reserve and personal-purse reconciliations. Travel directory links marked `OBSERVED IN PLAY` support local containment without asserting a surveyed route or realm affiliation.
+
+## Year 862 Day 61 adoption
+
+Checkpoint6 preserves the confirmed closing resources and historical equipment readings. Ledger16 reconciles the earned purse from the played 66,365 CP Day 9 anchor across six periods. It carries historical domestic and DSI records separately and preserves the previous checkpoint and ledger in archive. The gap before the Day 9 anchor creates no posting.
+
+The lineage validator checks unique IDs and aliases, evidence links, classification, and independent existence, anatomy, abilities, certification, population and culture fields. A proposed culture cannot confer innate abilities. Published research suggestions confer no numerical modifiers.

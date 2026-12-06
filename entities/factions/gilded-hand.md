@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/phase2-04-guild-underworld-approval.md
 ---
 
@@ -75,3 +76,7 @@ Safe public criminal-faction design. Its unlawful interests are fictional organi
   }
 }
 ```
+
+## Year 862 Day 61 adoption
+
+Observed Caelthorne collection operation: Kell remitted to Marissa Gant, who referenced the Gilded Hand. A Blackbriar employee was later seen paying Marissa. Business relationships, reserves and links to other factions remain qualified.

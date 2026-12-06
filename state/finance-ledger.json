@@ -1,15 +1,15 @@
 {
-  "schema_version": 15,
+  "schema_version": 16,
   "as_of": {
-    "date": "Year 861 Day 102",
-    "annual_day": 102,
+    "date": "Year 862 Day 61",
+    "time": "20:45",
+    "location": "Chandler's House, Caelthorne",
+    "annual_day": 61,
     "season": null,
-    "time": "09:35",
-    "location": "Eastern woodland track outside Silverbrook",
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year861-days079-102-wandering-bard.md",
-  "qualification": "Domestic cash reflects the recorded departure withdrawal. Earlier internal allocations and unitemized purse activity retain their historical qualifications.",
+  "source": "changes/chronicles/year862-day61-hidden-treasures.md",
+  "qualification": "Domestic total preserves the last reported balance. The independent purse is reconciled from the played Day 9 opening.",
   "currency": {
     "unit": "cp",
     "cp_per_gp": 100,
@@ -18,21 +18,21 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 861 Day 102",
-      "annual_day": 102,
+      "date": "Year 862 Day 61",
+      "time": "20:45",
+      "location": "Chandler's House, Caelthorne",
+      "annual_day": 61,
       "season": null,
-      "time": "09:35",
-      "location": "Eastern woodland track outside Silverbrook",
       "session_status": "ENDED"
     },
     "total_cp": 55818800,
-    "source_ref": "changes/chronicles/year861-days079-102-wandering-bard.md",
-    "classification": "PLAYER-APPROVED PLAYED ENDPOINT"
+    "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+    "classification": "LAST REPORTED DOMESTIC BALANCE; LATER ACTIVITY UNVERIFIED"
   },
   "bridge": {
-    "opening_cp": 55868800,
+    "opening_cp": 55818800,
     "closing_cp": 55818800,
-    "net_change_cp": -50000
+    "net_change_cp": 0
   },
   "account_verifications": [],
   "transactions": [
@@ -4067,12 +4067,575 @@
       "account_id": null,
       "source_ref": "changes/chronicles/year861-days001-078-wandering-bard.md",
       "destination_account_id": "original-emergency-reserve"
+    },
+    {
+      "id": "y862-d10-19-wagon-share",
+      "event": "wagon share",
+      "amount_cp": 2267,
+      "cash_effect_cp": -2267,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D10–19"
+    },
+    {
+      "id": "y862-d10-19-personal-travel",
+      "event": "personal travel",
+      "amount_cp": 380,
+      "cash_effect_cp": -380,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D10–19"
+    },
+    {
+      "id": "y862-d10-19-music",
+      "event": "music",
+      "amount_cp": 210,
+      "cash_effect_cp": 210,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D10–19"
+    },
+    {
+      "id": "y862-d20-22-house",
+      "event": "house",
+      "amount_cp": 8300,
+      "cash_effect_cp": -8300,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 21",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D20–22"
+    },
+    {
+      "id": "y862-d20-22-inspection",
+      "event": "inspection",
+      "amount_cp": 120,
+      "cash_effect_cp": -120,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D20–22"
+    },
+    {
+      "id": "y862-d20-22-registration",
+      "event": "registration",
+      "amount_cp": 130,
+      "cash_effect_cp": -130,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 21",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D20–22"
+    },
+    {
+      "id": "y862-d20-22-household",
+      "event": "household",
+      "amount_cp": 240,
+      "cash_effect_cp": -240,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D20–22"
+    },
+    {
+      "id": "y862-d20-22-meals",
+      "event": "meals",
+      "amount_cp": 20,
+      "cash_effect_cp": -20,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D20–22"
+    },
+    {
+      "id": "y862-d23-34-deposit",
+      "event": "deposit",
+      "amount_cp": 1000,
+      "cash_effect_cp": -1000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 23",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-final",
+      "event": "final",
+      "amount_cp": 2000,
+      "cash_effect_cp": -2000,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 34",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-lock",
+      "event": "lock",
+      "amount_cp": 80,
+      "cash_effect_cp": -80,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 34",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-wards",
+      "event": "wards",
+      "amount_cp": 640,
+      "cash_effect_cp": -640,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-salvage-transport",
+      "event": "salvage transport",
+      "amount_cp": 320,
+      "cash_effect_cp": -320,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-living",
+      "event": "living",
+      "amount_cp": 180,
+      "cash_effect_cp": -180,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-wg-ct-862-025-001-share",
+      "event": "guild",
+      "amount_cp": 370,
+      "cash_effect_cp": 370,
+      "direction": "inflow",
+      "kind": "contract-share",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34",
+      "contract_id": "WG-CT-862-025-001"
+    },
+    {
+      "id": "y862-d23-34-music",
+      "event": "music",
+      "amount_cp": 260,
+      "cash_effect_cp": 260,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d23-34-recovered-cash",
+      "event": "recovered cash",
+      "amount_cp": 360,
+      "cash_effect_cp": 360,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D23–34"
+    },
+    {
+      "id": "y862-d35-42-research-bundle",
+      "event": "research bundle",
+      "amount_cp": 8600,
+      "cash_effect_cp": -8600,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-d35-42-materials",
+      "event": "materials",
+      "amount_cp": 1200,
+      "cash_effect_cp": -1200,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-d35-42-survey",
+      "event": "survey",
+      "amount_cp": 480,
+      "cash_effect_cp": -480,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-d35-42-living",
+      "event": "living",
+      "amount_cp": 220,
+      "cash_effect_cp": -220,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-d35-42-salvage-sale",
+      "event": "salvage sale",
+      "amount_cp": 1800,
+      "cash_effect_cp": 1800,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": "Year 862 Day 36",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-wg-ct-862-040-001-share",
+      "event": "guild",
+      "amount_cp": 180,
+      "cash_effect_cp": 180,
+      "direction": "inflow",
+      "kind": "contract-share",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42",
+      "contract_id": "WG-CT-862-040-001"
+    },
+    {
+      "id": "y862-d35-42-music",
+      "event": "music",
+      "amount_cp": 160,
+      "cash_effect_cp": 160,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D35–42"
+    },
+    {
+      "id": "y862-d43-52-cart",
+      "event": "cart",
+      "amount_cp": 380,
+      "cash_effect_cp": -380,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-cinder",
+      "event": "Cinder",
+      "amount_cp": 250,
+      "cash_effect_cp": -250,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-research",
+      "event": "research",
+      "amount_cp": 960,
+      "cash_effect_cp": -960,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-info",
+      "event": "info",
+      "amount_cp": 400,
+      "cash_effect_cp": -400,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 49",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-freight",
+      "event": "freight",
+      "amount_cp": 240,
+      "cash_effect_cp": -240,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-living",
+      "event": "living",
+      "amount_cp": 120,
+      "cash_effect_cp": -120,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d43-52-salvage-cash",
+      "event": "salvage cash",
+      "amount_cp": 470,
+      "cash_effect_cp": 470,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-wg-ct-862-051-001-share",
+      "event": "guild",
+      "amount_cp": 140,
+      "cash_effect_cp": 140,
+      "direction": "inflow",
+      "kind": "contract-share",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52",
+      "contract_id": "WG-CT-862-051-001"
+    },
+    {
+      "id": "y862-d43-52-music",
+      "event": "music",
+      "amount_cp": 260,
+      "cash_effect_cp": 260,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D43–52"
+    },
+    {
+      "id": "y862-d53-61-lead-info",
+      "event": "lead info",
+      "amount_cp": 350,
+      "cash_effect_cp": -350,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-date",
+      "event": "date",
+      "amount_cp": 110,
+      "cash_effect_cp": -110,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": "Year 862 Day 53",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-wagon-deposit",
+      "event": "wagon deposit",
+      "amount_cp": 860,
+      "cash_effect_cp": -860,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-cinder",
+      "event": "Cinder",
+      "amount_cp": 200,
+      "cash_effect_cp": -200,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-research",
+      "event": "research",
+      "amount_cp": 720,
+      "cash_effect_cp": -720,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-travel",
+      "event": "travel",
+      "amount_cp": 150,
+      "cash_effect_cp": -150,
+      "direction": "outflow",
+      "kind": "expense",
+      "status": "paid",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-salvage-cash",
+      "event": "salvage cash",
+      "amount_cp": 620,
+      "cash_effect_cp": 620,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-d53-61-sale",
+      "event": "sale",
+      "amount_cp": 1280,
+      "cash_effect_cp": 1280,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": "Year 862 Day 61",
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
+    },
+    {
+      "id": "y862-wg-ct-862-058-001-share",
+      "event": "guild",
+      "amount_cp": 540,
+      "cash_effect_cp": 540,
+      "direction": "inflow",
+      "kind": "contract-share",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61",
+      "contract_id": "WG-CT-862-058-001"
+    },
+    {
+      "id": "y862-d53-61-music",
+      "event": "music",
+      "amount_cp": 180,
+      "cash_effect_cp": 180,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "earned-personal-purse",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "period": "D53–61"
     }
   ],
   "controlled_cash": {
     "total_cp": 55818800,
     "accounts": [],
-    "allocation_status": "Domestic endpoint after withdrawal. Internal debit allocation unverified."
+    "allocation_status": "Last reported domestic balance only. Later domestic activity unverified."
   },
   "commitments": {
     "expansion_committed_cp": 37700000,
@@ -4085,6 +4648,18 @@
       "potential_outstanding_cp": 7500,
       "paid": false,
       "coverage_status": "Advance terms and precise posting dates unverified."
+    },
+    "chandlers-house-assessment": {
+      "amount_cp": 180,
+      "due": "Year 863 Day 21",
+      "status": "scheduled",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md"
+    },
+    "salvage-freight-wagon-i-restoration": {
+      "amount_cp": null,
+      "deposit_paid_cp": 860,
+      "status": "pending",
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md"
     }
   },
   "excluded_property": [
@@ -4236,7 +4811,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year860-day365-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year861-day102-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -4476,7 +5051,7 @@
       }
     },
     "earned-personal-purse": {
-      "balance_cp": 11291,
+      "balance_cp": 42278,
       "period_end_anchors_cp": {
         "15/16": 651,
         "36": 2981,
@@ -4554,13 +5129,109 @@
         "performance": 240,
         "reservoir-materials": -60,
         "accommodation": -100
+      },
+      "year862_reconciliation": {
+        "prior_report_cp": 11291,
+        "opening_cp": 66365,
+        "opening_ref": "Year 862 Day 9",
+        "historical_gap_cp": 55074,
+        "historical_status": "Endpoint adoption only. Earlier exact transaction bridge incomplete.",
+        "periods": [
+          {
+            "period": "D10–19",
+            "opening_cp": 66365,
+            "closing_cp": 63928,
+            "transaction_ids": [
+              "y862-d10-19-wagon-share",
+              "y862-d10-19-personal-travel",
+              "y862-d10-19-music"
+            ]
+          },
+          {
+            "period": "D20–22",
+            "opening_cp": 63928,
+            "closing_cp": 55118,
+            "transaction_ids": [
+              "y862-d20-22-house",
+              "y862-d20-22-inspection",
+              "y862-d20-22-registration",
+              "y862-d20-22-household",
+              "y862-d20-22-meals"
+            ]
+          },
+          {
+            "period": "D23–34",
+            "opening_cp": 55118,
+            "closing_cp": 51888,
+            "transaction_ids": [
+              "y862-d23-34-deposit",
+              "y862-d23-34-final",
+              "y862-d23-34-lock",
+              "y862-d23-34-wards",
+              "y862-d23-34-salvage-transport",
+              "y862-d23-34-living",
+              "y862-wg-ct-862-025-001-share",
+              "y862-d23-34-music",
+              "y862-d23-34-recovered-cash"
+            ]
+          },
+          {
+            "period": "D35–42",
+            "opening_cp": 51888,
+            "closing_cp": 43528,
+            "transaction_ids": [
+              "y862-d35-42-research-bundle",
+              "y862-d35-42-materials",
+              "y862-d35-42-survey",
+              "y862-d35-42-living",
+              "y862-d35-42-salvage-sale",
+              "y862-wg-ct-862-040-001-share",
+              "y862-d35-42-music"
+            ]
+          },
+          {
+            "period": "D43–52",
+            "opening_cp": 43528,
+            "closing_cp": 42048,
+            "transaction_ids": [
+              "y862-d43-52-cart",
+              "y862-d43-52-cinder",
+              "y862-d43-52-research",
+              "y862-d43-52-info",
+              "y862-d43-52-freight",
+              "y862-d43-52-living",
+              "y862-d43-52-salvage-cash",
+              "y862-wg-ct-862-051-001-share",
+              "y862-d43-52-music"
+            ]
+          },
+          {
+            "period": "D53–61",
+            "opening_cp": 42048,
+            "closing_cp": 42278,
+            "transaction_ids": [
+              "y862-d53-61-lead-info",
+              "y862-d53-61-date",
+              "y862-d53-61-wagon-deposit",
+              "y862-d53-61-cinder",
+              "y862-d53-61-research",
+              "y862-d53-61-travel",
+              "y862-d53-61-salvage-cash",
+              "y862-d53-61-sale",
+              "y862-wg-ct-862-058-001-share",
+              "y862-d53-61-music"
+            ]
+          }
+        ]
       }
     },
     "independent-holdings": {
       "crossroads-company": {
         "cash_cp": null,
-        "active_sponsor_deposit_cp": 800,
-        "personal_cash": false
+        "active_sponsor_deposit_cp": null,
+        "personal_cash": false,
+        "historical_sponsor_deposit_cp": 800,
+        "deposit_status": "Silverbrook deposit settlement unverified."
       },
       "songs-along-the-road": {
         "last_reported_cash_cp": 4660,
@@ -4584,6 +5255,10 @@
       },
       "dsi": {
         "ledger_ref": "state/dsi-finance-ledger.json"
+      },
+      "price-of-protection-evidence": {
+        "amount_cp": 1240,
+        "personal_cash": false
       }
     }
   }

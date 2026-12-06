@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -17,7 +18,7 @@ Chest/waist/hips 46/40/42 inches. Shoulders 19, inseam 23, hand 6.9.
 
 Ruddy skin, bald head, dark red beard, brown eyes, bass voice.
 
-D Rank, Level 2.
+C Rank, Level 2.
 
 STR 17, DEX 10, CON 17, INT 12, WIS 13, CHA 11.
 
@@ -35,6 +36,10 @@ Abilities:
 Dependable, blunt and patient. Formerly left a reckless adventuring party.
 
 Ambition: Reopen his late father's forge.
+
+## Year 862 Day 61 adoption
+
+Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
 ## Character sheet
 
@@ -61,7 +66,7 @@ character_sheet:
   mp_max: 35
   name: Garrun Flintbeard
   personal_cash: null
-  rank: D
+  rank: C
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
   role: null
