@@ -177,6 +177,10 @@
       "before_sha256": "411c11fe004ed01a8ceea91f8cf64418506a4a9554fd26917a27e9e82a111a7b",
       "after_sha256": "629935ddfa97f986942dbc4d21674820acfc14974f57364f2b03710fa5184727"
     },
+    "tests/test_justice.py": {
+      "before_sha256": "ad80b180e1e3052f9efff671be2327f61d170f81d9fa86e77ae9df92df11a7ea",
+      "after_sha256": "8d31ed8a5e55b5d419da4c2910bb8475322575b827a3e041c60962bb8d847c70"
+    },
     "tests/test_phase2_dungeons.py": {
       "before_sha256": "3804219d744ac8d3e91c386617049636043cb1d54be387a24f2baec5ca4e476d",
       "after_sha256": "1aac8690ec1bdcd3e350e7b891f96e75c91ed4434c05f53b40396ce73245b981"
@@ -200,6 +204,10 @@
     "tests/test_preservation.py": {
       "before_sha256": "22358e968c85bdadd815f0bfacc6a02d0746685b47c5f370ba99aecc13249b06",
       "after_sha256": "7ff8cb88a52b6c4214b1720b5bb066b2a24163bc75114e1aa0f2d7775cc504ad"
+    },
+    "tests/test_settlements.py": {
+      "before_sha256": "61d899261f261e88821ec889af998863d0284dd9dd1aec1ba5bfe54ee005506f",
+      "after_sha256": "78675fae960c0b572f7c1e7c1d075f3bec336930c36b9108032001dc4010da6b"
     },
     "tests/test_worldforge_v2.py": {
       "before_sha256": "b05436701e371e05e86259e6b6f44e42e4b44447e7d1183176c59064e5c2a601",
