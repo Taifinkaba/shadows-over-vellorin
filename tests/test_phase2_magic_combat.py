@@ -140,7 +140,7 @@ class MagicCombatTests(unittest.TestCase):
         self.assertEqual([p.read_bytes() for p in paths],before);self.assertFalse(report['numerical_combat_ready']);self.assertFalse(report['gameplay_performed'])
         self.assertEqual(report['dungeon_design_counts'],dict(areas=25,connections=30,encounters=25,hazards=12))
         self.assertEqual(len(report['audit_findings']),18);self.assertEqual(report['finances']['controlled_cp'],55818800)
-        self.assertEqual(report['finances']['classification'],'PLAYER-APPROVED PLAYED ENDPOINT')
+        self.assertEqual(report['finances']['classification'],'LAST REPORTED DOMESTIC BALANCE; LATER ACTIVITY UNVERIFIED')
         for p in ('entities/items/sovereign-nexus.md','entities/items/dawnbreakers-promise.md',
                   'entities/items/night-sovereign.md','entities/creatures/alpha.md','entities/creatures/shade.md'):
             with self.subTest(path=p):self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),(SUNCREST262_REVISED_AUTHORITIES | YEAR853_REVISIONS).get(p, {}).get('after_sha256', fixture['unchanged_sha256'][p]))

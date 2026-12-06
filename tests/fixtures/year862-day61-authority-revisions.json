@@ -193,6 +193,10 @@
       "before_sha256": "8761b7f5b2a1efe13fd4339f320dd72ab1cd51a5c4c9b185bc0bf0280a734f4f",
       "after_sha256": "9b438a19cd9376a99c8005282d7cecb24665633e43ef200357bf432beb03e1de"
     },
+    "tests/test_phase2_magic_combat.py": {
+      "before_sha256": "d173ce4caa6e357bdc311447d126693154d4f3513d9204c84c5cedf6bbcc8b5d",
+      "after_sha256": "1635312e8eddc830f144e14d532a575b608670d2047f47c66ded95f8b2f1ab9d"
+    },
     "tests/test_preservation.py": {
       "before_sha256": "22358e968c85bdadd815f0bfacc6a02d0746685b47c5f370ba99aecc13249b06",
       "after_sha256": "7ff8cb88a52b6c4214b1720b5bb066b2a24163bc75114e1aa0f2d7775cc504ad"
