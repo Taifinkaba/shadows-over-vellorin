@@ -172,7 +172,7 @@ def load_store(root, *, as_of=None):
             score(value, 0, 100)
         campaign_minutes(group["last_assessed_at"])
     if as_of is not None:
-        selected = {key: value for key, value in events.items() if not after_scene(value["occurred_at"], as_of)}
+        selected = {key: value for key, value in events.items() if not after_scene(value.get("known_since") or value["occurred_at"], as_of)}
         current = replay_relationship_events(records, selected.values())
         events = selected
     return registry, profiles, current, events, groups

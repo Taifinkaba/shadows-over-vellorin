@@ -4,19 +4,20 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
 # Crossroads Company
 
-Six members. Independent captain Garrun Flintbeard.
+Nine permanent members. Independent captain Garrun Flintbeard.
 
 All ordinary contract and tactical leadership belongs to Garrun.
 
 Duskiel is a member, not owner, commanding officer or sole financier.
 
-## Year 862 Day 61 adoption
+## Historical Year 862 Day 61 readiness
 
 | Person | Species, sex, age | Height/weight | Public rank/level | HP/MP | DEF base/equipped | STR DEX CON INT WIS CHA |
 |---|---|---|---|---|---|---|
@@ -33,6 +34,32 @@ These live public ranks supersede earlier E-rank repository sheets; recover prom
 
 ## VLRS membership references
 
-garrun-flintbeard veyla-thornroot fenn-quickwhistle iselle-moonbrook elira-dawnpetal duskiel
+garrun-flintbeard veyla-thornroot fenn-quickwhistle iselle-moonbrook elira-dawnpetal rhovan-ashfang morga-ironroot sylvara-emberveil duskiel
 
 [Group cohesion](/entities/mechanics/group-cohesion.md) uses these faction-owned member references. Garrun remains captain.
+
+## Year 862 Day 117 adoption
+
+Nine permanent members:
+
+Name | Rank | HP max | MP max | Equipped DEF
+
+Garrun Flintbeard | C2 |54|35|26
+Veyla Thornroot | C2 |42|30|25
+Fenn Quickwhistle | D1 |22|25|13
+Iselle Moonbrook | D2 |29|80|15
+Elira Dawnpetal | D2 |37|85|16
+Rhovan Ashfang | C3 |48|38|19
+Morga Ironroot | C3 |68|32|31
+Sylvara Emberveil | C2 |31|120|15
+Duskiel | E/S+ |5451|7180|72 ordinary bard loadout
+
+Garrun commands independently.
+
+All characters retain individual finances and property.
+
+Do not treat documented recent earnings as complete personal cash balances.
+
+Record equipment purchases in respective NPC accounts. Preserve previous gear and outstanding historical proceeds.
+
+Day 117: no active expedition. All nine permanent participants received 4,300 CP each for Broken Spire. See [current group cohesion](/state/relationships/groups/year862-day117-crossroads.json).

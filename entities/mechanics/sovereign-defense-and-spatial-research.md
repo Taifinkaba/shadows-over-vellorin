@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -39,3 +40,7 @@ All are newly played tracks; exact universal level rewards and mechanics remain 
 Walking Void 5 in non-sapient mode has a 500 m limit and at most 40 targets. Its recorded rate is 2 HP and 4 MP per second, with 180 MP activation, 3 MP per second upkeep and 1 MP per second per target. Empty Presence 5 has no separately established upkeep. It does not make the user physically invisible. Apply actual eligible targets, resource costs and available recovery from the relevant encounter.
 
 The recovered tests include the failed dimensional anchor repair without material destruction, the later failed spatial trial destroying the crystal, and a failed heavy-load test before recalibration of the installed anchor. Apply only the demonstrated transfer scope. The Day 54 laboratory crystals and components are tracked in the [research collection](/entities/items/duskiel-research-collection.md).
+
+## Year 862 Day 117 adoption
+
+Day 117 natural DEF 72. Observed ordinary physical resistance 16%, tested direct magic 6%. Adaptive Magical Resistance 2/5. Internal Mana Armor II remains inactive; its independent +18 test is unchanged.

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -103,3 +104,7 @@ Earlier recorded signature skills: Zephyrfang Gale5; Duskmane Astral5; Dreadstal
 ## Active field assignments
 
 Gloomfang coordinates Forgotten Fortune. Truthwing scouts, Ironhide handles heavy recovery, Vanguard II escorts, Silkweaver handles underground reconnaissance and recovery, and Duskmane handles animals. Raze appraises and Aegis preserves. Hushwing monitored the collection operation. Hollowfang detachment was traveling on the last report. Lockhaven and Silverbrook were queued. Fenn’s wagon design remains his independent work. [Aftermath](/entities/quests/operation-the-aftermath.md) tracks inspected and pending leads.
+
+## Year 862 Day 117 adoption
+
+Closing 89 members: 87 extracted and two mana-born. SS084, SS085, SS086 and SS087 are distinct Thornwolf extractions after safe passage. Individual names, tariffs and stats are unavailable in the handoff. [Noninterference and standing assignments](/changes/chronicles/year862-days062-117-mind-behind-the-mask.md#standing-rulings). No routine quest combat, hidden protection or substitution for Garrun.

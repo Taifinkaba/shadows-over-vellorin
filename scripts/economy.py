@@ -224,19 +224,19 @@ def validate_economy(root, records, require, repository_file, unique_json):
 def financial_report(root):
     ledger_ref='state/finance-ledger.json'
     ledger=json.loads((root/ledger_ref).read_text())
-    if type(ledger.get('schema_version')) is int and ledger['schema_version'] in (3,4,5,6,7,8,9,10,11,12,13,14,15,16):
+    if type(ledger.get('schema_version')) is int and ledger['schema_version'] in (3,4,5,6,7,8,9,10,11,12,13,14,15,16,17):
         historical_ref=ledger['historical_day156_ref']
         historical=json.loads((root/historical_ref).read_text())
         result=_legacy_financial_report(root,historical,historical_ref)
         result['historical_day156_reconciliation']=result.pop('reconciliation')
         result['as_of']=ledger['as_of'];result['source_ref']=ledger_ref;result['qualification']=ledger['qualification']
         stamp=' '.join(filter(None, (ledger['as_of']['date'], ledger['as_of']['time'])))
-        def current(v,pointer,status):return amount(v,ledger_ref+'#'+pointer,'Controlled funds; current subaccount ownership requires verified funding evidence',status,None if provisional or ledger['schema_version'] == 16 else stamp)
+        def current(v,pointer,status):return amount(v,ledger_ref+'#'+pointer,'Controlled funds; current subaccount ownership requires verified funding evidence',status,None if provisional or ledger['schema_version'] in (16, 17) else stamp)
         old_accounts=result['cash_position']['accounts'];c=ledger['controlled_cash'];m=ledger['commitments']
-        later_endpoint = ledger['schema_version'] in (6,7,8,9,10,11,12,13,14,15,16)
+        later_endpoint = ledger['schema_version'] in (6,7,8,9,10,11,12,13,14,15,16,17)
         provisional = ledger.get('endpoint', {}).get('classification') == 'PROVISIONAL PLAYED ENDPOINT'
         working_treasury = ledger.get('endpoint', {}).get('classification') == 'PLAYER-CORRECTED WORKING TREASURY'
-        cash_status = ('last reported domestic balance; later activity unverified' if ledger['schema_version'] == 16 else
+        cash_status = ('last reported domestic balance; later activity unverified' if ledger['schema_version'] in (16, 17) else
                        'player-corrected controlled working funds' if working_treasury else
                        'provisional played close; reconciliation pending' if provisional else
                        'player-approved later endpoint' if later_endpoint else
@@ -255,8 +255,8 @@ def financial_report(root):
         result['reconciliation']={'endpoint':ledger['endpoint'],('reconciled_endpoint_bridge' if ledger['schema_version'] in (4,5) else 'unexplained_endpoint_bridge'):ledger['bridge'],'actual_transaction_count':len(ledger['transactions']),'current_cash':current(c['total_cp'],'/controlled_cash/total_cp',cash_status),'qualification':'Bridge is a disclosure, not an event, expense or account assignment; historical arc remains unchanged.'}
         if working_treasury:
             result['reconciliation']['working_funds_comparison'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
-        if ledger['schema_version'] in (15, 16):
-            window = 'year862' if ledger['schema_version'] == 16 else 'year861'
+        if ledger['schema_version'] in (15, 16, 17):
+            window = 'year862' if ledger['schema_version'] in (16, 17) else 'year861'
             result['reconciliation'][window+'_domestic_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
             result['reconciliation']['qualification'] = ledger['qualification']
             position = result['cash_position']
@@ -294,7 +294,7 @@ def financial_report(root):
         elif ledger['schema_version'] in (8,9,10):
             result['reconciliation']['year853_cash_bridge'] = result['reconciliation'].pop('unexplained_endpoint_bridge')
             result['reconciliation']['qualification'] = 'Bridge summarizes Year 853 postings. Historical cash gaps retain their original treatment.'
-        if ledger['schema_version'] in (7,8,9,10,11,12,13,14,15,16):
+        if ledger['schema_version'] in (7,8,9,10,11,12,13,14,15,16,17):
             result['reconciliation']['historical_suncrest262_ref'] = ledger['historical_suncrest262_ref']
             result['five_part_completed_projects'] = ledger['completed_projects']
         if later_endpoint:
@@ -306,7 +306,7 @@ def financial_report(root):
         unclassified = []
         personal_postings = []
         for tx in ledger['transactions']:
-            if ledger['schema_version'] == 16 and tx['account_id'] == 'earned-personal-purse':
+            if ledger['schema_version'] in (16, 17) and tx['account_id'] == 'earned-personal-purse':
                 personal_postings.append(tx)
                 continue
             domain = receipt_classification(tx)
@@ -330,9 +330,9 @@ def financial_report(root):
             'assets-and-liabilities': {'property_owner_ref': 'property-financial-references',
                 'noncash_appraisals_are_cash': False, 'current_asset_total_cp': None,
                 'unpaid_commitments_cp': m['expansion_outstanding_cp'], 'other_liabilities_cp': None}}
-        if ledger['schema_version'] == 16:
+        if ledger['schema_version'] in (16, 17):
             result['earned_personal_purse_activity'] = {
-                'reconciliation': ledger['wandering_accounts']['earned-personal-purse']['year862_reconciliation'],
+                'reconciliation': ledger['wandering_accounts']['earned-personal-purse']['day117_reconciliation' if ledger['schema_version'] == 17 else 'year862_reconciliation'],
                 'transactions': personal_postings,
             }
         result['unclassified_cash_movements'] = unclassified

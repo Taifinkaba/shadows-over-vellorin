@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -51,3 +52,7 @@ Preserve original quantities and custody evidence.
 Do not double-count those specimens as traveling with Duskiel.
 
 Traditional medicinal uses do not establish proven magical effects.
+
+## Year 862 Day 117 adoption
+
+Latest specimen count 35. Preserve individual candidate and remedy certification boundaries.

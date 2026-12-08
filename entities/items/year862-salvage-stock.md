@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -37,3 +38,7 @@ source_refs:
 D52 item quantities in chronology, D55–61 additions in chronology, D61 12.8GP sale without exact item counts. Store D52 + batch additions − verified sold units only; closing physical SKU totals partly unknown. Do not invent exact residual inventory. Separate lab artifacts; one of 4 recovered crystals consumed by anchor, 3 remain unless later use established. Prior gross appraisals not current market value; no complete asset/horse sold. Retain stock and actual recovery location. Maintain separate first historical Hollow annex inventory (6gp8sp cash historical already counted;2 rune tools3 crystals4 frames2 cloth1 chart) and historical recovery-site statuses, no re-award.
 
 [Crossroads Expedition Wagon](/entities/items/crossroads-expedition-wagon.md) · [Crossroads spare axle](/entities/items/crossroads-spare-axle.md) · [Salvage Cart I](/entities/items/salvage-cart-i.md) · [Salvage Freight Wagon I](/entities/items/salvage-freight-wagon-i.md) · [Salvage Covered Wagon II](/entities/items/salvage-covered-wagon-ii.md) · [Salvage Cart II](/entities/items/salvage-cart-ii.md) · [Flint](/entities/creatures/flint-crossroads.md) · [Bramble](/entities/creatures/bramble-crossroads.md) · [Cinder](/entities/creatures/cinder-salvage-horse.md) · [Onyx](/entities/creatures/onyx-salvage-horse.md) · [Mist](/entities/creatures/mist-salvage-horse.md)
+
+## Year 862 Day 117 adoption
+
+[Later recovery and ownership register](/entities/items/year862-day117-allocations.md) supersedes prior closing dispositions where supported.

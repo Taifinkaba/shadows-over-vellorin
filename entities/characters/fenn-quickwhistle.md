@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
@@ -42,6 +43,10 @@ Do not automatically copy Duskiel's engineering mastery onto Fenn.
 
 Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
+## Year 862 Day 117 adoption
+
+Current equipped DEF 13. Bow 1d6+2, spent 3,500 CP. Earlier equipment remains individually owned; closing personal cash unverified.
+
 ## Character sheet
 
 ```yaml
@@ -58,7 +63,7 @@ character_sheet:
   defense: 8
   dex: 17
   equipment: []
-  equipped_defense: 11
+  equipped_defense: 13
   hp: 22
   hp_max: 22
   id: fenn-quickwhistle

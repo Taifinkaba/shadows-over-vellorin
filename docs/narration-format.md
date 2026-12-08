@@ -401,3 +401,9 @@ Apply the [population diversity rules](/entities/rules/population-diversity.md) 
 ## Relationship disclosure
 
 Show only meaningful, player-known developments in scene prose. Use the [relationship workflow](relationship-gm-workflow.md) to generate independent, initially closed disclosures for personal, party, family, romantic, professional, and companion relationships, sentiments, agreements, history and group cohesion.
+
+## Year 862 Day 117
+
+Use the compact player card with HP/MP bars, six attributes, natural and equipped DEF, conditional DEF when verified, active persona/effects and relevant separate reservoirs. Keep the detailed trackers independently closed. Active-play choices use clickable A–E where supported, with E combining compatible actions and a custom action option. Present no gameplay options during an ended session until the player resumes. Use appropriate approved art and attributed dialogue. Venom speaks economically and maintains an ominous, controlled demeanor.
+
+Retrieve the [capability registry](../entities/mechanics/theron-capability-registry.md) before training or invention, and consult [ancient lore continuity](../entities/rules/ancient-lore-continuity.md) before adjudicating discoveries.

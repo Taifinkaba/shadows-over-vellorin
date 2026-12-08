@@ -346,8 +346,11 @@ def validate_guilds(root, records, require, repository_file, unique_json):
     require(registry['automatic_financial_postings'] is False, 'guilds: automatic financial postings forbidden')
     require(isinstance(registry['contracts'],list), 'guilds: invalid contract routing')
     played_quest_routes = {
-        f"WG-CT-862-{day}-001" for day in ("025", "040", "051", "058")
-        if f"wg-ct-862-{day}-001" in records
+        ident.upper() for ident, record in records.items()
+        if record["type"] == "quests" and ident in {
+            "wg-ct-862-025-001", "wg-ct-862-040-001", "wg-ct-862-051-001", "wg-ct-862-058-001",
+            "wg-ct-862-069-001", "wg-ct-862-086-001", "wg-ct-862-086-002", "wg-ct-862-110-001",
+        }
     }
     seen=set()
     for entry in registry['contracts']:

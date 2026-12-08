@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year853-day52.md
@@ -1660,3 +1661,7 @@ Duskiel registered at F Rank on Day 48 on card `WG-BH-861-048-017`, for 50 CP. D
 ## Year 862 Day 61 adoption
 
 Caelthorne headquarters confirmed in play. The [contract registry](/entities/mechanics/contract-registry.md) routes the four completed Caelthorne contracts. Crossroads operates mainly at C rank under independent captain Garrun, considers worthwhile D contracts and prepared or joint B work, and has asked about reassessment.
+
+## Year 862 Day 117 adoption
+
+The [contract registry](/entities/mechanics/contract-registry.md) routes four paid Days 69–117 contract settlements. Crossroads roster and actual participants can differ on split expeditions.

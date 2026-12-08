@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-duskiel--iselle-moonbrook",
+  "participants": [
+    "duskiel",
+    "iselle-moonbrook"
+  ],
+  "relationship_categories": [
+    "adventuring"
+  ],
+  "formal_statuses": [],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "iselle-moonbrook",
+      "target_ref": "duskiel",
+      "perception_id": "perception-iselle-moonbrook--duskiel",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "duskiel",
+      "target_ref": "iselle-moonbrook",
+      "perception_id": "perception-duskiel--iselle-moonbrook",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+  ],
+  "verification_status": "source-supported"
+}

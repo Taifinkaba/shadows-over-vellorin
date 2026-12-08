@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
@@ -56,3 +57,7 @@ No double-counting sold materials or business proceeds.
 ## Year 862 Day 61 adoption
 
 Earned purse 42,278 CP and emergency reserve 42,420 CP. Domestic 55,818,800 CP last reported. Six shares and separate company liabilities. [Ledger](/state/finance-ledger.json).
+
+## Year 862 Day 117 adoption
+
+Closing earned purse 165,647 CP. Emergency reserve 42,420 CP. Domestic last report 55,818,800 CP. The integer ledger reconciles qualified milestone gaps without synthetic transactions.

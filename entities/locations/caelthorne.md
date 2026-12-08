@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/year862-day61-hidden-treasures.md
   - "archive/legacy-modules/codex/04-system-4-geography-travel-atlas.md"
   - "archive/legacy-modules/codex/10-v1-4-reconciliation-of-roster-routes-and-evidence-out-of-world.md"
@@ -450,3 +451,7 @@ This structured reference section owns only the settlement/service lookup fields
 ## Year 862 Day 61 adoption
 
 [Chandler's House](/entities/locations/chandlers-house.md) · [Hollow Exchange](/entities/locations/hollow-exchange.md) · [Blackbriar Freight & Mercantile](/entities/locations/blackbriar-freight.md) · [South Gate Market](/entities/locations/south-gate-market.md) · [Weavers Lane](/entities/locations/caelthorne-weavers-lane.md) · [South Gate communal garden](/entities/locations/south-gate-communal-garden.md) · [Orveth Malrec's laboratory](/entities/locations/orveth-malrec-laboratory.md) · [Caelthorne abandoned toll station](/entities/locations/caelthorne-abandoned-toll-station.md)
+
+## Year 862 Day 117 adoption
+
+[Hollow Exchange](/entities/locations/hollow-exchange.md) remains the existing place. Day 104 offers were unpurchased.

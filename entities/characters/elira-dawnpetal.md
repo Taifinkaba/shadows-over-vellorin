@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
@@ -50,6 +51,10 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 The Day 53 outing and dinner strengthened affection, familiarity and trust. No numerical change was reported. Elira suggested a future picnic. [Firbolg individual reference](/entities/mechanics/species-and-lineage-registry.md).
 
+## Year 862 Day 117 adoption
+
+Current equipped DEF 16. +1 compatible restoration checks, spent 4,600 CP. Owns The Gentle Bloom outright. Earlier equipment remains individually owned; closing personal cash unverified.
+
 ## Character sheet
 
 ```yaml
@@ -66,7 +71,7 @@ character_sheet:
   defense: 10
   dex: 10
   equipment: []
-  equipped_defense: 13
+  equipped_defense: 16
   hp: 37
   hp_max: 37
   id: elira-dawnpetal

@@ -1,0 +1,76 @@
+"""Retrieve compact capability and scene context from existing campaign owners."""
+import argparse
+import json
+from pathlib import Path
+import re
+
+if __package__:
+    from .relationship_context import build_relationship_context
+    from .validate import read_json, repository_file, require
+else:
+    from relationship_context import build_relationship_context
+    from validate import read_json, repository_file, require
+
+ROOT = Path(__file__).resolve().parents[1]
+CAPABILITIES = "state/theron-capabilities.json"
+
+
+def read_capabilities(root):
+    data = read_json(root / CAPABILITIES)
+    index = {row["id"]: row for row in read_json(root / "index.json")["entries"]}
+    require(data["schema_version"] == 1, "unsupported capability schema")
+    seen = set()
+    for entry in data["entries"]:
+        require(set(entry) == {"id", "topics", "certification", "summary", "owner_ids"}, "invalid capability fields")
+        require(entry["id"] not in seen, "duplicate capability ID")
+        seen.add(entry["id"])
+        require(entry["topics"] and entry["owner_ids"] and entry["summary"], "capability requires context and evidence")
+        require(entry["certification"] in {"certified", "mixed", "theory", "historical", "reference"},
+                "unsupported capability classification")
+        for owner in entry["owner_ids"]:
+            require(owner in index and index[owner]["visibility"] != "gm-secret", "capability owner is missing or restricted")
+            repository_file(root, index[owner]["path"], "capability owner")
+    return data, index
+
+
+def permits_ability(policy, action):
+    """Check Venom's persona boundary; unknown actions require GM review."""
+    if action in policy["restricted"]:
+        return False
+    if action in policy["approved"]:
+        return True
+    return None
+
+
+def build_context(root, actor, topics=(), entity_ids=(), participants=()):
+    data, index = read_capabilities(root)
+    checkpoint = read_json(root / "state/checkpoint.json")
+    scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    date = re.fullmatch(r"Year (\d+) Day (\d+)", checkpoint["date"])
+    stamp = dict(year=int(date[1]), day=int(date[2]), time=checkpoint["time"]) if date else None
+    entries = [dict(entry, owner_refs=[index[owner]["path"] for owner in entry["owner_ids"]])
+               for entry in data["entries"] if not topics or set(entry["topics"]).intersection(topics)]
+    owners = []
+    for ident in entity_ids:
+        require(ident in index and index[ident]["visibility"] != "gm-secret", "unknown or restricted scene owner")
+        owner = index[ident]
+        owners.append({key: owner[key] for key in ("id", "type", "title", "path")})
+    return dict(scene=scene, actor=actor, capabilities=entries, owners=owners,
+                stats={"true_character": checkpoint["theron"], "equipped_defense": checkpoint["resources"]["equipped_defense"]}
+                if actor in {"duskiel", "venom", "theron-ashvale"} else None,
+                persona_policy=data["venom_policy"] if actor == "venom" else None,
+                relationships=build_relationship_context(root, actor, participants, "player", stamp) if participants else None)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("actor", choices=["duskiel", "venom", "theron-ashvale"])
+    parser.add_argument("--topic", action="append", default=[])
+    parser.add_argument("--entity", action="append", default=[])
+    parser.add_argument("--participant", action="append", default=[])
+    args = parser.parse_args()
+    print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant), indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

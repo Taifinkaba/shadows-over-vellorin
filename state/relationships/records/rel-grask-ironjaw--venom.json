@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "relationship_id": "rel-grask-ironjaw--venom",
+  "participants": [
+    "grask-ironjaw",
+    "venom"
+  ],
+  "relationship_categories": [
+    "professional"
+  ],
+  "formal_statuses": [],
+  "established_at": null,
+  "directions": [
+    {
+      "source_id": "grask-ironjaw",
+      "target_ref": "venom",
+      "perception_id": "perception-grask-ironjaw--venom",
+      "player_controlled": false,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    },
+    {
+      "source_id": "venom",
+      "target_ref": "grask-ironjaw",
+      "perception_id": "perception-venom--grask-ironjaw",
+      "player_controlled": true,
+      "attributes": {
+        "attraction": null,
+        "familiarity": null,
+        "fear": null,
+        "friendship": null,
+        "loyalty": null,
+        "respect": null,
+        "romance": null,
+        "trust": null
+      },
+      "non_applicable_attributes": [],
+      "qualitative_evidence": [],
+      "first_impression": null,
+      "compatibility": {
+        "adventuring": null,
+        "professional": null,
+        "romantic": null,
+        "social": null
+      },
+      "satisfaction": {},
+      "dynamics": [],
+      "sentiments": [],
+      "companionship": {},
+      "known_boundary_refs": [],
+      "last_interaction_at": null,
+      "last_assessment_at": null,
+      "visibility": "player_known"
+    }
+  ],
+  "agreements": [],
+  "boundaries": [],
+  "gifts": [],
+  "promises": [],
+  "favors": [],
+  "event_refs": [],
+  "source_refs": [
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+  ],
+  "verification_status": "source-supported"
+}

@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+MASK_SOURCE = "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
 HIDDEN_TREASURES_SOURCE = "changes/chronicles/year862-day61-hidden-treasures.md"
 WANDERING_BARD_SOURCE = "changes/chronicles/year861-days079-102-wandering-bard.md"
 ETERNAL_LEGACY_SOURCE = "changes/chronicles/year860-day365-eternal-legacy.md"
@@ -155,9 +156,9 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
-    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE}
+    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -328,6 +329,12 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state["source"] == MASK_SOURCE:
+        if __package__:
+            from .session_mind_behind_mask import validate_finances
+        else:
+            from session_mind_behind_mask import validate_finances
+        return validate_finances(root, state, ledger)
     if state["source"] == HIDDEN_TREASURES_SOURCE:
         if __package__:
             from .session_hidden_treasures import validate_finances
@@ -635,6 +642,16 @@ def validate(root):
             load_store(root)
         except (ValueError, KeyError, TypeError) as exc:
             raise ValidationError(f"VLRS: {exc}") from exc
+
+    if "theron-capability-registry" in records:
+        if __package__:
+            from .campaign_context import read_capabilities
+            from .identity_review import validate_reviews
+        else:
+            from campaign_context import read_capabilities
+            from identity_review import validate_reviews
+        read_capabilities(root)
+        validate_reviews(root)
 
     archive_path = repository_file(root, idx["archive_index"], "index.archive_index")
     legacy = read_json(archive_path)

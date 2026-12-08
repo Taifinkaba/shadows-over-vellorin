@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -12,3 +13,7 @@ source_refs:
 Duskiel’s instrument. Integrity 95/100. Mundane strike 1d8+2. Reinforced strike 2d8+2, 12 MP for 60 seconds. Resonance Strike 18 MP, +1d6. Sonic Pulse 25 MP, 20 ft, 2d6. Harmonic Barrier 30 MP, absorbs 15 for up to 30 seconds. Structural Restoration 20 MP, experimental. [Music register](/entities/mechanics/duskiel-music-registry.md).
 
 Self-tuning costs 3 MP. Lullaby (28 MP) is theory. Dissonant (35 MP) and Sovereign Symphony (120 MP) require source certification before use.
+
+## Year 862 Day 117 adoption
+
+Maintained at 600 CP to 98/100, then reduced to 97/100 in the Spire. Duskiel equipment only.

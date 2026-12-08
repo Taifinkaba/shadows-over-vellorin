@@ -1,11 +1,11 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 61",
-  "time": "20:45",
-  "location": "Chandler's House, Caelthorne",
+  "date": "Year 862 Day 117",
+  "time": "21:00",
+  "location": "Hollow Exchange, Caelthorne",
   "theron": {
-    "hp": 5448,
-    "hp_max": 5448,
+    "hp": 5451,
+    "hp_max": 5451,
     "mp": 7180,
     "mp_max": 7180,
     "defense": 72,
@@ -32,16 +32,16 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-day61-hidden-treasures.md",
+  "source": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
   "context": {
-    "safety": "Session ended at home. No pending combat or selected action.",
+    "safety": "Session ended. No active Guild expedition. Vespara meeting scheduled for Day 118 evening.",
     "companions_present": [],
     "party_roles": {
       "garrun-flintbeard": "Independent captain",
       "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
     },
     "projects": {
-      "next_playable": "Await START SESSION or player selection in the next-chat handoff.",
+      "next_playable": "The Mind Behind the Mask. Await START SESSION or player choice.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
       "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
     },
@@ -53,15 +53,14 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Aftermath manor lead: exact location, date and access unknown.",
-      "Orveth Malrec whereabouts, Briarford verdicts, missing chests and toll-station receiving details unresolved.",
-      "Silverbrook contract disposition unrecovered. Preserve prior evidence."
+      "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
+      "Gilded Triad inscriptions retained; associated site and origins unverified."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 72,
+    "equipped_defense": 78,
     "bracers_defense_bonus": null,
     "staff_mp": 100000,
     "staff_mp_max": 100000,
@@ -101,11 +100,13 @@
         "max": 250
       }
     },
-    "equipped_defense_contributions": {}
+    "equipped_defense_contributions": {
+      "venom-loadout": 6
+    }
   },
   "calendar": {
     "season": null,
-    "annual_day": 61,
+    "annual_day": 117,
     "historical_label": "Played endpoint. Season unverified."
   },
   "custody": {
@@ -119,20 +120,20 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year861-day102.json",
+    "adoption_source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day61.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Duskiel at Chandler’s House. Party recovered. Individual closing locations unreported.",
-      "evidence_ref": "changes/chronicles/year862-day61-hidden-treasures.md"
+      "status": "Venom at Hollow Exchange. Other individual closing locations unverified.",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
     },
     "current_equipment": {
-      "status": "Ordinary road gear. Historical Ashvale charges are last readings and unavailable as wandering mana.",
-      "evidence_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "status": "Venom equipment only. Ashvale reservoir readings are historical. Last Encore is not carried as Venom.",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
-    "conditional_defense": 90,
+    "conditional_defense": null,
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
@@ -208,22 +209,28 @@
       "mana_suppression_active": true,
       "ashvale_equipment_equipped": false,
       "residence_id": "chandlers-house",
-      "earned_purse_cp": 42278,
+      "earned_purse_cp": 165647,
       "emergency_reserve_cp": 42420,
-      "legion_total": 85,
-      "harvest_vitality": 23,
+      "legion_total": 89,
+      "harvest_vitality": 30,
       "harvest_threshold": 40,
-      "innate_physical_resistance_percent": 15,
-      "tested_direct_magic_resistance_percent": 5,
+      "innate_physical_resistance_percent": 16,
+      "tested_direct_magic_resistance_percent": 6,
       "internal_mana_armor_active": false,
       "transformation_active": false,
       "active_effects": [
         "Empty Presence",
         "Sovereign Harvest"
       ],
-      "last_encore_integrity": 95,
-      "research_books": 45,
-      "botanical_specimens_last_count": 28
+      "last_encore_integrity": 97,
+      "research_books": 60,
+      "botanical_specimens_last_count": 35,
+      "ordinary_recovered_books": 16,
+      "active_persona": "Venom",
+      "venom_public_rank": null,
+      "venom_criminal_reputation": 18,
+      "next_chapter": "The Mind Behind the Mask",
+      "next_meeting": "Day 118 evening, Lady Vespara"
     }
   }
 }

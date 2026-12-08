@@ -67,6 +67,7 @@ class Handler(BaseHTTPRequestHandler):
                             and checkpoint["location"] in {
                                 "Eastern woodland track outside Silverbrook",
                                 "Chandler's House, Caelthorne",
+                                "Hollow Exchange, Caelthorne",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

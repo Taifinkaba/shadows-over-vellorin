@@ -363,3 +363,9 @@ Checkpoint6 preserves the confirmed closing resources and historical equipment r
 The lineage validator checks unique IDs and aliases, evidence links, classification, and independent existence, anatomy, abilities, certification, population and culture fields. A proposed culture cannot confer innate abilities. Published research suggestions confer no numerical modifiers.
 
 Run `python scripts/validate_relationships.py` for schema, public knowledge, faction membership and replay validation. Run `python scripts/migrate_relationships.py` for the initial evidence inventory.
+
+## Year 862 Day 117
+
+Ledger 17 preserves archived Day 61 postings and reconciles known Days 62–117 transactions against integer copper milestones. The disclosed difference before Day 96 is an unposted comparison. Domestic cash remains a historical report. Legal evidence, NPC funds, noncash goods and the Day 118 receivable remain separate.
+
+Run `python scripts/campaign_context.py venom --topic equipment --participant mavena-voss` and `python scripts/identity_review.py` to inspect targeted context and duplicate-name warnings. Relationship migration verification preserves the initial Day 61 registry and permits later evidence overlays.
