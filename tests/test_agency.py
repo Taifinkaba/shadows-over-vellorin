@@ -8,6 +8,7 @@ from jsonschema import Draft202012Validator
 from scripts.agency import (INTENSITY, commitments, schedule_conflicts, transition, validate_agency,
                             validate_decision, validate_receipts, witness_knowledge)
 from scripts.agency_context import agency_context
+from scripts.campaign_context import build_context
 from scripts.character_context import get_context
 from scripts.culture_context import regional_context
 from scripts.name_registry import derive_registry
@@ -86,6 +87,11 @@ class AgencyTests(unittest.TestCase):
         self.assertFalse(venom["perception"]["observed_direction"])
         self.assertNotIn("theron-ashvale", str(duskiel))
         self.assertIsNone(duskiel["available_resources"])
+        companion = build_context(ROOT, "duskiel", topics=["agency"], participants=["veyla-thornroot"])
+        self.assertEqual(companion["public_persona"], "duskiel")
+        self.assertNotIn("stats", companion)
+        self.assertNotIn("theron-ashvale", str(companion))
+        self.assertEqual(companion["agency"][0]["actor_id"], "veyla-thornroot")
         with self.assertRaisesRegex(ValueError, "reviewed NPC"):
             agency_context(ROOT, "duskiel")
 

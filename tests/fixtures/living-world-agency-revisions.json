@@ -23,7 +23,7 @@
     },
     "scripts/campaign_context.py": {
       "before_sha256": "09ab93a63a4777dfec41f88320d3ec1085a4caa5d02b7517af0744b047f60c35",
-      "after_sha256": "44abde13d885be2af12f0dd15fd0226b12feedc2c9dca982303acc95c29f0ecc"
+      "after_sha256": "1856acf3724f726fbdf651337addaacf5e555425fc5e94d8fbcf13f3d815d25d"
     },
     "scripts/character_context.py": {
       "before_sha256": "483f32a195a28667758467b7e428496a000433b8db91027cfdd505ef6e9a0813",
