@@ -1,0 +1,271 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VNIR derived name record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "given_name",
+    "additional_given_names",
+    "surname",
+    "family_name",
+    "clan_name",
+    "house_name",
+    "patronymic",
+    "matronymic",
+    "titles",
+    "nicknames",
+    "earned_epithets",
+    "historical_names",
+    "naming_structure",
+    "species_id",
+    "cultural_origin_id",
+    "birthplace_id",
+    "residence_id",
+    "pronunciation",
+    "first_appearance_ref",
+    "entity_id",
+    "canonical_name",
+    "entity_type",
+    "aliases",
+    "visibility",
+    "confirmed_family_refs",
+    "current_status",
+    "source_refs",
+    "verification_status"
+  ],
+  "properties": {
+    "given_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "additional_given_names": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "surname": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "family_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "clan_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "house_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "patronymic": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "matronymic": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "titles": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nicknames": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "earned_epithets": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "historical_names": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "naming_structure": {
+      "enum": [
+        null,
+        "botanical-name",
+        "chosen",
+        "clan",
+        "compound-surname",
+        "earned-epithet",
+        "family-given",
+        "geographic-byname",
+        "given-family",
+        "item-name",
+        "matronymic",
+        "mononym",
+        "mononym-with-title",
+        "multiple-family",
+        "multiple-given",
+        "noble-house",
+        "occupational-byname",
+        "organization-name",
+        "patronymic",
+        "place-name",
+        "quest-name",
+        "religious",
+        "vessel-name"
+      ]
+    },
+    "species_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "cultural_origin_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "birthplace_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "residence_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "pronunciation": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "first_appearance_ref": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "canonical_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "entity_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "visibility": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confirmed_family_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "current_status": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "verification_status": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

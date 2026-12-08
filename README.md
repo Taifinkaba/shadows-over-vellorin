@@ -88,3 +88,5 @@ This is a **curated entity extraction**, not a verified transcription of every h
 ## Living World Expansion
 
 Use the [shared event ledger and reconciliation guide](docs/shared-event-ledger.md) for coordinated session outcomes and see the [Living World roadmap](docs/living-world-roadmap.md) for the review sequence.
+
+The [Naming and Identity Registry](docs/naming-conventions.md) derives scoped names from existing owners. Use it to resolve reviewed aliases, check a proposed name, or retrieve naming context for a scene.

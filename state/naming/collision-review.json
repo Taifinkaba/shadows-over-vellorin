@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "authority": "state/identity-reviews.json",
+  "cases": {
+    "identity-review-1": {
+      "authority_position": 0,
+      "expected_status": "candidate-unverified",
+      "classification": "historical-ambiguity",
+      "authority_sha256": "421dd84d4ae2e1ae20e80ffc59b8eb7c9b2502478c9d57cf6bd6bb38f1dd2a75"
+    },
+    "identity-review-2": {
+      "authority_position": 1,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "ab10d54da50563bcf364a3d664273c66f131971d7a5f92bb24cbc953f44de801"
+    },
+    "identity-review-3": {
+      "authority_position": 2,
+      "expected_status": "candidate-unverified",
+      "classification": "historical-ambiguity",
+      "authority_sha256": "2ea5ca3d3f34316aa723e4fe24de9d621b02272a4d44f5821ba0d8789d728f71"
+    },
+    "identity-review-4": {
+      "authority_position": 3,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "1f16c309c375d56a57827341f1ae202e7be751b370dd22602d67d66155afe87d"
+    },
+    "identity-review-5": {
+      "authority_position": 4,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "aadc9a61d31215692e6e6aa2041f231a84ca15ec158714b48f5a826e0bb334b0"
+    },
+    "identity-review-6": {
+      "authority_position": 5,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "950213ef9cdf4b050f3d2d46a9c9d5f74afa8f1eca95d5f9a7bf816b7121af92"
+    },
+    "identity-review-7": {
+      "authority_position": 6,
+      "expected_status": "candidate-unverified",
+      "classification": "historical-ambiguity",
+      "authority_sha256": "e41bc6e8f92ad9afc23ca13cff3d6d616e2eada398950f6e2cb294d6a63c868a"
+    },
+    "identity-review-8": {
+      "authority_position": 7,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "042e59e49177f72ec958407d1cdb3a5e092acd46785de0d205977eddffebbb92"
+    },
+    "identity-review-9": {
+      "authority_position": 8,
+      "expected_status": "distinct-records",
+      "classification": "confirmed-distinct",
+      "authority_sha256": "2fad41d7d97724e5e31fdecb9c5913f2ed7d324a140e65ab3838fcac637f517e"
+    }
+  },
+  "kinship": {
+    "voss": {
+      "classification": "unresolved-relationship",
+      "note": "distinct individuals where documented; family relationship unresolved from spelling",
+      "source_ref": "state/characters/access.json"
+    },
+    "vale": {
+      "classification": "common-surname",
+      "note": "repeated surname; each family relation requires independent evidence",
+      "source_ref": "state/characters/access.json"
+    },
+    "ashvale": {
+      "classification": "confirmed-relatives",
+      "note": "confirmed relationships only where the existing family records support them",
+      "source_ref": "state/characters/access.json"
+    },
+    "thornroot": {
+      "classification": "confirmed-relatives",
+      "note": "confirmed household relationships only where supported by the published family references",
+      "source_ref": "state/characters/access.json"
+    }
+  }
+}
