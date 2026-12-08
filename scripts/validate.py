@@ -660,6 +660,13 @@ def validate(root):
             from validate_characters import validate_vlcs
         validate_vlcs(root, records, verify_artwork=False)
 
+    if (root / "state/events/registry.json").is_file():
+        if __package__:
+            from .shared_events import validate_ledger
+        else:
+            from shared_events import validate_ledger
+        validate_ledger(root, committed=True)
+
     archive_path = repository_file(root, idx["archive_index"], "index.archive_index")
     legacy = read_json(archive_path)
     keys(legacy, {"schema_version", "modules"}, "archive index")

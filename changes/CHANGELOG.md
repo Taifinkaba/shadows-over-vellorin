@@ -341,3 +341,7 @@ Expanded 28 individual creature records with prospective adult person-form desig
 ## VLCS Phase VII artwork adoption and permanent maintenance
 
 Reviewed the complete Phase VI candidate set, adopted supported portraits, corrected Veyla’s armor, verified Bruno’s working-ox portrait, and retained identity and form restrictions. See the [adoption chronicle](chronicles/vlcs-artwork-adoption.md) and [character maintenance](../docs/character-maintenance.md). Campaign checkpoint remains ended at Year 862, Day 117, 21:00, Hollow Exchange, Caelthorne.
+
+## Living World Expansion 01
+
+Added the shared event reference schema, a historical checkpoint reference, private historical export, and read-only commit reconciliation. The [17-PR roadmap](../docs/living-world-roadmap.md) records later phases. The campaign remains ended at Year 862, Day 117, 21:00 at Hollow Exchange, Caelthorne.

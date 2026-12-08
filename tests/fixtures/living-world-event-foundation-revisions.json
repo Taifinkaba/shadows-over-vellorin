@@ -1,0 +1,37 @@
+{
+  "source_ref": "docs/shared-event-ledger.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "9287e0a032f95fd14f12728878936aebdded159624adc842f5e2c86ad160e260",
+      "after_sha256": "a8ab311e77bde206d1764d8e23a4fb01f475b853eca075081b56e87cdac51d52"
+    },
+    "README.md": {
+      "before_sha256": "ddfb02e391a9f9b2ce206c681ac8ed5bf5faa787c059358b52f436ee65c0254a",
+      "after_sha256": "10cebb36643498a561ec1b73816f0847aaa3318bee6897699d2be540e07ae114"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "bcaba0dae70c56fa5171816d921590b567863532d213287e111194bf1e313910",
+      "after_sha256": "bf13edaae609ef0d9dfc5a74cdf6e53f349d5b9d31019628bc42393d68a86cf3"
+    },
+    "docs/end-session-codex-template.md": {
+      "before_sha256": "1f41ffeb0ceeec3ca9973cf2cf863404c163ddd2ffdcedb92fd0a768116ff272",
+      "after_sha256": "3a71f48e077cd761e5fe8da48a6c139059ad984601ba3d2cd53a314bf8fd32e7"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "a3b777dbbf515a268616552dd40569a13daf62e865f3279fde0e8c10c99e2839",
+      "after_sha256": "af5980a532842e44e67b8d13e2e6858c1a20267716358c35fb268fba7f17733f"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "bd0661f265061207f26500358af2a88e66d5f62f5256c981d63996f94175d9c9",
+      "after_sha256": "1b5b214709900f96ca454c5afeea167f284806bcb60d29290bfa1eb0c89de949"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "98c4b003cf9f51ce4c1354d92093f11575931b3c1c60cb714b064ffa06110707",
+      "after_sha256": "8c2e363609f01888bbb1e3beb22af9363be50941840ecb229a6ce04ff20ada99"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "bc1359c10b36c53158b92dd5b19775b5be929542314cf6ed1ab58fb57994456e",
+      "after_sha256": "31b4c17e3e15d7ae8eb00220415bb44d6658df4b0da984c233fb0711b90a00ed"
+    }
+  }
+}
