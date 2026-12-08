@@ -466,3 +466,7 @@ Historical verification entries above retain their original scope. Additional op
 - Lady Vespara and Vespera Amberveil retain separate records. Harlan Wheatmere and Harlan Wicks retain separate records. Theron’s mother’s personal name and unresolved genealogy remain protected.
 - Remaining historical and combat gaps require original evidence or a separate, explicitly approved prospective ruling. The Phase III draft figures do not confer certifications, actual resources or retrospective training.
 - Veyla, Elira and Iselle still require actual image files and approval. Use the [Phase III review batches](/docs/character-completion.md) for prospective designs.
+
+## VLCS Phase IV adoption
+
+The Phase IV review preserves the same four identity flags and the existing Ashvale and Vespara mysteries. Available portrait files are unchanged. Obtain the original Veyla, Elira and Iselle files for visual review. Review exact equipment DEF by individual item, conditional dragon form designs and original mastery evidence independently of the adopted reference registry. The [coverage backlog](/state/characters/phase-iv-backlog.json) routes uncovered owners to existing sources.

@@ -25,7 +25,7 @@ APPEARANCE_FIELDS = {
     "fur", "scales", "mane", "muzzle", "digit_structure", "hair", "hair_length", "hair_texture", "hairstyle",
     "eyes", "face", "nose", "ears", "horns", "horn_size", "tusks", "claws", "tail", "wings", "shell",
     "scars", "tattoos", "birthmarks", "distinctive_features", "posture", "gait", "voice", "accent", "speech",
-    "length", "wingspan", "shell_dimensions", "shell_color", "shell_condition", "limb_structure",
+    "visual_reference", "bearing_reference", "length", "wingspan", "shell_dimensions", "shell_color", "shell_condition", "limb_structure",
 }
 SECTION_FIELDS = {
     "identity": {"given_name", "family_name", "titles", "nicknames", "aliases", "perceived_identities", "species",
@@ -35,18 +35,18 @@ SECTION_FIELDS = {
     "appearance": APPEARANCE_FIELDS,
     "combat": set(BASE_COMBAT) | {"separate_pools", "class", "conditional_defense", "unspent_attributes",
                 "physical_resistance", "magical_resistance", "elemental_resistances", "movement",
-                "weapon_damage", "reported_defense", "defensive_capabilities", "behavior", "vulnerabilities", "transformations"},
+                "prospective_assessment", "weapon_damage", "reported_defense", "defensive_capabilities", "behavior", "vulnerabilities", "transformations"},
     "skills": {"mastery", "previous_mastery", "unverified_progression", "training", "literacy", "certification", "research",
-               "theoretical_mastery", "practical_mastery", "transferable_knowledge", "techniques"},
+               "professional_reference", "theoretical_mastery", "practical_mastery", "transferable_knowledge", "techniques"},
     "magic": {"abilities", "healing_certification", "affinity", "forms", "breath", "resistances", "constraints"},
-    "equipment": {"equipped", "stored", "clothing", "tools", "books", "consumables", "integrity", "ownership",
+    "equipment": {"equipped", "stored", "clothing", "visual_attire", "tools", "books", "consumables", "integrity", "ownership",
                   "custody", "enchantments", "mounts", "wagons", "bonuses"},
     "economics": {"ledger_ref", "employment", "income", "salary", "expenses", "businesses", "property",
                   "debts", "investments", "receivables", "obligations", "sharing"},
     "history": {"background", "family", "education", "first_appearance", "last_appearance", "residence",
                 "last_location", "current_location", "factions", "former_affiliations", "responsibilities", "objectives",
                 "assignments", "accomplishments", "injuries", "milestones", "schedule"},
-    "species_details": {"true_form", "humanoid_form", "affinity", "lifespan", "territory", "cultural_background", "locomotion",
+    "species_details": {"true_form", "humanoid_form", "true_form_reference", "person_form_reference", "illustration_reference", "affinity", "lifespan", "territory", "cultural_background", "locomotion",
                         "materials", "core", "purpose", "creator", "authorization", "autonomy", "sapience",
                         "memory", "communication", "power_source", "repair", "maintenance", "condition",
                         "manifestation", "consciousness", "bond_owner", "bond_strength", "resources", "restrictions",
@@ -55,11 +55,11 @@ SECTION_FIELDS = {
 }
 MODES = {
     "compact": ("identity", "appearance", "social", "combat"),
-    "full": ("identity", "identity_reference", "appearance", "social", "combat", "historical_combat", "skills", "magic", "equipment", "economics",
+    "full": ("identity", "identity_reference", "appearance", "visual_attire", "social", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment", "economics",
              "relationships", "history", "species_details", "historical_skills", "artwork"),
-    "appearance": ("identity", "appearance", "appearance_reference", "species_details"),
+    "appearance": ("identity", "appearance", "appearance_reference", "visual_attire", "species_details"),
     "artwork": ("identity", "appearance", "artwork", "species_details"),
-    "combat": ("identity", "combat", "historical_combat", "skills", "magic", "equipment"),
+    "combat": ("identity", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment"),
     "social": ("identity", "social", "relationships"),
     "professional": ("identity", "skills", "historical_skills", "economics", "history"),
     "relationship": ("identity", "relationships"),
@@ -139,6 +139,27 @@ def design_review(root, ident):
     return {"pending_design": draft, "pending_artwork": artwork}
 
 
+def supplemental_registry(root, filename, member):
+    path = root / STORE / filename
+    return read_json(path)[member] if path.is_file() else {}
+
+
+def reference_sheet(sheet, form, adopted):
+    """Compose the view with established owner claims taking precedence."""
+    profile = sheet.get("living_profile", form)
+    if not adopted:
+        return {**sheet, "living_profile": profile} if profile else sheet
+    sections = {key: dict(fields) for key, fields in profile.get("sections", {}).items()}
+    for key, values in adopted["sections"].items():
+        target = sections.setdefault(key, {})
+        for field, claim in values.items():
+            if field not in target or target[field]["evidence"] in {"unknown", "proposed-design"}:
+                target[field] = claim
+    return {**sheet, "living_profile": {
+        "schema_version": 1, "kind": profile.get("kind", adopted["kind"]), "sections": sections,
+    }}
+
+
 def directory(root):
     """Build public data with reviewed IDs and an explicit section projection."""
     root = Path(root)
@@ -147,6 +168,7 @@ def directory(root):
     artwork = art_manifest(root)["records"]
     forms = read_json(root / STORE / "forms.json")["profiles"]
     social = active_social(root)
+    adoption = supplemental_registry(root, "phase-iv-references.json", "profiles")
     groups = policy["views"]
     result = []
     for ident, review in policy["people"].items():
@@ -154,7 +176,7 @@ def directory(root):
         if e["visibility"] == "gm-secret":
             continue
         s = read_sheet(root / e["path"])
-        evidence_sheet = s if ident not in forms else {**s, "living_profile": forms[ident]}
+        evidence_sheet = reference_sheet(s, forms.get(ident, {}), adoption.get(ident))
         kind = profile_kind(evidence_sheet, e, policy)
         portrait = [
             {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes")}
@@ -178,16 +200,21 @@ def directory(root):
                                          for source in item["source_refs"]))
         profile = social.get(ident, {})
         public_social = {key: profile[key] for key in ("personality_traits", "core_values", "ambitions", "interests", "likes",
-                                               "communication_style", "conflict_style", "humor_style")
+                                               "communication_style", "conflict_style", "humor_style", "favorite_foods",
+                                               "habits", "strengths", "weaknesses")
                          if review.get("social") and profile.get("visibility") == "player_known" and profile.get(key)}
+        if public_social and kind not in {"dragon", "wyvern"} and profile.get("portrayal_reference"):
+            public_social["portrayal_reference"] = profile["portrayal_reference"]
         record = dict(id=ident, kind=kind, **labels, rank=rank or rank_reference,
                       level=(s.get("level") if combat else None) or historical_combat.get("level", {}).get("value"), artwork=portrait, source_refs=[e["path"]],
                       verification=("historical-assessment" if historical_combat else "source-supported" if combat or appearance else "limited-reference"),
                       completeness="detailed" if appearance and combat else "partial",
                       sections={"identity_reference": reviewed_identity, "appearance": appearance, "social": public_social, "combat": combat,
                                 "historical_combat": historical_combat,
-                                "appearance_reference": known_claims(s, "equipment").get("clothing", {}),
-                                "skills": known_claims(s, "skills"), "historical_skills": historical_readings(s, "skills"), "magic": known_claims(evidence_sheet, "magic"),
+                                "appearance_reference": known_claims(evidence_sheet, "equipment").get("clothing", {}),
+                                "visual_attire": known_claims(evidence_sheet, "equipment").get("visual_attire", {}),
+                                "combat_assessment": known_claims(evidence_sheet, "combat").get("prospective_assessment", {}),
+                                "skills": known_claims(evidence_sheet, "skills"), "historical_skills": historical_readings(s, "skills"), "magic": known_claims(evidence_sheet, "magic"),
                                 "equipment": s.get("equipment", []) if review.get("combat") else [],
                                 "economics": review.get("economics", []), "history": review.get("history", []),
                                 "relationships": review.get("relationships", []),
@@ -229,7 +256,8 @@ def get_context(root, ident, mode="compact", sections=None):
             parts.append(f"{key.replace('_', ' ').capitalize()}: {figure}.")
         if record["species"]:
             parts.append(f"Species: {record['species']}.")
-        approved_clothing = record["sections"].get("appearance_reference", {}).get("value")
+        approved_clothing = record["sections"].get("visual_attire", {}).get("value")
+        approved_clothing = approved_clothing or record["sections"].get("appearance_reference", {}).get("value")
         if approved_clothing:
             parts.append(f"Approved reference clothing: {approved_clothing}")
         if record["sections"]["equipment"]:
@@ -260,7 +288,16 @@ def local_context(root, ident, mode="full"):
     selected = set(MODES[mode])
     if "identity" in selected:
         result["identity"] = {key: sheet.get(key) for key in ("name","aliases","ancestry","sex","age","role")}
-    profile = sheet.get("living_profile", forms.get(ident, {})).get("sections", {})
+    adopted = supplemental_registry(root, "phase-iv-references.json", "profiles").get(ident)
+    reference = reference_sheet(sheet, forms.get(ident, {}), adopted)
+    profile = reference.get("living_profile", {}).get("sections", {})
+    if "combat_assessment" in selected and "prospective_assessment" in profile.get("combat", {}):
+        result["combat_assessment"] = profile["combat"]["prospective_assessment"]
+    if adopted:
+        result["source_refs"] = list(dict.fromkeys(result["source_refs"] + [
+            claim_ref for fields in adopted["sections"].values()
+            for claim in fields.values() for claim_ref in claim["source_refs"]
+        ]))
     if "historical_combat" in selected:
         historical = profile.get("combat", {})
         result["historical_combat"] = {key: claim for key, claim in historical.items()
@@ -276,8 +313,8 @@ def local_context(root, ident, mode="full"):
     for section, fields in profile.items():
         if section in selected:
             result.setdefault("profile_evidence", {})[section] = fields
-    if ident in forms and "species_details" in selected:
-        result["species_details"] = forms[ident]["sections"]["species_details"]
+    if "species_details" in selected and "species_details" in profile:
+        result["species_details"] = profile["species_details"]
     if "social" in selected and social:
         result["social_profile"] = social
     if "relationships" in selected:
@@ -299,9 +336,18 @@ def local_context(root, ident, mode="full"):
         result["artwork"] = [art for art in art_manifest(root)["records"] if art["entity_id"] == ident]
         prompts = root / STORE / "phase-ii-prompts.json"
         drafts = read_json(prompts)["prompts"] if prompts.is_file() else {}
-        result["image_prompt"] = drafts.get(ident) or sheet.get("image_generator_prompt")
+        production = supplemental_registry(root, "phase-iv-artwork.json", "items").get(ident)
+        result["image_prompt"] = production["prompt"] if production else drafts.get(ident) or sheet.get("image_generator_prompt")
+    if "magic" in selected:
+        techniques = supplemental_registry(root, "phase-iv-techniques.json", "techniques")
+        reviewed = [row for row in techniques.values() if row["owner"] == ident]
+        if reviewed:
+            result["technique_definition_review"] = reviewed
     if mode == "design-review":
         result.update(design_review(root, ident))
+        decisions = supplemental_registry(root, "phase-iv-decisions.json", "owners")
+        if ident in decisions:
+            result["adoption_decision"] = decisions[ident]
     return result
 
 

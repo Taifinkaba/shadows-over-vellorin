@@ -187,6 +187,11 @@
         "null"
       ]
     },
+    "portrayal_reference": {"type": "string", "minLength": 1},
+    "favorite_foods": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "habits": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "strengths": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "weaknesses": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
     "context": {
       "type": [
         "string",

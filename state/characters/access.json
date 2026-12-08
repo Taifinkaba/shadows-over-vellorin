@@ -44,12 +44,14 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "caelan-ashvale": {
       "relationship_categories": [
         "family"
-      ]
+      ],
+      "social": true
     },
     "corven": {
       "social": true
@@ -60,7 +62,9 @@
     "corvin-hale": {
       "social": true
     },
-    "dagna-hearthbell": {},
+    "dagna-hearthbell": {
+      "social": true
+    },
     "dalmor": {
       "social": true
     },
@@ -126,7 +130,8 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "halden-marr": {
       "social": true
@@ -168,7 +173,8 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "lady-vespara": {
       "profession": "Masked patron",
@@ -364,7 +370,8 @@
       "social": true
     },
     "varric-dorne": {
-      "profession": "Freight proprietor"
+      "profession": "Freight proprietor",
+      "social": true
     },
     "velithra-nox": {
       "profession": "Research merchant",
@@ -392,31 +399,36 @@
       "locations": [
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true
     },
     "merrik-flintpurse": {
       "profession": "Commercial intermediary",
       "locations": [
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true
     },
     "nessa-quicktail": {
       "profession": "Transporter",
       "locations": [
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true
     },
     "derren-copperhand": {
-      "profession": "Traveling metalworker"
+      "profession": "Traveling metalworker",
+      "social": true
     },
     "harlan-wheatmere": {
       "profession": "Farmers’ representative",
       "locations": [
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true
     },
     "darron-bale": {
       "locations": [
@@ -425,7 +437,8 @@
       "region": "Greenhollow",
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
-      ]
+      ],
+      "social": true
     },
     "kivik-reedfoot": {
       "locations": [
@@ -434,7 +447,8 @@
       "region": "Greenhollow",
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
-      ]
+      ],
+      "social": true
     },
     "lethra-vale": {
       "locations": [
@@ -443,7 +457,8 @@
       "region": "Greenhollow",
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
-      ]
+      ],
+      "social": true
     },
     "brannik-stonefield": {
       "locations": [
@@ -452,7 +467,8 @@
       "region": "Greenhollow",
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
-      ]
+      ],
+      "social": true
     },
     "orren-blackreed": {
       "locations": [
@@ -461,49 +477,64 @@
       "region": "Greenhollow",
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
-      ]
+      ],
+      "social": true
     },
     "dalen-reed": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "sera-willow": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "tobin-marsh": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "elowen-briar": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "perrin-oak": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "faye-linden": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "alden-brook": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "selene-voss": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "kieran-holt": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "iris-stone": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "fenrick-ashwood": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "garran-flint": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "elara-wren": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "soren-ashford": {
-      "profession": "Academy student"
+      "profession": "Academy student",
+      "social": true
     },
     "rhavoryx": {
       "social": true,
@@ -518,6 +549,10 @@
     },
     "glaciera": {
       "species": "Glacial Wyvern"
+    },
+    "bruno-thornroot": {},
+    "harlan-wicks": {
+      "social": true
     }
   },
   "kinds": {

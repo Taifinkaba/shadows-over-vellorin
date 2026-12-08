@@ -19,19 +19,19 @@
       "gnoll": 1,
       "tortle": 1
     },
-    "pending_designs": 17,
-    "reviewed_catalog_profiles": 103,
+    "pending_designs": 0,
+    "reviewed_catalog_profiles": 105,
     "missing_by_category": {
-      "appearance": 1673,
+      "appearance": 1541,
       "identity": 806,
       "combat": 239
     },
     "conflicts": 4,
-    "complete_physical": 26,
+    "complete_physical": 29,
     "historical_combat_profiles": 16,
-    "dedicated_creature_profiles": 47,
+    "dedicated_creature_profiles": 50,
     "complete_combat": 6,
-    "social_profiles": 66,
+    "social_profiles": 128,
     "approved_artwork": 26,
     "shipped_artwork_files": 42
   },
@@ -110,6 +110,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 0,
+        "rejected": 1,
+        "deferred": 5
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -146,9 +152,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 6,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -165,12 +170,9 @@
           "sex"
         ],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": [
           "hp",
@@ -184,7 +186,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -197,8 +198,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -238,9 +245,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 6,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -259,12 +265,9 @@
           "sex"
         ],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": [
           "hp",
@@ -278,7 +281,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -293,6 +295,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 17,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -331,9 +339,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 7,
+      "structured_sections": 8,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -349,12 +356,9 @@
           "sex"
         ],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": [
           "hp",
@@ -368,7 +372,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -383,6 +386,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 17,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -420,9 +429,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 6,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -473,7 +481,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -486,8 +493,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 2,
+        "rejected": 0,
+        "deferred": 10
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -529,9 +542,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 7,
+      "structured_sections": 8,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -551,12 +563,9 @@
           "sex"
         ],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": [
           "hp",
@@ -570,7 +579,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -585,6 +593,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 4,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -618,9 +632,8 @@
         "name",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 4,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
@@ -651,14 +664,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 2,
       "artwork_count": 1,
       "approved_artwork": false,
@@ -666,6 +678,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 4,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -753,9 +771,8 @@
         "name",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -795,7 +812,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -810,6 +826,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "H",
         "approval": "pending-player-review",
@@ -1059,6 +1081,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -1118,6 +1146,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -1177,6 +1211,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -1195,9 +1235,7 @@
       ],
       "structured_identity_fields": [],
       "structured_sections": 0,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year852-day365-end-session.md",
         "archive/session-handoffs/year852-day365-user-handoff.txt",
@@ -1222,9 +1260,7 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
@@ -1239,6 +1275,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -1452,7 +1494,7 @@
         "entities/creatures/vaeltharion.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/2026-11-23-twin-sword-canon-reconciliation.md",
@@ -1471,10 +1513,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -1496,6 +1535,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -1648,6 +1693,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -1724,6 +1775,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 2,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -1793,6 +1850,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -1866,6 +1929,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -3924,6 +3993,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "B",
         "approval": "pending-player-review",
@@ -4815,9 +4890,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 4,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
@@ -4827,12 +4901,9 @@
           "sex"
         ],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -4846,23 +4917,26 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -4958,9 +5032,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
@@ -4990,7 +5063,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -4999,7 +5071,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5007,6 +5079,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -5276,10 +5354,8 @@
       "structured_identity_fields": [
         "name"
       ],
-      "structured_sections": 1,
-      "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "structured_sections": 3,
+      "prose_candidates": [],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
@@ -5308,16 +5384,14 @@
       "not_applicable": [
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5325,6 +5399,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "H",
         "approval": "pending-player-review",
@@ -5345,10 +5425,8 @@
       "structured_identity_fields": [
         "name"
       ],
-      "structured_sections": 1,
-      "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "structured_sections": 3,
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/phase2-03-government-approval.md"
       ],
@@ -5379,16 +5457,14 @@
       "not_applicable": [
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5396,6 +5472,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "H",
         "approval": "pending-player-review",
@@ -5416,10 +5498,8 @@
       "structured_identity_fields": [
         "name"
       ],
-      "structured_sections": 2,
-      "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "structured_sections": 3,
+      "prose_candidates": [],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
@@ -5448,9 +5528,7 @@
       "not_applicable": [
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
@@ -5465,6 +5543,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "H",
         "approval": "pending-player-review",
@@ -5621,9 +5705,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 7,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -5663,7 +5746,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -5672,7 +5754,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5680,6 +5762,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -5708,9 +5796,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 7,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -5748,7 +5835,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -5757,7 +5843,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5765,6 +5851,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -5793,9 +5885,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 5,
+      "structured_sections": 7,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -5835,7 +5926,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -5844,7 +5934,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5852,6 +5942,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -5879,9 +5975,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 6,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -5915,7 +6010,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -5924,7 +6018,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -5932,6 +6026,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -5959,9 +6059,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 6,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -5995,7 +6094,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -6004,7 +6102,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6012,6 +6110,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6270,9 +6374,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6309,14 +6412,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6324,6 +6426,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6350,9 +6458,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6389,14 +6496,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6404,6 +6510,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6430,9 +6542,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6469,14 +6580,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6484,6 +6594,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6510,9 +6626,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6549,14 +6664,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6564,6 +6678,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6588,9 +6708,8 @@
         "name",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6627,14 +6746,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6642,6 +6760,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -6666,9 +6790,8 @@
         "name",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -6705,14 +6828,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -6720,6 +6842,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -7022,7 +7150,7 @@
         "entities/creatures/aurelith.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year851-day160-end-session.md",
@@ -7041,10 +7169,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -7066,6 +7191,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7088,7 +7219,7 @@
         "entities/creatures/tharosyn.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year851-day160-end-session.md",
@@ -7107,10 +7238,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -7124,7 +7252,7 @@
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -7132,6 +7260,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7163,9 +7297,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -7204,7 +7337,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -7219,6 +7351,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -7433,6 +7571,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7498,6 +7642,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7561,6 +7711,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7617,6 +7773,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -7876,9 +8038,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -7910,7 +8071,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -7919,7 +8079,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -7927,6 +8087,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -7953,9 +8119,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -7987,7 +8152,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -7996,7 +8160,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8004,6 +8168,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8030,9 +8200,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8064,7 +8233,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -8073,7 +8241,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8081,6 +8249,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8108,9 +8282,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8153,7 +8326,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -8162,7 +8334,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8170,6 +8342,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8197,9 +8375,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 5,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8231,7 +8408,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -8240,7 +8416,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8248,6 +8424,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8332,7 +8514,7 @@
         "entities/creatures/rhavoryx.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year853-day145-reconciliation.md",
@@ -8351,10 +8533,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -8376,6 +8555,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -8398,7 +8583,7 @@
         "entities/creatures/sylmerath.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year853-day145-reconciliation.md",
@@ -8417,10 +8602,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -8442,6 +8624,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -8743,9 +8931,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8790,14 +8977,13 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8805,6 +8991,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8828,9 +9020,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8862,14 +9053,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8877,6 +9067,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8900,9 +9096,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -8934,14 +9129,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -8949,6 +9143,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -8972,9 +9172,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9019,14 +9218,13 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9034,6 +9232,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -9057,9 +9261,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9104,14 +9307,13 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9119,6 +9321,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -9143,9 +9351,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9177,14 +9384,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9192,6 +9398,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -9215,9 +9427,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9249,14 +9460,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9264,6 +9474,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -9287,9 +9503,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9321,14 +9536,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9336,6 +9550,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -9363,9 +9583,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -9396,7 +9615,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -9405,7 +9623,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -9413,6 +9631,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "E",
         "approval": "pending-player-review",
@@ -11441,7 +11665,7 @@
         "entities/creatures/veyrathion.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year860-day60-worldroot-equilibrium.md",
@@ -11458,10 +11682,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11477,7 +11698,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11485,6 +11706,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11507,7 +11734,7 @@
         "entities/creatures/iskalyth.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year860-day60-worldroot-equilibrium.md",
@@ -11523,10 +11750,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11542,7 +11766,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11550,6 +11774,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11572,7 +11802,7 @@
         "entities/creatures/ignivar.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "archive/session-handoffs/year857-day173-public-handoff.txt",
@@ -11587,10 +11817,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11606,7 +11833,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11614,6 +11841,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11636,7 +11869,7 @@
         "entities/creatures/somnerys.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "archive/session-handoffs/year857-day173-public-handoff.txt",
@@ -11651,10 +11884,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11670,7 +11900,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11678,6 +11908,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11700,7 +11936,7 @@
         "entities/creatures/eryndra.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/2026-11-23-twin-sword-canon-reconciliation.md",
@@ -11718,10 +11954,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11737,7 +11970,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11745,6 +11978,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11767,7 +12006,7 @@
         "entities/creatures/nerathys.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "archive/session-handoffs/year857-day173-public-handoff.txt",
@@ -11782,10 +12021,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11801,7 +12037,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11809,6 +12045,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11831,7 +12073,7 @@
         "entities/creatures/caerunth.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "archive/session-handoffs/year857-day173-public-handoff.txt",
@@ -11846,10 +12088,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11865,7 +12104,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11873,6 +12112,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11895,7 +12140,7 @@
         "entities/creatures/thundrakar.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year857-day173-sovereign-confluence.md",
@@ -11911,10 +12156,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11930,7 +12172,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -11938,6 +12180,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -11960,7 +12208,7 @@
         "entities/creatures/terragorn.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year857-day173-sovereign-confluence.md",
@@ -11976,10 +12224,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -11995,7 +12240,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12003,6 +12248,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12025,7 +12276,7 @@
         "entities/creatures/vaeloria.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year857-day173-sovereign-confluence.md",
@@ -12041,10 +12292,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12060,7 +12308,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12068,6 +12316,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12090,7 +12344,7 @@
         "entities/creatures/nocthyr.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year857-day173-sovereign-confluence.md",
@@ -12106,10 +12360,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12125,7 +12376,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12133,6 +12384,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12222,7 +12479,7 @@
         "entities/creatures/aevythera.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12238,10 +12495,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12255,7 +12509,7 @@
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12263,6 +12517,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12285,7 +12545,7 @@
         "entities/creatures/vaelastrion.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12301,10 +12561,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12320,7 +12577,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12328,6 +12585,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12350,7 +12613,7 @@
         "entities/creatures/elarathys.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "archive/session-handoffs/year859-day74-player-handoff.txt",
@@ -12364,10 +12627,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12383,7 +12643,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12391,6 +12651,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12413,7 +12679,7 @@
         "entities/creatures/nihilvar.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12428,10 +12694,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12447,7 +12710,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12455,6 +12718,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12477,7 +12746,7 @@
         "entities/creatures/arcanthys.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12492,10 +12761,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12511,7 +12777,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12519,6 +12785,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12541,7 +12813,7 @@
         "entities/creatures/elyndraveth.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12556,10 +12828,7 @@
         ],
         "appearance": [
           "eyes",
-          "length",
-          "scales",
-          "weight",
-          "wingspan"
+          "scales"
         ],
         "combat": []
       },
@@ -12575,7 +12844,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -12583,6 +12852,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 7
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12651,6 +12926,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -12714,6 +12995,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -13524,9 +13811,7 @@
       ],
       "structured_identity_fields": [],
       "structured_sections": 0,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year860-day60-worldroot-equilibrium.md",
         "archive/session-handoffs/year860-day60-player-handoff.txt"
@@ -13548,9 +13833,7 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
@@ -13565,6 +13848,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -13583,9 +13872,7 @@
       ],
       "structured_identity_fields": [],
       "structured_sections": 0,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year860-day60-worldroot-equilibrium.md",
         "archive/session-handoffs/year860-day60-player-handoff.txt"
@@ -13607,9 +13894,7 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [
@@ -13624,6 +13909,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -13954,6 +14245,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -14021,6 +14318,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -14087,6 +14390,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 0,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 8
+      },
       "phase_iii_review": {
         "batch": "C",
         "approval": "pending-player-review",
@@ -14141,6 +14450,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -15393,6 +15708,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 20,
+        "revised": 1,
+        "rejected": 2,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -15462,6 +15783,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 21,
+        "revised": 1,
+        "rejected": 1,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -15526,6 +15853,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 20,
+        "revised": 1,
+        "rejected": 2,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -15595,6 +15928,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 21,
+        "revised": 1,
+        "rejected": 2,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -15665,6 +16004,12 @@
       "complete_combat": true,
       "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 20,
+        "revised": 1,
+        "rejected": 2,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -15691,9 +16036,8 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -15710,9 +16054,7 @@
           "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -15726,14 +16068,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -15741,6 +16082,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 15,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -15775,9 +16122,8 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -15802,7 +16148,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -15811,7 +16156,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -15819,6 +16164,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "D",
         "approval": "pending-player-review",
@@ -16179,9 +16530,8 @@
         "name",
         "rank"
       ],
-      "structured_sections": 2,
+      "structured_sections": 4,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -16216,7 +16566,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -16230,7 +16579,7 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -16238,6 +16587,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "D",
         "approval": "pending-player-review",
@@ -16741,9 +17096,8 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -16757,12 +17111,8 @@
           "role"
         ],
         "appearance": [
-          "build",
           "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": [
           "defense",
@@ -16783,7 +17133,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -16796,8 +17145,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -16899,9 +17254,8 @@
         "sex",
         "age"
       ],
-      "structured_sections": 2,
+      "structured_sections": 4,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -16913,14 +17267,7 @@
         "identity": [
           "role"
         ],
-        "appearance": [
-          "build",
-          "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
-        ],
+        "appearance": [],
         "combat": [
           "defense",
           "equipped_defense",
@@ -16940,7 +17287,6 @@
       ],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -16949,14 +17295,20 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
-      "complete_physical": false,
+      "complete_physical": true,
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 19,
+        "revised": 5,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "D",
         "approval": "pending-player-review",
@@ -18427,6 +18779,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -20666,9 +21024,8 @@
         "sex",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -20702,14 +21059,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -20717,6 +21073,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -20877,9 +21239,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -20909,14 +21270,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -20924,6 +21284,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -20949,9 +21315,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -20981,7 +21346,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -20996,6 +21360,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -21020,9 +21390,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -21052,14 +21421,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -21067,6 +21435,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -21092,9 +21466,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -21126,7 +21499,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -21139,8 +21511,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 6,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -21165,9 +21543,8 @@
         "age",
         "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -21197,14 +21574,13 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -21212,6 +21588,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 5,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -22908,9 +23290,7 @@
       "conflicts": [],
       "missing": {
         "identity": [],
-        "appearance": [
-          "muzzle"
-        ],
+        "appearance": [],
         "combat": [
           "defense",
           "hp",
@@ -22935,10 +23315,16 @@
       "relationship_record_count": 1,
       "artwork_count": 0,
       "approved_artwork": false,
-      "complete_physical": false,
+      "complete_physical": true,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 23,
+        "revised": 3,
+        "rejected": 2,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -23008,8 +23394,14 @@
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 24,
+        "revised": 2,
+        "rejected": 1,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -23082,8 +23474,14 @@
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 24,
+        "revised": 2,
+        "rejected": 1,
+        "deferred": 2
+      },
       "phase_iii_review": {
         "batch": "A",
         "approval": "pending-player-review",
@@ -23163,6 +23561,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 9,
+        "revised": 1,
+        "rejected": 1,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "D",
         "approval": "pending-player-review",
@@ -23204,8 +23608,7 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "limb_structure",
-          "shell_condition"
+          "limb_structure"
         ],
         "combat": []
       },
@@ -23244,8 +23647,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 8,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "D",
         "approval": "pending-player-review",
@@ -23436,8 +23845,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 14,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -23503,8 +23918,14 @@
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 14,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -23572,8 +23993,14 @@
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Review provenance before promoting references.",
+      "phase_iv_adoption": {
+        "adopted": 14,
+        "revised": 1,
+        "rejected": 1,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -23607,7 +24034,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23620,12 +24047,8 @@
           "role"
         ],
         "appearance": [
-          "build",
           "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -23657,7 +24080,7 @@
       ],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -23665,6 +24088,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 4,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -23700,7 +24129,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23713,12 +24142,7 @@
           "role"
         ],
         "appearance": [
-          "build",
-          "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "eyes"
         ],
         "combat": []
       },
@@ -23750,7 +24174,7 @@
       ],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -23758,6 +24182,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 20,
+        "revised": 6,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -23793,7 +24223,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23806,12 +24236,7 @@
           "role"
         ],
         "appearance": [
-          "build",
-          "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "build"
         ],
         "combat": []
       },
@@ -23843,7 +24268,7 @@
       ],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -23851,6 +24276,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 19,
+        "revised": 5,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -23886,7 +24317,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 1,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23899,12 +24330,7 @@
           "role"
         ],
         "appearance": [
-          "build",
-          "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "eyes"
         ],
         "combat": []
       },
@@ -23936,7 +24362,7 @@
       ],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
@@ -23944,6 +24370,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 19,
+        "revised": 5,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -23979,7 +24411,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23991,11 +24423,7 @@
         "identity": [
           "role"
         ],
-        "appearance": [
-          "eyes",
-          "hair",
-          "skin"
-        ],
+        "appearance": [],
         "combat": []
       },
       "intentional_unknowns": [
@@ -24026,14 +24454,20 @@
       ],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
-      "complete_physical": false,
+      "complete_physical": true,
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 17,
+        "revised": 5,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24068,7 +24502,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -24079,12 +24513,9 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -24110,8 +24541,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -24148,7 +24585,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -24159,12 +24596,8 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "build",
           "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -24190,8 +24623,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -24228,7 +24667,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -24242,9 +24681,7 @@
           "build",
           "eyes",
           "fur",
-          "height",
-          "tail",
-          "weight"
+          "tail"
         ],
         "combat": []
       },
@@ -24270,8 +24707,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 12,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -24368,7 +24811,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -24379,12 +24822,8 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "build",
           "eyes",
-          "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -24410,8 +24849,14 @@
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 18,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",
@@ -24459,7 +24904,6 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "build",
           "eyes",
           "skin"
         ],
@@ -24501,6 +24945,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 14,
+        "revised": 2,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24588,6 +25038,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24673,6 +25129,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24758,6 +25220,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24843,6 +25311,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 13,
+        "revised": 1,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24926,6 +25400,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 1,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "F",
         "approval": "pending-player-review",
@@ -24980,6 +25460,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25037,6 +25523,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25079,9 +25571,7 @@
       "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -25091,6 +25581,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25143,6 +25639,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25197,6 +25699,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25249,6 +25757,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25301,6 +25815,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25353,6 +25873,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25587,6 +26113,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25641,6 +26173,12 @@
       "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 1,
+        "revised": 0,
+        "rejected": 0,
+        "deferred": 1
+      },
       "phase_iii_review": {
         "batch": "I",
         "approval": "pending-player-review",
@@ -25665,7 +26203,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 2,
+      "structured_sections": 3,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -25676,7 +26214,6 @@
         "appearance": [
           "build",
           "eyes",
-          "hair",
           "skin"
         ],
         "combat": []
@@ -25697,14 +26234,20 @@
       "historical_combat_fields": [],
       "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
-      "pending_design": true,
+      "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iv_adoption": {
+        "adopted": 16,
+        "revised": 3,
+        "rejected": 0,
+        "deferred": 0
+      },
       "phase_iii_review": {
         "batch": "G",
         "approval": "pending-player-review",

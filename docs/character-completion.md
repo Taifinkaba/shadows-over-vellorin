@@ -1,5 +1,7 @@
 # VLCS Phase III character design and completion
 
+See [Phase IV canon adoption](character-canon-adoption.md) for subsequent field-level rulings.
+
 The Phase III handoff authorizes prospective design work. The reviewed player directory reflects recovered evidence, including Theron's measurements, named DSI subjects, historical readings and creature form references. Proposed attire, measurement estimates, personal preferences, professional skills and techniques remain in the review packets. Campaign time remains at **Year 862 Day 117, 21:00, Hollow Exchange, Caelthorne. Session ENDED.**
 
 ## Review and approval

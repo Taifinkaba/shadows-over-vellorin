@@ -1,3 +1,7 @@
+# VLCS Phase IV canon adoption
+
+Adopts compatible physical, NPC portrayal, professional and combat reference designs. Reviews proposed techniques, artwork and the remaining indexed population. [Adoption chronicle](/changes/chronicles/vlcs-canon-adoption.md).
+
 # VLCS Phase III character design and completion
 
 Recovers source-supported character, academy and creature details. Adds character, dragon, personality, profession and artwork proposals for player review. [Completion report](/docs/character-completion.md).

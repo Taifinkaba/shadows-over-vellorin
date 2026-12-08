@@ -21,6 +21,11 @@ try {
   await page.locator("#people-detail summary").filter({hasText:"Combat"}).click();
   assert.equal(await page.locator("#people-detail details[open]").count(),2);
   assert.equal(await page.locator("#people-detail meter").count(),2);
+  await page.getByRole("button",{name:"Rhovan Ashfang",exact:true}).click();
+  await page.getByText("Visual attire",{exact:true}).click();
+  assert.match(await page.locator("#people-detail details[open]").textContent(), /travel cloak/);
+  await page.getByText("Combat assessment",{exact:true}).click();
+  assert.match(await page.locator("#people-detail details[open]").filter({hasText:"Combat assessment"}).textContent(), /aggregate contribution/i);
   await page.getByRole("button",{name:"Height comparison"}).click();
   assert.ok(await page.locator(".comparison").count()>=5);
   await page.getByRole("button",{name:"Relationship graph"}).click();
@@ -49,7 +54,7 @@ try {
   await page.setViewportSize({width:390,height:844});
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
   const payload=await (await page.request.get(base+"/api/people")).text();
-  assert.doesNotMatch(payload,/theron-ashvale|historical-blackscale|underbust|pending-veyla-thornroot|Cinder Trace|pending-player-review/);
+  assert.doesNotMatch(payload,/theron-ashvale|historical-blackscale|underbust|pending-veyla-thornroot|Cinder Trace|pending-player-review|person_form_reference/);
   assert.equal((await page.request.get(base+"/people-art/player-cards-theron-ashvale")).status(),404);
   assert.equal((await page.request.get(base+"/people-art/pending-veyla-thornroot")).status(),404);
   console.log("People directory desktop, mobile, artwork and disclosure checks passed");
