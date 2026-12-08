@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "indexed_characters": 285,
+  "sealed_skipped": 0,
+  "coverage": {
+    "skin_tone": {
+      "documented": 185,
+      "unknown": 100
+    },
+    "hair_texture": {
+      "documented": 1,
+      "unknown": 284
+    },
+    "facial_description": {
+      "documented": 11,
+      "unknown": 274
+    },
+    "body_shape": {
+      "documented": 219,
+      "unknown": 66
+    },
+    "height": {
+      "documented": 227,
+      "unknown": 58
+    },
+    "weight": {
+      "documented": 223,
+      "unknown": 62
+    },
+    "ancestral_background": {
+      "documented": 0,
+      "unknown": 285
+    },
+    "cultural_background": {
+      "documented": 0,
+      "unknown": 285
+    },
+    "religious_observance": {
+      "documented": 0,
+      "unknown": 285
+    },
+    "named_language": {
+      "documented": 0,
+      "unknown": 285
+    },
+    "clothing": {
+      "documented": 209,
+      "unknown": 76
+    },
+    "personality": {
+      "documented": 44,
+      "unknown": 241
+    },
+    "species": {
+      "documented": 235,
+      "unknown": 50
+    },
+    "region": {
+      "documented": 23,
+      "unknown": 262
+    },
+    "profession": {
+      "documented": 220,
+      "unknown": 65
+    },
+    "age": {
+      "documented": 235,
+      "unknown": 50
+    },
+    "approved_artwork": {
+      "documented": 198,
+      "unknown": 87
+    }
+  },
+  "measurement_variation": {
+    "height": {
+      "unit": "in",
+      "numeric_count": 227,
+      "unique_values": 37,
+      "min": 38.0,
+      "max": 93.0
+    },
+    "weight": {
+      "unit": "lb",
+      "numeric_count": 223,
+      "unique_values": 110,
+      "min": 48.0,
+      "max": 412.0
+    }
+  },
+  "species_groups": {
+    "human": 110,
+    "dwarf": 22,
+    "elf": 16,
+    "half-elf": 14,
+    "orc": 6,
+    "tiefling": 6,
+    "halfling": 5,
+    "aetherborn": 5,
+    "half-orc": 5,
+    "sea elf": 4,
+    "high elf": 4,
+    "tabaxi": 4,
+    "firbolg": 3,
+    "goblin": 3,
+    "wood elf": 2,
+    "triton": 2,
+    "primordial celestial": 2,
+    "dryad": 2,
+    "minotaur": 2,
+    "gnome": 2,
+    "lizardfolk": 2,
+    "dark elf": 2,
+    "time spirit": 1,
+    "bronze-and-stone construct": 1,
+    "celestial construct": 1,
+    "celestial sentinel": 1,
+    "boundary sentinel": 1,
+    "satyr": 1,
+    "kitsune": 1,
+    "djinni": 1,
+    "gynosphinx": 1,
+    "dragonborn": 1,
+    "gnoll": 1,
+    "tortle": 1
+  },
+  "human_reference": {
+    "owners": 110,
+    "skin_tone_documented": 91,
+    "distinct_skin_tone_labels": 52,
+    "hair_texture_documented": 0,
+    "body_shape_documented": 101,
+    "ancestral_background_documented": 0
+  },
+  "profession_distinct_labels": 202,
+  "age_bands": {
+    "18–34": 56,
+    "35–64": 141,
+    "under-18": 4,
+    "65-plus": 34
+  },
+  "pattern_signals": {
+    "skin_tone": {
+      "olive skin": 9,
+      "warm brown skin": 8,
+      "brown skin": 7,
+      "deep brown skin": 7,
+      "light brown skin": 7,
+      "light olive skin": 6,
+      "medium brown skin": 6,
+      "tan skin": 5,
+      "copper-brown skin": 4,
+      "olive": 4,
+      "tawny skin": 4,
+      "warm beige skin": 4
+    },
+    "hair_texture": {},
+    "body_shape": {
+      "slender": 14,
+      "rounded": 8,
+      "stocky": 8,
+      "compact": 7,
+      "deep-chested": 7,
+      "lean": 7,
+      "apple-shaped": 5,
+      "lanky": 5,
+      "heavyset": 4,
+      "rectangular": 4,
+      "sturdy": 4,
+      "tall rectangular": 4
+    },
+    "clothing": {},
+    "personality": {
+      "observant": 3,
+      "patient": 3,
+      "protective": 3
+    },
+    "region": {
+      "greenhollow": 12,
+      "caelthorne": 11
+    }
+  },
+  "naming_audit": {
+    "source_ref": "state/naming/frequency-audit.json",
+    "similar_name_pairs": 16
+  }
+}

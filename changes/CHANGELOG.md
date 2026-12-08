@@ -349,3 +349,7 @@ Added the shared event reference schema, a historical checkpoint reference, priv
 ## Living World Expansion 02
 
 Added a derived Naming and Identity Registry, collision and frequency audit, naming resources and session lookup. Existing entity IDs, identities, historical spelling, kinship and public persona boundaries are preserved. See [naming conventions](../docs/naming-conventions.md). The campaign remains ended at Year 862, Day 117, 21:00 at Hollow Exchange, Caelthorne.
+
+## Living World Expansion 03
+
+Added the cultural reference registry, wardrobe references, evidence-gated character and regional retrieval, and a reproducible casting audit. See the [Living Culture System](../docs/cultural-system.md). Regional design studies remain prospective. No character, artwork, holdings, relationship, event, map or campaign checkpoint changed.

@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "cultures": [
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": null,
+      "hospitality": null,
+      "clothing_traditions": null,
+      "cuisine": null,
+      "music": null,
+      "dance": null,
+      "architecture": null,
+      "craftsmanship": [
+        "Reference river transport and commerce only where the underlying settlement records support them."
+      ],
+      "educational_traditions": null,
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "river-trade-reference",
+      "cultural_name": "Rivermere river-trade reference",
+      "associated_regions": [
+        "rivermere-league"
+      ],
+      "verification_status": "supported-reference",
+      "visibility": "reviewed-reference",
+      "source_refs": [
+        "entities/locations/rivermere.md"
+      ]
+    },
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": null,
+      "hospitality": null,
+      "clothing_traditions": null,
+      "cuisine": null,
+      "music": null,
+      "dance": null,
+      "architecture": null,
+      "craftsmanship": null,
+      "educational_traditions": [
+        "The Grand Transit City and Institute are associated with Aetherion. Educational practices are unspecified."
+      ],
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "aetherion-educational-reference",
+      "cultural_name": "Aetherion institute and transit reference",
+      "associated_regions": [
+        "aetherion"
+      ],
+      "verification_status": "supported-reference",
+      "visibility": "reviewed-reference",
+      "source_refs": [
+        "entities/locations/aetherion.md"
+      ]
+    },
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": [
+        "Consider mending practices shaped by household labor and available materials. Individual households choose their own practices."
+      ],
+      "hospitality": null,
+      "clothing_traditions": [
+        "Compare replaceable cuffs, woven ties, protective aprons and durable close-cut sleeves in different trades."
+      ],
+      "cuisine": null,
+      "music": null,
+      "dance": null,
+      "architecture": null,
+      "craftsmanship": [
+        "Prospective exchange of spinning, metalwork, clay work and wood joinery patterns through visiting artisans."
+      ],
+      "educational_traditions": null,
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "interregional-workshop-study",
+      "cultural_name": "Interregional workshop exchange study",
+      "associated_regions": [
+        "caelthorne",
+        "ironhollow-holds",
+        "valedorn"
+      ],
+      "verification_status": "prospective-design",
+      "visibility": "design-only",
+      "source_refs": [
+        "entities/locations/caelthorne.md",
+        "entities/locations/ironhollow-hold.md",
+        "entities/locations/valedorn.md"
+      ]
+    },
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": null,
+      "hospitality": [
+        "Consider guest seating and shared meals at markets, with participation and individual boundaries respected."
+      ],
+      "clothing_traditions": null,
+      "cuisine": [
+        "Explore preserved food, cooking vessels and household variants subject to ecology and supply evidence."
+      ],
+      "music": [
+        "Explore distinct instrumental accompaniment and storytelling practices without assigning a repertoire to individuals."
+      ],
+      "dance": null,
+      "architecture": null,
+      "craftsmanship": null,
+      "educational_traditions": null,
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "river-market-study",
+      "cultural_name": "River and coastal market exchange study",
+      "associated_regions": [
+        "caelthorne",
+        "rivermere-league",
+        "tiravel",
+        "velshore"
+      ],
+      "verification_status": "prospective-design",
+      "visibility": "design-only",
+      "source_refs": [
+        "entities/locations/caelthorne.md",
+        "entities/locations/rivermere.md",
+        "entities/locations/tiravel.md",
+        "entities/locations/velshore.md"
+      ]
+    },
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": null,
+      "hospitality": null,
+      "clothing_traditions": [
+        "Compare layering, overlapping closures and dry footwear without assigning universal wardrobes."
+      ],
+      "cuisine": null,
+      "music": null,
+      "dance": null,
+      "architecture": [
+        "Compare windbreaks, entry vestibules and replaceable roof layers as options, with local construction subject to evidence."
+      ],
+      "craftsmanship": null,
+      "educational_traditions": null,
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "winter-housing-study",
+      "cultural_name": "Cold-weather settlement workshop study",
+      "associated_regions": [
+        "frostmarch",
+        "northern-marches"
+      ],
+      "verification_status": "prospective-design",
+      "visibility": "design-only",
+      "source_refs": [
+        "entities/locations/frostmarch.md",
+        "entities/locations/northern-marches.md"
+      ]
+    },
+    {
+      "historical_origin": null,
+      "ancestral_backgrounds": null,
+      "migration_history": null,
+      "naming_conventions": null,
+      "languages": null,
+      "social_customs": null,
+      "household_traditions": null,
+      "hospitality": null,
+      "clothing_traditions": null,
+      "cuisine": null,
+      "music": null,
+      "dance": null,
+      "architecture": [
+        "Explore repairable wood joinery and sheltered preparation areas for appropriate woodland sites."
+      ],
+      "craftsmanship": [
+        "Compare weaving and botanical preparation as optional reference practices rather than community obligations."
+      ],
+      "educational_traditions": null,
+      "festivals": null,
+      "religious_references": null,
+      "marriage_customs": null,
+      "funeral_customs": null,
+      "regional_variations": null,
+      "relationships_with_other_cultures": null,
+      "culture_id": "woodland-household-study",
+      "cultural_name": "Woodland household reference study",
+      "associated_regions": [
+        "elyndor",
+        "worldroot"
+      ],
+      "verification_status": "prospective-design",
+      "visibility": "design-only",
+      "source_refs": [
+        "entities/locations/elyndor.md",
+        "entities/locations/worldroot.md"
+      ]
+    }
+  ],
+  "regions": {
+    "caelthorne": {
+      "region_id": "caelthorne",
+      "geographic_ref": "entities/locations/caelthorne.md",
+      "naming_region_ref": "caelthorne",
+      "observations": [
+        {
+          "text": "Crown administrative center with magistrates, watch and archives.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/caelthorne.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Trade, education and Guild activity offer contexts for future urban character designs. No migration or demographic history is certified."
+      ],
+      "environmental_clothing_design": "Use occupational layers and practical city travel wear as design options.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "interregional-workshop-study",
+        "river-market-study"
+      ]
+    },
+    "valedorn": {
+      "region_id": "valedorn",
+      "geographic_ref": "entities/locations/valedorn.md",
+      "naming_region_ref": "valedorn",
+      "observations": [
+        {
+          "text": "Approved geography describes a hereditary monarchy, cultivated river valleys and wooded uplands.",
+          "verification_status": "approved-geography",
+          "source_refs": [
+            "entities/locations/valedorn.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Develop urban and rural references independently. Noble-house and agricultural traditions need particular evidence."
+      ],
+      "environmental_clothing_design": "Consider rain and seasonal agricultural work in prospective clothing.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "interregional-workshop-study"
+      ]
+    },
+    "rivermere-league": {
+      "region_id": "rivermere-league",
+      "geographic_ref": "entities/locations/rivermere-league.md",
+      "naming_region_ref": "rivermere-league",
+      "observations": [
+        {
+          "text": "Approved geography describes a federation of river merchant towns. Rivermere is a distinct named river-trade settlement.",
+          "verification_status": "approved-geography",
+          "source_refs": [
+            "entities/locations/rivermere-league.md",
+            "entities/locations/rivermere.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Explore river transport, commerce and exchange with independent household traditions."
+      ],
+      "environmental_clothing_design": "Consider wet-weather layers where warranted.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "river-trade-reference",
+        "river-market-study"
+      ]
+    },
+    "ironhollow-holds": {
+      "region_id": "ironhollow-holds",
+      "geographic_ref": "entities/locations/ironhollow-holds.md",
+      "naming_region_ref": "ironhollow-holds",
+      "observations": [
+        {
+          "text": "Approved geography describes a cool mountainous confederation, distinct from the confirmed Ironhollow Hold settlement.",
+          "verification_status": "approved-geography",
+          "source_refs": [
+            "entities/locations/ironhollow-holds.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Explore varied workshop and residential references. The archived mining/smithing description has its original qualification."
+      ],
+      "environmental_clothing_design": "Workwear and pass-weather layering are prospective references.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "interregional-workshop-study"
+      ]
+    },
+    "elyndor": {
+      "region_id": "elyndor",
+      "geographic_ref": "entities/locations/elyndor.md",
+      "naming_region_ref": "elyndor",
+      "observations": [
+        {
+          "text": "Approved geography describes a woodland realm and temperate woodland.",
+          "verification_status": "approved-geography",
+          "source_refs": [
+            "entities/locations/elyndor.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Consider household and regional variation without assigning common lineage or universal spiritual practices."
+      ],
+      "environmental_clothing_design": "Consider damp woodland travel and workshop requirements.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "woodland-household-study"
+      ]
+    },
+    "frostmarch": {
+      "region_id": "frostmarch",
+      "geographic_ref": "entities/locations/frostmarch.md",
+      "naming_region_ref": "frostmarch",
+      "observations": [
+        {
+          "text": "Approved geography describes cold frontier uplands. Frostmarch is distinct from the Northern Marches.",
+          "verification_status": "approved-geography",
+          "source_refs": [
+            "entities/locations/frostmarch.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Develop settlement traditions without inventing an origin, population share or migration."
+      ],
+      "environmental_clothing_design": "Winter layering, weatherproof outer layers and dry footwear are design options.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "winter-housing-study"
+      ]
+    },
+    "northern-marches": {
+      "region_id": "northern-marches",
+      "geographic_ref": "entities/locations/northern-marches.md",
+      "naming_region_ref": "northern-marches",
+      "observations": [
+        {
+          "text": "The Northern Marches is a named region containing Brackenford. Its wider boundaries remain uncertain.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/northern-marches.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Develop prospective settlement studies without assuming a single frontier culture."
+      ],
+      "environmental_clothing_design": "Local climate and occupation need independent evidence.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "winter-housing-study"
+      ]
+    },
+    "worldroot": {
+      "region_id": "worldroot",
+      "geographic_ref": "entities/locations/worldroot.md",
+      "naming_region_ref": "worldroot",
+      "observations": [
+        {
+          "text": "Worldroot references preserve individual histories, forms and independent responsibilities for the established friendly True Dragons.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/worldroot.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Keep independent communities and individual references distinct. Woodland design studies establish no new local culture."
+      ],
+      "environmental_clothing_design": "Use species- and context-specific attire only where the individual authority supports it.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "woodland-household-study"
+      ]
+    },
+    "aetherion": {
+      "region_id": "aetherion",
+      "geographic_ref": "entities/locations/aetherion.md",
+      "naming_region_ref": "aetherion",
+      "observations": [
+        {
+          "text": "The Grand Transit City and Aetherion Institute are associated with Aetherion.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/aetherion.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Develop civic and educational reference proposals independently from population history."
+      ],
+      "environmental_clothing_design": "Use each individual and occupation reference before choosing clothing.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "aetherion-educational-reference"
+      ]
+    },
+    "velshore": {
+      "region_id": "velshore",
+      "geographic_ref": "entities/locations/velshore.md",
+      "naming_region_ref": "velshore",
+      "observations": [
+        {
+          "text": "Velshore is a played Nareth contact location.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/velshore.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Coastal trade study is prospective; population, customary attire and diet remain undetermined."
+      ],
+      "environmental_clothing_design": "Weather-resistant workwear can be a prospective coastal reference.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "river-market-study"
+      ]
+    },
+    "tiravel": {
+      "region_id": "tiravel",
+      "geographic_ref": "entities/locations/tiravel.md",
+      "naming_region_ref": "tiravel",
+      "observations": [
+        {
+          "text": "Tiravel is a visited island territory with established maritime commerce.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/locations/tiravel.md"
+          ]
+        }
+      ],
+      "design_questions": [
+        "Household background and cuisine require independent sources."
+      ],
+      "environmental_clothing_design": "Consider occupation and weather rather than assuming identical seafaring apparel.",
+      "population_description": null,
+      "migration_history": null,
+      "language_refs": [],
+      "culture_refs": [
+        "river-market-study"
+      ]
+    }
+  },
+  "domains": {
+    "language_references": {
+      "mode": "framework",
+      "entries": [],
+      "fields": [
+        "language_id",
+        "name",
+        "regional_refs",
+        "ancestral_refs",
+        "trade_role",
+        "historical_use",
+        "dialects",
+        "writing_system",
+        "registers",
+        "professional_terms",
+        "regional_expressions",
+        "translation_requirements",
+        "source_refs"
+      ],
+      "unknowns": [
+        "A spoken or translated passage alone does not establish named languages or an individual’s fluency or literacy."
+      ]
+    },
+    "clothing": {
+      "mode": "framework",
+      "categories": [
+        "everyday",
+        "occupational",
+        "travel",
+        "combat",
+        "casual",
+        "formal",
+        "religious",
+        "ceremonial",
+        "festival",
+        "seasonal",
+        "sleep",
+        "swimming",
+        "wedding",
+        "accessory",
+        "jewelry",
+        "headwear",
+        "footwear",
+        "grooming"
+      ],
+      "designs": [
+        {
+          "name": "Layer and fastening reference",
+          "status": "prospective-design",
+          "description": "Compare climate, work, personal taste and affordability before selecting materials or garments."
+        }
+      ]
+    },
+    "cuisine": {
+      "mode": "framework",
+      "facets": [
+        "staples",
+        "ingredients",
+        "cooking",
+        "preservation",
+        "household",
+        "street",
+        "festival",
+        "ceremonial",
+        "beverages",
+        "hospitality",
+        "diets",
+        "observance",
+        "seasonality",
+        "agriculture",
+        "trade"
+      ],
+      "references": [
+        {
+          "text": "Botanical records can support ingredient research. Presence in a collection does not establish edibility, cuisine or market availability.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/mechanics/traveling-botanical-collection.md"
+          ]
+        }
+      ]
+    },
+    "arts": {
+      "mode": "framework",
+      "facets": [
+        "instruments",
+        "folk-song",
+        "storytelling",
+        "dance",
+        "observance",
+        "ceremony",
+        "tavern",
+        "performance",
+        "poetry",
+        "theater",
+        "painting",
+        "sculpture",
+        "textiles",
+        "decorative-craft"
+      ],
+      "references": [
+        {
+          "text": "The individual bard repertoire remains in its existing registry.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/mechanics/duskiel-music-registry.md"
+          ]
+        },
+        {
+          "text": "Existing instrument-making designs provide a reference for workshop craft.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/mechanics/copperwheel-musical-instruments.md"
+          ]
+        }
+      ]
+    },
+    "architecture": {
+      "mode": "framework",
+      "facets": [
+        "homes",
+        "rural",
+        "urban",
+        "market",
+        "tavern",
+        "guild",
+        "workshop",
+        "religious",
+        "square",
+        "garden",
+        "civic",
+        "estate",
+        "defensive",
+        "furnishings",
+        "materials",
+        "climate",
+        "decoration"
+      ]
+    },
+    "customs": {
+      "mode": "framework",
+      "facets": [
+        "greetings",
+        "titles",
+        "hospitality",
+        "gifts",
+        "friendship",
+        "courtship",
+        "marriage",
+        "household",
+        "child-rearing",
+        "elder-care",
+        "inheritance",
+        "adulthood",
+        "funerals",
+        "remembrance",
+        "etiquette",
+        "boundaries",
+        "celebrations"
+      ],
+      "guidance": "Consult established directional relationship preferences and documented events; personal choices override suggested customs."
+    },
+    "observance": {
+      "mode": "framework",
+      "states": [
+        "established",
+        "none",
+        "unknown"
+      ],
+      "facets": [
+        "affiliation",
+        "beliefs",
+        "participation",
+        "prayer",
+        "meditation",
+        "attire",
+        "diets",
+        "holy-days",
+        "household-ritual",
+        "doubts",
+        "lapsed",
+        "multiple-traditions",
+        "agnosticism",
+        "atheism"
+      ]
+    },
+    "festivals": {
+      "mode": "framework",
+      "facets": [
+        "seasonal",
+        "harvest",
+        "historical",
+        "music",
+        "trade",
+        "family",
+        "adulthood",
+        "religious",
+        "memorial",
+        "sporting",
+        "community"
+      ],
+      "references": [
+        {
+          "text": "The Year 860 festival was recorded for Days 361–365, including theatre and exhibitions. Historical reference only.",
+          "verification_status": "supported-reference",
+          "source_refs": [
+            "entities/mechanics/grand-festival-of-dragons-year860.md"
+          ]
+        }
+      ]
+    },
+    "craftsmanship": {
+      "mode": "framework",
+      "facets": [
+        "smithing",
+        "woodworking",
+        "pottery",
+        "textiles",
+        "embroidery",
+        "jewelry",
+        "leather",
+        "glass",
+        "stone",
+        "food",
+        "shipbuilding",
+        "instruments",
+        "decorative",
+        "botany",
+        "magical-craft"
+      ]
+    },
+    "inspiration_studies": {
+      "mode": "framework",
+      "studies": [
+        {
+          "naming_pack_ref": "west-african-sahelian",
+          "focus": "Textile workshops",
+          "design_prompt": "Explore narrow woven panels and independently chosen work and formal clothing.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "east-african",
+          "focus": "Urban craft and written registers",
+          "design_prompt": "Explore market and study settings with parallel formal and informal speech conventions.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "southern-african",
+          "focus": "Household arts",
+          "design_prompt": "Consider beadwork, portable woven containers and distinctly individual uses of decoration.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "north-african-amazigh",
+          "focus": "Climate-adapted architecture",
+          "design_prompt": "Compare shaded thresholds, repairable earthen surfaces and practical sun coverings.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "middle-eastern",
+          "focus": "Domestic courtyards and trade",
+          "design_prompt": "Explore shaded domestic workspaces, varied hospitality choices and market textiles.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "south-asian",
+          "focus": "Textiles and specialist labor",
+          "design_prompt": "Compare dyed and woven cloth, draped and tailored garments, and distinctive professional contexts.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "east-asian",
+          "focus": "Workshop materials",
+          "design_prompt": "Explore lacquer, jointed woodwork and differentiated formal and occupational clothing.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "southeast-asian",
+          "focus": "Waterfront craft",
+          "design_prompt": "Compare raised entrances, open workspaces and textiles suited to local humidity.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "central-asian",
+          "focus": "Mobile craft and settled merchants",
+          "design_prompt": "Consider portable textile furniture and permanent workshop traditions within one setting.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "pacific-island",
+          "focus": "Coastal construction",
+          "design_prompt": "Explore woven architectural panels, toolmaking and individual maritime skills without assigning them to every resident.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "mesoamerican",
+          "focus": "Marketplace geometry",
+          "design_prompt": "Explore market stalls, pottery and public gathering spaces without importing a specific historical empire or faith.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "andean",
+          "focus": "Upland textiles and food storage",
+          "design_prompt": "Compare layered clothing, patterned belts and terrain-specific preparation and storage options.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "indigenous-american",
+          "focus": "Language-specific material research",
+          "design_prompt": "Choose a specific community source and avoid combining ceremonial traditions or presenting them as generic.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "mediterranean",
+          "focus": "House plans and food preparation",
+          "design_prompt": "Consider courtyards, baking, vessel forms and differences between city and rural households.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "mixed",
+          "focus": "Documented exchange",
+          "design_prompt": "Consider individually chosen inheritances and practices once origin or exchange is evidenced; keep those choices distinct.",
+          "verification_status": "prospective-design"
+        },
+        {
+          "naming_pack_ref": "vellorin-original",
+          "focus": "Independent setting invention",
+          "design_prompt": "Develop new original material and artistic references as proposals with no presumed ancestral or species attachment.",
+          "verification_status": "prospective-design"
+        }
+      ]
+    }
+  }
+}

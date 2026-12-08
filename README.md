@@ -90,3 +90,5 @@ This is a **curated entity extraction**, not a verified transcription of every h
 Use the [shared event ledger and reconciliation guide](docs/shared-event-ledger.md) for coordinated session outcomes and see the [Living World roadmap](docs/living-world-roadmap.md) for the review sequence.
 
 The [Naming and Identity Registry](docs/naming-conventions.md) derives scoped names from existing owners. Use it to resolve reviewed aliases, check a proposed name, or retrieve naming context for a scene.
+
+The [Living Culture System](docs/cultural-system.md) provides sourced regional and personal context and an editorial diversity audit. Use its explicit design view when developing compatible proposals.
