@@ -110,9 +110,11 @@ class LivingCharacterTests(unittest.TestCase):
         population = read_json(ROOT / STORE / "phase-v-metrics.json")
         self.assertEqual(adoption["after"], population["before"])
         current = dict(audit_data["summary"])
-        phase_vi_files = sum(bool(row["file"]) for row in art_manifest(ROOT)["records"]
-                             if row["id"].startswith("phase-vi-"))
-        current["shipped_artwork_files"] -= phase_vi_files
+        original_art = [row for row in art_manifest(ROOT)["records"]
+                        if not row["id"].startswith("phase-vi-") and row["file"]]
+        current["shipped_artwork_files"] = len(original_art)
+        current["approved_artwork"] = len({row["entity_id"] for row in original_art
+                                           if row["approval"] == "approved-reference"})
         self.assertEqual(population["after"], current)
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         civilians = {row["id"]: row for row in audit_data["owners"]}

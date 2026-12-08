@@ -173,6 +173,8 @@ def directory(root, *, include_candidates=False):
     artwork = art_manifest(root)["records"]
     if not include_candidates:
         artwork = [item for item in artwork if item["approval"] != "quality-reviewed-candidate"]
+    review_ledger = root / STORE / "phase-vii-artwork-review.json"
+    reviews = read_json(review_ledger)["reviews"] if include_candidates and review_ledger.is_file() else {}
     forms = read_json(root / STORE / "forms.json")["profiles"]
     social = active_social(root)
     adoption = supplemental_registry(root, "phase-iv-references.json", "profiles")
@@ -181,10 +183,14 @@ def directory(root, *, include_candidates=False):
     portraits = {}
     for art in artwork:
         if art["file"] and art["public"]:
-            portraits.setdefault(art["entity_id"], []).append({
+            projection = {
                 key: art[key] for key in ("id", "type", "form", "era", "approval", "notes",
                                            "collection", "priority", "width", "height") if key in art
-            })
+            }
+            if art["id"] in reviews:
+                review = reviews[art["id"]]
+                projection.update(disposition=review["disposition"], corrected=bool(review.get("correction")))
+            portraits.setdefault(art["entity_id"], []).append(projection)
     result = []
     for ident, review in policy["people"].items():
         e = rows[ident]
@@ -250,8 +256,17 @@ def directory(root, *, include_candidates=False):
                            completeness="partial", sections={key: {} for key in ("appearance", "social", "combat",
                                "skills", "magic", "equipment", "economics", "relationships", "history",
                                "species_details", "artwork")}))
-    return {"schema_version": 1, "people": sorted(result, key=lambda row: row["name"].casefold()),
-            "connections": policy["public_connections"], "views": list(groups)}
+    payload = {"schema_version": 1, "people": sorted(result, key=lambda row: row["name"].casefold()),
+               "connections": policy["public_connections"], "views": list(groups)}
+    if include_candidates:
+        public = {row["id"]: row for row in result}
+        payload["closed_artwork_reviews"] = [
+            {"name": public[r["owner"]]["name"], "species": public[r["owner"]]["species"],
+             "form": r["form"], "status": r["disposition"], "notes": r["observation"]}
+            for r in reviews.values() if r["disposition"] in {"duplicate", "rejected"}
+            and r["owner"] in public
+        ]
+    return payload
 
 
 def get_context(root, ident, mode="compact", sections=None):

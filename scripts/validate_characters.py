@@ -10,11 +10,11 @@ from jsonschema import Draft202012Validator
 if __package__:
     from .character_context import ADULT_APPAREL, EVIDENCE, KINDS, SECTION_FIELDS, STORE, ROOT, art_manifest, directory
     from .validate import read_json, repository_file, require
-    from .character_artwork import ART_MIMES, CANDIDATE, validate_image
+    from .character_artwork import ART_MIMES, CANDIDATE, validate_artwork_adoption, validate_image
 else:
     from character_context import ADULT_APPAREL, EVIDENCE, KINDS, SECTION_FIELDS, STORE, ROOT, art_manifest, directory
     from validate import read_json, repository_file, require
-    from character_artwork import ART_MIMES, CANDIDATE, validate_image
+    from character_artwork import ART_MIMES, CANDIDATE, validate_artwork_adoption, validate_image
 
 
 MEASUREMENTS = {"height", "weight", "length", "wingspan", "chest", "bust", "underbust", "waist",
@@ -135,6 +135,16 @@ def validate_vlcs(root, records, *, verify_artwork=True):
     gallery = {p.relative_to(root).as_posix() for folder in SAFE_ART_DIRS if (root/folder).is_dir() for p in (root/folder).iterdir() if p.is_file() and p.suffix in ART_MIMES}
     if verify_artwork:
         require(gallery == files, "character artwork manifest coverage differs")
+    review_ledger = base / "phase-vii-artwork-review.json"
+    if review_ledger.is_file():
+        production = read_json(base / "phase-vi-production.json")
+        population = read_json(base / "phase-v-coverage.json")["owners"]
+        eligible = {ident for ident, owner in population.items()
+                    if owner["artwork_prompt_status"] == "production-reference"}
+        require(eligible <= production["owners"].keys(), "eligible character or creature lacks an artwork production entry")
+        validate_artwork_adoption(root, art["records"], production, read_json(review_ledger), repository_file, require)
+    elif any(row.get("approval_source") for row in art["records"]):
+        require(False, "approved artwork is missing the review ledger")
     forms=read_json(base/"forms.json")
     schema=read_json(base/"profile.schema.json")
     for ident,profile in forms["profiles"].items():

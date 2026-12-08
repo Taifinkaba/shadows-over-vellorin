@@ -23,6 +23,16 @@ END SESSION: Stop advancing the story now. Produce the final handoff from played
 15. Wait for explicit player approval to merge. Do not continue the story after END SESSION.
 ```
 
+### Character and artwork reconciliation
+
+Use [permanent character maintenance](character-maintenance.md) to supply the following in the session packet. Attach only sourced, applicable details.
+
+- **New people.** Owner ID, source and first appearance, individualized reference, appearance, personality, skills, applicable combat, and artwork queue status.
+- **Existing people.** Corrections, injuries, played progression, equipment, employment, location, independent duties, actual transactions and directional relationship events. Cite the authority updated for each.
+- **Creatures.** Species and individual, custody, health, training, appearance and capabilities.
+- **Artwork.** Required and missing forms, generated files, corrections, reviewed dispositions, approvals, visibility and precise blockers.
+- **Integration.** Check NPC and creature records, species, VLRS, capabilities, inventory, ledgers, Guild contracts, assignments, atlas, People of Vellorin, GPT context, checkpoint and changelog. Keep the checkpoint at the played ending.
+
 Fill the following fields only from actual sources when later using this template. Provide source references and verified-as-of alongside each filled group; a source must establish that claim rather than merely exist. Current companion maxima are not current pools, approvals are not payments, and pending reviews are not convictions. Refer to [manual](game-master-operating-manual.md) and [world status](world-status.md).
 
 ```json

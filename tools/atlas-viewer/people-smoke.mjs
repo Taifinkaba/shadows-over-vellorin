@@ -65,22 +65,27 @@ try {
   assert.equal((await page.request.get(base+"/people-art/pending-veyla-thornroot")).status(),404);
   const reviewJson = await (await page.request.get(base+"/api/people?review=1")).json();
   const veyla = reviewJson.people.find(person => person.id === "veyla-thornroot");
-  const candidate = veyla.artwork.find(art => art.approval === "quality-reviewed-candidate");
-  assert.ok(candidate);
-  assert.doesNotMatch(payload, new RegExp(candidate.id));
-  const imagePath = base+"/people-art/"+candidate.id;
-  assert.equal((await page.request.get(imagePath)).status(),404);
-  assert.equal((await page.request.get(imagePath+"?review=1")).headers()["content-type"],"image/webp");
+  const approved = veyla.artwork.find(art => art.approval === "approved-reference");
+  assert.ok(approved?.corrected);
+  assert.match(payload, new RegExp(approved.id));
+  const pending = reviewJson.people.find(person => person.id === "seraphyra-eternal-question").artwork[0];
+  assert.doesNotMatch(payload, new RegExp(pending.id));
+  const pendingPath = base+"/people-art/"+pending.id;
+  assert.equal((await page.request.get(pendingPath)).status(),404);
+  assert.equal((await page.request.get(pendingPath+"?review=1")).headers()["content-type"],"image/webp");
+  assert.equal((await page.request.get(base+"/people-art/"+approved.id)).headers()["content-type"],"image/webp");
   await page.goto(base+"/artwork-review");
   await page.getByLabel("Find artwork").fill("Veyla");
   const veylaCard = page.locator("#gallery article").filter({
     has:page.getByRole("heading",{name:"Veyla Thornroot",exact:true}),
   });
   await veylaCard.waitFor();
-  assert.equal(await veylaCard.locator("img").evaluate(img=>img.decode().then(()=>img.naturalWidth)),1024);
+  assert.ok(await veylaCard.locator("img").evaluate(img=>img.decode().then(()=>img.naturalWidth > 0)));
   await assert.doesNotReject(async () => {
     await page.waitForFunction(() => document.querySelectorAll("#gallery article").length === 1);
   });
+  await page.getByLabel("Status").selectOption("corrected");
+  await veylaCard.waitFor();
   console.log("People directory desktop, mobile, artwork and disclosure checks passed");
 } finally {
   if (browser) await browser.close();

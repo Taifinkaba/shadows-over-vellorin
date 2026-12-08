@@ -8,7 +8,11 @@ const collectionNames = {
   V:"Underworld", VI:"Thornroot and Regional Professionals", VII:"DSI Academy",
   VIII:"Animals, Spirits and Constructs", IX:"Remaining Named Population",
 };
-const statusNames = {[candidate]:"Awaiting player approval", "approved-reference":"Approved", "existing-gallery":"Existing gallery"};
+const statusNames = {
+  [candidate]:"Awaiting review", "approved-reference":"Approved", "existing-gallery":"Historical gallery",
+  duplicate:"Duplicate", rejected:"Rejected", "pending-player-design":"Pending design decision",
+  "requires-correction":"Requires correction", "requires-regeneration":"Requires regeneration", corrected:"Corrected and approved",
+};
 let rows = [];
 
 function node(tag, content, parent) {
@@ -30,11 +34,13 @@ function render() {
     card.className = "review-card";
     node("h2", row.name, card);
     node("p", [row.species, collectionNames[row.collection], statusNames[row.status], row.form].filter(Boolean).join(" · "), card);
-    const link = node("a", undefined, card);
-    link.href = `/people-art/${encodeURIComponent(row.artId)}${row.status === candidate ? "?review=1" : ""}`;
-    Object.assign(node("img", undefined, link), {src:link.href, alt:`${row.name}, ${row.form}`, loading:"lazy", decoding:"async"});
+    if (row.artId) {
+      const link = node("a", undefined, card);
+      link.href = `/people-art/${encodeURIComponent(row.artId)}${row.pending ? "?review=1" : ""}`;
+      Object.assign(node("img", undefined, link), {src:link.href, alt:`${row.name}, ${row.form}`, loading:"lazy", decoding:"async"});
+    }
     if (row.notes) node("p", row.notes, card);
-    if (row.status === candidate) {
+    if (row.pending || row.corrected || row.status === "duplicate") {
       for (const existing of row.existing) {
         const prior = node("a", "Approved comparison", card);
         prior.href = `/people-art/${encodeURIComponent(existing.id)}`;
@@ -49,9 +55,16 @@ try {
   const catalog = await response.json();
   rows = catalog.people.flatMap(person => person.artwork.map(art => ({
     name:person.name, artId:art.id, species:person.species || person.kind, collection:art.collection || "",
-    priority:art.priority || "", status:art.approval, notes:art.notes, form:art.form,
-    existing:person.artwork.filter(item => item.approval === "approved-reference"),
-  }))).sort((a,b) => (a.priority || 99) - (b.priority || 99) || a.name.localeCompare(b.name));
+    priority:art.priority || "", pending:art.approval === candidate, corrected:art.corrected,
+    status:art.corrected ? "corrected" : art.approval === candidate ? art.disposition || candidate : art.approval,
+    notes:art.notes, form:art.form,
+    existing:person.artwork.filter(item => item.id !== art.id && item.approval === "approved-reference"),
+  })));
+  for (const review of catalog.closed_artwork_reviews || []) {
+    const person = catalog.people.find(item => item.name === review.name);
+    rows.push({...review, existing:person?.artwork.filter(item => item.approval === "approved-reference") || []});
+  }
+  rows.sort((a,b) => (a.priority || 99) - (b.priority || 99) || a.name.localeCompare(b.name));
   for (const [key, element] of Object.entries(controls)) {
     if (key !== "query") {
       node("option", "All", element).value = "";
@@ -62,7 +75,6 @@ try {
     }
     element.addEventListener("input", render);
   }
-  if (rows.some(row => row.status === candidate)) controls.status.value = candidate;
   const character = new URLSearchParams(location.search).get("character");
   if (character && !controls.query.value) controls.query.value = character;
   render();

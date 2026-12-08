@@ -9,3 +9,5 @@ When a session ends, update entity records, checkpoint, and changelog together; 
 Run `python scripts/validate.py` before PR. For new entities, add an index entry with a unique ID and accurate `source_refs`.
 
 Read [permanent narration rules](docs/narration-format.md) before any campaign response. Attribute every spoken line as **Speaker:** "Dialogue"; use functioning independently closed collapsible controls for detailed bookkeeping. END SESSION produces checkpoint and [next-chat handoff](state/next-chat-handoff.md), never further play. Day472 source supersedes older snapshots; preserve unverified gaps.
+
+Apply [permanent character maintenance](docs/character-maintenance.md) during session reconciliation. Reuse existing owners, record sourced named-character and creature references, retrieve relevant context before portrayal or adjudication, and route each played change to its authority. Register eligible artwork in the session queue and record actual image inspection before adoption. Preserve visual continuity and the publication boundary for alternate identities.
