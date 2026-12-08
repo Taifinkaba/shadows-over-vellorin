@@ -1,0 +1,45 @@
+{
+  "source_ref": "docs/combat-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "e09a470bdaa6334a830d6c0985e4dcd7c70f18748455be62b0dd57ef643ce5e2",
+      "after_sha256": "3f675f6f0b435cb10ad34466066a6e1c34f35059ebe102aa2308b62bd27e2b9b"
+    },
+    "README.md": {
+      "before_sha256": "b4f47998d4fcdf28b034af4cc8e26daf490a1f67843be0f1eeb0e4fd8925d706",
+      "after_sha256": "e1f90ded6a353321795be2a1e95d148e9ea85c227d87b4e1ed13d0d837b76ccd"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "d37babf302659f01bdec72c59bcd8dc30a20ef0995976a1911c4369c7b8ff44f",
+      "after_sha256": "3b39ee047daddcd073ae8866e42559288f0e49f21735704ad71e191e30f01000"
+    },
+    "docs/end-session-codex-template.md": {
+      "before_sha256": "31c26383b3bb0436bd4a8747c3a2e923820d01a0ade3da9572578acee6af8137",
+      "after_sha256": "497d1d7ce2c9ae0f3cace474fe367cd425b2375820118f4fbf64af7bf1acbe70"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "93cee94215736b9ec7c2630f8a5d8b4a3de30f3204ea5777134516cb539782ad",
+      "after_sha256": "cf97d41a63787fec3f76c438aea78bffe00bc62ec110ab63e63952f89ef932c9"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "1856acf3724f726fbdf651337addaacf5e555425fc5e94d8fbcf13f3d815d25d",
+      "after_sha256": "6e1491edbbf8b766473d9772dff0943c99845526b4d377644c2b922780f1ce07"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "7c4bcd0f850fcbed6ffe36d1883606a9a6516ee734510b72924be0fb26a576f4",
+      "after_sha256": "2c5a9a2239abdc79de9bc038b5a4c055c364f4b1881cbed7018d6e8ec2c37510"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "2404418fb0ba7ed87d7a33be27d91cf099b13cb9514a9d1da78973d06ceabae7",
+      "after_sha256": "0e37e90df28e8a50dc1e41832b8b5e30d798d6b9be0537472f63aa59bbd45685"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3358a216b6a5d13448d771dfaa9e8b0cdbfbbf4604ca7696c253e535d7237e0a",
+      "after_sha256": "50c0f10f66394ddf1e134d7f2868d82f70e504e4621dac9aaefb16c3dfee1fc3"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "272d8cfba6b15a63a7507a88942233c7c12b4196efc951eef266bb1c4273f654",
+      "after_sha256": "8b6f0025ea4cd5672d61821cad931defd317e7e467dac08a79dc367b758be8fd"
+    }
+  }
+}

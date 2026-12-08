@@ -1,0 +1,44 @@
+# Vellorin Living Combat System
+
+Resolve mechanics before narration. The Day 117 session ended at 21:00 at the Hollow Exchange in Caelthorne. This implementation creates no encounter, injury, death, reward or elapsed time.
+
+## Authority audit
+
+| Domain | Governing evidence and limits |
+| --- | --- |
+| Attack and defense | Combat Consequences establishes d20 resolution when applicable. Use the applicable Defense and sourced equipment, skill and situational modifiers. Add verified modifiers to the actual roll and compare with the adjudicated threshold using the source's tie rule. Avoidance, parry and block need their own evidence. No universal Defense conversion, natural-20 rule or critical damage multiplier is approved. The ancient dragon proposal and its six-second turns remain historical design material. |
+| Damage | Start with damage determined by the attack source. Apply each verified effect once in approved order. Percentage resistance multiplies remaining damage by `(100 − percentage) / 100`. Require sourced rounding for fractions. Verified flat reduction floors remaining damage at zero. A finite barrier spends the lesser of incoming damage, available capacity and its sourced absorption limit. Only remaining damage reaches HP. Overflow is recorded separately. Equipment changes require separate evidence and reconciliation. |
+| Theron's defenses | Current natural DEF 72 and worn DEF 78. Tested physical resistance is 16%, and tested direct magic resistance is 6%. Earlier 15% and 5% readings are historical. Keep effects scoped to tested damage, equipment and activation. Internal Mana Armor II is inactive at the checkpoint. Guardian Interposition may act before a hit where its trigger is met. |
+| Abilities | Cross-check the capability registry and each owner. Fourfold, Raze, Aegis, Chronos Eye, Sovereign Combat Combinations, Life Steal, Assimilation, Sovereign Harvest, spatial protection, Astral and Celestial effects and Shadow Legion retain their own evidence and triggers. Ability names, observations, theoretical techniques and archived encounters confer no permission. Last Encore and equipment reservoirs retain separate ownership and tariffs. |
+| Mana | Use each ability's effective tariff as quoted. An eligible base ordinary personal cost uses 60% of base, so the hypothetical 10 MP example costs 6 MP. The 30% discount is superseded. Check activation, sustained, concentration and full-cost exceptions separately. Personal, staff, weapon, wagon and equipment pools remain independent. |
+| Healing | Minor and Deep Restoration, Regenerative Weave, Master Restoration Weave, Sacred Healing Theory, Maternal Healing Mastery, Vital Magic, equipment and natural recovery retain their owner-specific scope and cost. Some are research or prospective. Deep Mend, Greater Healing as a general learned spell and Clot Thread remain player-unverified. Caelrix's separate tariff stays scoped. Vital Continuity remains experimental. |
+| Characters and creatures | VLCS combat profiles distinguish current verified stats, historical readings, threat estimates and unknown values. Garrun retains independent command. Preserve each companion and mount's physiology, equipment, movement and established stamina. Existing true dragon proposals cannot supply missing creature stats. |
+| Governance | Combat difficulty 3, road danger 3, criminal organizations 4, corruption and betrayal 3, NPC independence 5, dark subject matter 3, consequences and persistence 4, all out of 5. Resolve actual encounters without scaling ordinary opponents to Theron. |
+
+The [authority references](../state/combat/references.json) index the governing records.
+
+## Resolution during a session
+
+1. Retrieve encounter participants and actual state from the owners. Identify intent, position, cover, reach, action availability, preparation, concentration and reactions using the scene evidence. Duels, group encounters, emergencies, escorts, dungeon combat and training share this model.
+2. Check authorization, prerequisites, ability certification and equipment access. Resolve independent NPC decisions using VLAS, including retreat, surrender, protection and negotiation. An intent is a declaration. Both lethal and nonlethal actions leave survival to the actual mechanics.
+3. Resolve applicable preemptive reactions, then actual attack, defense, opposed check or save as allowed by its authority. Record rolls, modifiers and costs. Derive raw damage and source-approved mitigation. Record finite pool and HP changes. Damage classifications carry no implicit weaknesses or multipliers.
+4. Adjudicate injuries, incapacitation, treatment, mortality and any remaining sourced effects. Use distinct receipts when a result has a separate trigger or owner. Inspect the prospective result before applying it. Narrate the resulting state.
+5. Link each significant applied action to the ordered shared event through `reconcile_receipt`. Validate affected owner paths via PR 1. The receipt protects the HP and pool snapshot from duplicate action references and stale data. At END SESSION stage owner files and reconciliation receipts together, validate and commit the bundle. Keep detailed resource and injury receipts in the private store. Use archived event references for history.
+
+The [schema](../state/combat/schema.json) supports participant and encounter records without overriding owner files. Use confirmed current states for supported equipment, effects and independent reservoirs. Keep unknown values unresolved. Use `campaign_context.py duskiel --topic combat-scene` for the checkpoint view and `public_combat_view` for active gameplay. Fill observation grants with known labels, condition descriptions, allowed actions and the specific rolls visible to the observer. Venom requires the existing capability policy. Direct spellcasting and unauthorized Legion support stay restricted. Duskiel, Blackscale and Theron require their own observation and equipment context.
+
+## Injury and mortality
+
+Track injuries independently of HP, including simultaneous injuries, functional effects, severity, treatment and lasting effects. Valid origins include a resolved damaging action or a confirmed environmental event. Keep consciousness, function and mortality independent. A restrained or sleeping participant can remain alive, and a serious injury need not imply unconsciousness.
+
+Established first aid, healing, recovery, protective or regenerative methods require verified access, resources, elapsed time and ability effects. Stabilization stops the applicable deterioration without automatically restoring HP or function. Interrupted treatment needs explicit adjudication. Confirmed deaths remain permanent unless reconciliation corrects an erroneous record with evidence. Missing, presumed dead and unconfirmed reports have independent evidence status. Unsupported automatic healing, resurrection, custody changes, compensation, succession and property transfers remain unavailable.
+
+Evaluate deterioration against actual campaign time, including while offscreen. An overdue sourced condition prompts adjudication and a new event based on the scene, eligible actors and available treatment. An unsupported interval remains unresolved. No new actors, interruptions, death, recovery or treatment occur during maintenance. Record applicable custody and relationship effects through their own ledgers.
+
+The [historical death records](../state/combat/historical-deaths.json) preserve the anonymous slain Thornback boar from the Year 861 escort and six reported Day 5 casualties whose IDs are unknown. Nerissa Hale's assistant remains unconfirmed. The second boar escaped. Missing dates, witnesses and individual IDs remain unknown. Crossroads profiles and the Day 117 chronicle provide further combat evidence without replaying damage or creating new stats.
+
+## Prospective balancing
+
+The [seeded report](../state/combat/balancing-report.json) compares half-max and full-max overflow against sourced HP examples. Half-max would trigger at 24 overflow for Bruno, 27 for Garrun and 2,726 for Theron. These are comparisons only. Reusable stats remain absent for several categories, including ordinary wildlife and True Dragons. The construct profile is a scale comparison with separate physiology. The seeded rolls show effects on accuracy, mitigation and damage under explicit synthetic inputs. Synthetic zero HP and threshold counts show sensitivity and do not establish incapacitation or death. There is no universal conversion from three beats to elapsed time, no default negative HP pool, and no fixed natural recovery duration. Retain evidence-based adjudication until the player approves any broader numerical rule.
+
+PR 5 is self-contained. Its event and custody references are available for PR 6 review.

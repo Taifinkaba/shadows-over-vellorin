@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "seed": 862117,
+  "roll_count": 2000,
+  "candidate_profiles": [
+    {
+      "band": "civilian",
+      "reported_hp": null,
+      "source_ref": null,
+      "half_hp_candidate_overflow": null,
+      "full_hp_candidate_overflow": null
+    },
+    {
+      "band": "low-rank adventurer",
+      "reported_hp": null,
+      "source_ref": null,
+      "half_hp_candidate_overflow": null,
+      "full_hp_candidate_overflow": null
+    },
+    {
+      "band": "Crossroads captain",
+      "reported_hp": 54,
+      "source_ref": "entities/characters/garrun-flintbeard.md",
+      "half_hp_candidate_overflow": 27,
+      "full_hp_candidate_overflow": 54
+    },
+    {
+      "band": "common wildlife",
+      "reported_hp": null,
+      "source_ref": null,
+      "half_hp_candidate_overflow": null,
+      "full_hp_candidate_overflow": null
+    },
+    {
+      "band": "working ox",
+      "reported_hp": 48,
+      "source_ref": "entities/creatures/bruno-thornroot.md",
+      "half_hp_candidate_overflow": 24,
+      "full_hp_candidate_overflow": 48
+    },
+    {
+      "band": "low-rank monster",
+      "reported_hp": null,
+      "source_ref": "entities/creatures/thornback-boar.md",
+      "half_hp_candidate_overflow": null,
+      "full_hp_candidate_overflow": null
+    },
+    {
+      "band": "high-rank construct",
+      "reported_hp": 4800,
+      "source_ref": "entities/creatures/guardian-construct.md",
+      "half_hp_candidate_overflow": 2400,
+      "full_hp_candidate_overflow": 4800
+    },
+    {
+      "band": "True Dragon",
+      "reported_hp": null,
+      "source_ref": "entities/mechanics/ancient-dragon-encounter-sheets-proposal.md",
+      "half_hp_candidate_overflow": null,
+      "full_hp_candidate_overflow": null
+    },
+    {
+      "band": "Theron",
+      "reported_hp": 5451,
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "half_hp_candidate_overflow": 2726,
+      "full_hp_candidate_overflow": 5451
+    }
+  ],
+  "synthetic_cases": [
+    {
+      "scenario": "civilian",
+      "modifier": 0,
+      "test_threshold": 12,
+      "hits": 902,
+      "raw_on_hit": 6,
+      "final_on_hit": 6,
+      "average_damage": 2.706,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "F/E",
+      "modifier": 2,
+      "test_threshold": 12,
+      "hits": 1086,
+      "raw_on_hit": 8,
+      "final_on_hit": 8,
+      "average_damage": 4.344,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "D/C",
+      "modifier": 4,
+      "test_threshold": 15,
+      "hits": 993,
+      "raw_on_hit": 14,
+      "final_on_hit": 14,
+      "average_damage": 6.951,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "veteran",
+      "modifier": 6,
+      "test_threshold": 17,
+      "hits": 993,
+      "raw_on_hit": 20,
+      "final_on_hit": 16,
+      "average_damage": 7.944,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "barrier or healer",
+      "modifier": 2,
+      "test_threshold": 13,
+      "hits": 993,
+      "raw_on_hit": 15,
+      "final_on_hit": 8,
+      "average_damage": 3.972,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "mount",
+      "modifier": 1,
+      "test_threshold": 12,
+      "hits": 993,
+      "raw_on_hit": 12,
+      "final_on_hit": 12,
+      "average_damage": 5.958,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "high-rank creature",
+      "modifier": 8,
+      "test_threshold": 19,
+      "hits": 993,
+      "raw_on_hit": 75,
+      "final_on_hit": 75,
+      "average_damage": 37.237,
+      "zero_hp_results": 993,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "extreme strike",
+      "modifier": 10,
+      "test_threshold": 19,
+      "hits": 1187,
+      "raw_on_hit": 125,
+      "final_on_hit": 125,
+      "average_damage": 74.188,
+      "zero_hp_results": 1187,
+      "synthetic_half_max_candidate_results": 1187
+    },
+    {
+      "scenario": "Theron tested physical profile",
+      "modifier": 4,
+      "test_threshold": 16,
+      "hits": 902,
+      "raw_on_hit": 100,
+      "final_on_hit": 84,
+      "average_damage": 37.884,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    },
+    {
+      "scenario": "Theron tested direct magic profile",
+      "modifier": 4,
+      "test_threshold": 16,
+      "hits": 902,
+      "raw_on_hit": 100,
+      "final_on_hit": 94,
+      "average_damage": 42.394,
+      "zero_hp_results": 0,
+      "synthetic_half_max_candidate_results": 0
+    }
+  ],
+  "deterioration": {
+    "three_beats_minutes": null,
+    "reason": "No universal beat duration is approved.",
+    "comparison": "Use confirmed elapsed minutes and injury-specific conditions when available."
+  }
+}

@@ -7,8 +7,8 @@ Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritati
 | 01 | I · Shared events and reconciliation | Merged in #75 | Current campaign owners | Schema, staging, idempotency, privacy and preservation | Incremental migration beyond the scoped private export |
 | 02 | I · VNIR, Naming and Identity Registry | Merged in #76 | 01, VLCS, VLRS | Stable IDs, unresolved matches, observer visibility | Alias collision and intentional anonymity policy |
 | 03 | I · VLCuS, Living Culture System | Merged in #77 | 01–02 | Sourced cultural references and separation of individual traits | Scope of cultural versus regional authorities |
-| 04 | I · VLAS, Living Agency System | Implemented on review branch | 01–03 | Independent clock triggers, causality and player choice | Approval model for autonomous resolutions |
-| 05 | II · VLCoS, Living Combat System | Planned | 01, 04, VLCS | Pools, outcomes, mortality and replay prevention | Supported combat modes and evidentiary limits |
+| 04 | I · VLAS, Living Agency System | Merged in #78 | 01–03 | Independent clock triggers, causality and player choice | Approval model for autonomous resolutions |
+| 05 | II · VLCoS, [Living Combat System](combat-system.md) | Implemented on review branch | 01, 04, VLCS | Pools, outcomes, mortality and replay prevention | Supported combat modes and evidentiary limits |
 | 06 | II · VLEcS, Living Economy System | Planned | 01, 04 | Integer CP, transfers, account separation and cash-flow checks | Regional accounting granularity |
 | 07 | II · VLILS, Living Inventory and Logistics System | Planned | 01, 06 | Custody, duplicate transfers and capacity | Treatment of unknown quantities and bulk stock |
 | 08 | II · VLMS, Living Magic System | Planned | 01, 05, 07 | Mastery, certification, resources and effects | Certification workflow for new abilities |

@@ -129,3 +129,11 @@ For new identities and sourced changes of name, check the [Naming and Identity R
 Reconcile sourced changes to residence, cultural preferences, language learning, observance, or clothing against the original owners, with an appropriate [cultural reference](cultural-system.md). Record only played or explicitly approved changes. Use the existing event and relationship authorities where applicable and keep undiscovered identity or family information out of the public handoff.
 
 Record supported [NPC agency outcomes](npc-agency.md) against the independent actor and original event, assignment, or relationship owners. Distinguish proposals, interruptions and actual outcomes; preserve refusal, persona knowledge and unresolved availability. Use private receipts for undisclosed witnesses and agendas.
+
+## Combat receipts
+
+Reconcile significant actions, independent pools, equipment, injury,
+stabilization and mortality with the [combat rules](combat-system.md) and
+ordered shared events. Compare before and after snapshots and reject duplicate
+effects. Record visibility, timing precision and applicable rule evidence.
+Keep unresolved history read-only and detailed receipts in the private store.
