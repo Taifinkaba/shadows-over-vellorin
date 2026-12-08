@@ -13,7 +13,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE = "state/characters"
-KINDS = {"humanoid", "tiefling", "firbolg", "tabaxi", "gnoll", "tortle", "dragon", "construct", "spirit", "animal", "unclassified"}
+KINDS = {"humanoid", "tiefling", "firbolg", "tabaxi", "gnoll", "tortle", "dragon", "wyvern", "construct", "spirit", "animal", "unclassified"}
 EVIDENCE = {"established-played", "player-approved-design", "historical", "provisional",
             "proposed-design", "session-reference", "unknown", "not-applicable", "conflicting", "restricted"}
 ATTRIBUTES = ("str", "dex", "con", "int", "wis", "cha")
@@ -55,17 +55,19 @@ SECTION_FIELDS = {
 }
 MODES = {
     "compact": ("identity", "appearance", "social", "combat"),
-    "full": ("identity", "appearance", "social", "combat", "historical_combat", "skills", "magic", "equipment", "economics",
-             "relationships", "history", "species_details", "artwork"),
+    "full": ("identity", "identity_reference", "appearance", "social", "combat", "historical_combat", "skills", "magic", "equipment", "economics",
+             "relationships", "history", "species_details", "historical_skills", "artwork"),
     "appearance": ("identity", "appearance", "appearance_reference", "species_details"),
     "artwork": ("identity", "appearance", "artwork", "species_details"),
     "combat": ("identity", "combat", "historical_combat", "skills", "magic", "equipment"),
     "social": ("identity", "social", "relationships"),
-    "professional": ("identity", "skills", "economics", "history"),
+    "professional": ("identity", "skills", "historical_skills", "economics", "history"),
     "relationship": ("identity", "relationships"),
     "history": ("identity", "history"),
     "party": ("identity", "social", "combat", "skills"),
     "faction": ("identity", "history", "social"),
+    "design-review": ("identity", "appearance", "appearance_reference", "social", "species_details",
+                      "historical_combat", "skills", "magic", "equipment", "artwork"),
 }
 
 
@@ -73,7 +75,7 @@ def read_sheet(path):
     if not path.is_file():
         return {}
     match = re.search(r"\n## Character sheet\s*\n```yaml\n(.*?)\n```", path.read_text(), re.S)
-    return yaml.safe_load(match[1])["character_sheet"] if match else {}
+    return yaml.load(match[1], Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))["character_sheet"] if match else {}
 
 
 def art_manifest(root):
@@ -118,6 +120,25 @@ def owned_value(value, source, scope="reference"):
     return dict(value=value, evidence="owner-record" if value is not None else "unknown", scope=scope, source_refs=[source])
 
 
+def historical_readings(sheet, section):
+    """Publish only historical claims already cleared for player access."""
+    claims = sheet.get("living_profile", {}).get("sections", {}).get(section, {})
+    return {key: claim for key, claim in claims.items()
+            if claim["visibility"] == "player_known" and claim["scope"] == "historical"
+            and claim["evidence"] in {"established-played", "historical"}}
+
+
+def design_review(root, ident):
+    path = root / STORE / "phase-iii-designs.json"
+    if not path.is_file():
+        return {}
+    draft = read_json(path)["proposals"].get(ident)
+    if not draft:
+        return {}
+    artwork = read_json(root / STORE / "phase-iii-artwork.json")["items"].get(ident)
+    return {"pending_design": draft, "pending_artwork": artwork}
+
+
 def directory(root):
     """Build public data with reviewed IDs and an explicit section projection."""
     root = Path(root)
@@ -133,7 +154,8 @@ def directory(root):
         if e["visibility"] == "gm-secret":
             continue
         s = read_sheet(root / e["path"])
-        kind = profile_kind(s, e, policy)
+        evidence_sheet = s if ident not in forms else {**s, "living_profile": forms[ident]}
+        kind = profile_kind(evidence_sheet, e, policy)
         portrait = [
             {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes")}
             for art in artwork if art["entity_id"] == ident and art["file"] and art["public"]
@@ -145,28 +167,31 @@ def directory(root):
                       locations=review.get("locations", []), region=review.get("region"), living_status=review.get("living_status"),
                       relationship_categories=review.get("relationship_categories", []))
         combat = {key: owned_value(s.get(key), e["path"], "last verified sheet reading") for key in BASE_COMBAT} if review.get("combat") else {}
-        appearance = known_claims(s, "appearance")
-        historical_combat = {key: value for key, value in known_claims(s, "combat").items()
-                             if value["scope"] == "historical"}
+        appearance = known_claims(evidence_sheet, "appearance")
+        historical_combat = historical_readings(evidence_sheet, "combat")
+        identity_evidence = known_claims(s, "identity")
+        reviewed_identity = {k: identity_evidence[k] for k in ("reference_age", "pronouns")
+                             if k in identity_evidence}
         rank = s.get("rank") if combat else None
         rank_reference = historical_combat.get("rank", {}).get("value")
         art_sources = list(dict.fromkeys(source for item in artwork if item["entity_id"] == ident and item["public"]
                                          for source in item["source_refs"]))
         profile = social.get(ident, {})
-        public_social = {key: profile[key] for key in ("personality_traits", "ambitions", "interests")
+        public_social = {key: profile[key] for key in ("personality_traits", "core_values", "ambitions", "interests", "likes",
+                                               "communication_style", "conflict_style", "humor_style")
                          if review.get("social") and profile.get("visibility") == "player_known" and profile.get(key)}
         record = dict(id=ident, kind=kind, **labels, rank=rank or rank_reference,
                       level=(s.get("level") if combat else None) or historical_combat.get("level", {}).get("value"), artwork=portrait, source_refs=[e["path"]],
                       verification=("historical-assessment" if historical_combat else "source-supported" if combat or appearance else "limited-reference"),
                       completeness="detailed" if appearance and combat else "partial",
-                      sections={"appearance": appearance, "social": public_social, "combat": combat,
+                      sections={"identity_reference": reviewed_identity, "appearance": appearance, "social": public_social, "combat": combat,
                                 "historical_combat": historical_combat,
                                 "appearance_reference": known_claims(s, "equipment").get("clothing", {}),
-                                "skills": known_claims(s, "skills"), "magic": known_claims(s, "magic"),
+                                "skills": known_claims(s, "skills"), "historical_skills": historical_readings(s, "skills"), "magic": known_claims(evidence_sheet, "magic"),
                                 "equipment": s.get("equipment", []) if review.get("combat") else [],
                                 "economics": review.get("economics", []), "history": review.get("history", []),
                                 "relationships": review.get("relationships", []),
-                                "species_details": known_claims(s if ident not in forms else {"living_profile": forms[ident]}, "species_details"),
+                                "species_details": known_claims(evidence_sheet, "species_details"),
                                 "artwork": {"approved": portrait, "source_refs": art_sources}})
         result.append(record)
     for ident, review in policy.get("perceptions", {}).items():
@@ -189,8 +214,8 @@ def get_context(root, ident, mode="compact", sections=None):
                    ident.casefold() in [alias.casefold() for alias in row["aliases"]]), None)
     if record is None:
         raise ValueError("character not in reviewed player context")
-    if mode not in MODES:
-        raise ValueError("unsupported context mode")
+    if mode not in MODES or mode == "design-review":
+        raise ValueError("unsupported player context mode")
     selected = set(sections or MODES[mode])
     result = {key: record[key] for key in ("id", "name", "kind", "verification", "source_refs")}
     if "identity" in selected:
@@ -235,6 +260,11 @@ def local_context(root, ident, mode="full"):
     selected = set(MODES[mode])
     if "identity" in selected:
         result["identity"] = {key: sheet.get(key) for key in ("name","aliases","ancestry","sex","age","role")}
+    profile = sheet.get("living_profile", forms.get(ident, {})).get("sections", {})
+    if "historical_combat" in selected:
+        historical = profile.get("combat", {})
+        result["historical_combat"] = {key: claim for key, claim in historical.items()
+                                       if claim["scope"] == "historical"}
     if "combat" in selected:
         if ident == "theron-ashvale":
             checkpoint = read_json(root / "state/checkpoint.json")
@@ -243,7 +273,7 @@ def local_context(root, ident, mode="full"):
             result["capability_ref"] = "state/theron-capabilities.json"
         else:
             result["combat"] = {key: sheet.get(key) for key in BASE_COMBAT}
-    for section, fields in sheet.get("living_profile", {}).get("sections", {}).items():
+    for section, fields in profile.items():
         if section in selected:
             result.setdefault("profile_evidence", {})[section] = fields
     if ident in forms and "species_details" in selected:
@@ -270,7 +300,10 @@ def local_context(root, ident, mode="full"):
         prompts = root / STORE / "phase-ii-prompts.json"
         drafts = read_json(prompts)["prompts"] if prompts.is_file() else {}
         result["image_prompt"] = drafts.get(ident) or sheet.get("image_generator_prompt")
+    if mode == "design-review":
+        result.update(design_review(root, ident))
     return result
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -285,6 +318,8 @@ def main():
     args = parser.parse_args()
     if args.gm_local and not args.character:
         parser.error("--gm-local requires an exact entity ID")
+    if args.mode == "design-review" and not args.gm_local:
+        parser.error("design-review requires --gm-local")
     if args.character:
         try:
             result = local_context(args.root, args.character, args.mode) if args.gm_local else get_context(args.root, args.character, args.mode, args.section)

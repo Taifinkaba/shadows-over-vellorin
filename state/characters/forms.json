@@ -145,6 +145,16 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "true_form": {
+            "value": "Riding horse",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/barrow.md",
+              "changes/chronicles/year862-day61-hidden-treasures.md"
+            ]
           }
         }
       }
@@ -760,6 +770,16 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "true_form": {
+            "value": "Light bay mare",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/day117-recovered-light-bay-mare.md",
+              "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+            ]
           }
         }
       }
@@ -777,6 +797,16 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "true_form": {
+            "value": "Bay riding gelding",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/day117-recovered-bay-riding-gelding.md",
+              "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+            ]
           }
         }
       }
@@ -872,6 +902,145 @@
             "visibility": "player_known",
             "source_refs": [
               "entities/creatures/vaelzoryn.md"
+            ]
+          }
+        }
+      }
+    },
+    "aurelion": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "true_form": {
+            "value": "Golden eagle",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/aurelion.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          },
+          "bond_strength": {
+            "value": {
+              "rating": 4,
+              "scale_max": 5
+            },
+            "evidence": "historical",
+            "scope": "historical",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/aurelion.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        }
+      }
+    },
+    "astraea": {
+      "schema_version": 1,
+      "kind": "wyvern",
+      "sections": {
+        "species_details": {
+          "true_form": {
+            "value": "Astral Wyvern",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/astraea.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          },
+          "resources": {
+            "value": {
+              "protective_collar_capacity_mp": 1600
+            },
+            "evidence": "historical",
+            "scope": "historical",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/astraea.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        },
+        "magic": {
+          "constraints": {
+            "value": "Adaptive astral protection, gravitational stabilization and isolated magical channels.",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/astraea.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        },
+        "combat": {
+          "equipped_defense": {
+            "value": 125,
+            "evidence": "historical",
+            "scope": "historical",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/astraea.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        }
+      }
+    },
+    "glaciera": {
+      "schema_version": 1,
+      "kind": "wyvern",
+      "sections": {
+        "species_details": {
+          "true_form": {
+            "value": "Glacial Wyvern",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/glaciera.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          },
+          "resources": {
+            "value": {
+              "protective_collar_capacity_mp": 1400
+            },
+            "evidence": "historical",
+            "scope": "historical",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/glaciera.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        },
+        "magic": {
+          "constraints": {
+            "value": "Living frost armor, regenerative support and reinforced crystalline defenses.",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/glaciera.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
+            ]
+          }
+        },
+        "combat": {
+          "equipped_defense": {
+            "value": 108,
+            "evidence": "historical",
+            "scope": "historical",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/glaciera.md",
+              "changes/chronicles/year860-day365-eternal-legacy.md"
             ]
           }
         }

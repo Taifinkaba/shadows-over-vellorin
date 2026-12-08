@@ -9,7 +9,7 @@ source_refs:
 
 # Vellorin Living Character System
 
-[Audit](/docs/character-registry-audit.md) · [Evidence recovery](/docs/character-recovery-report.md) · [Design review](/docs/character-design-review.md)
+[Audit](/docs/character-registry-audit.md) · [Evidence recovery](/docs/character-recovery-report.md) · [Design review](/docs/character-design-review.md) · [Phase III completion and approval](/docs/character-completion.md)
 
 The existing character or creature entity owns the individual. Living profile fields carry source and evidence status and preserve intentional unknowns. VLRS owns relationship attributes and social profiles. Checkpoint owns current player resources. Inventory, finance, guild contracts and assignment owners retain their respective facts. Historical artwork and new design proposals never change canon on their own.
 

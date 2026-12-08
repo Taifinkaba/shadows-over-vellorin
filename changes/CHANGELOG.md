@@ -1,3 +1,7 @@
+# VLCS Phase III character design and completion
+
+Recovers source-supported character, academy and creature details. Adds character, dragon, personality, profession and artwork proposals for player review. [Completion report](/docs/character-completion.md).
+
 # VLCS Phase II population enrichment
 
 Recovers played references, enriches the character and social registries, reconciles design proposals and updates the People of Vellorin encyclopedia. [Evidence adoption](/changes/chronicles/vlcs-population-enrichment.md).

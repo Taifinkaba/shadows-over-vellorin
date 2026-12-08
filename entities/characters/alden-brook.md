@@ -66,4 +66,17 @@ character_sheet:
     - Carpentry apprenticeship
     - Shield combat studies
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Carpenter apprenticeship and shield practice
+          evidence: established-played
+          source_refs:
+          - entities/characters/alden-brook.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

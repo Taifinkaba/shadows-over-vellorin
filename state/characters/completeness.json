@@ -9,9 +9,10 @@
       "humanoid": 266,
       "animal": 23,
       "unclassified": 39,
-      "dragon": 30,
+      "dragon": 28,
       "spirit": 8,
       "construct": 11,
+      "wyvern": 2,
       "firbolg": 1,
       "tabaxi": 4,
       "tiefling": 5,
@@ -19,18 +20,18 @@
       "tortle": 1
     },
     "pending_designs": 17,
-    "reviewed_catalog_profiles": 85,
+    "reviewed_catalog_profiles": 103,
     "missing_by_category": {
-      "appearance": 1676,
+      "appearance": 1673,
       "identity": 806,
       "combat": 239
     },
     "conflicts": 4,
     "complete_physical": 26,
-    "historical_combat_profiles": 13,
-    "dedicated_creature_profiles": 44,
+    "historical_combat_profiles": 16,
+    "dedicated_creature_profiles": 47,
     "complete_combat": 6,
-    "social_profiles": 63,
+    "social_profiles": 66,
     "approved_artwork": 26,
     "shipped_artwork_files": 42
   },
@@ -66,9 +67,8 @@
         "rank",
         "role"
       ],
-      "structured_sections": 6,
+      "structured_sections": 7,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
@@ -85,19 +85,15 @@
       "missing": {
         "identity": [],
         "appearance": [
-          "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
       "intentional_unknowns": [],
       "not_applicable": [],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -113,7 +109,23 @@
       "complete_physical": false,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "garrick-vale",
@@ -186,7 +198,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "nyx-thorne",
@@ -262,7 +292,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lyra-moonvale",
@@ -334,7 +382,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "aric-ashvale",
@@ -421,7 +487,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lyanna-ashvale",
@@ -500,7 +584,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "caelan-ashvale",
@@ -563,7 +665,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "mara-vey",
@@ -700,7 +809,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "H",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "aldric-voss",
@@ -942,7 +1058,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "ember",
@@ -994,7 +1117,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "alpha",
@@ -1046,7 +1176,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "frostmoon",
@@ -1101,7 +1238,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "aurelion",
@@ -1113,9 +1257,7 @@
       ],
       "structured_identity_fields": [],
       "structured_sections": 1,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year847-day153-development.md",
         "changes/chronicles/year848-suncrest262-end-session.md",
@@ -1143,9 +1285,7 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -1355,7 +1495,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "bren",
@@ -1495,7 +1647,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "mira-thorne",
@@ -1564,7 +1723,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "maera",
@@ -1626,7 +1792,14 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "master-beren",
@@ -1692,7 +1865,23 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "rellan-sorn",
@@ -3734,7 +3923,23 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "B",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "maelor-thane",
@@ -4657,7 +4862,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "ressa-vale",
@@ -4783,7 +5006,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "corin",
@@ -5094,7 +5324,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "H",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "aveline-hartwell",
@@ -5158,7 +5395,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "H",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "liora-thistlebloom",
@@ -5172,7 +5416,7 @@
       "structured_identity_fields": [
         "name"
       ],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [
         "Appearance prose or design is available. Verify individual claims before adoption."
       ],
@@ -5213,14 +5457,21 @@
         "claims pending visibility review"
       ],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "H",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "orrin-valecrest",
@@ -5428,7 +5679,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gorren",
@@ -5506,7 +5764,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "nessa",
@@ -5586,7 +5851,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "talia-fen",
@@ -5659,7 +5931,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "rowan-hale",
@@ -5732,7 +6011,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "bramble",
@@ -6028,9 +6314,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6039,7 +6323,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "sera-willow",
@@ -6103,9 +6394,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6114,7 +6403,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "tobin-marsh",
@@ -6178,9 +6474,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6189,7 +6483,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "elowen-briar",
@@ -6253,9 +6554,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6264,7 +6563,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "perrin-oak",
@@ -6326,9 +6632,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6337,7 +6641,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "faye-linden",
@@ -6399,9 +6710,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -6410,7 +6719,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "edran-valeth",
@@ -6749,7 +7065,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "tharosyn",
@@ -6803,7 +7131,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "maeryn-sol",
@@ -6878,7 +7218,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "elyrian-voss",
@@ -7085,7 +7432,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "aethren",
@@ -7138,7 +7497,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "vharos",
@@ -7189,7 +7560,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "dragon-humanoid-forms",
@@ -7233,7 +7616,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gareth-vaelwright",
@@ -7536,7 +7926,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lethara-mossveil",
@@ -7606,7 +8003,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "brom-ironroot",
@@ -7676,7 +8080,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "marielle-fenwick",
@@ -7758,7 +8169,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "aren-duskwell",
@@ -7829,7 +8247,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "rhea-thornfield",
@@ -7907,7 +8332,7 @@
         "entities/creatures/rhavoryx.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 1,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year853-day145-reconciliation.md",
@@ -7941,18 +8366,28 @@
       "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "sylmerath",
@@ -7963,7 +8398,7 @@
         "entities/creatures/sylmerath.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 1,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year853-day145-reconciliation.md",
@@ -7997,18 +8432,28 @@
       "recoverable_candidates": [],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
-      "social_profile": false,
+      "social_profile": true,
       "relationship_record_count": 0,
       "artwork_count": 0,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "ser-aldren-voss",
@@ -8350,9 +8795,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8361,7 +8804,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "selene-voss",
@@ -8417,9 +8867,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8428,7 +8876,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "kieran-holt",
@@ -8484,9 +8939,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8495,7 +8948,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "iris-stone",
@@ -8564,9 +9024,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8575,7 +9033,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "fenrick-ashwood",
@@ -8644,9 +9109,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8655,7 +9118,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "garran-flint",
@@ -8712,9 +9182,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8723,7 +9191,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "elara-wren",
@@ -8779,9 +9254,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8790,7 +9263,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "soren-ashford",
@@ -8846,9 +9326,7 @@
       ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
-      ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -8857,7 +9335,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "riven-ashford",
@@ -8927,7 +9412,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "E",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "selene-brookward",
@@ -10992,7 +11484,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "iskalyth",
@@ -11045,7 +11549,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "ignivar",
@@ -11097,7 +11613,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "somnerys",
@@ -11149,7 +11677,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "eryndra",
@@ -11204,7 +11744,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "nerathys",
@@ -11256,7 +11808,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "caerunth",
@@ -11308,7 +11872,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "thundrakar",
@@ -11361,7 +11937,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "terragorn",
@@ -11414,7 +12002,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "vaeloria",
@@ -11467,7 +12067,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "nocthyr",
@@ -11520,7 +12132,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "elowra-fairmont",
@@ -11638,7 +12262,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "vaelastrion",
@@ -11691,7 +12327,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "elarathys",
@@ -11742,7 +12390,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "nihilvar",
@@ -11794,7 +12454,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "arcanthys",
@@ -11846,7 +12518,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "elyndraveth",
@@ -11898,21 +12582,31 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "astraea",
       "type": "creatures",
-      "kind": "dragon",
+      "kind": "wyvern",
       "status": "reviewed",
       "sources": [
         "entities/creatures/astraea.md"
       ],
       "structured_identity_fields": [],
       "structured_sections": 0,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
         "changes/chronicles/year860-day365-eternal-legacy.md",
@@ -11942,14 +12636,12 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
-      "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
+      "historical_combat_fields": [
+        "equipped_defense"
       ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -11958,21 +12650,26 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "glaciera",
       "type": "creatures",
-      "kind": "dragon",
+      "kind": "wyvern",
       "status": "reviewed",
       "sources": [
         "entities/creatures/glaciera.md"
       ],
       "structured_identity_fields": [],
       "structured_sections": 0,
-      "prose_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
         "changes/chronicles/year860-day365-eternal-legacy.md",
@@ -12002,14 +12699,12 @@
         "human apparel measurements",
         "current combat assessment not required"
       ],
-      "recoverable_candidates": [
-        "Creature owner carries species-specific narrative and any applicable stat blocks."
-      ],
+      "recoverable_candidates": [],
       "intentional_mysteries": [],
-      "historical_combat_fields": [],
-      "restricted_fields": [
-        "claims pending visibility review"
+      "historical_combat_fields": [
+        "equipped_defense"
       ],
+      "restricted_fields": [],
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
@@ -12018,7 +12713,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "serathiel-vaenor",
@@ -12862,7 +13564,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "reflection-construct",
@@ -12914,7 +13623,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "darius-stoneheart",
@@ -13237,7 +13953,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "aelithyra",
@@ -13292,7 +14020,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "seyrath",
@@ -13346,7 +14086,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "C",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "length",
+          "standing_height",
+          "weight",
+          "wingspan"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 6
+      }
     },
     {
       "id": "vaelzoryn",
@@ -13388,7 +14140,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "oruneth",
@@ -14633,7 +15392,17 @@
       "complete_physical": true,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "veyla-thornroot",
@@ -14692,7 +15461,17 @@
       "complete_physical": true,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "fenn-quickwhistle",
@@ -14746,7 +15525,17 @@
       "complete_physical": true,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "iselle-moonbrook",
@@ -14805,7 +15594,17 @@
       "complete_physical": true,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "elira-dawnpetal",
@@ -14865,7 +15664,17 @@
       "complete_physical": true,
       "complete_combat": true,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "dagna-hearthbell",
@@ -14931,7 +15740,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "seraphine-mossveil",
@@ -14991,7 +15818,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "D",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "tessa",
@@ -15386,7 +16220,12 @@
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
-      "historical_combat_fields": [],
+      "historical_combat_fields": [
+        "defense",
+        "equipped_defense",
+        "hp_max",
+        "mp_max"
+      ],
       "restricted_fields": [
         "claims pending visibility review"
       ],
@@ -15398,7 +16237,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "D",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "nolan-bellwick",
@@ -15951,7 +16797,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "osric-paperwell",
@@ -16092,7 +16956,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "D",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "sylwen-honeyroot",
@@ -17544,7 +18426,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "hollowfang-stalker",
@@ -19827,7 +20716,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "osvan-greythorne",
@@ -20027,7 +20923,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "velithra-nox",
@@ -20092,7 +20995,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gribble-coppertooth",
@@ -20156,7 +21066,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "mavena-voss",
@@ -20223,7 +21140,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "krag-ironrein",
@@ -20287,7 +21211,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "flint-crossroads",
@@ -22007,7 +22938,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "morga-ironroot",
@@ -22071,7 +23009,17 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "sylvara-emberveil",
@@ -22135,7 +23083,17 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "A",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "neck"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 2
+      }
     },
     {
       "id": "tazari-moonstep",
@@ -22204,7 +23162,19 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "D",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "chest",
+          "hips",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "odran-mossback",
@@ -22275,7 +23245,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "D",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "tavren-holt",
@@ -22460,7 +23437,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "marella-thornroot",
@@ -22511,7 +23504,23 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "torran-thornroot",
@@ -22564,7 +23573,23 @@
       "complete_physical": true,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Review provenance before promoting references."
+      "next_review": "Review provenance before promoting references.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "darron-bale",
@@ -22639,7 +23664,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "kivik-reedfoot",
@@ -22714,7 +23757,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lethra-vale",
@@ -22789,7 +23850,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "brannik-stonefield",
@@ -22864,7 +23943,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "orren-blackreed",
@@ -22936,7 +24033,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "selric-hayward",
@@ -22998,7 +24111,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "merrik-flintpurse",
@@ -23060,7 +24191,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "nessa-quicktail",
@@ -23122,7 +24271,21 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "chest",
+          "height",
+          "hips",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "marwen-copperfield",
@@ -23248,7 +24411,25 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "height",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist",
+          "weight"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "kaedric-voss",
@@ -23319,7 +24500,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "nyssara-duskveil",
@@ -23390,7 +24587,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "grask-ironjaw",
@@ -23459,7 +24672,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "pip-brassfinger",
@@ -23528,7 +24757,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "sarethi-vex",
@@ -23597,7 +24842,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lady-vespara",
@@ -23664,7 +24925,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "F",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "cinnamon-gentle-bloom",
@@ -23711,7 +24979,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "lavender-gentle-bloom",
@@ -23761,7 +25036,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "bruno-thornroot",
@@ -23808,7 +25090,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "broken-spire-warden",
@@ -23853,7 +25142,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "ferric-stonewarden",
@@ -23900,7 +25196,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gilded-sentinel-alpha",
@@ -23945,7 +25248,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gilded-sentinel-beta",
@@ -23990,7 +25300,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "gilded-sentinel-gamma",
@@ -24035,7 +25352,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "ss084",
@@ -24262,7 +25586,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "day117-recovered-bay-riding-gelding",
@@ -24309,7 +25640,14 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": false,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "I",
+        "approval": "pending-player-review",
+        "proposed_measurements": [],
+        "proposed_personality": false,
+        "proposed_techniques": 0
+      }
     },
     {
       "id": "harlan-wheatmere",
@@ -24366,7 +25704,23 @@
       "complete_physical": false,
       "complete_combat": false,
       "pending_design": true,
-      "next_review": "Compare owner prose and historical candidates before adopting values."
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
+      "phase_iii_review": {
+        "batch": "G",
+        "approval": "pending-player-review",
+        "proposed_measurements": [
+          "arm_length",
+          "chest",
+          "hand",
+          "hips",
+          "inseam",
+          "neck",
+          "shoulders",
+          "waist"
+        ],
+        "proposed_personality": true,
+        "proposed_techniques": 0
+      }
     }
   ]
 }

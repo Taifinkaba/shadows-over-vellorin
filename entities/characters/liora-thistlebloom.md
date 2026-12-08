@@ -135,4 +135,17 @@ character_sheet:
     field botanist’s layers and an ordinary plant notebook. Three-quarter stance, unobstructed face and hands,
     even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative.
     No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        reference_age:
+          value: 86
+          evidence: player-approved-design
+          source_refs:
+          - entities/characters/liora-thistlebloom.md
+          - changes/chronicles/phase2-07-autonomy-approval.md
+          scope: design-reference
+          visibility: player_known
 ```

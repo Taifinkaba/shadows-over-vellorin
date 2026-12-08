@@ -1,0 +1,141 @@
+{
+  "source_ref": "changes/chronicles/vlcs-character-completion.md",
+  "revisions": {
+    "changes/CHANGELOG.md": {
+      "before_sha256": "b01d8d6733dc6f6f7c1cbfd3a818907b850b70d2b1135cf6e4355649b151063c",
+      "after_sha256": "a662f334368f31c61b3444781f7c8103c6503452782b27488ca4db89e0fdd0d1"
+    },
+    "docs/character-population-enrichment.md": {
+      "before_sha256": "63a89439e3f875413f1083980e2b15d7333410461beea3261919cb6470dc9ecc",
+      "after_sha256": "30f36b276c0e7cfe83496bd19a97eca1924a10e35fef6dff2d84edc1c71af45a"
+    },
+    "entities/characters/alden-brook.md": {
+      "before_sha256": "f5180f9fef22d1d7226b91f5818a83acc6cbce1839c395854758dc68ed99b6cd",
+      "after_sha256": "2e380da60ee760ed94b3a146b82e9e36aeddfe25906c972eaf0d451f2a4f07b2"
+    },
+    "entities/characters/amara-softstep.md": {
+      "before_sha256": "652333b104ce13091efb65dbe1370e18cc7a4a3b70765830f46ddb65156a5427",
+      "after_sha256": "85b0cf7b025ec86c8e891304eeae15f24f9aa3435d822e8d39cd1ac4dbb6441b"
+    },
+    "entities/characters/dalen-reed.md": {
+      "before_sha256": "749d7c6084ba84d5bca4d0a22564c81c066f25c912e50718d754876c953a65a3",
+      "after_sha256": "0b54040f5c6a55e293f45e3b3af48ea07d5a4e450b3e9354144778494c1666b9"
+    },
+    "entities/characters/elara-wren.md": {
+      "before_sha256": "2accbb72eca081217d3b1fae6259b8c7119a507d579cdcbe86ecec3893afff8f",
+      "after_sha256": "8fda02d8e8a40654cefa8372c9d2106bfe723ac21bad4c6497f0110b51a4655d"
+    },
+    "entities/characters/elowen-briar.md": {
+      "before_sha256": "39942b344a7b87e1035f29eaced325874fe797f480141b31e6fad008bbc209d3",
+      "after_sha256": "e5a217c89c93b73ad9ad9d2adad0c4e7f9214c647be38bd01999dff4a5c4468b"
+    },
+    "entities/characters/faye-linden.md": {
+      "before_sha256": "0f10ebf642cc97a433ea45fd31fd86535d506a01fd91a3bd2cf52183aa360bb5",
+      "after_sha256": "fc73bbdcac886dd84932f0b794ef384c8e79047344cc7bd2ca4afced9ad265b8"
+    },
+    "entities/characters/fenrick-ashwood.md": {
+      "before_sha256": "c93b32f85afbcb538633f854db7756f4407c37039afc7fbae42c838432b96cb0",
+      "after_sha256": "82fe3372778aefc76cf67d07b3e74ef24168a25ba49b4b94bc304d1e648fca8c"
+    },
+    "entities/characters/garran-flint.md": {
+      "before_sha256": "db953ed2312d9e0b1717e6084411f8ff5bd58d3af24de780c50428befdde7300",
+      "after_sha256": "8ad8499022422e405c7417498c5ac0c23583cae84b37bfed74264280fe0818f6"
+    },
+    "entities/characters/iris-stone.md": {
+      "before_sha256": "67bcff94da8203e40b4dc7bc8d51f8c5e75c52074370ea0c2fbbff9a92a573ed",
+      "after_sha256": "154b55d29d4b28d1cff41fd335d6c4ca79535d028382fd7c61aa93fa0d1cd7ab"
+    },
+    "entities/characters/kieran-holt.md": {
+      "before_sha256": "16851274a8ab0bef8abaa25bc648ebd0a385f6cb5b6318ebc3ceaa5e4b0128fa",
+      "after_sha256": "273b4d75d1689383d12c4cc8edb5b0f761b535bf74c81f0e5b76e2d8f7d148ea"
+    },
+    "entities/characters/liora-thistlebloom.md": {
+      "before_sha256": "a973531161d0850291414e76b4b051b3801eb6e4c6d3d9bd41f3d57f9a498f55",
+      "after_sha256": "330841b7fc771b027fb7879401a57290d996dc80b055583d5efa8d1369d12ca4"
+    },
+    "entities/characters/perrin-oak.md": {
+      "before_sha256": "ad9b43206dcb20b28beac1013ec6835e0fa70fd91d6b7d9e14add18851c8f56e",
+      "after_sha256": "e801558840b1060163c6d66e5e921fe8f8d1dff2ecf95a8c2bcc323f9b9e5fff"
+    },
+    "entities/characters/selene-voss.md": {
+      "before_sha256": "a572374091cc677af3440ee5ee1aec45995a254b3f45733992b565dcc895c867",
+      "after_sha256": "a062b9c8d65c8e552757bb23b13bdeea7eea1c18afef6182f62c223d292bd3bd"
+    },
+    "entities/characters/sera-willow.md": {
+      "before_sha256": "9e53c8903f93a2591eedb17571984a0aa04561f82e7b41370cd265f147939cc1",
+      "after_sha256": "a1cfd091e554779489b1c8f951e05a50c090b54d701b5034da2d3c99571bed50"
+    },
+    "entities/characters/soren-ashford.md": {
+      "before_sha256": "42106312990da69648b2c3109347cacf4ffe3ec8068e3865b7574aaa131bf667",
+      "after_sha256": "452dbf5a099bca7e2eb922083388b0b71a519085ac5802e407c32199d96787ab"
+    },
+    "entities/characters/theron-ashvale.md": {
+      "before_sha256": "f7178a90cc106efa891145f3a8bca95614f8e63ce7195722dc5a9c01525fe06d",
+      "after_sha256": "34374adbe516b351c38d6fb1be21adff88807239e76f2b26d81f4f99b332dc65"
+    },
+    "entities/characters/tobin-marsh.md": {
+      "before_sha256": "d189ca912b9d4150e1f0e49a5bd15ad70047fbe0258344e17df9673af38521d6",
+      "after_sha256": "07a309f8b6b64ddf253527218e584d7ca6c01360c595f23311accaf5d23582ed"
+    },
+    "entities/mechanics/living-character-system.md": {
+      "before_sha256": "51e79e26583336f09ccbd6d19357d0c11facb5c1877e53a2a0700f87bc1aac51",
+      "after_sha256": "929630e3830e6603dbb4407cf12f0d3f5ba2ea82541cce85f475bf063c6475de"
+    },
+    "scripts/character_audit.py": {
+      "before_sha256": "78ec1af573ce04ab0807a8dbc595bfa56d3c611149ca70bc138c53dc3ffaa52a",
+      "after_sha256": "4a64ffab8fe5f3bfe63190f5770e7d7425183a3f64e58963f0a00ee911eaa38c"
+    },
+    "scripts/character_context.py": {
+      "before_sha256": "4b6700b92a0d63f016d25733f8126af61d83abd165a38bffb87e21c0a041f338",
+      "after_sha256": "23050b54558fbc5a95ee9e62bfc874e9c17c4dc88e562cc06a793cdf7f0d42b4"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "cbd0f8153ea204a8736f7a1e06f53b594dc638d6b9aee0a4b47941085a9a850b",
+      "after_sha256": "96a2372973536c7a2ee7302a8fe467b05c420e5e174c85e385777e427192bf62"
+    },
+    "scripts/validate_characters.py": {
+      "before_sha256": "1c7a9d6c98c0266e3c74f29928f46a0d17ec3f9066d9615871b6b91dd9299baf",
+      "after_sha256": "124f309dff4a8a437aa0de81fbcea60c9fb2f17d5ecf139f6434a6dc54fb1cb2"
+    },
+    "state/characters/access.json": {
+      "before_sha256": "a7b57a3bc850b042e4ea73c86c4c02fdc43906620938e9380d769f0882184c72",
+      "after_sha256": "7fa25aa4a2d6b642e1a77e72ec0a89604cae0f62b4ad5b9be4b1f277df1d3657"
+    },
+    "state/characters/completeness.json": {
+      "before_sha256": "525157a191073316e0ea9be82b8ec1dd2dea4000bcbb0d8a18cccfc4784167ef",
+      "after_sha256": "496b766490adeea9d680d2cdb41410f37ac1c9f8101e0a81da3ed290c3b83909"
+    },
+    "state/characters/forms.json": {
+      "before_sha256": "43716a2223d41c4fe6e27d14373e7ea1fdc57cc2a34b270454862b170192a80f",
+      "after_sha256": "b4531754fdc73d2e3edef4681cbd60e8d281fbb69e12b6daa5392b7a55efbcba"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "9b69c125e3cdbb365a558c4d2aad621b2262da5d23caf4eb907a2d08cf489e15",
+      "after_sha256": "67513b89cd2f1e4298e01f1bc329acf0776444b5c8c32796f23389d1684b2e08"
+    },
+    "state/relationships/registry.json": {
+      "before_sha256": "9bda35bddf8304a3cfb886b69fa9a0a412cf684c7cb656abd1630d8e3b571175",
+      "after_sha256": "3128d7b45269f9c1a18e14e1518ff67cfa1a4407329bdc363a74b2f146859e22"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "38546c507d69a55105456bcba70e5ab0c3d353c7174f1ed9da807d828efe3cfb",
+      "after_sha256": "fffcc8c2ff60ea2bd80053e25fdb2b12acd50fe00599842caa811dfba013044b"
+    },
+    "tests/test_living_characters.py": {
+      "before_sha256": "1bba282c1e6630d8648a818ccb0fb60616fd2fddd2deaa6480bedbb83cfabbc5",
+      "after_sha256": "fc17f47a3ef6e6266ec0d4e3254730e4c9e3ab69a57397b7afd117c917dc5e37"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "0ed5b04b91679bcbb55073214c94b1fb101abd5a668560253f89363f38a0bbbd",
+      "after_sha256": "5d4a353452420e6439b4eba6eafbe3eff438843ae3cfe92cefaee6d4850d56ee"
+    },
+    "tools/atlas-viewer/people-smoke.mjs": {
+      "before_sha256": "f5118ac06bac9851cc891b51748a75fab61fe92806a38669ed6fa9f1ec13df7b",
+      "after_sha256": "8bff3808719318aa26d600b63cc4be8fa9c134c1cd23227b1d670ea10a6c3f38"
+    },
+    "tools/atlas-viewer/people.js": {
+      "before_sha256": "907871bd1b5de69774678f1a4240d532333d296e7554539056d269978ddf824a",
+      "after_sha256": "41192db0388c5c88185c8265e0d6f12fe5cc01f2cfb7cfb5f25598d1dfecd343"
+    }
+  }
+}

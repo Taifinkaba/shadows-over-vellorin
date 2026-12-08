@@ -74,4 +74,17 @@ character_sheet:
     - Herbalism
     - Restoration studies
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Herbalism and restoration study
+          evidence: established-played
+          source_refs:
+          - entities/characters/selene-voss.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

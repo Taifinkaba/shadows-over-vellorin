@@ -130,7 +130,7 @@ function selectPerson(p, focus = true) {
   showPools(p.sections.combat);
   disclosure("Identity", {species:p.species,sex:p.sex,reference_age:p.age,profession:p.profession,
                           affiliations:p.factions, reported_locations:p.locations, living_status:p.living_status, guild_rank:p.rank, level:p.level});
-  for (const name of ["appearance","appearance_reference","social","combat","historical_combat","skills","magic","equipment","economics","relationships","history","species_details"]) {
+  for (const name of ["identity_reference","appearance","appearance_reference","social","combat","historical_combat","skills","historical_skills","magic","equipment","economics","relationships","history","species_details"]) {
     const section=p.sections[name] ?? {};
     if (Object.keys(section).length) disclosure(readable(name),section);
   }

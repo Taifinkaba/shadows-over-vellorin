@@ -64,4 +64,17 @@ character_sheet:
     practice_and_professional_skills:
     - Weaponsmith apprenticeship
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Weaponsmith apprenticeship
+          evidence: established-played
+          source_refs:
+          - entities/characters/soren-ashford.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

@@ -20,6 +20,7 @@ PHYSICAL = {
     "gnoll": {"height", "weight", "build", "fur", "eyes", "muzzle"},
     "tortle": {"height", "weight", "shell", "shell_condition", "limb_structure"},
     "dragon": {"length", "weight", "wingspan", "scales", "eyes"},
+    "wyvern": {"length", "weight", "wingspan", "scales", "eyes"},
     "construct": {"height", "weight", "build"},
     "animal": {"height", "weight", "markings"},
 }
@@ -65,6 +66,8 @@ def audit(root):
     history = history_matches(root, entries)
     proposals = {row["entity_id"] for row in read_json(root / STORE / "design-queue.json")["proposals"]}
     forms = read_json(root / STORE / "forms.json")["profiles"]
+    pending_path = root / STORE / "phase-iii-designs.json"
+    pending = read_json(pending_path)["proposals"] if pending_path.is_file() else {}
     reviews = read_json(root / "state/identity-reviews.json")["reviews"]
     rows = []
     for e in entries:
@@ -109,7 +112,7 @@ def audit(root):
             structured_identity_fields=identified, structured_sections=stable_sections, prose_candidates=prose,
             historical_candidate_refs=history.get(ident, []), conflicts=conflicts, missing=missing,
             intentional_unknowns=[k for k in ("personal_cash", "hp", "mp", "defense") if k in s and s[k] is None],
-            not_applicable=(["human apparel measurements"] if kind in {"animal","dragon","construct","spirit","tortle"} else [])
+            not_applicable=(["human apparel measurements"] if kind in {"animal","dragon","wyvern","construct","spirit","tortle"} else [])
                          + (["current combat assessment not required"] if not expected_combat else []),
             recoverable_candidates=prose if any(missing.values()) else [],
             intentional_mysteries=["True name, exact age and appearance"] if ident == "lady-vespara" else [],
@@ -135,6 +138,20 @@ def audit(root):
         social_profiles=sum(row.get("social_profile", False) for row in rows),
         approved_artwork=sum(row.get("approved_artwork", False) for row in rows),
         shipped_artwork_files=sum(bool(a["file"]) for a in artwork))
+    if pending:
+        for row in rows:
+            draft = pending.get(row["id"])
+            if not draft:
+                continue
+            fields = draft.get("physical_design", {}).get("measurements", {})
+            dragon_form = draft.get("proposed_true_form", {})
+            row["phase_iii_review"] = {
+                "batch": draft["batch"],
+                "approval": draft["approval"],
+                "proposed_measurements": sorted(fields or dragon_form.keys() - {"silhouette"}),
+                "proposed_personality": "proposed_social" in draft,
+                "proposed_techniques": len(draft.get("proposed_abilities", [])),
+            }
     return dict(schema_version=1, summary=summary, owners=rows)
 
 
