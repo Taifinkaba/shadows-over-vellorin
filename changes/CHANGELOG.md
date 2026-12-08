@@ -353,3 +353,7 @@ Added a derived Naming and Identity Registry, collision and frequency audit, nam
 ## Living World Expansion 03
 
 Added the cultural reference registry, wardrobe references, evidence-gated character and regional retrieval, and a reproducible casting audit. See the [Living Culture System](../docs/cultural-system.md). Regional design studies remain prospective. No character, artwork, holdings, relationship, event, map or campaign checkpoint changed.
+
+## Living World Expansion 04
+
+Added the Living Agency System, sourced NPC references, independent activity validation, decision guardrails and private witness contracts. All campaign settings, authority records and the ended checkpoint remain unchanged.

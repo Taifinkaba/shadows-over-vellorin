@@ -660,6 +660,13 @@ def validate(root):
             from validate_characters import validate_vlcs
         validate_vlcs(root, records, verify_artwork=False)
 
+    if (root / "state/agency/registry.json").is_file():
+        if __package__:
+            from .agency import validate_agency
+        else:
+            from agency import validate_agency
+        validate_agency(root)
+
     if (root / "state/cultures/registry.json").is_file():
         if __package__:
             from .validate_cultures import validate_cultures
