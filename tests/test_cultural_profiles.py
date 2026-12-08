@@ -123,6 +123,8 @@ class CulturalProfileTests(unittest.TestCase):
         self.assertTrue(all(sum(row.values()) == count for row in report["coverage"].values()))
         self.assertEqual(report["coverage"]["ancestral_background"]["documented"], 0)
         self.assertGreater(report["coverage"]["skin_tone"]["documented"], 0)
+        self.assertEqual(report["human_reference"]["owners"], report["species_groups"]["human"])
+        self.assertGreater(report["human_reference"]["distinct_skin_tone_labels"], 1)
         self.assertEqual(repeated(["same", "same", "same", "different"]), {"same": 3})
 
     def test_existing_systems_and_campaign_checkpoint(self):

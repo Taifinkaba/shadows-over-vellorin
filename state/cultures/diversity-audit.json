@@ -124,6 +124,14 @@
     "gnoll": 1,
     "tortle": 1
   },
+  "human_reference": {
+    "owners": 110,
+    "skin_tone_documented": 91,
+    "distinct_skin_tone_labels": 52,
+    "hair_texture_documented": 0,
+    "body_shape_documented": 101,
+    "ancestral_background_documented": 0
+  },
   "profession_distinct_labels": 202,
   "age_bands": {
     "18–34": 56,

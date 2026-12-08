@@ -54,6 +54,8 @@ def audit_cast(root):
     artworks = {row["entity_id"] for row in art_manifest(root)["records"]
                 if row["approval"] == "approved-reference" and row["file"]}
     known = Counter()
+    human = Counter()
+    human_skin = set()
     samples = {key: [] for key in ("height", "weight")}
     patterns = {key: [] for key in ("skin_tone", "hair_texture", "body_shape", "clothing", "personality",
                                    "species", "region", "profession", "age")}
@@ -69,6 +71,10 @@ def audit_cast(root):
             claim = sections.get(section, {}).get(field, {})
             return claim.get("value") if claim.get("evidence") in EVIDENCE else None
 
+        species = value("identity", "species") or original.get("ancestry")
+        human_owner = isinstance(species, str) and species.strip().casefold() == "human"
+        if human_owner:
+            human["owners"] += 1
         for key, (section, fields) in ASSESS.items():
             explicit = next((entry for field in fields if (entry := value(section, field)) is not None), None)
             if key == "named_language" and explicit is None:
@@ -76,6 +82,10 @@ def audit_cast(root):
             if explicit is None:
                 continue
             known[key] += 1
+            if human_owner and key in {"skin_tone", "hair_texture", "body_shape", "ancestral_background"}:
+                human[key] += 1
+                if key == "skin_tone" and isinstance(explicit, str):
+                    human_skin.add(explicit.casefold())
             if key in samples:
                 samples[key].append(explicit)
             if key in patterns and isinstance(explicit, str):
@@ -84,7 +94,7 @@ def audit_cast(root):
         if portrayal:
             known["personality"] += 1
             patterns["personality"].extend(sorted({str(trait).casefold() for trait in portrayal}))
-        display = {"species": value("identity", "species") or original.get("ancestry"),
+        display = {"species": species,
                    "profession": value("identity", "profession") or original.get("role"),
                    "region": locations.get(ident, {}).get("region")}
         for key, val in display.items():
@@ -105,6 +115,12 @@ def audit_cast(root):
                          for key in [*ASSESS, "personality", "species", "region", "profession", "age", "approved_artwork"]},
             "measurement_variation": {key: _range(values, key) for key, values in samples.items()},
             "species_groups": dict(Counter(patterns["species"]).most_common()),
+            "human_reference": {"owners": human["owners"],
+                                "skin_tone_documented": human["skin_tone"],
+                                "distinct_skin_tone_labels": len(human_skin),
+                                "hair_texture_documented": human["hair_texture"],
+                                "body_shape_documented": human["body_shape"],
+                                "ancestral_background_documented": human["ancestral_background"]},
             "profession_distinct_labels": len(set(patterns["profession"])),
             "age_bands": dict(Counter(patterns["age"])), "pattern_signals": {
                 key: repeated(patterns[key]) for key in ("skin_tone", "hair_texture", "body_shape", "clothing", "personality", "region")},
