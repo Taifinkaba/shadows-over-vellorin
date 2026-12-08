@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
@@ -659,3 +660,7 @@ Relevant costs:
 ## Year 862 Day 61 adoption
 
 [Sovereign defense and spatial research](/entities/mechanics/sovereign-defense-and-spatial-research.md) owns the newly tested limits, costs, observed resistances and mastery tracks. [Shadow Legion](/entities/mechanics/shadow-legion.md) owns the current roster and advancement evidence.
+
+## Year 862 Day 117 adoption
+
+Start with the [capability retrieval layer](/entities/mechanics/theron-capability-registry.md) for current practical, theoretical and persona constraints. The existing specialist tables remain authoritative.

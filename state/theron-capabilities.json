@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "venom_policy": {
+    "approved": [
+      "enchanted-weapons",
+      "enchanted-armor",
+      "resonant-veil-i",
+      "whisperfang-i",
+      "extradimensional-bag",
+      "empty-presence",
+      "automatic-harvest",
+      "automatic-life-steal",
+      "passive-mana-assimilation",
+      "natural-resistances",
+      "private-raze-aegis-analysis"
+    ],
+    "restricted": [
+      "direct-personal-spellcasting",
+      "transformation",
+      "spatial-step",
+      "magical-flight",
+      "legion-quest-combat",
+      "bard-equipment",
+      "last-encore"
+    ]
+  },
+  "entries": [
+    {
+      "id": "core-magic",
+      "topics": [
+        "spells",
+        "mana",
+        "combat"
+      ],
+      "certification": "reference",
+      "summary": "Consult original owners for per-spell tariffs, durations, effects, mastery and separate reservoir limits.",
+      "owner_ids": [
+        "theron-spells",
+        "theron-abilities",
+        "sovereign-nexus"
+      ]
+    },
+    {
+      "id": "passives-and-defense",
+      "topics": [
+        "defense",
+        "passive",
+        "combat"
+      ],
+      "certification": "mixed",
+      "summary": "Natural DEF 72. Tested physical resistance 16% and direct magic 6%. Conditional sources remain independent. Harvest and assimilation are bounded.",
+      "owner_ids": [
+        "sovereign-defense-and-spatial-research",
+        "theron-abilities"
+      ]
+    },
+    {
+      "id": "transformations",
+      "topics": [
+        "transformations",
+        "combat"
+      ],
+      "certification": "certified",
+      "summary": "Established transformation costs and limits remain in their existing owner. Venom does not transform.",
+      "owner_ids": [
+        "theron-abilities",
+        "venom-persona"
+      ]
+    },
+    {
+      "id": "martial-and-music",
+      "topics": [
+        "martial",
+        "performance",
+        "combat"
+      ],
+      "certification": "reference",
+      "summary": "Reuse established martial disciplines and performance. Last Encore 97/100 with Duskiel; separate from Venom.",
+      "owner_ids": [
+        "theron-skills",
+        "last-encore",
+        "duskiel-music-registry"
+      ]
+    },
+    {
+      "id": "wagon-engineering",
+      "topics": [
+        "engineering",
+        "invention",
+        "wagon"
+      ],
+      "certification": "certified",
+      "summary": "Reuse established construction, engineering and runecrafting; Durnan peer reviewed local materials and certification. Utility Wagon certified and production active.",
+      "owner_ids": [
+        "modular-utility-wagon-system",
+        "theron-skills",
+        "the-gentle-bloom"
+      ]
+    },
+    {
+      "id": "botany-and-care",
+      "topics": [
+        "botany",
+        "medical"
+      ],
+      "certification": "mixed",
+      "summary": "35 observed specimens. Use established botanical and restoration experience; candidates and experimental remedies require verification.",
+      "owner_ids": [
+        "traveling-botanical-collection",
+        "the-gentle-bloom",
+        "theron-spells"
+      ]
+    },
+    {
+      "id": "books-and-scholarship",
+      "topics": [
+        "books",
+        "research",
+        "history"
+      ],
+      "certification": "reference",
+      "summary": "60 registered books, 16 ordinary recovered. Individual reading, mastery, loan and unread status remain unknown when absent. Three purchased titles listed by owner.",
+      "owner_ids": [
+        "duskiel-research-collection",
+        "ancient-lore-continuity"
+      ]
+    },
+    {
+      "id": "equipment-inventions",
+      "topics": [
+        "invention",
+        "equipment"
+      ],
+      "certification": "mixed",
+      "summary": "Whisperfang I and Resonant Veil I certified. Whisperfang II remains theoretical. Modular Combat Instrument I mechanical version certified; optional magical integration 0%.",
+      "owner_ids": [
+        "whisperfang-i",
+        "obsidian-visage",
+        "modular-combat-instrument-i"
+      ]
+    },
+    {
+      "id": "mental-training",
+      "topics": [
+        "mental",
+        "research",
+        "time"
+      ],
+      "certification": "mixed",
+      "summary": "6× subjective cognition certified; 40 MP and 10-minute recovery. Higher acceleration and long-duration stability unverified. Physical chamber 150× occupied and 20,000× unmanned are separate.",
+      "owner_ids": [
+        "eternal-mind",
+        "time-chamber"
+      ]
+    },
+    {
+      "id": "latest-mundane-skills",
+      "topics": [
+        "skills",
+        "theory",
+        "practice"
+      ],
+      "certification": "mixed",
+      "summary": "Locksmithing 2/5 practical. Acting 3/5 theory/basic practice. Criminal Faction Literacy 4/5 theory, Authentication 3/5 theory, Negotiation Theory 3/5, Specialized Vocal Performance 1/5. Reuse existing masteries.",
+      "owner_ids": [
+        "eternal-mind",
+        "theron-skills"
+      ]
+    },
+    {
+      "id": "discovered-clues",
+      "topics": [
+        "research",
+        "history",
+        "investigation"
+      ],
+      "certification": "reference",
+      "summary": "Gilded Triad and Warden leads are separate. Observed similarities, damaged archive access and potential lore connections provide no confirmed historical identification.",
+      "owner_ids": [
+        "gilded-triad-research",
+        "forgotten-custodian",
+        "ancient-lore-continuity"
+      ]
+    },
+    {
+      "id": "company-and-inventory",
+      "topics": [
+        "company",
+        "inventory",
+        "property",
+        "finances"
+      ],
+      "certification": "reference",
+      "summary": "Garrun controls company decisions. Consult actual settlements and ownership. Company loot, evidence, gifts and personal stock remain distinct.",
+      "owner_ids": [
+        "crossroads-company",
+        "year862-day117-allocations",
+        "chandlers-house",
+        "contract-registry"
+      ]
+    }
+  ]
+}

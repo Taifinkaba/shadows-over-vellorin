@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -17,3 +18,7 @@ source_refs:
 - D55–59 anchor reconstruction uses recovered crystal and journals, initial connection success, heavy-load test fails, recalibrate and success. Residential Shadow Realm Anchor I installed private cellar, prepared existing receiving compartment;120MP activation60s200lb nonliving tested transfer, stability3/5; no living transport, unlimited capacity, new plane or physical excavation. Existing realm limits remain. Dedicated warehouse and further reinforcement still projects. Research materials7.2GP includes lab/anchor work. D54–61 body cultivation +6DEF66→72, innate physical15% and direct magic5%, no HP/MP increase.
 
 Three recovered crystals remain unless another use is verified. Laboratory stock remains separately tracked.
+
+## Year 862 Day 117 adoption
+
+Registered collection 60. Recent additions: The Traveling Actor’s Companion, A Survey of Guilds and Hidden Societies, and The Appraiser’s Guide to Seals and Documents. Ordinary recovered books 16 and botanical specimens 35 are separate. Per-title mastery, loan and unread status remain unverified where unsupported.

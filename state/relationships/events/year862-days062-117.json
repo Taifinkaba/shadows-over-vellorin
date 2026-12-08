@@ -1,0 +1,1172 @@
+[
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-gentle-bloom-gift",
+    "relationship_id": "rel-duskiel--elira-dawnpetal",
+    "direction_ref": "perception-elira-dawnpetal--duskiel",
+    "event_type": "personal-milestone",
+    "classification": "historical",
+    "occurred_at": null,
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Elira received The Gentle Bloom outright. Underlying transfers are recorded separately.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "gifts",
+        "before_status": null,
+        "value": {
+          "id": "gentle-bloom-gift",
+          "participants": [
+            "elira-dawnpetal",
+            "duskiel"
+          ],
+          "status": "delivered",
+          "terms": "Completed business, wagon, equipment, stock and two horses. Exclusive ownership.",
+          "item_ref": "the-gentle-bloom",
+          "transfer_source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ],
+    "known_since": {
+      "year": 862,
+      "day": 86,
+      "time": null
+    }
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-veyla-honesty",
+    "relationship_id": "rel-duskiel--veyla-thornroot",
+    "direction_ref": "perception-veyla-thornroot--duskiel",
+    "event_type": "boundary-discussion",
+    "classification": "historical",
+    "occurred_at": null,
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Previously expressed honesty boundary retained. Exclusivity and consent to other arrangements are unestablished.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "boundaries",
+        "before_status": null,
+        "value": {
+          "id": "veyla-honesty",
+          "participants": [
+            "veyla-thornroot",
+            "duskiel"
+          ],
+          "status": "communicated",
+          "terms": "Veyla expressed a requirement for honesty. Exact terms and exclusivity are unassessed.",
+          "source_id": "veyla-thornroot",
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ],
+    "known_since": {
+      "year": 862,
+      "day": 117,
+      "time": null
+    }
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-elira-dinner-d99",
+    "relationship_id": "rel-duskiel--elira-dawnpetal",
+    "direction_ref": "perception-elira-dawnpetal--duskiel",
+    "event_type": "shared-activity",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 99,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Dinner reported during the reunion.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-gift-borren",
+    "relationship_id": "rel-borren-thornroot--duskiel",
+    "direction_ref": "perception-duskiel--borren-thornroot",
+    "event_type": "gift",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 109,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Courier dispatched Days 105–108; delivery confirmed Day 109.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "gifts",
+        "before_status": null,
+        "value": {
+          "id": "thornroot-gift-borren",
+          "participants": [
+            "borren-thornroot",
+            "duskiel"
+          ],
+          "status": "delivered",
+          "terms": "Superior Agricultural Tool Set",
+          "item_ref": "year862-day117-allocations",
+          "transfer_source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-gift-marella",
+    "relationship_id": "rel-duskiel--marella-thornroot",
+    "direction_ref": "perception-duskiel--marella-thornroot",
+    "event_type": "gift",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 109,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Courier dispatched Days 105–108; delivery confirmed Day 109.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "gifts",
+        "before_status": null,
+        "value": {
+          "id": "thornroot-gift-marella",
+          "participants": [
+            "marella-thornroot",
+            "duskiel"
+          ],
+          "status": "delivered",
+          "terms": "Honey and Rosemary Hearth Roast recipe and ingredients",
+          "item_ref": "year862-day117-allocations",
+          "transfer_source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-gift-torran",
+    "relationship_id": "rel-duskiel--torran-thornroot",
+    "direction_ref": "perception-duskiel--torran-thornroot",
+    "event_type": "gift",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 109,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Courier dispatched Days 105–108; delivery confirmed Day 109.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "detail_changes": [
+      {
+        "collection": "gifts",
+        "before_status": null,
+        "value": {
+          "id": "thornroot-gift-torran",
+          "participants": [
+            "torran-thornroot",
+            "duskiel"
+          ],
+          "status": "delivered",
+          "terms": "The Village Craftsman's Handbook",
+          "item_ref": "year862-day117-allocations",
+          "transfer_source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ],
+          "visibility": "player_known"
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-veyla-dinner-d109",
+    "relationship_id": "rel-duskiel--veyla-thornroot",
+    "direction_ref": "perception-veyla-thornroot--duskiel",
+    "event_type": "shared-activity",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 109,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Dinner reported on Day 109.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-elira-dawnpetal-assessment",
+    "relationship_id": "rel-duskiel--elira-dawnpetal",
+    "direction_ref": "perception-elira-dawnpetal--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional directional assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "familiarity",
+        "before": null,
+        "applied_delta": null,
+        "after": 94
+      },
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 100
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 89
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 90
+      },
+      {
+        "attribute": "romance",
+        "before": null,
+        "applied_delta": null,
+        "after": 100
+      },
+      {
+        "attribute": "attraction",
+        "before": null,
+        "applied_delta": null,
+        "after": 85
+      },
+      {
+        "attribute": "loyalty",
+        "before": null,
+        "applied_delta": null,
+        "after": 79
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 8
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-veyla-thornroot-assessment",
+    "relationship_id": "rel-duskiel--veyla-thornroot",
+    "direction_ref": "perception-veyla-thornroot--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional directional assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "familiarity",
+        "before": null,
+        "applied_delta": null,
+        "after": 100
+      },
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 100
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 96
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 95
+      },
+      {
+        "attribute": "romance",
+        "before": null,
+        "applied_delta": null,
+        "after": 75
+      },
+      {
+        "attribute": "attraction",
+        "before": null,
+        "applied_delta": null,
+        "after": 66
+      },
+      {
+        "attribute": "loyalty",
+        "before": null,
+        "applied_delta": null,
+        "after": 77
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 0
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-garrun-flintbeard-friendship",
+    "relationship_id": "rel-duskiel--garrun-flintbeard",
+    "direction_ref": "perception-garrun-flintbeard--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 67
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-fenn-quickwhistle-friendship",
+    "relationship_id": "rel-duskiel--fenn-quickwhistle",
+    "direction_ref": "perception-fenn-quickwhistle--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 95
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-iselle-moonbrook-friendship",
+    "relationship_id": "rel-duskiel--iselle-moonbrook",
+    "direction_ref": "perception-iselle-moonbrook--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 51
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-rhovan-ashfang-friendship",
+    "relationship_id": "rel-duskiel--rhovan-ashfang",
+    "direction_ref": "perception-rhovan-ashfang--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 25
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-morga-ironroot-friendship",
+    "relationship_id": "rel-duskiel--morga-ironroot",
+    "direction_ref": "perception-morga-ironroot--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 31
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-sylvara-emberveil-friendship",
+    "relationship_id": "rel-duskiel--sylvara-emberveil",
+    "direction_ref": "perception-sylvara-emberveil--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional friendship assessment toward Duskiel.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 39
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-borren-assessment",
+    "relationship_id": "rel-borren-thornroot--duskiel",
+    "direction_ref": "perception-borren-thornroot--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional directional assessment after the household visit.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 42
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 52
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 73
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-marella-assessment",
+    "relationship_id": "rel-duskiel--marella-thornroot",
+    "direction_ref": "perception-marella-thornroot--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional directional assessment after the household visit.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 58
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 57
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 67
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-torran-assessment",
+    "relationship_id": "rel-duskiel--torran-thornroot",
+    "direction_ref": "perception-torran-thornroot--duskiel",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional directional assessment after the household visit.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 63
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 51
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 82
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-kaedric-voss-venom",
+    "relationship_id": "rel-kaedric-voss--venom",
+    "direction_ref": "perception-kaedric-voss--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 12
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 21
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 48
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 24
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-nyssara-duskveil-venom",
+    "relationship_id": "rel-nyssara-duskveil--venom",
+    "direction_ref": "perception-nyssara-duskveil--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 15
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 19
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 54
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 14
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-grask-ironjaw-venom",
+    "relationship_id": "rel-grask-ironjaw--venom",
+    "direction_ref": "perception-grask-ironjaw--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 5
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 10
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 42
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 36
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-pip-brassfinger-venom",
+    "relationship_id": "rel-pip-brassfinger--venom",
+    "direction_ref": "perception-pip-brassfinger--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 13
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 18
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 39
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 32
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-sarethi-vex-venom",
+    "relationship_id": "rel-sarethi-vex--venom",
+    "direction_ref": "perception-sarethi-vex--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 19
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 22
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 44
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 15
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-mavena-voss-venom",
+    "relationship_id": "rel-mavena-voss--venom",
+    "direction_ref": "perception-mavena-voss--venom",
+    "event_type": "baseline-assessment",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": "21:00"
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Provisional local perception of Venom.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "provisional",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null,
+    "assessment_reason": "Latest supplied provisional readings. Prior canonical values were null; original event weights unavailable.",
+    "attribute_changes": [
+      {
+        "attribute": "friendship",
+        "before": null,
+        "applied_delta": null,
+        "after": 7
+      },
+      {
+        "attribute": "trust",
+        "before": null,
+        "applied_delta": null,
+        "after": 12
+      },
+      {
+        "attribute": "respect",
+        "before": null,
+        "applied_delta": null,
+        "after": 27
+      },
+      {
+        "attribute": "fear",
+        "before": null,
+        "applied_delta": null,
+        "after": 13
+      }
+    ]
+  },
+  {
+    "schema_version": 1,
+    "event_id": "y862-d117-vespara-invitation",
+    "relationship_id": "rel-lady-vespara--venom",
+    "direction_ref": "perception-lady-vespara--venom",
+    "event_type": "professional-cooperation",
+    "classification": "historical",
+    "occurred_at": {
+      "year": 862,
+      "day": 117,
+      "time": null
+    },
+    "location_ref": null,
+    "initiator_ref": null,
+    "description": "Invitation received for Day 118 evening. No commission accepted.",
+    "resolution": {
+      "method": "source-reconciliation",
+      "outcome": "played",
+      "roll_ref": null
+    },
+    "visibility": "player_known",
+    "discovery_refs": [],
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "supersedes_event_id": null
+  }
+]

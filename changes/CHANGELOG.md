@@ -1,3 +1,7 @@
+# Year 862 Day 117 · The Mind Behind the Mask
+
+Adopted the played session close, persona, research, party, relationships, properties, inventory and separate account records. [Chronicle](/changes/chronicles/year862-days062-117-mind-behind-the-mask.md).
+
 # Vellorin Living Relationships System
 
 Adopted the [relationship mechanics and migration](/changes/chronicles/vellorin-living-relationships-system.md). Campaign time remains frozen.

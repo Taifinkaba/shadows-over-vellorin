@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "public_identity_refs": {
+    "duskiel": "Duskiel"
+  },
+  "player_controlled_refs": [
+    "duskiel",
+    "theron-ashvale"
+  ],
+  "animal_refs": [
+    "alpha",
+    "barrow",
+    "ember",
+    "shade"
+  ],
+  "profiles": [
+    "state/relationships/profiles.json"
+  ],
+  "records": [
+    "state/relationships/records/rel-aeloryn--theron-ashvale.json",
+    "state/relationships/records/rel-aevythera--theron-ashvale.json",
+    "state/relationships/records/rel-alaric-voss--elyrian-voss.json",
+    "state/relationships/records/rel-alda-perrin--corin.json",
+    "state/relationships/records/rel-alpha--garrick-vale.json",
+    "state/relationships/records/rel-alpha--lyra-moonvale.json",
+    "state/relationships/records/rel-alpha--nyx-thorne.json",
+    "state/relationships/records/rel-alpha--theron-ashvale.json",
+    "state/relationships/records/rel-aric-ashvale--lyanna-ashvale.json",
+    "state/relationships/records/rel-aric-ashvale--theron-ashvale.json",
+    "state/relationships/records/rel-aurelith--vaeltharion.json",
+    "state/relationships/records/rel-barrow--duskiel.json",
+    "state/relationships/records/rel-berrik-stonehand--duskiel.json",
+    "state/relationships/records/rel-caelan-ashvale--lyanna-ashvale.json",
+    "state/relationships/records/rel-caelan-ashvale--theron-ashvale.json",
+    "state/relationships/records/rel-caelrix--theron-ashvale.json",
+    "state/relationships/records/rel-dagna-hearthbell--duskiel.json",
+    "state/relationships/records/rel-duskiel--elira-dawnpetal.json",
+    "state/relationships/records/rel-duskiel--fenn-quickwhistle.json",
+    "state/relationships/records/rel-duskiel--garrun-flintbeard.json",
+    "state/relationships/records/rel-duskiel--kaela.json",
+    "state/relationships/records/rel-duskiel--mavena-voss.json",
+    "state/relationships/records/rel-duskiel--mireya-willowmist.json",
+    "state/relationships/records/rel-duskiel--velithra-nox.json",
+    "state/relationships/records/rel-elira-dawnpetal--garrun-flintbeard.json",
+    "state/relationships/records/rel-ember--nyx-thorne.json",
+    "state/relationships/records/rel-fenn-quickwhistle--garrun-flintbeard.json",
+    "state/relationships/records/rel-garrick-vale--theron-ashvale.json",
+    "state/relationships/records/rel-garrun-flintbeard--iselle-moonbrook.json",
+    "state/relationships/records/rel-garrun-flintbeard--veyla-thornroot.json",
+    "state/relationships/records/rel-lyanna-ashvale--theron-ashvale.json",
+    "state/relationships/records/rel-lyanna-ashvale--therons-mother.json",
+    "state/relationships/records/rel-lyra-moonvale--theron-ashvale.json",
+    "state/relationships/records/rel-maera--mira-thorne.json",
+    "state/relationships/records/rel-nyx-thorne--theron-ashvale.json",
+    "state/relationships/records/rel-shade--theron-ashvale.json",
+    "state/relationships/records/rel-tharosyn--vaeltharion.json",
+    "state/relationships/records/rel-theron-ashvale--therons-mother.json",
+    "state/relationships/records/rel-theron-ashvale--tomas.json",
+    "state/relationships/records/rel-theron-ashvale--vaeltharion.json"
+  ],
+  "events": [
+    "state/relationships/events/historical.json"
+  ],
+  "groups": [
+    "state/relationships/groups/crossroads-company.json"
+  ]
+}

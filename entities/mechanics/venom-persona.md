@@ -1,0 +1,115 @@
+---
+id: venom-persona
+type: mechanics
+status: canon
+visibility: gm-reference
+source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+---
+
+# Venom
+
+### Venom
+
+Approved:
+- Enchanted weapons and armor.
+- Resonant Veil I.
+- Whisperfang I and certified equipment manifestations.
+- Extradimensional bag.
+- Empty Presence.
+- Established automatic Sovereign Harvest and Life Steal.
+- Passive mana assimilation.
+- Natural attributes and resistances.
+- Private Raze/Aegis analysis.
+
+Restricted:
+- Direct personal spellcasting.
+- Magical transformations.
+- Spatial Step and magical flight.
+- Legion combat assistance.
+- Bard equipment and instrument.
+
+Preserve prior enacted equipment use. Do not disable Resonant Veil or Whisperfang. Do not adopt the superseded strict nonmagical ruling.
+
+
+
+
+
+Create identity-specific persona record:
+- Alias: Venom.
+- True identity: Theron Ashvale.
+- Public profession: independent mercenary.
+- Public rank unknown.
+- Serious, ominous, controlled, economical speech.
+- Never carries Last Encore.
+- Separate appearance, attire, reputation and NPC perceptions.
+
+Equipment purchases:
+- Obsidian Visage8.5GP.
+- Nightweave Mantle11GP.
+- Reinforced black leather armor24GP.
+- Ashwalker Boots6GP.
+- Nightgrip Gloves3.5GP.
+- Black Traveling Garments5GP.
+- Outfit total58GP.
+- Resonant Veil I enchantment materials4.8GP.
+- Blackfang Shortsword15GP.
+- Twin Vipers9GP.
+- Eight Blacksteel Throwing Knives4.8GP.
+- Compact crossbow with20 bolts12GP.
+- Weapon total40.8GP.
+
+Resonant Veil I:
+- 8 personal MP activation.
+- Duration60 minutes.
+- Alters voice to unfamiliar deep resonance.
+- Does not grant guaranteed identity concealment.
+- Obsidian Visage integrity100/100.
+
+Whisperfang I:
+- Additional calibration1.6GP.
+- Certified fictional spectral weapon.
+- 1d4+2 spectral damage.
+- Activation6MP.
+- Duration60 seconds.
+- Weight0.8lb.
+- One simultaneous manifestation.
+- Integrity100/100.
+- No physical spring mechanism established.
+
+Venom natural DEF72, equipped78.
+
+Finalize three ordinary vehicle rental agreements Day104:
+- Marwen Copperfield: Freight Wagon I,14 days,14GP total,4GP advance,10GP outstanding, Day118 due.
+- Edran's Produce Traders: Freight Cart II,10 days,4GP total,1GP advance,3GP due Day114.
+- Halvek Timber Trading: Freight Wagon II,7 days,8.4GP total,2.4GP advance,6GP due Day111.
+- Renters provide their own animals, drivers and operating expenses.
+
+Property negotiations:
+- South Gate Freight Storehouse192GP preliminary offer, subsequently188GP.
+- Old Lantern Artisan Workshop83GP.
+- Willow Lane Townhouse116GP.
+- None purchased.
+
+Complete Modular Combat Instrument I mechanical certification. Optional magical integration remains0%.
+
+Introduce Venom at existing Hollow Exchange. Reuse Mavena Voss.
+
+Register Copper Serpents as an independent local crew, without inventing links to established factions:
+- Kaedric Voss.
+- Nyssara Duskveil.
+- Grask Ironjaw.
+- Pip Brassfinger.
+- Sarethi Vex.
+
+Register five prospective underground opportunities:
+- The Gilded Shipment.
+- The Silent Auction.
+- The Black Ledger.
+- The Hollow Crown.
+- The Traitor's Fortune.
+
+Company performs upgraded equipment training.
+
+Independent recovery12.6GP, net sales27.4GP, refreshments1.4GP.
+Day105 purse1317.32GP.

@@ -178,7 +178,8 @@ class RelationshipRepositoryTests(unittest.TestCase):
         self.assertIn("rel-aric-ashvale--theron-ashvale", self.records)
         self.assertIn("rel-barrow--duskiel", self.records)
         self.assertIn("rel-caelrix--theron-ashvale", self.records)
-        elira = self.records["rel-duskiel--elira-dawnpetal"]
+        _, _, historical, _, _ = load_store(ROOT, as_of={"year": 862, "day": 61, "time": "20:45"})
+        elira = historical["rel-duskiel--elira-dawnpetal"]
         self.assertNotIn("elira-dawnfield", elira["participants"])
         self.assertEqual(elira["agreements"][0]["status"], "intentions-discussed")
         self.assertTrue(all(value is None for d in elira["directions"] for value in d["attributes"].values()))
@@ -209,11 +210,11 @@ class RelationshipRepositoryTests(unittest.TestCase):
         group = self.groups["crossroads-company"]
         original = deepcopy(group)
         self.assertEqual(group["assessed_members"][0], "garrun-flintbeard")
-        self.assertTrue(all(value is None for value in group["attributes"].values()))
+        self.assertEqual(group["attributes"]["leadership_confidence"], 91)
         observations = [{"attribute": "leadership_confidence", "value": 62, "source_refs": [SOURCE]}]
         updated = assess_group(group, group["assessed_members"], observations, STAMP)
         self.assertEqual(updated["attributes"]["leadership_confidence"], 62)
-        self.assertIsNone(updated["attributes"]["social_cohesion"])
+        self.assertEqual(updated["attributes"]["social_cohesion"], group["attributes"]["social_cohesion"])
         self.assertEqual(group, original)
         with self.assertRaisesRegex(ValueError, "departed"):
             assess_group(group, group["assessed_members"][1:], observations, STAMP)
@@ -224,4 +225,5 @@ class RelationshipRepositoryTests(unittest.TestCase):
             "finance-ledger.json": "363a1692ac89c4b146aa6da43434f79dcd4c53a5d46ea73e6cdef45d7c4738c2",
         }
         for file, digest in expected.items():
-            self.assertEqual(hashlib.sha256((ROOT / "state" / file).read_bytes()).hexdigest(), digest)
+            archive = "year862-day61.json" if file == "checkpoint.json" else "year862-day61-finance-ledger.json"
+            self.assertEqual(hashlib.sha256((ROOT / "archive/checkpoints" / archive).read_bytes()).hexdigest(), digest)

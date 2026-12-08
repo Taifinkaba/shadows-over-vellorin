@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days001-078-wandering-bard.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -1504,6 +1505,104 @@ The following single JSON block owns directory membership and containment edges.
       "kind": "landmark",
       "classification": "CONFIRMED CANON",
       "parents": []
+    },
+    {
+      "id": "the-gentle-bloom",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "thornroot-family-farm",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "greenhollow",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greenhollow",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "ashwood-crossing",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "timberbrook",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "hollow-iron-mines",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "broken-spire",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "gilded-vault-trading-complex",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "south-gate-freight-storehouse",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "old-lantern-artisan-workshop",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "willow-lane-townhouse",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": [
+        {
+          "id": "caelthorne",
+          "classification": "OBSERVED IN PLAY",
+          "source_refs": [
+            "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+          ]
+        }
+      ]
     }
   ]
 }

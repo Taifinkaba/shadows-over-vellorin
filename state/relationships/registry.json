@@ -1,11 +1,13 @@
 {
   "schema_version": 1,
   "public_identity_refs": {
-    "duskiel": "Duskiel"
+    "duskiel": "Duskiel",
+    "venom": "Venom"
   },
   "player_controlled_refs": [
     "duskiel",
-    "theron-ashvale"
+    "theron-ashvale",
+    "venom"
   ],
   "animal_refs": [
     "alpha",
@@ -14,7 +16,7 @@
     "shade"
   ],
   "profiles": [
-    "state/relationships/profiles.json"
+    "state/relationships/profiles-year862-day117.json"
   ],
   "records": [
     "state/relationships/records/rel-aeloryn--theron-ashvale.json",
@@ -56,12 +58,28 @@
     "state/relationships/records/rel-tharosyn--vaeltharion.json",
     "state/relationships/records/rel-theron-ashvale--therons-mother.json",
     "state/relationships/records/rel-theron-ashvale--tomas.json",
-    "state/relationships/records/rel-theron-ashvale--vaeltharion.json"
+    "state/relationships/records/rel-theron-ashvale--vaeltharion.json",
+    "state/relationships/records/rel-duskiel--veyla-thornroot.json",
+    "state/relationships/records/rel-duskiel--iselle-moonbrook.json",
+    "state/relationships/records/rel-duskiel--rhovan-ashfang.json",
+    "state/relationships/records/rel-duskiel--morga-ironroot.json",
+    "state/relationships/records/rel-duskiel--sylvara-emberveil.json",
+    "state/relationships/records/rel-borren-thornroot--duskiel.json",
+    "state/relationships/records/rel-duskiel--marella-thornroot.json",
+    "state/relationships/records/rel-duskiel--torran-thornroot.json",
+    "state/relationships/records/rel-kaedric-voss--venom.json",
+    "state/relationships/records/rel-nyssara-duskveil--venom.json",
+    "state/relationships/records/rel-grask-ironjaw--venom.json",
+    "state/relationships/records/rel-pip-brassfinger--venom.json",
+    "state/relationships/records/rel-sarethi-vex--venom.json",
+    "state/relationships/records/rel-mavena-voss--venom.json",
+    "state/relationships/records/rel-lady-vespara--venom.json"
   ],
   "events": [
-    "state/relationships/events/historical.json"
+    "state/relationships/events/historical.json",
+    "state/relationships/events/year862-days062-117.json"
   ],
   "groups": [
-    "state/relationships/groups/crossroads-company.json"
+    "state/relationships/groups/year862-day117-crossroads.json"
   ]
 }

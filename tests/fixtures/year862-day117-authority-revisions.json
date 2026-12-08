@@ -1,0 +1,257 @@
+{
+  "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "b54b8c9d2304ec7363dc6b22279e69a32bb6ed4234fc297f3dfc2a448a09ca07",
+      "after_sha256": "a56ce9eb9e4d5702b84cf5530065b17b8fba901b380682f9a3ec7deb91dbc741"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "7bfae3b172b7d4b72acf26b95e8ad852131c547d5542eca67fed0a19ebf8ab5b",
+      "after_sha256": "2cc0690d77e5afc8bbdc50e1c0f4ee49c9d40973da6ef7724d0c83e60dd57c69"
+    },
+    "docs/narration-format.md": {
+      "before_sha256": "4dba275699e2429804f6646062d538367bcc9fddef94fd28683ea53f355d0bcb",
+      "after_sha256": "877c4b3edcf949698c3699981f9198ef5ebe5d7aad505f149569d89cbc8b5fd3"
+    },
+    "docs/validation.md": {
+      "before_sha256": "4d35a0ce09c77f68815fe85e37690df4a5808d1f62b378e982ade26bcd521db8",
+      "after_sha256": "210070d8e0ac354fb40bc7ac6c6b652362d40a4c91e2999c0a025c49337da4b6"
+    },
+    "entities/characters/elira-dawnpetal.md": {
+      "before_sha256": "ad5c357a61f035a8156635142c4d9d4d40bb88d5f2c397a581d0361e4e7f8b21",
+      "after_sha256": "042259e3e7a031ddc9e12a9e91405468ca3eed69b19c94eb57d88a1cffa9c889"
+    },
+    "entities/characters/fenn-quickwhistle.md": {
+      "before_sha256": "9fd21ecf82512c5568a348d903f4b341bd6fef4f616eccdbb80df678fe5c53a8",
+      "after_sha256": "6f62205d32e23f805d854bcf7f4c3d7d320b361e2a11be4642e8acfebc723b47"
+    },
+    "entities/characters/garrun-flintbeard.md": {
+      "before_sha256": "6ce55ed20dc78c86352549d301e05e86aad8ef13fc1af3e237b1f799416fa46c",
+      "after_sha256": "bb3e43f3785360d2e72695af2c5240b8de9850b36d95ae45288a40eddcd80553"
+    },
+    "entities/characters/iselle-moonbrook.md": {
+      "before_sha256": "5ac4c3234b279cae2bb8e90914b301a29d709091348267ff5edb3b13f240e2ae",
+      "after_sha256": "fc5488715a80ecd36b0ea435ed0b4d3324d2201ef94ca3eb74247f51f2fb49c1"
+    },
+    "entities/characters/theron-ashvale.md": {
+      "before_sha256": "2a7569c6615e68970e59c04b65e7c544829c7cefddeca3e3aaa4b590f5537ab8",
+      "after_sha256": "f7178a90cc106efa891145f3a8bca95614f8e63ce7195722dc5a9c01525fe06d"
+    },
+    "entities/characters/tinkara-brasswick.md": {
+      "before_sha256": "9c6252335fa9f5ab17b55b7e7a5668c124c79f56870ea95076bdd0f731214cf8",
+      "after_sha256": "b408bd53078f39b81f22e3bc221fecc7c1eacef4c68485415f52e235d767c440"
+    },
+    "entities/characters/veyla-thornroot.md": {
+      "before_sha256": "39b8bbee075071f0c283e3b9ebf42cb03d373b1b5989dc9e06eb36d87fddfd58",
+      "after_sha256": "c3045f03e874c5e28b423c8577af7ceb125d202b3f2c7fa39731800b14d9eab2"
+    },
+    "entities/factions/crossroads-company.md": {
+      "before_sha256": "7e4fed9b27840fb424da27b8068407941e6e2443dd1845120de95fca522df103",
+      "after_sha256": "8eb80f3a1b23d55b70cdd60e512defbc8fa49c912f0cd7c48f5743dd8c794d71"
+    },
+    "entities/factions/wayfarers-guild.md": {
+      "before_sha256": "ab4c4f4a1d9d3e5d1723dc005409c08f95156fedbd4e3cf8fffbc220408c4c67",
+      "after_sha256": "7b2dba186d92839a9bd2aa96bcdd49476706894fd3f9a5b090954f87b381409c"
+    },
+    "entities/items/duskiel-research-collection.md": {
+      "before_sha256": "d3134f22b8079c34b7ea51f33e3025685fd57b49b125a8a07bf6ae7f51efc32d",
+      "after_sha256": "5397b1fd8aa0f8cef8e7f71fafdc927873a8874dee673e82495b14ca8d778890"
+    },
+    "entities/items/last-encore.md": {
+      "before_sha256": "341ec01038d33f553c97095ae9adf93a1112e4688d39a0fcf4684c5a2d6395e6",
+      "after_sha256": "e8a6b25fc18b4dd36a63c9c662c8faa88bf0f4c526476ed947a85873bb6639a7"
+    },
+    "entities/items/salvage-covered-wagon-ii.md": {
+      "before_sha256": "974ddb8100dba6212743a179af868110a08ca37ea43966ff7f22121b3b3d9bab",
+      "after_sha256": "351d32caf4f950de77447cf0ff74cf067b013bdc1e73dc64393927e892e27867"
+    },
+    "entities/items/salvage-freight-wagon-i.md": {
+      "before_sha256": "f9f53d5348619f55ab3996a9cf6cb188a4695ca96e2c7a19b950419c5ccbb53f",
+      "after_sha256": "dc1ee2d787e8ec487e66f4dcab973bf2542ccceabc87c2e22aa1c0d29735dc80"
+    },
+    "entities/items/year862-salvage-stock.md": {
+      "before_sha256": "438ab55020be83e4c88d1e8aaa8bcdb1e88f658dfb37d3bf65aec726581d98c4",
+      "after_sha256": "03cefd54b79742b165bbc51507260d5dbc2d1370f32d3cd790d8c92b0ad26d76"
+    },
+    "entities/locations/caelthorne.md": {
+      "before_sha256": "5795057a90f1234c24e90c49587e60e1838645fb1232d8313e3cad6e10859e67",
+      "after_sha256": "2da3761d44ab5a7b44c36f27f6dec3c8a7f6e521ba82825a7f586a515799f63a"
+    },
+    "entities/locations/chandlers-house.md": {
+      "before_sha256": "b7c72969835518c8ee43f85b074d0dd1fc16f2ce2924506aabbef0c550013b19",
+      "after_sha256": "2ee7fbfb9b880e32a482480f148f18ca3f8050cf41015736d9e7b5958f31241d"
+    },
+    "entities/locations/hollow-exchange.md": {
+      "before_sha256": "4303a93910ec806769b6263d3216f6fabc50ba01de2db837f302af50311e2d83",
+      "after_sha256": "8cc829d42d1bfedef1a59adda7a5f65a58124a7b3ba208cc2c1397bf322c546b"
+    },
+    "entities/mechanics/contract-registry.md": {
+      "before_sha256": "241af0b0581cec0ca0d72fde41df42700c585e203f49ad8d66603400b56da94b",
+      "after_sha256": "fc11b3313928c6007d46a7f3ee0e91dc883e022b02a0cde7377bebb893b83608"
+    },
+    "entities/mechanics/main-quest-map.md": {
+      "before_sha256": "b26ac1a1e48c52c0b8a403280033bcab15eafce23b3af12a9b8911ae10b3fb3f",
+      "after_sha256": "58dfa8b228f1be06898b92024fe846555e8eb63cc219081e290981691485de86"
+    },
+    "entities/mechanics/prisoner-custody.md": {
+      "before_sha256": "7bc56a55802d79a46a29575f0d0ee1cd5f08fcb3bdeb847263651fffde7f5196",
+      "after_sha256": "2e9bab9146ff8800b6347e4324b3843d878fc85f0e147b909a14a95ac9489348"
+    },
+    "entities/mechanics/shadow-legion.md": {
+      "before_sha256": "aca216e191d00e294796bb75353a4e57c08880261c75257b768e8d75847e5965",
+      "after_sha256": "9e2458ae036e27f8c1d3c6725016c2673dfaeba88c74cfff2b68ae6e2afff824"
+    },
+    "entities/mechanics/shady-salvage.md": {
+      "before_sha256": "f5b0b5113a7676841ce448e36866d8be609dc89853f35b1faf6f4798fc8983d5",
+      "after_sha256": "1bf16a799d48a49ccb179837d718ee2ac84f1daf20444532e5d269ef22236907"
+    },
+    "entities/mechanics/sovereign-defense-and-spatial-research.md": {
+      "before_sha256": "199f6fd3884ee1c20af1c42fbb90cc06181630ef381fb403f2f544772978b305",
+      "after_sha256": "7e3727bd66797dbd25f6eb04bb766280fe7fab71bc8e431a6d48712916346bf8"
+    },
+    "entities/mechanics/species-and-lineage-registry.md": {
+      "before_sha256": "a4a253768e26cf9b10b676bd104c8b3d728dde4f964bcb7dbcf54429125a66d9",
+      "after_sha256": "ec5d91c5c5f2dba7522473233420bd988d63942c7c690b09c8ceaa9bffc50f6e"
+    },
+    "entities/mechanics/theron-abilities.md": {
+      "before_sha256": "c6d00f280d24232f78873e72fd3fa5251aca5c77753e07541a11efecee4ff56c",
+      "after_sha256": "448acf374999ddfbe65b79f0cf113944671be7a1f9f5f05ea282cd5afb63ba29"
+    },
+    "entities/mechanics/theron-skills.md": {
+      "before_sha256": "cd2dc0d8f36cfd9bc018f835647298ce2d35f71cd14b7db4956499389b271ffa",
+      "after_sha256": "cefb5a4c0a9c95ead9490292988d37f94c04aff8d3cfcac9a465f75258b50e53"
+    },
+    "entities/mechanics/theron-spells.md": {
+      "before_sha256": "ceccb10ac7deba6ae688ca8fa356a9c517d2f62556e34c7e4d988472a93917f6",
+      "after_sha256": "d793cfee8d096bec9ca35ec4708a3315004a22114e49a99c142808bd10751470"
+    },
+    "entities/mechanics/traveling-botanical-collection.md": {
+      "before_sha256": "b2a638bedfe6688881ef356a0568ac96cf27f38112beeee93f05155a10863923",
+      "after_sha256": "fa3d1cbb6978c00489dfc9003775eb937f731dfa545a93898bbea9306e4deda2"
+    },
+    "entities/mechanics/world-geography.md": {
+      "before_sha256": "97c7e5b66ef17fc5c4b691ba08259059d50dd877ab915528b0b5225bd24863f7",
+      "after_sha256": "f7ca1a738cf1c83776b791929addac0a8bc4534add935d7a5ef48138cdad0cdf"
+    },
+    "entities/mechanics/year-861-wandering-funds.md": {
+      "before_sha256": "851621b3e99a900112a062ab3b8fdd65123fb4a178a7b990d485c6debda8cef1",
+      "after_sha256": "76a88cda33fbf8b74c34b098c26f04fe6257dfd573ba5ab960bf8aa97b452aed"
+    },
+    "index.json": {
+      "before_sha256": "07e546487ffabaa9cbddbb81b1252ec9e4ac0d9920695932fa22d7d136eef0b7",
+      "after_sha256": "851937c66e22b6fee77e333b542e111d29efae1010f8c761f119735a9ca09fc7"
+    },
+    "scripts/economy.py": {
+      "before_sha256": "0338c8c740e0ef9793bcfce4959c1992bb09d4d077fd4e1d4b4e260cbe2dffaf",
+      "after_sha256": "c777d21a436353f0181ba2076701562efca42a426c0503341ff78aa6d59c76de"
+    },
+    "scripts/finance_v3.py": {
+      "before_sha256": "fa5704c47d6e5d0527ee7214bf93c57ff43ceb129f12d4a99df4d95cbad4015b",
+      "after_sha256": "4652f75c013373ee2b6611b1c36872e815fc1d0118aef45eb8f0e56615d5399c"
+    },
+    "scripts/gm_dashboard.py": {
+      "before_sha256": "31391587246b6509f224cc43f15ec6fefbeca2495c6d587994bd0a7aa5fdded5",
+      "after_sha256": "2e18b45a1a2352573af7223e57841dc6b32949fd17950110b5397132134d031f"
+    },
+    "scripts/guilds.py": {
+      "before_sha256": "071264f7a974f9ff06fdf9792561e1e7c5ba931b7474a8e230224db966a95a96",
+      "after_sha256": "1702bc780e1c77c3c4bf9eda0673a4c79146c8336a9004818f6bb8e5404eb836"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "579ebfff8ba031eb2b468f58905e1eb6c24c4b3cba080405b8a35d241a910db4",
+      "after_sha256": "ebd35687071a1214bc3bf942bf16121bc59d9c41a84bef9c945e22dd392975d7"
+    },
+    "scripts/migrate_relationships.py": {
+      "before_sha256": "80dcb42cf2d24841b2d91b4f0138ee50bfa41e933d34f93fe671fc5aaa926c62",
+      "after_sha256": "4fbb11affe4a05b8070109f896f454f8e6d5bd53bcc24a34dc00527d47b34230"
+    },
+    "scripts/relationship_context.py": {
+      "before_sha256": "899f690030420f59c1b6835a78d88f9daa005884512de4c4a2f3694f5030d875",
+      "after_sha256": "d87c513cc0308357d5cb32c49b4e96f237a500e76ece0a251cfb42023faab855"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "ccbb510056d8645ffbb8d492368ccf979219b0e8da2b67323430bed60a9fbf31",
+      "after_sha256": "e5a09d06baf389836a7070f379a5efaa9267cd16e0f2cf18b8d141145780edeb"
+    },
+    "scripts/validate_relationships.py": {
+      "before_sha256": "0a3233c9f7884c2f04f582a45b76df5beea3ef1500060698f0bb46c6752a1d8f",
+      "after_sha256": "2fa638e6194d066ab668f72dbf447aea914edf485dd680734a611152338e6818"
+    },
+    "state/checkpoint.json": {
+      "before_sha256": "ce0a30d3f571d3910cd8b4bb9fc5c1a245c08f1de841c4c12da6dc17ed8d0c39",
+      "after_sha256": "dc8a3bd46fef5c0c38d86b40785de365591bc27cd9133dc6e8b4ef93047b8770"
+    },
+    "state/finance-ledger.json": {
+      "before_sha256": "363a1692ac89c4b146aa6da43434f79dcd4c53a5d46ea73e6cdef45d7c4738c2",
+      "after_sha256": "b09ab18ab19b78fffcd417799e3c9ed74ed55c2c5bfbcce03e5a7271ea1b2ab6"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "853985162d73c33c795581bf1e7ed1fb1eedb4110034a3bc68af0f9a19a911ce",
+      "after_sha256": "c65fb5c5ec7893555a04467b53d50cd5244dc05d2ed30a2bce4ab5336f2f22cd"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "995abc005c21e87a6fa39d89d083eea4588a90bc5a06d6da2e3a39b4fd902223",
+      "after_sha256": "83bc83c2e66be6d37a030fe81a6845dc0313832e8e08b520d5b46c62ffc47c40"
+    },
+    "state/relationships/registry.json": {
+      "before_sha256": "d22faafbfb500355b1198fde17749247f2e1ab83b35ebcb180ed53ca22b73b6d",
+      "after_sha256": "02833421a2e408dc647193cc7951ba2bb400db2ddbdf24a46912959d0135f92c"
+    },
+    "state/relationships/schema/relationship-event.schema.json": {
+      "before_sha256": "d94d8ee0bb1805eba183e1f82821e132465f15f7c50f622bd7204d0bbb111a9b",
+      "after_sha256": "2ef109ae6f79967b9a48cb25a420e2102bd1805eb3abbf2b45665f7cc8c0c803"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3a306d67b1fefb50ff6c018ce0aa26773c339d2f7394c14ec635379749b93d9a",
+      "after_sha256": "3c09a0be2d05e11e85db9c058cd1ab7d9326e07090ff0140cacc897f79d95309"
+    },
+    "tests/test_eternal_legacy.py": {
+      "before_sha256": "7ac3a3a962cb21e141c8c706f4109f73f47c53c89f02d9c781663d6bd2dec43b",
+      "after_sha256": "e9bb6d73b7dd28aa4ce3591f23d20fe4a6c763f798693639fd385a571995bc66"
+    },
+    "tests/test_guilds.py": {
+      "before_sha256": "629935ddfa97f986942dbc4d21674820acfc14974f57364f2b03710fa5184727",
+      "after_sha256": "8dc847168706c6fa247020b6f4e45888ccdf68e847a91a09931ea7fa961529b5"
+    },
+    "tests/test_hidden_treasures.py": {
+      "before_sha256": "cf702eb2fdf64a4c342961375ded0339f9cf764fd080d258af251b6272c00a5e",
+      "after_sha256": "0b0b5a2953c279792ab0d2fd247b811cf3f850cb2060567f201ce3113d0e0bb3"
+    },
+    "tests/test_justice.py": {
+      "before_sha256": "8d31ed8a5e55b5d419da4c2910bb8475322575b827a3e041c60962bb8d847c70",
+      "after_sha256": "34e33ec762183d56067a1be2e0449faca53f0a0737b659b986178e8494c58f8c"
+    },
+    "tests/test_phase2_dungeons.py": {
+      "before_sha256": "1aac8690ec1bdcd3e350e7b891f96e75c91ed4434c05f53b40396ce73245b981",
+      "after_sha256": "19ef2a084e2fcdabb7500e0918c613e8f22f19b4fd95f4283a7c7858381195b0"
+    },
+    "tests/test_phase2_governments.py": {
+      "before_sha256": "28f21bfde3af70fc55721a7b3e6177f162dda35819e8ed6ec83c585e60394372",
+      "after_sha256": "28c868c989a67d8b6c5362f6e428ecd03a6eb1102631817604215651e85ca57e"
+    },
+    "tests/test_phase2_guild_underworld.py": {
+      "before_sha256": "9b438a19cd9376a99c8005282d7cecb24665633e43ef200357bf432beb03e1de",
+      "after_sha256": "8b7321bbb5e7ce02cc83a823957bd52a6f71176f59317ec5f0ba713b4396b473"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "eb81acced9838e71cfcceab72a7060ee2754a1bad7582625b15cdd91d9aa8fc1",
+      "after_sha256": "90f6e34926700228c3379d24d73ba446f052723d08604843e9faf0f8b817e669"
+    },
+    "tests/test_relationships.py": {
+      "before_sha256": "ef663253c1bd2e5d6d98435214fb4ff91d903c9dea3cca6ab44d6e74ffa5804d",
+      "after_sha256": "e4bc7cec38d1df0ccfbacd293130908b29f4aba8fe69984952962513ca75790b"
+    },
+    "tests/test_settlements.py": {
+      "before_sha256": "78675fae960c0b572f7c1e7c1d075f3bec336930c36b9108032001dc4010da6b",
+      "after_sha256": "5d4fe60c0956bfd9eae24ab7d1df605eed70fda43e62295106185c99ae5c97b0"
+    },
+    "tests/test_worldforge_v2.py": {
+      "before_sha256": "abedf9453149ff5e1130acf2cae236db326539d54d61b37ebd1e9becffe94059",
+      "after_sha256": "0d9a6a7b10db5bf060aae69165b8d449fe8db68f8c5e3f787a922e443f3edb59"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "48837da24b73b5bfc0466f54ceeca5185d74aaed9f52b8194ca5d15036be7b7f",
+      "after_sha256": "5ee88265c01dd5e6a3dc9a87af1ae09c8abc783cd8ace50643a445fd8eb9f4ca"
+    }
+  }
+}

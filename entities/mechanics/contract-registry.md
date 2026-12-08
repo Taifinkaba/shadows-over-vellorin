@@ -196,6 +196,22 @@ Routing only; no copied rewards/statuses or second quest ledger. Known contract 
     {
       "contract_id": "WG-CT-862-058-001",
       "owner_entity_id": "wg-ct-862-058-001"
+    },
+    {
+      "contract_id": "WG-CT-862-069-001",
+      "owner_entity_id": "wg-ct-862-069-001"
+    },
+    {
+      "contract_id": "WG-CT-862-086-001",
+      "owner_entity_id": "wg-ct-862-086-001"
+    },
+    {
+      "contract_id": "WG-CT-862-086-002",
+      "owner_entity_id": "wg-ct-862-086-002"
+    },
+    {
+      "contract_id": "WG-CT-862-110-001",
+      "owner_entity_id": "wg-ct-862-110-001"
     }
   ],
   "dungeon_contract_kinds": [

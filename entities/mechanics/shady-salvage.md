@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year848-day196-end-session.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
@@ -58,3 +59,7 @@ Seven Bells receiving chambers, Northern Depository and North Return House inves
 
 
 [Recovery stock](/entities/items/year862-salvage-stock.md) · [Aftermath](/entities/quests/operation-the-aftermath.md). Eastrun camp was stripped on the revisit. Briarfall recovery is documented in the chronicle.
+
+## Year 862 Day 117 adoption
+
+Days 62–117 finite acquisitions and appraisals follow the [played chronicle](/changes/chronicles/year862-days062-117-mind-behind-the-mask.md). Keep Shepherd’s Fortune stock, Greenhollow official evidence, commissioned Triad, Company surplus and privately retained Gilded Vault salvage separate.

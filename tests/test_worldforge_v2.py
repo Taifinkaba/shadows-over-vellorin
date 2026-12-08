@@ -81,6 +81,6 @@ class WorldforgeV2Tests(unittest.TestCase):
         self.assertEqual(historical.pop("checkpoint")["featureId"], "ashvale-grand-arena")
         self.assertIsNone(estate.pop("checkpoint"))
         self.assertEqual(historical, estate)
-        self.assertEqual(self.draft["checkpoint"]["time"], "20:45")
+        self.assertEqual(self.draft["checkpoint"]["time"], "21:00")
         self.assertIsNone(self.draft["checkpoint"]["featureId"])
         self.assertNotIn("unmaking-presence",{f["id"] for f in map_export(self.safe,"celestial-frontier")["features"]})

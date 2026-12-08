@@ -92,15 +92,14 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
                 evidence = statuses or next(d["observations"] for d in available if d["observations"])
                 summary[section].append(label + " — " + evidence[0])
         summary["Agreements and promises"].extend(
-            f'{label}: {row["status"]} — {readable(row, "terms")}' for row in details)
+            f'{label}: {row["status"]} — {date_label(row.get("established_at"))}{readable(row, "terms")}'
+            for row in details)
         history = [{"description": readable(events[ident], "description"), "date": events[ident]["occurred_at"],
                     "source_refs": events[ident]["source_refs"]}
                    for ident in record["event_refs"] if visible(events[ident]) and
                    not after_scene(events[ident]["occurred_at"], campaign_date)]
         for entry in history[-3:]:
-            date = entry["date"]
-            date_label = f'Year {date["year"]}, Day {date["day"]} · ' if date else ""
-            summary["Relationship history"].append(f'{label} — {date_label}{entry["description"]}')
+            summary["Relationship history"].append(f'{label} — {date_label(entry["date"])}{entry["description"]}')
         if statuses or any(d["observations"] or d["assessed_attributes"] for d in available) or history or details:
             descriptions.append({"participants": label, "statuses": statuses, "directions": available,
                                  "history": history[-3:], "source_refs": record["source_refs"]})
@@ -110,6 +109,10 @@ def build_relationship_context(root, actor_id, participant_refs, knowledge_scope
     return {"profiles": profile_summary, "relationships": descriptions, "panels": summary,
             "player_agency": "Use observable actions and explicit player statements. NPC judgment remains independent."}
 
+
+
+def date_label(stamp):
+    return f'Year {stamp["year"]}, Day {stamp["day"]} · ' if stamp else ""
 
 
 def render_relationship_panels(panels):

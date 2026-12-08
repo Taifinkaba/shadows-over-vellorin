@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "reviews": [
+    {
+      "candidate": "Edrin Mossvale",
+      "entity_ids": [
+        "edrin-mosswell"
+      ],
+      "status": "candidate-unverified",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Lady Vespara / Vespera Amberveil",
+      "entity_ids": [
+        "lady-vespara",
+        "vespera-amberveil"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Varrick Hollowmere",
+      "entity_ids": [
+        "varric-dorne",
+        "varric-dellen"
+      ],
+      "status": "candidate-unverified",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Nessa Quicktail / Nessa",
+      "entity_ids": [
+        "nessa-quicktail"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Sarethi Vex / Sareth",
+      "entity_ids": [
+        "sarethi-vex",
+        "sareth-receptionist"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Kaedric Voss",
+      "entity_ids": [
+        "kaedric-voss",
+        "alaric-voss",
+        "elyrian-voss"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Nyssara Duskveil",
+      "entity_ids": [
+        "nyssara-duskveil"
+      ],
+      "status": "candidate-unverified",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Elira Dawnpetal / Elira Dawnfield",
+      "entity_ids": [
+        "elira-dawnpetal",
+        "elira-dawnfield"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    }
+  ]
+}

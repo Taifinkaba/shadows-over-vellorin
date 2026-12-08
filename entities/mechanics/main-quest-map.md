@@ -252,6 +252,76 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "inc-wb-862-005-001",
       "source_ref": "entities/quests/inc-wb-862-005-001.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-069-001",
+      "source_ref": "entities/quests/wg-ct-862-069-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-086-001",
+      "source_ref": "entities/quests/wg-ct-862-086-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-086-002",
+      "source_ref": "entities/quests/wg-ct-862-086-002.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "wg-ct-862-110-001",
+      "source_ref": "entities/quests/wg-ct-862-110-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "bg-ct-862-105-001",
+      "source_ref": "entities/quests/bg-ct-862-105-001.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "missing-caravan-caelthorne",
+      "source_ref": "entities/quests/missing-caravan-caelthorne.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "silent-watermill-caelthorne",
+      "source_ref": "entities/quests/silent-watermill-caelthorne.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "forgotten-custodian",
+      "source_ref": "entities/quests/forgotten-custodian.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "running-jackal",
+      "source_ref": "entities/quests/running-jackal.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "shepherds-fortune",
+      "source_ref": "entities/quests/shepherds-fortune.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "venom-lead-the-silent-auction",
+      "source_ref": "entities/quests/venom-lead-the-silent-auction.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "venom-lead-the-black-ledger",
+      "source_ref": "entities/quests/venom-lead-the-black-ledger.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "venom-lead-the-hollow-crown",
+      "source_ref": "entities/quests/venom-lead-the-hollow-crown.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "venom-lead-the-traitors-fortune",
+      "source_ref": "entities/quests/venom-lead-the-traitors-fortune.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

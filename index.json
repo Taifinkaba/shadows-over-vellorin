@@ -8819,6 +8819,886 @@
         "relationships",
         "vlrs"
       ]
+    },
+    {
+      "id": "wg-ct-862-069-001",
+      "type": "quests",
+      "title": "Ashwood Caravan Circuit",
+      "path": "entities/quests/wg-ct-862-069-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "wg-ct-862-086-001",
+      "type": "quests",
+      "title": "Trouble in Greenhollow",
+      "path": "entities/quests/wg-ct-862-086-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "wg-ct-862-086-002",
+      "type": "quests",
+      "title": "Hollow Iron Mines",
+      "path": "entities/quests/wg-ct-862-086-002.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "wg-ct-862-110-001",
+      "type": "quests",
+      "title": "Broken Spire",
+      "path": "entities/quests/wg-ct-862-110-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "bg-ct-862-105-001",
+      "type": "quests",
+      "title": "The Gilded Shipment",
+      "path": "entities/quests/bg-ct-862-105-001.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "missing-caravan-caelthorne",
+      "type": "quests",
+      "title": "Missing Caravan",
+      "path": "entities/quests/missing-caravan-caelthorne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "silent-watermill-caelthorne",
+      "type": "quests",
+      "title": "Silent Watermill",
+      "path": "entities/quests/silent-watermill-caelthorne.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "forgotten-custodian",
+      "type": "quests",
+      "title": "The Forgotten Custodian",
+      "path": "entities/quests/forgotten-custodian.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "running-jackal",
+      "type": "quests",
+      "title": "Operation Running Jackal",
+      "path": "entities/quests/running-jackal.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "shepherds-fortune",
+      "type": "quests",
+      "title": "Operation Shepherd’s Fortune",
+      "path": "entities/quests/shepherds-fortune.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "rhovan-ashfang",
+      "type": "characters",
+      "title": "Rhovan Ashfang",
+      "path": "entities/characters/rhovan-ashfang.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "morga-ironroot",
+      "type": "characters",
+      "title": "Morga Ironroot",
+      "path": "entities/characters/morga-ironroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "sylvara-emberveil",
+      "type": "characters",
+      "title": "Sylvara Emberveil",
+      "path": "entities/characters/sylvara-emberveil.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "tazari-moonstep",
+      "type": "characters",
+      "title": "Tazari Moonstep",
+      "path": "entities/characters/tazari-moonstep.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "odran-mossback",
+      "type": "characters",
+      "title": "Odran Mossback",
+      "path": "entities/characters/odran-mossback.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "tavren-holt",
+      "type": "characters",
+      "title": "Tavren Holt",
+      "path": "entities/characters/tavren-holt.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "sable-quickstep",
+      "type": "characters",
+      "title": "Sable Quickstep",
+      "path": "entities/characters/sable-quickstep.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "borren-thornroot",
+      "type": "characters",
+      "title": "Borren Thornroot",
+      "path": "entities/characters/borren-thornroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "marella-thornroot",
+      "type": "characters",
+      "title": "Marella Thornroot",
+      "path": "entities/characters/marella-thornroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "torran-thornroot",
+      "type": "characters",
+      "title": "Torran Thornroot",
+      "path": "entities/characters/torran-thornroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "darron-bale",
+      "type": "characters",
+      "title": "Darron Bale",
+      "path": "entities/characters/darron-bale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "kivik-reedfoot",
+      "type": "characters",
+      "title": "Kivik Reedfoot",
+      "path": "entities/characters/kivik-reedfoot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "lethra-vale",
+      "type": "characters",
+      "title": "Lethra Vale",
+      "path": "entities/characters/lethra-vale.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "brannik-stonefield",
+      "type": "characters",
+      "title": "Brannik Stonefield",
+      "path": "entities/characters/brannik-stonefield.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "orren-blackreed",
+      "type": "characters",
+      "title": "Orren Blackreed",
+      "path": "entities/characters/orren-blackreed.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "selric-hayward",
+      "type": "characters",
+      "title": "Selric Hayward",
+      "path": "entities/characters/selric-hayward.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "merrik-flintpurse",
+      "type": "characters",
+      "title": "Merrik Flintpurse",
+      "path": "entities/characters/merrik-flintpurse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "nessa-quicktail",
+      "type": "characters",
+      "title": "Nessa Quicktail",
+      "path": "entities/characters/nessa-quicktail.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "marwen-copperfield",
+      "type": "characters",
+      "title": "Marwen Copperfield",
+      "path": "entities/characters/marwen-copperfield.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "derren-copperhand",
+      "type": "characters",
+      "title": "Derren Copperhand",
+      "path": "entities/characters/derren-copperhand.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "kaedric-voss",
+      "type": "characters",
+      "title": "Kaedric Voss",
+      "path": "entities/characters/kaedric-voss.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "nyssara-duskveil",
+      "type": "characters",
+      "title": "Nyssara Duskveil",
+      "path": "entities/characters/nyssara-duskveil.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "grask-ironjaw",
+      "type": "characters",
+      "title": "Grask Ironjaw",
+      "path": "entities/characters/grask-ironjaw.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "pip-brassfinger",
+      "type": "characters",
+      "title": "Pip Brassfinger",
+      "path": "entities/characters/pip-brassfinger.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "sarethi-vex",
+      "type": "characters",
+      "title": "Sarethi Vex",
+      "path": "entities/characters/sarethi-vex.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "lady-vespara",
+      "type": "characters",
+      "title": "Lady Vespara",
+      "path": "entities/characters/lady-vespara.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "copper-serpents",
+      "type": "factions",
+      "title": "Copper Serpents",
+      "path": "entities/factions/copper-serpents.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "venom-persona",
+      "type": "mechanics",
+      "title": "Venom",
+      "path": "entities/mechanics/venom-persona.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "eternal-mind",
+      "type": "mechanics",
+      "title": "Project Eternal Mind",
+      "path": "entities/mechanics/eternal-mind.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "gilded-triad-research",
+      "type": "mechanics",
+      "title": "Gilded Triad research",
+      "path": "entities/mechanics/gilded-triad-research.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "whisperfang-i",
+      "type": "items",
+      "title": "Whisperfang I",
+      "path": "entities/items/whisperfang-i.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "obsidian-visage",
+      "type": "items",
+      "title": "Obsidian Visage",
+      "path": "entities/items/obsidian-visage.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "modular-combat-instrument-i",
+      "type": "items",
+      "title": "Modular Combat Instrument I",
+      "path": "entities/items/modular-combat-instrument-i.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "modular-utility-wagon-system",
+      "type": "items",
+      "title": "Modular Utility Wagon System",
+      "path": "entities/items/modular-utility-wagon-system.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "the-gentle-bloom",
+      "type": "locations",
+      "title": "The Gentle Bloom — Herbs, Remedies, Care",
+      "path": "entities/locations/the-gentle-bloom.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "thornroot-family-farm",
+      "type": "locations",
+      "title": "Thornroot Family Farm",
+      "path": "entities/locations/thornroot-family-farm.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "greenhollow",
+      "type": "locations",
+      "title": "Greenhollow",
+      "path": "entities/locations/greenhollow.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ashwood-crossing",
+      "type": "locations",
+      "title": "Ashwood Crossing",
+      "path": "entities/locations/ashwood-crossing.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "timberbrook",
+      "type": "locations",
+      "title": "Timberbrook",
+      "path": "entities/locations/timberbrook.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "hollow-iron-mines",
+      "type": "locations",
+      "title": "Hollow Iron Mines",
+      "path": "entities/locations/hollow-iron-mines.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "broken-spire",
+      "type": "locations",
+      "title": "Broken Spire",
+      "path": "entities/locations/broken-spire.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "gilded-vault-trading-complex",
+      "type": "locations",
+      "title": "Gilded Vault trading complex",
+      "path": "entities/locations/gilded-vault-trading-complex.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "south-gate-freight-storehouse",
+      "type": "locations",
+      "title": "South Gate Freight Storehouse",
+      "path": "entities/locations/south-gate-freight-storehouse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "old-lantern-artisan-workshop",
+      "type": "locations",
+      "title": "Old Lantern Artisan Workshop",
+      "path": "entities/locations/old-lantern-artisan-workshop.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "willow-lane-townhouse",
+      "type": "locations",
+      "title": "Willow Lane Townhouse",
+      "path": "entities/locations/willow-lane-townhouse.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "cinnamon-gentle-bloom",
+      "type": "creatures",
+      "title": "Cinnamon",
+      "path": "entities/creatures/cinnamon-gentle-bloom.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "lavender-gentle-bloom",
+      "type": "creatures",
+      "title": "Lavender",
+      "path": "entities/creatures/lavender-gentle-bloom.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "bruno-thornroot",
+      "type": "creatures",
+      "title": "Bruno",
+      "path": "entities/creatures/bruno-thornroot.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "broken-spire-warden",
+      "type": "creatures",
+      "title": "Broken Spire Warden",
+      "path": "entities/creatures/broken-spire-warden.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ferric-stonewarden",
+      "type": "creatures",
+      "title": "Ferric Stonewarden",
+      "path": "entities/creatures/ferric-stonewarden.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "gilded-sentinel-alpha",
+      "type": "creatures",
+      "title": "Gilded Sentinel Alpha",
+      "path": "entities/creatures/gilded-sentinel-alpha.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "gilded-sentinel-beta",
+      "type": "creatures",
+      "title": "Gilded Sentinel Beta",
+      "path": "entities/creatures/gilded-sentinel-beta.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "gilded-sentinel-gamma",
+      "type": "creatures",
+      "title": "Gilded Sentinel Gamma",
+      "path": "entities/creatures/gilded-sentinel-gamma.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "venom-lead-the-silent-auction",
+      "type": "quests",
+      "title": "The Silent Auction",
+      "path": "entities/quests/venom-lead-the-silent-auction.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "venom-lead-the-black-ledger",
+      "type": "quests",
+      "title": "The Black Ledger",
+      "path": "entities/quests/venom-lead-the-black-ledger.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "venom-lead-the-hollow-crown",
+      "type": "quests",
+      "title": "The Hollow Crown",
+      "path": "entities/quests/venom-lead-the-hollow-crown.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "venom-lead-the-traitors-fortune",
+      "type": "quests",
+      "title": "The Traitor’s Fortune",
+      "path": "entities/quests/venom-lead-the-traitors-fortune.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "freight-wagon-ii-day117",
+      "type": "items",
+      "title": "Freight Wagon II",
+      "path": "entities/items/freight-wagon-ii-day117.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "freight-cart-ii-day117",
+      "type": "items",
+      "title": "Freight Cart II",
+      "path": "entities/items/freight-cart-ii-day117.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "year862-day117-allocations",
+      "type": "items",
+      "title": "Day 117 material and custody allocations",
+      "path": "entities/items/year862-day117-allocations.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ss084",
+      "type": "creatures",
+      "title": "SS084 Thornwolf imprint",
+      "path": "entities/creatures/ss084.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ss085",
+      "type": "creatures",
+      "title": "SS085 Thornwolf imprint",
+      "path": "entities/creatures/ss085.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ss086",
+      "type": "creatures",
+      "title": "SS086 Thornwolf imprint",
+      "path": "entities/creatures/ss086.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ss087",
+      "type": "creatures",
+      "title": "SS087 Thornwolf imprint",
+      "path": "entities/creatures/ss087.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "ancient-lore-continuity",
+      "type": "rules",
+      "title": "Ancient lore continuity",
+      "path": "entities/rules/ancient-lore-continuity.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "theron-capability-registry",
+      "type": "mechanics",
+      "title": "Theron capability and experience registry",
+      "path": "entities/mechanics/theron-capability-registry.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "day117-recovered-light-bay-mare",
+      "type": "creatures",
+      "title": "Recovered light bay mare",
+      "path": "entities/creatures/day117-recovered-light-bay-mare.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "day117-recovered-bay-riding-gelding",
+      "type": "creatures",
+      "title": "Recovered bay riding gelding",
+      "path": "entities/creatures/day117-recovered-bay-riding-gelding.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "edrans-produce-traders",
+      "type": "factions",
+      "title": "Edran’s Produce Traders",
+      "path": "entities/factions/edrans-produce-traders.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
+    },
+    {
+      "id": "halvek-timber-trading",
+      "type": "factions",
+      "title": "Halvek Timber Trading",
+      "path": "entities/factions/halvek-timber-trading.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "year862-day117"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

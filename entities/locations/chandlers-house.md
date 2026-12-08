@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
 
@@ -22,3 +23,7 @@ Register location and property finance owner with deed ID, owner public Duskiel 
 Ground floor 750 sq ft, upper floor 450 sq ft, cellar 450 sq ft. The 600 sq ft enclosed courtyard holds the well, covered storage and Salvage Cart I. Core fixtures include two bed frames, table, four chairs, two benches, five shelves, a chest, twelve molds, two melting pots, eight utensils and three barrels.
 
 Restored conditions were foundation 90, walls 91, roof 96, upper floor 93, workshop 92, doors 94, cellar 88, courtyard 91 and hearth 95. The surveyed excavation would threaten neighboring foundations and was postponed. The intrusion and sound wards were tested. Mana concealment remains a limited prototype. The residential anchor links the existing receiving compartment.
+
+## Year 862 Day 117 adoption
+
+Paid 730 CP for 150 sq ft physical cellar partition. Approximately 300 sq ft remains for laboratory. Existing anchor retained. No dimensional warehouse or other property acquisition.

@@ -1397,11 +1397,14 @@ Existence, anatomy completeness, ability completeness, certification, population
         "docs/species-expansion-research.md",
         "changes/chronicles/year862-day61-hidden-treasures.md",
         "entities/characters/nahara-silverstep.md",
-        "entities/characters/tessa.md"
+        "entities/characters/tessa.md",
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "entities/characters/tazari-moonstep.md"
       ],
       "character_refs": [
         "nahara-silverstep",
-        "tessa"
+        "tessa",
+        "tazari-moonstep"
       ],
       "anatomy": null,
       "maturity": null,
@@ -1424,18 +1427,22 @@ Existence, anatomy completeness, ability completeness, certification, population
       "aliases": [],
       "family_id": null,
       "classification": "ancestry",
-      "canon_existence": "proposed",
+      "canon_existence": "confirmed",
       "anatomy_completeness": "unknown",
       "ability_completeness": "unknown",
       "mechanics_certification": "not-certified",
-      "population_evidence": "unknown",
+      "population_evidence": "individual-presence",
       "culture_evidence": "unknown",
       "source_label": "Tortle",
       "source_publication": "Monsters of the Multiverse and related core releases",
       "source_refs": [
-        "docs/species-expansion-research.md"
+        "docs/species-expansion-research.md",
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "entities/characters/odran-mossback.md"
       ],
-      "character_refs": [],
+      "character_refs": [
+        "odran-mossback"
+      ],
       "anatomy": null,
       "maturity": null,
       "lifespan": null,

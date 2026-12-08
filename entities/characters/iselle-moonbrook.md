@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
@@ -45,6 +46,10 @@ No functional healing spell unlocked.
 
 Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
+## Year 862 Day 117 adoption
+
+Current equipped DEF 15. +1 compatible hydromancy checks, spent 3,700 CP. Earlier equipment remains individually owned; closing personal cash unverified.
+
 ## Character sheet
 
 ```yaml
@@ -61,7 +66,7 @@ character_sheet:
   defense: 9
   dex: 12
   equipment: []
-  equipped_defense: 12
+  equipped_defense: 15
   hp: 29
   hp_max: 29
   id: iselle-moonbrook

@@ -63,7 +63,7 @@ def migrate(root):
     relation_ids = defaultdict(set)
     candidates = {"characters", "creatures", "factions"}
     for ident, entry in entries.items():
-        if entry["type"] not in candidates:
+        if entry["type"] not in candidates or "year862-day117" in entry.get("tags", []):
             continue
         path = root / entry["path"]
         # Read each candidate. Restricted owners are accounted for without exporting their contents.
@@ -249,6 +249,8 @@ def main():
     mismatches = []
     for ref, value in migrate(args.root).items():
         path = args.root / STORE / ref
+        if ref == "registry.json" and (args.root / STORE / "migration/day61-registry.json").is_file():
+            path = args.root / STORE / "migration/day61-registry.json"
         expected = json.dumps(value, indent=2, ensure_ascii=False) + "\n"
         if args.write_initial and not path.exists():
             path.parent.mkdir(parents=True, exist_ok=True)

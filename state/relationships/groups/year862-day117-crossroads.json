@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "group_id": "crossroads-company",
+  "membership_source_ref": "entities/factions/crossroads-company.md",
+  "assessed_members": [
+    "garrun-flintbeard",
+    "veyla-thornroot",
+    "fenn-quickwhistle",
+    "iselle-moonbrook",
+    "elira-dawnpetal",
+    "rhovan-ashfang",
+    "morga-ironroot",
+    "sylvara-emberveil",
+    "duskiel"
+  ],
+  "attributes": {
+    "morale": 95,
+    "battlefield_coordination": 84,
+    "leadership_confidence": 91,
+    "professional_trust": 84,
+    "social_cohesion": 79,
+    "conflict_management": 78
+  },
+  "strengths": [
+    "Observed coordinated field roles under Garrun."
+  ],
+  "weaknesses": [],
+  "unresolved_conflicts": [],
+  "field_trial_refs": [
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+  ],
+  "last_assessed_at": {
+    "year": 862,
+    "day": 117,
+    "time": "21:00"
+  },
+  "source_refs": [
+    "entities/factions/crossroads-company.md",
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+  ],
+  "visibility": "player_known"
+}

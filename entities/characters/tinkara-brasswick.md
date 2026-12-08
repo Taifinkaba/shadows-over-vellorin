@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -24,6 +25,10 @@ STR 9, DEX 18, CON 13, INT 19, WIS 15, CHA 14.
 Mechanical engineering 5/5, precision metalworking 5/5, instrument construction 4/5, carpentry 4/5, trade 3/5.
 
 Copperwheel Workshop owner and independent manufacturing partner.
+
+## Year 862 Day 117 adoption
+
+Completed the licensed [five-system pilot](/entities/items/modular-utility-wagon-system.md) setup. Royalties paid per the [finance ledger](/state/finance-ledger.json).
 
 ## Character sheet
 

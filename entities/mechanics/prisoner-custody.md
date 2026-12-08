@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year853-day145-reconciliation.md
 - archive/session-handoffs/year847-day472-user-handoff.txt
@@ -151,3 +152,7 @@ This extends this single custody owner with workflow and source routing, not new
 ## Year 862 Day 61 adoption
 
 See [Price of Protection](/entities/quests/inc-wb-862-005-001.md) for the eleven district transfers and [Abandoned toll station merchant attacks](/entities/quests/wg-ct-862-058-001.md) for the two separate surrenders. Outcomes remain open.
+
+## Year 862 Day 117 adoption
+
+Ashwood: nine criminals captured, Sable escaped; prisoner names and receiving records remain incomplete. Greenhollow: five captured alive and all 13 livestock recovered. Official evidence includes weapons, wagon, animals, documents and 1,240 CP. No personal distribution. Earlier Missing Caravan and Silent Watermill allocations remain open.

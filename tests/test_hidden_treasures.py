@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class HiddenTreasuresTests(unittest.TestCase):
     def test_personal_receipt_cannot_be_posted_to_domestic_cash(self):
-        state = read_json(ROOT / "state/checkpoint.json")
-        ledger = read_json(ROOT / "state/finance-ledger.json")
+        state = read_json(ROOT / "archive/checkpoints/year862-day61.json")
+        ledger = read_json(ROOT / "archive/checkpoints/year862-day61-finance-ledger.json")
         event = next(row for row in ledger["transactions"] if row["id"] == "y862-wg-ct-862-058-001-share")
         event["account_id"] = "ashvale-domestic"
         with self.assertRaisesRegex(ValidationError, "purse transaction scope"):

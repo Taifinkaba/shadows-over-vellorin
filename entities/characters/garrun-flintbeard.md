@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
@@ -41,6 +42,10 @@ Ambition: Reopen his late father's forge.
 
 Public rank and recovered readiness are the played closing readings. Date and provenance of promotion remain open. [Company](/entities/factions/crossroads-company.md).
 
+## Year 862 Day 117 adoption
+
+Current equipped DEF 26. Axe 1d8+4, spent 3,200 CP. Earlier equipment remains individually owned; closing personal cash unverified.
+
 ## Character sheet
 
 ```yaml
@@ -57,7 +62,7 @@ character_sheet:
   defense: 17
   dex: 10
   equipment: []
-  equipped_defense: 24
+  equipped_defense: 26
   hp: 54
   hp_max: 54
   id: garrun-flintbeard

@@ -441,3 +441,12 @@ Historical verification entries above retain their original scope. Additional op
 - Recover original Day 89 wording and mutual terms for Elira Dawnpetal and Duskiel. The verified discussion records nonexclusive intentions and a request for honesty.
 - Preserve unassessed historical scores, unresolved identity evidence for Ember and Frostmoon, and individual adult eligibility reviews. See the [migration inventory](/state/relationships/migration/inventory.json).
 - An authorized external provider is needed for hidden relationship records.
+
+## Day 117 verification queue
+
+- Missing early Days 62–81 itemization, remaining unexplained milestone residuals, D86 preliminary anchor scope and separate rental balances.
+- Early assignment receipts, rescued and captured identities, exact injuries, asset allocation, ownership and remaining salvage SKUs.
+- Thornwolf SS084–SS087 individual tariffs, extraction assessment, names and statistics.
+- Farm material quantities, gift provenance, veterinary and title records, Gentle Bloom COGS and exact current business cash.
+- Intermediate relationship arithmetic and original weights. The closing provisional observations are recorded as assessments, with no invented prior values. Veyla’s honesty boundary does not establish exclusivity.
+- Warden’s historical identity, Gilded Triad origin and related installation, and Lady Vespara’s identity remain unverified. No new commission accepted.
