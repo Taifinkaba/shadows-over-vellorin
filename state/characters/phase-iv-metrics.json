@@ -1,0 +1,119 @@
+{
+  "baseline_revision": "7a8d63f00fcd9015d93260f0f49fa49294c6bbe7",
+  "before": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 28,
+      "spirit": 8,
+      "construct": 11,
+      "wyvern": 2,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 17,
+    "reviewed_catalog_profiles": 103,
+    "missing_by_category": {
+      "appearance": 1673,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 26,
+    "historical_combat_profiles": 16,
+    "dedicated_creature_profiles": 47,
+    "complete_combat": 6,
+    "social_profiles": 66,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "after": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 28,
+      "spirit": 8,
+      "construct": 11,
+      "wyvern": 2,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 0,
+    "reviewed_catalog_profiles": 105,
+    "missing_by_category": {
+      "appearance": 1541,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 29,
+    "historical_combat_profiles": 16,
+    "dedicated_creature_profiles": 50,
+    "complete_combat": 6,
+    "social_profiles": 128,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "packets_reviewed": 133,
+  "adopted_fields": 1014,
+  "revised_fields": 154,
+  "rejected_fields": 17,
+  "pending_decision_fields": 244,
+  "canonical_reference_owners": 124,
+  "added_prospective_combat_assessments": 3,
+  "approved_technique_definitions": 111,
+  "existing_technique_authorities": 23,
+  "deferred_technique_definitions": 36,
+  "new_functional_certifications": 0,
+  "techniques_reviewed": 170,
+  "artwork_production_prompts": 132,
+  "artwork_files_imported": 0,
+  "uncovered_owners": 256,
+  "uncovered_owners_without_baseline_physical_reference": 242,
+  "uncovered_by_type": {
+    "characters": 201,
+    "creatures": 55
+  },
+  "unresolved_conflicts": [
+    {
+      "id": "varric-dellen",
+      "flags": [
+        "Varrick Hollowmere"
+      ]
+    },
+    {
+      "id": "varric-dorne",
+      "flags": [
+        "Varrick Hollowmere"
+      ]
+    },
+    {
+      "id": "edrin-mosswell",
+      "flags": [
+        "Edrin Mossvale"
+      ]
+    },
+    {
+      "id": "nyssara-duskveil",
+      "flags": [
+        "Nyssara Duskveil"
+      ]
+    }
+  ]
+}

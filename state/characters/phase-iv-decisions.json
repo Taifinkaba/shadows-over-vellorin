@@ -1,0 +1,3593 @@
+{
+  "schema_version": 1,
+  "source_ref": "changes/chronicles/vlcs-canon-adoption.md",
+  "reviewed_revision": "7a8d63f00fcd9015d93260f0f49fa49294c6bbe7",
+  "owners": {
+    "theron-ashvale": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/theron-ashvale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand"
+      ],
+      "revised": {},
+      "rejected": {
+        "proposed_profession": "Player controls skill progression."
+      },
+      "deferred": {
+        "proposed_social": "Optional player portrayal only.",
+        "appearance.chest": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.waist": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.hips": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.neck": "Obtain era-appropriate model fit against the existing visual authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "garrun-flintbeard": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/garrun-flintbeard.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.gift_preferences"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "social.personality_traits": "Retain existing qualitative authority.",
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "veyla-thornroot": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/veyla-thornroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.core_values",
+        "social.interests",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.gift_preferences"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "social.personality_traits": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "fenn-quickwhistle": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/fenn-quickwhistle.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.gift_preferences"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "social.personality_traits": "Retain existing qualitative authority.",
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "iselle-moonbrook": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/iselle-moonbrook.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.ambitions",
+        "social.gift_preferences"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "social.personality_traits": "Retain existing qualitative authority.",
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elira-dawnpetal": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/elira-dawnpetal.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.gift_preferences"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "social.personality_traits": "Retain existing qualitative authority.",
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "rhovan-ashfang": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/rhovan-ashfang.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.personality_traits",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.ambitions",
+        "social.gift_preferences",
+        "combat.prospective_assessment",
+        "appearance.muzzle"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "combat.prospective_assessment": "Reconciles the established equipped total. No per-item assignment, current resource or historical reading.",
+        "appearance.muzzle": "Structured directly from the approved visual prose."
+      },
+      "rejected": {
+        "social.interests": "Retain existing qualitative authority.",
+        "appearance.mane": "Earlier sourced field retained."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "morga-ironroot": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/morga-ironroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.personality_traits",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.ambitions",
+        "social.gift_preferences",
+        "combat.prospective_assessment"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "combat.prospective_assessment": "Reconciles the established equipped total. No per-item assignment, current resource or historical reading."
+      },
+      "rejected": {
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "sylvara-emberveil": {
+      "batch": "A",
+      "source_refs": [
+        "entities/characters/sylvara-emberveil.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.arm_length",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.personality_traits",
+        "social.core_values",
+        "social.likes",
+        "social.dislikes",
+        "social.fears",
+        "social.lifestyle_preferences",
+        "social.communication_style",
+        "social.humor_style",
+        "social.conflict_style",
+        "social.emotional_expression",
+        "social.favorite_foods",
+        "social.habits",
+        "social.strengths",
+        "social.weaknesses",
+        "social.ambitions",
+        "social.gift_preferences",
+        "combat.prospective_assessment"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "combat.prospective_assessment": "Reconciles the established equipped total. No per-item assignment, current resource or historical reading."
+      },
+      "rejected": {
+        "social.interests": "Retain existing qualitative authority."
+      },
+      "deferred": {
+        "technique.sylvara-emberveil--cinder-trace": "No functional certification or mastery by maintenance.",
+        "technique.sylvara-emberveil--heat-sink-seal": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aric-ashvale": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/aric-ashvale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "appearance.visual_reference": "Recognizable appearance across distinct era studies. Exact fitting dimensions held.",
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {
+        "appearance.height": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.weight": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.chest": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.waist": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.hips": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.shoulders": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.arm_length": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.inseam": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.hand": "Obtain era-appropriate model fit against the existing visual authority.",
+        "appearance.neck": "Obtain era-appropriate model fit against the existing visual authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "therons-mother": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/therons-mother.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lyanna-ashvale": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/lyanna-ashvale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.hair_texture",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.hair_texture": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "caelan-ashvale": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/caelan-ashvale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "proposed_profession": "Document a voluntary activity before treating it as a professional role."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "garrick-vale": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/garrick-vale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nyx-thorne": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/nyx-thorne.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.hairstyle"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.hairstyle": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lyra-moonvale": {
+      "batch": "B",
+      "source_refs": [
+        "entities/characters/lyra-moonvale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "tazari-moonstep": {
+      "batch": "D",
+      "source_refs": [
+        "entities/characters/tazari-moonstep.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "phase-ii.spotted_coat": "Retain charcoal fur and pale markings."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "odran-mossback": {
+      "batch": "D",
+      "source_refs": [
+        "entities/characters/odran-mossback.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.shell_color",
+        "appearance.shell_condition"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.shell_color": "Structured directly from the approved visual prose.",
+        "appearance.shell_condition": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "master-beren": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/master-beren.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "mira-thorne": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/mira-thorne.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "social.romantic_eligibility"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "social.romantic_eligibility": "Explicit minor exclusion grounded in her established day-student record."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "maeryn-sol": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/maeryn-sol.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "kaedric-voss": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/kaedric-voss.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nyssara-duskveil": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/nyssara-duskveil.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": [
+        "Nyssara Duskveil"
+      ]
+    },
+    "grask-ironjaw": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/grask-ironjaw.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "pip-brassfinger": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/pip-brassfinger.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "sarethi-vex": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/sarethi-vex.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "borren-thornroot": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/borren-thornroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "marella-thornroot": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/marella-thornroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "torran-thornroot": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/torran-thornroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {
+        "phase-ii.narrow_shoulders": "Retain lean muscular proportions and established shoulders."
+      },
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "mavena-voss": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/mavena-voss.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "tinkara-brasswick": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/tinkara-brasswick.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "selric-hayward": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/selric-hayward.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "merrik-flintpurse": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/merrik-flintpurse.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nessa-quicktail": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/nessa-quicktail.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "derren-copperhand": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/derren-copperhand.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "harlan-wheatmere": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/harlan-wheatmere.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.hair",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.hair": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "harlan-wicks": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/harlan-wicks.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "equipment.visual_attire",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "dagna-hearthbell": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/dagna-hearthbell.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elias-renn": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/elias-renn.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "kaela": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/kaela.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "gorren": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/gorren.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nessa": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/nessa.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "talia-fen": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/talia-fen.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "rowan-hale": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/rowan-hale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "dalen-reed": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/dalen-reed.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "sera-willow": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/sera-willow.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "tobin-marsh": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/tobin-marsh.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elowen-briar": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/elowen-briar.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "perrin-oak": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/perrin-oak.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "faye-linden": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/faye-linden.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "darron-bale": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/darron-bale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.nose",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.nose": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "kivik-reedfoot": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/kivik-reedfoot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.face",
+        "appearance.ears",
+        "appearance.skin",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose.",
+        "appearance.ears": "Structured directly from the approved visual prose.",
+        "appearance.skin": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lethra-vale": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/lethra-vale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.ears",
+        "appearance.eyes",
+        "appearance.skin",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.ears": "Structured directly from the approved visual prose.",
+        "appearance.eyes": "Structured directly from the approved visual prose.",
+        "appearance.skin": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "brannik-stonefield": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/brannik-stonefield.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.skin",
+        "appearance.hair",
+        "appearance.face"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.skin": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose.",
+        "appearance.face": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "orren-blackreed": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/orren-blackreed.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.nose",
+        "appearance.eyes",
+        "appearance.skin",
+        "appearance.hair"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.nose": "Structured directly from the approved visual prose.",
+        "appearance.eyes": "Structured directly from the approved visual prose.",
+        "appearance.skin": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lady-vespara": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/lady-vespara.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference"
+      ],
+      "revised": {},
+      "rejected": {
+        "physical_design": "Masked public presentation only. Face, body measurements and identity remain unrevealed."
+      },
+      "deferred": {},
+      "mysteries": [
+        "True name, exact age and appearance"
+      ],
+      "conflicts": []
+    },
+    "velithra-nox": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/velithra-nox.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "brond-ashfinger": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/brond-ashfinger.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "gribble-coppertooth": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/gribble-coppertooth.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "krag-ironrein": {
+      "batch": "F",
+      "source_refs": [
+        "entities/characters/krag-ironrein.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "varric-dorne": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/varric-dorne.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": [
+        "Varrick Hollowmere"
+      ]
+    },
+    "alda-perrin": {
+      "batch": "G",
+      "source_refs": [
+        "entities/characters/alda-perrin.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "tomas": {
+      "batch": "H",
+      "source_refs": [
+        "entities/characters/tomas.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "riven-ashford": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/riven-ashford.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "selene-voss": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/selene-voss.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "alden-brook": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/alden-brook.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "kieran-holt": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/kieran-holt.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "iris-stone": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/iris-stone.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "fenrick-ashwood": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/fenrick-ashwood.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "garran-flint": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/garran-flint.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elara-wren": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/elara-wren.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "soren-ashford": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/soren-ashford.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "cedric-vale": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/cedric-vale.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lethara-mossveil": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/lethara-mossveil.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "brom-ironroot": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/brom-ironroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "marielle-fenwick": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/marielle-fenwick.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aren-duskwell": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/aren-duskwell.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "maera": {
+      "batch": "E",
+      "source_refs": [
+        "entities/characters/maera.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "amara-softstep": {
+      "batch": "D",
+      "source_refs": [
+        "entities/characters/amara-softstep.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "mireya-willowmist": {
+      "batch": "D",
+      "source_refs": [
+        "entities/characters/mireya-willowmist.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "appearance.height",
+        "appearance.weight",
+        "appearance.chest",
+        "appearance.waist",
+        "appearance.hips",
+        "appearance.shoulders",
+        "appearance.arm_length",
+        "appearance.inseam",
+        "appearance.hand",
+        "appearance.neck",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style",
+        "appearance.build",
+        "appearance.skin",
+        "appearance.hair",
+        "appearance.eyes"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification.",
+        "appearance.build": "Structured directly from the approved visual prose.",
+        "appearance.skin": "Structured directly from the approved visual prose.",
+        "appearance.hair": "Structured directly from the approved visual prose.",
+        "appearance.eyes": "Structured directly from the approved visual prose."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "seraphine-mossveil": {
+      "batch": "D",
+      "source_refs": [
+        "entities/characters/seraphine-mossveil.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "liora-thistlebloom": {
+      "batch": "H",
+      "source_refs": [
+        "entities/characters/liora-thistlebloom.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "selene-harrow": {
+      "batch": "H",
+      "source_refs": [
+        "entities/characters/selene-harrow.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aveline-hartwell": {
+      "batch": "H",
+      "source_refs": [
+        "entities/characters/aveline-hartwell.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "appearance.visual_reference",
+        "appearance.bearing_reference",
+        "skills.professional_reference",
+        "social.portrayal_reference",
+        "social.communication_style"
+      ],
+      "revised": {
+        "skills.professional_reference": "Qualitative baseline design. No mastery level, promotion, ownership or magical certification."
+      },
+      "rejected": {},
+      "deferred": {},
+      "mysteries": [],
+      "conflicts": []
+    },
+    "shade": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/shade.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Show voluntary position relative to the owner only where established; retain prior operational limits."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "ember": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/ember.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Keep the documented caretaker relationship and avoid suggesting a new combat command."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "alpha": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/alpha.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Separate observed behavior from any new training proposal and keep its existing bond."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "barrow": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/barrow.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Keep documented companionship and leave carrying or pulling capacity open."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "frostmoon": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/frostmoon.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Age and present health require owner evidence."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "bruno-thornroot": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/bruno-thornroot.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Separate farm companionship from proposed training."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "cinnamon-gentle-bloom": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/cinnamon-gentle-bloom.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Do not infer a new load, route, or employee custodian."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "lavender-gentle-bloom": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/lavender-gentle-bloom.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Keep capacity and current condition under the existing stable authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "ferric-stonewarden": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/ferric-stonewarden.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Propose external inspection access only. Do not infer consciousness, repair priority, power or custody."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "broken-spire-warden": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/broken-spire-warden.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Do not infer repair, reactivation or consciousness."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "guardian-construct": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/guardian-construct.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Existing power and engagement rules remain authoritative; consciousness unresolved."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "reflection-construct": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/reflection-construct.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Exterior inspection does not certify power storage, consciousness or a mirrored combat ability."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "gilded-sentinel-alpha": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-alpha.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Keep role and external maintenance observations distinct from cognition."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "gilded-sentinel-beta": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-beta.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "No proposed upgrade or automatic activation follows a casing study."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "gilded-sentinel-gamma": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-gamma.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Capture a proposed maintenance view only; authority and condition remain with the owner."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vaelzoryn": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/vaelzoryn.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Separate astral movement reference from ancestry, form permission, attacks, or resource design."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "day117-recovered-light-bay-mare": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/day117-recovered-light-bay-mare.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Keep recovered status and separate custody owner, no newly assigned work or capacity."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "day117-recovered-bay-riding-gelding": {
+      "batch": "I",
+      "source_refs": [
+        "entities/creatures/day117-recovered-bay-riding-gelding.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.illustration_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "operational_boundary": "Riding description remains separate from actual current fitness or use."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vaeltharion": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/vaeltharion.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "species_details.person_form_reference": "Use existing humanoid reference until the two designs are reconciled.",
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.vaeltharion--frostbrand-spear": "No functional certification or mastery by maintenance.",
+        "technique.vaeltharion--steelhide-ward": "No functional certification or mastery by maintenance.",
+        "technique.vaeltharion--cold-star-prison": "No functional certification or mastery by maintenance.",
+        "technique.vaeltharion--silver-bastion": "No functional certification or mastery by maintenance.",
+        "technique.vaeltharion--winter-s-last-sanctuary": "No functional certification or mastery by maintenance.",
+        "technique.vaeltharion--sovereign-frost-dominion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aurelith": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/aurelith.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "species_details.person_form_reference": "Use existing humanoid reference until the two designs are reconciled.",
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.aurelith--moonbeam-lance": "No functional certification or mastery by maintenance.",
+        "technique.aurelith--silver-reprieve": "No functional certification or mastery by maintenance.",
+        "technique.aurelith--lunar-binding": "No functional certification or mastery by maintenance.",
+        "technique.aurelith--silverwake-restoration": "No functional certification or mastery by maintenance.",
+        "technique.aurelith--moonlit-sanctuary": "No functional certification or mastery by maintenance.",
+        "technique.aurelith--silver-mirror-dominion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "tharosyn": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/tharosyn.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "species_details.person_form_reference": "Use existing humanoid reference until the two designs are reconciled.",
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.tharosyn--driving-palm": "No functional certification or mastery by maintenance.",
+        "technique.tharosyn--counterstep-array": "No functional certification or mastery by maintenance.",
+        "technique.tharosyn--momentum-breaker": "No functional certification or mastery by maintenance.",
+        "technique.tharosyn--hundred-forms": "No functional certification or mastery by maintenance.",
+        "technique.tharosyn--perfect-counterflow": "No functional certification or mastery by maintenance.",
+        "technique.tharosyn--sovereign-battle-instinct": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "rhavoryx": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/rhavoryx.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.rhavoryx--pebble-lance": "No functional certification or mastery by maintenance.",
+        "technique.rhavoryx--cliff-anchor": "No functional certification or mastery by maintenance.",
+        "technique.rhavoryx--stonebreak-wave": "No functional certification or mastery by maintenance.",
+        "technique.rhavoryx--harbor-bastion": "No functional certification or mastery by maintenance.",
+        "technique.rhavoryx--mountain-rescue": "No functional certification or mastery by maintenance.",
+        "technique.rhavoryx--mountainheart-fortress": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "sylmerath": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/sylmerath.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.sylmerath--root-thread": "No functional certification or mastery by maintenance.",
+        "technique.sylmerath--herbal-renewal": "No functional certification or mastery by maintenance.",
+        "technique.sylmerath--vine-citadel": "No functional certification or mastery by maintenance.",
+        "technique.sylmerath--forest-communion": "Existing owner remains authoritative.",
+        "technique.sylmerath--living-refuge": "No functional certification or mastery by maintenance.",
+        "technique.sylmerath--ancient-forest-communion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "veyrathion": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/veyrathion.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.veyrathion--shield-shard": "No functional certification or mastery by maintenance.",
+        "technique.veyrathion--guardian-anchor": "No functional certification or mastery by maintenance.",
+        "technique.veyrathion--winter-rampart": "No functional certification or mastery by maintenance.",
+        "technique.veyrathion--guardian-intercession": "No functional certification or mastery by maintenance.",
+        "technique.veyrathion--citadel-of-winter": "No functional certification or mastery by maintenance.",
+        "technique.veyrathion--guardian-winter-sanctuary": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "iskalyth": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/iskalyth.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.iskalyth--mirror-shard": "No functional certification or mastery by maintenance.",
+        "technique.iskalyth--split-current": "No functional certification or mastery by maintenance.",
+        "technique.iskalyth--mirror-ward": "No functional certification or mastery by maintenance.",
+        "technique.iskalyth--winterglass-reversal": "No functional certification or mastery by maintenance.",
+        "technique.iskalyth--thousand-mirror-paths": "No functional certification or mastery by maintenance.",
+        "technique.iskalyth--winterglass-reflection": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "ignivar": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/ignivar.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.ignivar--cinder-dart": "No functional certification or mastery by maintenance.",
+        "technique.ignivar--heat-mantle": "No functional certification or mastery by maintenance.",
+        "technique.ignivar--furnace-wave": "No functional certification or mastery by maintenance.",
+        "technique.ignivar--flame-crucible": "No functional certification or mastery by maintenance.",
+        "technique.ignivar--solar-furnace": "No functional certification or mastery by maintenance.",
+        "technique.ignivar--primordial-inferno": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "somnerys": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/somnerys.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.somnerys--drowsing-thread": "No functional certification or mastery by maintenance.",
+        "technique.somnerys--dream-screen": "No functional certification or mastery by maintenance.",
+        "technique.somnerys--lucid-labyrinth": "No functional certification or mastery by maintenance.",
+        "technique.somnerys--shared-dream": "No functional certification or mastery by maintenance.",
+        "technique.somnerys--waking-dream-court": "No functional certification or mastery by maintenance.",
+        "technique.somnerys--sovereign-dreamscape": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "eryndra": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/eryndra.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.eryndra--mend-thread": "No functional certification or mastery by maintenance.",
+        "technique.eryndra--restorative-ward": "No functional certification or mastery by maintenance.",
+        "technique.eryndra--deep-renewal": "No functional certification or mastery by maintenance.",
+        "technique.eryndra--sanctuary-current": "No functional certification or mastery by maintenance.",
+        "technique.eryndra--merciful-reconstitution": "No functional certification or mastery by maintenance.",
+        "technique.eryndra--sanctuary-renewal": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nerathys": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/nerathys.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.nerathys--current-dart": "No functional certification or mastery by maintenance.",
+        "technique.nerathys--pressure-ward": "No functional certification or mastery by maintenance.",
+        "technique.nerathys--tidal-grasp": "No functional certification or mastery by maintenance.",
+        "technique.nerathys--deepwater-vortex": "No functional certification or mastery by maintenance.",
+        "technique.nerathys--ocean-refuge": "No functional certification or mastery by maintenance.",
+        "technique.nerathys--abyssal-ocean-dominion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "caerunth": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/caerunth.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.caerunth--ward-spark": "No functional certification or mastery by maintenance.",
+        "technique.caerunth--shelter-dome": "No functional certification or mastery by maintenance.",
+        "technique.caerunth--windbreak-wall": "No functional certification or mastery by maintenance.",
+        "technique.caerunth--aegis-corridor": "No functional certification or mastery by maintenance.",
+        "technique.caerunth--refuge-of-many": "No functional certification or mastery by maintenance.",
+        "technique.caerunth--sovereign-bastion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "thundrakar": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/thundrakar.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.thundrakar--spark-lance": "No functional certification or mastery by maintenance.",
+        "technique.thundrakar--static-step": "No functional certification or mastery by maintenance.",
+        "technique.thundrakar--thunder-lattice": "No functional certification or mastery by maintenance.",
+        "technique.thundrakar--storm-circuit": "No functional certification or mastery by maintenance.",
+        "technique.thundrakar--heaven-s-descent": "No functional certification or mastery by maintenance.",
+        "technique.thundrakar--heaven-thunder-dominion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "terragorn": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/terragorn.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.terragorn--stone-shard": "No functional certification or mastery by maintenance.",
+        "technique.terragorn--rooted-stance": "No functional certification or mastery by maintenance.",
+        "technique.terragorn--faultline-guard": "No functional certification or mastery by maintenance.",
+        "technique.terragorn--continental-anchor": "No functional certification or mastery by maintenance.",
+        "technique.terragorn--living-mountain": "No functional certification or mastery by maintenance.",
+        "technique.terragorn--continental-foundation": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vaeloria": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/vaeloria.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.vaeloria--star-glint": "No functional certification or mastery by maintenance.",
+        "technique.vaeloria--skyward-lift": "No functional certification or mastery by maintenance.",
+        "technique.vaeloria--radiant-gale": "No functional certification or mastery by maintenance.",
+        "technique.vaeloria--celestial-orbit": "No functional certification or mastery by maintenance.",
+        "technique.vaeloria--starfall-canopy": "No functional certification or mastery by maintenance.",
+        "technique.vaeloria--celestial-crown": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nocthyr": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/nocthyr.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.nocthyr--shadow-thread": "No functional certification or mastery by maintenance.",
+        "technique.nocthyr--silent-passage": "No functional certification or mastery by maintenance.",
+        "technique.nocthyr--umbral-bind": "No functional certification or mastery by maintenance.",
+        "technique.nocthyr--nightfall-domain": "No functional certification or mastery by maintenance.",
+        "technique.nocthyr--unseen-pursuit": "No functional certification or mastery by maintenance.",
+        "technique.nocthyr--sovereign-umbral-dominion": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aevythera": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/aevythera.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.aevythera--interval-mark": "No functional certification or mastery by maintenance.",
+        "technique.aevythera--preservation-seal": "No functional certification or mastery by maintenance.",
+        "technique.aevythera--local-tempo-shift": "No functional certification or mastery by maintenance.",
+        "technique.aevythera--chronal-anchor": "No functional certification or mastery by maintenance.",
+        "technique.aevythera--still-hour-refuge": "No functional certification or mastery by maintenance.",
+        "technique.aevythera--eternal-hour": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vaelastrion": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/vaelastrion.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.vaelastrion--star-needle": "No functional certification or mastery by maintenance.",
+        "technique.vaelastrion--spatial-marker": "No functional certification or mastery by maintenance.",
+        "technique.vaelastrion--orbit-field": "No functional certification or mastery by maintenance.",
+        "technique.vaelastrion--firmament-passage": "No functional certification or mastery by maintenance.",
+        "technique.vaelastrion--astral-corridor": "No functional certification or mastery by maintenance.",
+        "technique.vaelastrion--infinite-firmament": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elarathys": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/elarathys.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.elarathys--life-spark": "No functional certification or mastery by maintenance.",
+        "technique.elarathys--vital-shield": "No functional certification or mastery by maintenance.",
+        "technique.elarathys--growth-weave": "No functional certification or mastery by maintenance.",
+        "technique.elarathys--living-canopy": "No functional certification or mastery by maintenance.",
+        "technique.elarathys--renewal-grove": "No functional certification or mastery by maintenance.",
+        "technique.elarathys--eternal-spring": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "nihilvar": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/nihilvar.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.nihilvar--void-pin": "No functional certification or mastery by maintenance.",
+        "technique.nihilvar--isolation-shell": "No functional certification or mastery by maintenance.",
+        "technique.nihilvar--null-current": "No functional certification or mastery by maintenance.",
+        "technique.nihilvar--boundary-severance": "No functional certification or mastery by maintenance.",
+        "technique.nihilvar--silent-expanse": "No functional certification or mastery by maintenance.",
+        "technique.nihilvar--absolute-boundary": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "arcanthys": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/arcanthys.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.arcanthys--rune-dart": "No functional certification or mastery by maintenance.",
+        "technique.arcanthys--counterseal": "No functional certification or mastery by maintenance.",
+        "technique.arcanthys--spell-matrix": "No functional certification or mastery by maintenance.",
+        "technique.arcanthys--arcane-lattice": "No functional certification or mastery by maintenance.",
+        "technique.arcanthys--grand-formula": "No functional certification or mastery by maintenance.",
+        "technique.arcanthys--primordial-arcanum": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "elyndraveth": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/elyndraveth.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [
+        "species_details.true_form_reference",
+        "species_details.person_form_reference",
+        "appearance.length",
+        "appearance.wingspan",
+        "appearance.weight",
+        "social.portrayal_reference"
+      ],
+      "revised": {
+        "species_details.person_form_reference": "Prospective appearance only, with existing known form descriptions kept first."
+      },
+      "rejected": {},
+      "deferred": {
+        "proposed_combat": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "technique.elyndraveth--echo-thread": "No functional certification or mastery by maintenance.",
+        "technique.elyndraveth--soul-ward": "No functional certification or mastery by maintenance.",
+        "technique.elyndraveth--identity-anchor": "No functional certification or mastery by maintenance.",
+        "technique.elyndraveth--spirit-chorus": "No functional certification or mastery by maintenance.",
+        "technique.elyndraveth--memory-sanctuary": "No functional certification or mastery by maintenance.",
+        "technique.elyndraveth--eternal-echo": "Existing owner remains authoritative."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "ilyssara": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/ilyssara.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "qualified-reference. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.ilyssara--seed-spark": "No functional certification or mastery by maintenance.",
+        "technique.ilyssara--garden-ward": "No functional certification or mastery by maintenance.",
+        "technique.ilyssara--root-renewal": "No functional certification or mastery by maintenance.",
+        "technique.ilyssara--everlasting-grove": "No functional certification or mastery by maintenance.",
+        "technique.ilyssara--seedkeeper-refuge": "No functional certification or mastery by maintenance.",
+        "technique.ilyssara--garden-of-continuity": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aethren": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/aethren.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "qualified-reference. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.aethren--oath-mark": "No functional certification or mastery by maintenance.",
+        "technique.aethren--balance-ward": "No functional certification or mastery by maintenance.",
+        "technique.aethren--covenant-anchor": "No functional certification or mastery by maintenance.",
+        "technique.aethren--harmony-field": "No functional certification or mastery by maintenance.",
+        "technique.aethren--witness-sanctuary": "No functional certification or mastery by maintenance.",
+        "technique.aethren--third-covenant-dominion": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vharos": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/vharos.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "qualified-reference. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.vharos--iron-breath": "No functional certification or mastery by maintenance.",
+        "technique.vharos--endurance-stance": "No functional certification or mastery by maintenance.",
+        "technique.vharos--mountain-fist": "No functional certification or mastery by maintenance.",
+        "technique.vharos--unbroken-march": "No functional certification or mastery by maintenance.",
+        "technique.vharos--trial-of-fortitude": "No functional certification or mastery by maintenance.",
+        "technique.vharos--endless-bastion": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "vaelkorath": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/vaelkorath.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "ancestral-tradition. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.vaelkorath--foundation-mark": "No functional certification or mastery by maintenance.",
+        "technique.vaelkorath--stoneheart-ward": "No functional certification or mastery by maintenance.",
+        "technique.vaelkorath--root-stabilization": "No functional certification or mastery by maintenance.",
+        "technique.vaelkorath--worldroot-bastion": "No functional certification or mastery by maintenance.",
+        "technique.vaelkorath--unbroken-foundations": "No functional certification or mastery by maintenance.",
+        "technique.vaelkorath--primordial-guardian-dominion": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "aelithyra": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/aelithyra.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "ancestral-tradition. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.aelithyra--first-mirror": "No functional certification or mastery by maintenance.",
+        "technique.aelithyra--split-stream": "No functional certification or mastery by maintenance.",
+        "technique.aelithyra--reflection-anchor": "No functional certification or mastery by maintenance.",
+        "technique.aelithyra--thousandfold-mirror": "No functional certification or mastery by maintenance.",
+        "technique.aelithyra--equilibrium-current": "No functional certification or mastery by maintenance.",
+        "technique.aelithyra--primordial-reflection-dominion": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "seyrath": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/seyrath.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "historical-lead. Keep original classification and independent form authority.",
+        "proposed_social": "Identity or form classification remains qualified.",
+        "technique.seyrath--quartz-dart": "No functional certification or mastery by maintenance.",
+        "technique.seyrath--facet-ward": "No functional certification or mastery by maintenance.",
+        "technique.seyrath--crystal-lattice": "No functional certification or mastery by maintenance.",
+        "technique.seyrath--glasslands-prism": "No functional certification or mastery by maintenance.",
+        "technique.seyrath--resonant-cathedral": "No functional certification or mastery by maintenance.",
+        "technique.seyrath--crystal-horizon": "No functional certification or mastery by maintenance."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "astraea": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/astraea.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "related-form. Keep original classification and independent form authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "glaciera": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/glaciera.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "related-form. Keep original classification and independent form authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    },
+    "dragon-humanoid-forms": {
+      "batch": "C",
+      "source_refs": [
+        "entities/creatures/dragon-humanoid-forms.md",
+        "state/characters/phase-iii-designs.json",
+        "changes/chronicles/vlcs-canon-adoption.md"
+      ],
+      "adopted": [],
+      "revised": {},
+      "rejected": {},
+      "deferred": {
+        "form_packet": "related-form. Keep original classification and independent form authority."
+      },
+      "mysteries": [],
+      "conflicts": []
+    }
+  }
+}

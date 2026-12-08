@@ -1,0 +1,2676 @@
+{
+  "schema_version": 1,
+  "source_ref": "changes/chronicles/vlcs-canon-adoption.md",
+  "items": {
+    "theron-ashvale": {
+      "priority": 1,
+      "prompt": "Theron Ashvale / Blackscale. Medieval fantasy character reference. Elf. Very heavyset, round through the torso; use approved player-card face and ears; dark layered fabric falls from the shoulders. Low measured delivery; square stance before work. Reviewed appearance: height 65 in; weight 400 lb; build Very heavyset.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/theron-ashvale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "garrun-flintbeard": {
+      "priority": 1,
+      "prompt": "Garrun Flintbeard. Medieval fantasy character reference. Dwarf. Broad dwarf with callused knuckles and a blunt nose; split-leather forge apron for the workshop. Dry bass; short firm steps and an even stance. Reviewed appearance: height 53 in; weight 183 lb; chest 46 in; shoulders 19 in; waist 40 in; hips 42 in; inseam 23 in; hand 6.9 in; build Stocky; skin Ruddy; hair Bald with dark red beard; eyes Brown; voice Bass.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/garrun-flintbeard.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "veyla-thornroot": {
+      "priority": 1,
+      "prompt": "Veyla Thornroot. Medieval fantasy character reference. Half-orc. Broad half-orc shoulders and powerful legs; subdued work shirt with room at the shoulder. Clear alto; sets her shield-side foot first. Reviewed appearance: height 73 in; weight 209 lb; waist 36 in; hips 42 in; shoulders 20 in; inseam 34 in; hand 8.2 in; build Broad, muscular; skin Olive; hair Black braided ponytail; eyes Copper; tusks Small; scars Eyebrow scar; voice Alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "awaiting-original-bytes-and-review",
+      "source_refs": [
+        "entities/characters/veyla-thornroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "fenn-quickwhistle": {
+      "priority": 1,
+      "prompt": "Fenn Quickwhistle. Medieval fantasy character reference. Goblin. Wiry goblin, angular face, long mobile ears; patched narrow tool vest with a short hem. Quick light tenor; darts between benches and settles into a deep working crouch. Reviewed appearance: height 44 in; weight 64 lb; chest 27 in; shoulders 11 in; waist 24 in; hips 27 in; inseam 19 in; hand 4.9 in; build Wiry; skin Moss-green; hair Messy brown; eyes Yellow; distinctive features Chipped tooth; voice Tenor.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/fenn-quickwhistle.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "iselle-moonbrook": {
+      "priority": 1,
+      "prompt": "Iselle Moonbrook. Medieval fantasy character reference. High elf. Petite, straight-backed high elf; narrow face and long tapered ears; pale blue split overskirt over working trousers. Soft clear register; precise short steps on wet stone. Reviewed appearance: height 62 in; weight 113 lb; waist 25 in; hips 31 in; shoulders 13 in; inseam 28 in; hand 6.3 in; build Petite and slender; skin Fair and freckled; hair Silver-blond; eyes Blue-gray; voice Soprano.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "awaiting-original-bytes-and-review",
+      "source_refs": [
+        "entities/characters/iselle-moonbrook.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elira-dawnpetal": {
+      "priority": 1,
+      "prompt": "Elira Dawnpetal. Medieval fantasy character reference. Firbolg. Tall, soft pear silhouette and broad firbolg ears; wrap-front work gown with a replaceable canvas apron. Unhurried contralto; bends the knees when talking to someone shorter. Reviewed appearance: height 84 in; weight 263 lb; waist 37 in; hips 49 in; shoulders 20 in; inseam 39 in; hand 9 in; build Tall, soft, pear-shaped; skin Pale lavender-gray; hair Auburn braid; eyes Moss-green; ears Broad bovine; nose Rounded; voice Contralto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "awaiting-original-bytes-and-review",
+      "source_refs": [
+        "entities/characters/elira-dawnpetal.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "rhovan-ashfang": {
+      "priority": 1,
+      "prompt": "Rhovan Ashfang. Medieval fantasy character reference. Gnoll. Angular gnoll muzzle, uneven sandy mane and earth-gray traveling cloak; retain digit structure and fur. Low rasp; stops to scan with the head turned into the air. Reviewed appearance: height 80 in; weight 238 lb; chest 44 in; shoulders 21 in; waist 33 in; hips 38 in; inseam 38 in; hand 9.2 in; build Lean; fur Sandy; mane Dark; eyes Amber; scars Scarred muzzle; voice Raspy baritone. Adopted model reference: muzzle Angular gnoll muzzle.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Angular muzzle, uneven mane and practical travel cloak.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/rhovan-ashfang.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "morga-ironroot": {
+      "priority": 1,
+      "prompt": "Morga Ironroot. Medieval fantasy character reference. Orc. Broad heavy rectangular orc build; black braid and olive skin; clay-brown wool with room for a shield harness. Low, steady alto; weight stays evenly distributed until she steps to cover. Reviewed appearance: height 75 in; weight 287 lb; waist 46 in; hips 50 in; shoulders 24 in; inseam 35 in; hand 9.1 in; build Broad, heavyset, rectangular; skin Olive; hair Black braid; tusks Lower tusks; eyes Dark hazel; voice Deep contralto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Earth-tone everyday attire.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/morga-ironroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "sylvara-emberveil": {
+      "priority": 1,
+      "prompt": "Sylvara Emberveil. Medieval fantasy character reference. Tiefling. Slender straight silhouette, curved horns and dark violet hair; restrained brass-trimmed robes with open horn clearance. Precise mezzo; holds still to demonstrate hand positions. Reviewed appearance: height 66 in; weight 132 lb; waist 27 in; hips 35 in; shoulders 14 in; inseam 31 in; hand 6.8 in; build Slender, straight; skin Rust-red; horns Curved; hair Dark violet; eyes Amber; voice Mezzo.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Restrained brass trim on practical robes.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/sylvara-emberveil.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aric-ashvale": {
+      "priority": 1,
+      "prompt": "Aric Ashvale. Medieval fantasy era study. Match existing period-specific artwork. Keep the same face through distinct ages and attire.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "An era comparison reference of the existing face with an unadorned travel coat as an optional visual.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/aric-ashvale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "therons-mother": {
+      "priority": 1,
+      "prompt": "Theron's mother. Medieval fantasy character reference. Elf. Soft rounded profile, golden-brown skin, long dark auburn hair and silver strands; plain amber wrap with open sleeves. Low warm register; balances the weight before kneeling. Reviewed appearance: distinctive features Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb, softly rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair with a few silver strands, loosely braided.; height 64 in; weight 175 lb; eyes green eyes; hair Long dark auburn hair with a few silver strands; build 5 ft 4 in, 175 lb, softly rounded build; skin Warm golden-brown skin.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/therons-mother.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lyanna-ashvale": {
+      "priority": 1,
+      "prompt": "Lyanna Ashvale. Medieval fantasy character reference. Compact athletic figure with a broad brow and wavy hair under a hood; Cinderfeather is the documented combat look. Steady alto; economical turns and a forward-weight stance. height 68 in. weight 154 lb. Adopted model reference: height 68 in; weight 154 lb; build Compact athletic; face Broad brow.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/lyanna-ashvale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "caelan-ashvale": {
+      "priority": 1,
+      "prompt": "Caelan Ashvale. Medieval fantasy character reference. Keep age, lineage and body dimensions open; layered moss-gray outerwear, unobstructed face and loose upright silhouette. Quiet, deliberate delivery; leaves time between turns.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/caelan-ashvale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "garrick-vale": {
+      "priority": 1,
+      "prompt": "Garrick Vale. Medieval fantasy character reference. Deep-chested figure and strong jaw; muted blue undertunic and traveling cloak; Blackhart silhouette for the documented armor study. Broad warm baritone; steady heel-first gait. height 74 in. weight 213 lb. Adopted model reference: height 74 in; weight 213 lb; build Deep-chested and broad-shouldered; face Strong jaw.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "A practical muted blue undertunic with shoulder layers under an ordinary cloak.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/garrick-vale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nyx-thorne": {
+      "priority": 1,
+      "prompt": "Nyx Thorne. Medieval fantasy character reference. Light runner's build; compact tied hair; charcoal cloth keeps the established owl-mask and feather vocabulary in the armor study. Dry low register; places weight after testing footing. height 65 in. weight 126 lb. Adopted model reference: height 65 in; weight 126 lb; build Light runner’s build.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/nyx-thorne.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lyra-moonvale": {
+      "priority": 1,
+      "prompt": "Lyra Moonvale. Medieval fantasy character reference. Rounded, grounded silhouette, soft jaw and deep-set eyes; silver moth embroidery reserved for the documented mantle. Clear mellow alto; keeps a hand free when moving through a crowded space. height 67 in. weight 171 lb. Adopted model reference: height 67 in; weight 171 lb; build Rounded, grounded silhouette; face Soft jaw and deep-set eyes.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/lyra-moonvale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "tazari-moonstep": {
+      "priority": 2,
+      "prompt": "Tazari Moonstep. Medieval fantasy character reference. Tabaxi. Charcoal tabaxi with pale markings, green eyes and a free tail; retain established coat; split-sided traveling tunic. Light husky register; buoyant feet and still shoulders. Reviewed appearance: build Athletic; fur Charcoal with pale markings; eyes Green; height 71 in; weight 157 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/tazari-moonstep.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "odran-mossback": {
+      "priority": 2,
+      "prompt": "Odran Mossback. Medieval fantasy character reference. Tortle. Weathered olive shell finish and ordinary adjustable field straps, neither load-bearing harness nor armor by default. Measured resonant voice; turns with clearance for the shell. Reviewed appearance: skin Green; shell Heavy protective shell; height 68 in; weight 382 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Weathered olive shell finish and ordinary field straps.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/odran-mossback.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "master-beren": {
+      "priority": 4,
+      "prompt": "Master Beren. Medieval fantasy character reference. Spare, stooped outline and receding silver hair; loose oatmeal-colored teaching gown with a broad sleeve cuff. Dry middle register; favors a seated demonstration. Reviewed appearance: distinctive features Human male, 61; 5 ft 8 in, 155 lb. Spare build, slightly stooped shoulders. Light brown skin, deep-set blue-gray eyes, prominent brows. Receding silver hair, high forehead; neatly trimmed white beard.; height 68 in; weight 155 lb; eyes deep-set blue-gray eyes; hair Receding silver hair; build Spare build, slightly stooped shoulders; skin Light brown skin.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/master-beren.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "mira-thorne": {
+      "priority": 4,
+      "prompt": "Mira Thorne. Medieval fantasy character reference. Slight brown-skinned young student with amber-brown eyes; simple soft wool school layers and a tied cloth notebook cover. Speaking voice builds volume on familiar subjects; walks quickly between stops. Reviewed appearance: distinctive features Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown skin, round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids.; height 58 in; eyes amber-brown eyes; build approximately 4 ft 10 in, slight build; skin Medium brown skin.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/mira-thorne.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "maeryn-sol": {
+      "priority": 4,
+      "prompt": "Maeryn Sol. Medieval fantasy character reference. Economical instructor silhouette; dark training jacket with contrasting inner cuffs for hand placement demonstrations. Firm crisp voice; turns through the hips before moving the feet.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/maeryn-sol.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "kaedric-voss": {
+      "priority": 3,
+      "prompt": "Kaedric Voss. Medieval fantasy character reference. Human. Long rectangular silhouette and dark hair; quietly tailored slate outer coat; no faction insignia invented. Low even register; watches before entering a conversation. Reviewed appearance: hair Dark; scars Left cheek scar; distinctive features Trimmed beard; height 73 in; weight 193 lb. Adopted model reference: build Long rectangular silhouette.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/kaedric-voss.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nyssara-duskveil": {
+      "priority": 3,
+      "prompt": "Nyssara Duskveil. Medieval fantasy character reference. Dark elf. Slender dark elf; silver hair, violet eyes, softly lined charcoal shawl and asymmetrical collar. Quiet measured cadence; tends to sit where a room is easy to read. Reviewed appearance: build Slender; hair Silver; eyes Violet; height 66 in; weight 128 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/nyssara-duskveil.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "grask-ironjaw": {
+      "priority": 3,
+      "prompt": "Grask Ironjaw. Medieval fantasy character reference. Orc. Tall broad orc with shaved head and heavy jaw; coarse brick-colored working tunic. Gravelly bass; planted stance and deliberate recovery. Reviewed appearance: build Broad and muscular; skin Dark olive; hair Shaved; height 79 in; weight 286 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/grask-ironjaw.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "pip-brassfinger": {
+      "priority": 3,
+      "prompt": "Pip Brassfinger. Medieval fantasy character reference. Halfling. Compact halfling with green eyes and curly brown hair; short lead-gray work coat and visible cuffs. Bright speaking register; shifts stools instead of reaching awkwardly. Reviewed appearance: build Compact; hair Curly brown; eyes Green; height 38 in; weight 48 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/pip-brassfinger.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "sarethi-vex": {
+      "priority": 3,
+      "prompt": "Sarethi Vex. Medieval fantasy character reference. Tiefling. Athletic tiefling with dark horns, muted crimson skin and amber eyes; green-lined wrap with shaped horn opening. Dry articulate alto; pauses to let another speaker finish. Reviewed appearance: build Athletic; skin Muted crimson; horns Dark; eyes Amber; height 68 in; weight 146 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/sarethi-vex.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "borren-thornroot": {
+      "priority": 3,
+      "prompt": "Borren Thornroot. Medieval fantasy character reference. Orc. Weathered face, heavy muscular orc frame and graying black hair; natural wool work clothes. Low worn register; open gait on level ground. Reviewed appearance: build Heavy and muscular; skin Olive; hair Graying black; distinctive features Broad shoulders and weathered hands; height 76 in; weight 272 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Weathered face and practical wool attire."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/borren-thornroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "marella-thornroot": {
+      "priority": 3,
+      "prompt": "Marella Thornroot. Medieval fantasy character reference. Human. Sturdy broad-hipped silhouette and brown skin; indigo apron with flat pockets. Rounded alto; moves between work surfaces in short turns. Reviewed appearance: build Sturdy and broad-hipped; skin Brown; hair Graying dark hair; eyes Hazel; height 67 in; weight 169 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Indigo apron."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/marella-thornroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "torran-thornroot": {
+      "priority": 3,
+      "prompt": "Torran Thornroot. Medieval fantasy character reference. Half-orc. Lean muscular half-orc with light olive skin and black hair; plain woodworking apron and loose shirt across the existing shoulders. Plain mid register; takes a half-step back to check straight edges. Reviewed appearance: build Lean and muscular; skin Light olive; hair Black; eyes Brown; tusks Small; height 72 in; weight 191 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Woodworking apron."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/torran-thornroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "mavena-voss": {
+      "priority": 3,
+      "prompt": "Mavena Voss. Medieval fantasy character reference. Tiefling. Orderly professional dress and a portable fold of trade notes; preserve recorded reference face and dimensions where available. Even, confident register; looks up from writing to confirm a figure.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Ordinary attire with folded trade notes."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/mavena-voss.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "tinkara-brasswick": {
+      "priority": 4,
+      "prompt": "Tinkara Brasswick. Medieval fantasy character reference. Gnome. Broad-hipped gnome with copper-brown tightly curled hair; durable workshop shirt with removable cuff guards. Light, resonant voice; keeps elbows tucked when walking with tools. height 42 in. weight 67 lb. Adopted model reference: height 42 in; weight 67 lb; build Broad-hipped; hair Tightly curled copper-brown hair.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Ordinary workshop attire and professional tools."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/tinkara-brasswick.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "selric-hayward": {
+      "priority": 4,
+      "prompt": "Selric Hayward. Medieval fantasy character reference. Human. Apple-shaped human, sun-worn cheeks and a wool drover's mantle. Soft-edged baritone; settles into an easy long-distance pace. height 69 in. weight 182 lb. Adopted model reference: height 69 in; weight 182 lb; build Apple-shaped; face Sun-worn cheeks.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Plain drover’s wool mantle over practical work layers. Treat any visible ledger or strap as a visual prop."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/selric-hayward.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "merrik-flintpurse": {
+      "priority": 4,
+      "prompt": "Merrik Flintpurse. Medieval fantasy character reference. Dwarf. Heavyset dwarf with a split gray beard; ash-green coat and repaired cuffs. Low dry voice; deliberate walking pace. height 50 in. weight 168 lb. Adopted model reference: height 50 in; weight 168 lb; build Heavyset; hair Split gray beard.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "An ash-green everyday coat with repaired cuffs. Leave exact face, complexion and costume approval open."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/merrik-flintpurse.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nessa-quicktail": {
+      "priority": 4,
+      "prompt": "Nessa Quicktail. Medieval fantasy character reference. Tabaxi. Long-legged tabaxi, smoke-gray fur and dusky ear tips as proposal; traveling scarf and tail-clearance belt. Bright clipped register; bends at the hips to lift awkward loads. height 64 in. weight 132 lb. Adopted model reference: height 64 in; weight 132 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "A travel scarf fitted around tabaxi anatomy and a low-profile carrying belt. Do not determine fur markings or explain the name."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/nessa-quicktail.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "derren-copperhand": {
+      "priority": 4,
+      "prompt": "Derren Copperhand. Medieval fantasy character reference. Dwarf. Inverted-triangle dwarf, close brown beard and leather apron over rolled wool sleeves. Dry bass; checks spacing with a sideways stance. height 54 in. weight 167 lb. Adopted model reference: height 54 in; weight 167 lb; build Inverted triangle; hair Close brown beard.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "A heavy leather apron and rolled wool sleeves as workshop attire. Copper may appear in an ordinary tool as a profession cue."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/derren-copperhand.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "harlan-wheatmere": {
+      "priority": 4,
+      "prompt": "Harlan Wheatmere. Medieval fantasy character reference. Human. Weathered human with iron-gray hair, rough-spun coat and shoulder bag. Low warm register; stands with one foot braced when listening. Reviewed appearance: distinctive features Gray beard; height 69 in; weight 184 lb. Adopted model reference: face Weathered; hair Iron gray.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "A rough-spun outer coat for a field meeting and a shoulder bag as a proposed reference prop."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/harlan-wheatmere.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "harlan-wicks": {
+      "priority": 4,
+      "prompt": "Harlan Wicks. Medieval fantasy character reference. Human. Compact human with a lined forehead, flour-gray work clothes and mill apron. Soft grainy voice; short steps near a work surface. height 66 in. weight 153 lb. Adopted model reference: height 66 in; weight 153 lb; build Compact; face Lined forehead.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "A mill apron and flour-gray outer layer as workwear. Keep age and miller role grounded in the existing owner."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/harlan-wicks.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "dagna-hearthbell": {
+      "priority": 4,
+      "prompt": "Dagna Hearthbell. Medieval fantasy character reference. Dwarf. Pear-shaped dwarf, dark brows and an apron with a sturdy waist seam. Warm carrying mezzo; planted stance behind a work table. height 51 in. weight 151 lb. Adopted model reference: height 51 in; weight 151 lb.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/dagna-hearthbell.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elias-renn": {
+      "priority": 4,
+      "prompt": "Elias Renn. Medieval fantasy character reference. Human. Use the established reference first; long teaching coat with reinforced elbows and removable shoulder tabs. Steady projecting voice; waits for a formation to settle. Reviewed appearance: distinctive features Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven.; height 71 in; weight 165 lb; eyes dark brown eyes; hair wavy black hair falling over forehead; skin Warm brown skin.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/elias-renn.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "kaela": {
+      "priority": 4,
+      "prompt": "Kaela. Medieval fantasy character reference. Split riding mantle with a high fastening, sized to the established reference. Clean clipped voice; shifts weight quickly at a turn.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/kaela.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "gorren": {
+      "priority": 4,
+      "prompt": "Gorren. Medieval fantasy character reference. Broad-hem practice tunic and an uncomplicated shield harness for reference poses. Patient low voice; braces before demonstrating.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/gorren.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nessa": {
+      "priority": 4,
+      "prompt": "Nessa. Medieval fantasy character reference. Muted layered riding clothes with a short cloak separate from Nessa Quicktail's proposed design. Warm middle register; moves with a soft knee bend.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/nessa.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "talia-fen": {
+      "priority": 4,
+      "prompt": "Talia Fen. Medieval fantasy character reference. Sober gray practice clothing with close cuffs and no rank badge added. Quick questions; moves lightly on the forefoot.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/talia-fen.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "rowan-hale": {
+      "priority": 4,
+      "prompt": "Rowan Hale. Medieval fantasy character reference. Ochre practice overshirt and a short weather cape with turned collar. Plain quiet voice; aligns both feet before a demonstration.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/rowan-hale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "dalen-reed": {
+      "priority": 4,
+      "prompt": "Dalen Reed. Medieval fantasy character reference. Wear an earth-brown school overshirt and keep the silhouette age-neutral until reviewed. Measured delivery; leans in for a demonstration.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/dalen-reed.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "sera-willow": {
+      "priority": 4,
+      "prompt": "Sera Willow. Medieval fantasy character reference. Green-gray school wrap and simple cloth ties; keep ancestry and proportions open. Thoughtful voice; slight pause before stepping into a group.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/sera-willow.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "tobin-marsh": {
+      "priority": 4,
+      "prompt": "Tobin Marsh. Medieval fantasy character reference. Brown weather jacket with rolled cuff facing and simple flat walking shoes. Brisk voice; habitually steps to one side to let others pass.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/tobin-marsh.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elowen-briar": {
+      "priority": 4,
+      "prompt": "Elowen Briar. Medieval fantasy character reference. Pale plum practice layers with open sleeves and soft cloth fastenings. Clear quiet voice; looks before joining a formation.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/elowen-briar.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "perrin-oak": {
+      "priority": 4,
+      "prompt": "Perrin Oak. Medieval fantasy character reference. Plain blue-gray school coat with a soft close collar; avoid combat costume. Low speaking volume; feet stay still during explanations.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/perrin-oak.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "faye-linden": {
+      "priority": 4,
+      "prompt": "Faye Linden. Medieval fantasy character reference. Ochre cloth student vest with contrasting ties for clear silhouette. Curious rising cadence; leans forward when listening.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/faye-linden.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "darron-bale": {
+      "priority": 3,
+      "prompt": "Darron Bale. Medieval fantasy character reference. Human. Heavy human chest, straight nose and short dark-brown hair; marled-gray travel shirt. Unadorned baritone; square standing stance. height 71 in. weight 195 lb. Adopted model reference: height 71 in; weight 195 lb; build Heavy chest; hair Short dark brown.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/darron-bale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "kivik-reedfoot": {
+      "priority": 3,
+      "prompt": "Kivik Reedfoot. Medieval fantasy character reference. Goblin. Compact goblin with narrow jaw, broad ears, olive skin and black wavy hair; russet knee-length coat. Light edged cadence; short quick steps. height 47 in. weight 74 lb. Adopted model reference: height 47 in; weight 74 lb; build Compact; face Narrow jaw; skin Olive; hair Black and wavy.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/kivik-reedfoot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lethra-vale": {
+      "priority": 3,
+      "prompt": "Lethra Vale. Medieval fantasy character reference. Half-elf. Half-elf with tapered ears, gray-green eyes, warm brown skin and dark wavy cropped hair. Low conversational register; walks with arms close. height 65 in. weight 139 lb. Adopted model reference: height 65 in; weight 139 lb; eyes Gray-green; skin Warm brown; hair Dark, wavy and cropped.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/lethra-vale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "brannik-stonefield": {
+      "priority": 3,
+      "prompt": "Brannik Stonefield. Medieval fantasy character reference. Dwarf. Stocky dwarf with broad brow, walnut skin and cropped graying beard; dark flax work coat. Rough steady voice; settles his feet before lifting. height 53 in. weight 179 lb. Adopted model reference: height 53 in; weight 179 lb; build Stocky; face Broad brow; skin Walnut; hair Cropped graying beard.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/brannik-stonefield.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "orren-blackreed": {
+      "priority": 3,
+      "prompt": "Orren Blackreed. Medieval fantasy character reference. Human. Lean human with long nose, ash-brown hair, warm beige skin and gray eyes; old reed-colored shirt. Dry quiet voice; moves in slow deliberate turns. Reviewed appearance: build Lean; height 70 in; weight 166 lb. Adopted model reference: eyes Gray; skin Warm beige; hair Ash brown.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/orren-blackreed.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lady-vespara": {
+      "priority": 3,
+      "prompt": "Lady Vespara. Medieval fantasy character reference. Preserve the reviewed public appearance only and use a face-obscuring environmental reference if the face is not reviewed. Use established speech and posture only. Reviewed appearance: distinctive features Masked. True facial anatomy unknown..",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/lady-vespara.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "velithra-nox": {
+      "priority": 3,
+      "prompt": "Velithra Nox. Medieval fantasy character reference. Dark elf. Use verified appearance; propose wine-dark cloth folded in a sharp angular collar, with a low-key silhouette. Soft deliberate voice; watches before replying.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/velithra-nox.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "brond-ashfinger": {
+      "priority": 3,
+      "prompt": "Brond Ashfinger. Medieval fantasy character reference. Dwarf. Use verified ancestry and frame; propose umber work cloth, wear visible at elbow seams. Rough delivered cadence; rests before resuming a repeated movement.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/brond-ashfinger.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "gribble-coppertooth": {
+      "priority": 3,
+      "prompt": "Gribble Coppertooth. Medieval fantasy character reference. Goblin. Use verified proportions; muted rust short coat with shoulder seams visibly repaired. Fast, bright register; gestures close to the body.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/gribble-coppertooth.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "krag-ironrein": {
+      "priority": 3,
+      "prompt": "Krag Ironrein. Medieval fantasy character reference. Half-orc. Use verified frame; gray-green cloth under a practical weather cape, with no new weapons. Plain low voice; steady early steps and deliberate turns.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/krag-ironrein.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "varric-dorne": {
+      "priority": 4,
+      "prompt": "Varric Dorne. Medieval fantasy character reference. Human. Retain documented proportions where present; plain saffron neck cloth on a durable work coat. Even baritone; stands where he can see a load in profile.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/varric-dorne.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "alda-perrin": {
+      "priority": 4,
+      "prompt": "Alda Perrin. Medieval fantasy character reference. Retain approved reference; muted brown working layers with a detachable forearm cover. Soft direct delivery; shifts from listening to moving with economy.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/alda-perrin.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "tomas": {
+      "priority": 5,
+      "prompt": "Tomas. Medieval fantasy character reference. Keep established features; rugged walking coat sized for ease of movement around hounds. Low conversational voice; stops before calling across a space.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/tomas.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "riven-ashford": {
+      "priority": 4,
+      "prompt": "Riven Ashford. Medieval fantasy character reference. Human. Slate and rust layered training coat with a low profile around the shoulders. Reserved, literal delivery; widens stance before a new drill.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/riven-ashford.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "selene-voss": {
+      "priority": 4,
+      "prompt": "Selene Voss. Medieval fantasy character reference. Herbal work smock with removable cuff ties and separate clean sleeves. Gentle precise cadence; holds plants up to the light.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/selene-voss.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "alden-brook": {
+      "priority": 4,
+      "prompt": "Alden Brook. Medieval fantasy character reference. Sleeveless work layer over a broad cotton shirt, secured clear of tools. Plain warm cadence; braces materials against a knee.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/alden-brook.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "kieran-holt": {
+      "priority": 4,
+      "prompt": "Kieran Holt. Medieval fantasy character reference. Double-layer weather cape, matte outer face and washable inner layer. Quiet even register; looks toward openings before moving.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/kieran-holt.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "iris-stone": {
+      "priority": 4,
+      "prompt": "Iris Stone. Medieval fantasy character reference. Dust-gray work clothes with flat fastenings and a sturdy shoulder panel. Projected voice; checks footing with both feet.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/iris-stone.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "fenrick-ashwood": {
+      "priority": 4,
+      "prompt": "Fenrick Ashwood. Medieval fantasy character reference. Short forest-gray overshirt with a sleeve seam kept clear of the bow arm. Light roughened voice; keeps movements small while listening.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/fenrick-ashwood.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "garran-flint": {
+      "priority": 4,
+      "prompt": "Garran Flint. Medieval fantasy character reference. Repaired ochre outer coat with reinforced seams and no added insignia. Strong easy projection; looks over both shoulders before stepping.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/garran-flint.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elara-wren": {
+      "priority": 4,
+      "prompt": "Elara Wren. Medieval fantasy character reference. Light plum outer layer with sleeves that can fasten up for close work. Soft measured register; turns her whole body toward the speaker.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/elara-wren.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "soren-ashford": {
+      "priority": 4,
+      "prompt": "Soren Ashford. Medieval fantasy character reference. Work shirt with a dark protective apron offered only as illustrative clothing. Clipped tenor; rests his wrists between repeated tasks.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/soren-ashford.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "cedric-vale": {
+      "priority": 4,
+      "prompt": "Cedric Vale. Medieval fantasy character reference. Human. Weather-brown practice coat with differently colored inner cuff lining. Measured register; lets a partner go first through tight space.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/cedric-vale.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lethara-mossveil": {
+      "priority": 4,
+      "prompt": "Lethara Mossveil. Medieval fantasy character reference. Elf. Soft lichen-colored work layer, easy to remove over a practice tunic. Gentle direct voice; gestures with an open hand.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/lethara-mossveil.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "brom-ironroot": {
+      "priority": 4,
+      "prompt": "Brom Ironroot. Medieval fantasy character reference. Dwarf. Short sturdy work jacket with one visibly restitched side seam. Low level voice; settles feet before lifting.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/brom-ironroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "marielle-fenwick": {
+      "priority": 4,
+      "prompt": "Marielle Fenwick. Medieval fantasy character reference. Human. Russet practice layers with narrow cuffs and a small detachable cloth pocket. Bright, exact diction; habitually steps aside to see a demonstration.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/marielle-fenwick.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aren-duskwell": {
+      "priority": 4,
+      "prompt": "Aren Duskwell. Medieval fantasy character reference. Half-elf. Dark muted clothes with an easily read seam in movement studies. Low economical delivery; pauses before turning.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/aren-duskwell.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "maera": {
+      "priority": 4,
+      "prompt": "Maera. Medieval fantasy character reference. Comfortable dark-green overshirt with large flat fastenings and loose sleeves. Patient register; moves at the pace of a companion. Reviewed appearance: distinctive features Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded build. Olive-brown skin, oval face, gray-green eyes. Dark brown hair in low braided bun, silver strands at temples.; height 66 in; weight 165 lb; eyes gray-green eyes; hair Dark brown hair in low braided bun; build Solid, comfortably rounded build; skin Olive-brown skin.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/maera.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "amara-softstep": {
+      "priority": 2,
+      "prompt": "Amara Softstep. Medieval fantasy character reference. Retain the adult halfling reference; proposed honey-colored work layers below the shoulders with a comfortable side tie. Gentle brisk voice; steps closer before speaking in a noisy room.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/amara-softstep.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "mireya-willowmist": {
+      "priority": 2,
+      "prompt": "Mireya Willowmist. Medieval fantasy character reference. Half-elf. Soft pear-shaped half-elf with warm brown freckled skin, shoulder-length dark auburn hair and gray-green eyes; propose leaf-gray layered linen. Use the documented quiet mezzo-soprano; propose a calm, balanced stance at rest. height 63 in. weight 147 lb. Adopted model reference: height 63 in; weight 147 lb; build Soft pear-shaped; eyes Gray-green; skin Warm brown and freckled; hair Shoulder-length dark auburn.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/mireya-willowmist.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "seraphine-mossveil": {
+      "priority": 2,
+      "prompt": "Seraphine Mossveil. Medieval fantasy character reference. Dryad. Slender dryad; use established plantlike traits before choosing color; propose unbleached canvas with adjustable specimen loops. Measured quiet voice; studies a plant from more than one side before approaching.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/seraphine-mossveil.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "liora-thistlebloom": {
+      "priority": 5,
+      "prompt": "Liora Thistlebloom. Medieval fantasy character reference. Retain the approved age and open ancestry; old-gold cloak with sleeves cut clear of a writing board. Deliberate, warm register; settles before taking a field note.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/liora-thistlebloom.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "selene-harrow": {
+      "priority": 5,
+      "prompt": "Captain Selene Harrow. Medieval fantasy character reference. Retain approved design references and distinguish the chosen coat from an appointment uniform; propose a plain navy mantle. Calm projecting register; steps closer to check a diagram instead of reaching across it.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/selene-harrow.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aveline-hartwell": {
+      "priority": 5,
+      "prompt": "Magistrate Aveline Hartwell. Medieval fantasy character reference. Retain approved identity; propose an ink-gray reading coat with a contrasting inner cuff. Even low register; leaves a pause before asking a second question.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/characters/aveline-hartwell.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "shade": {
+      "priority": 5,
+      "prompt": "Shade. Medieval fantasy character reference. Keep confirmed shade form and documented bond; outline the silhouette against diffuse light to distinguish the edge from its environment.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/shade.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "ember": {
+      "priority": 5,
+      "prompt": "Ember. Medieval fantasy character reference. Use the established companion markings and shape; set a neutral crouched study beside a stationary ground reference.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/ember.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "alpha": {
+      "priority": 5,
+      "prompt": "Alpha. Medieval fantasy character reference. Show the already established body type and visible markings with paws at rest; use an ordinary trail backdrop.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/alpha.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "barrow": {
+      "priority": 5,
+      "prompt": "Barrow. Medieval fantasy character reference. Show a resting side profile and the documented form without adding a saddle or pack.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/barrow.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "frostmoon": {
+      "priority": 5,
+      "prompt": "Frostmoon. Medieval fantasy character reference. Use known coat and tack only; compare an unladen shoulder silhouette with a grazing pose.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/frostmoon.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "bruno-thornroot": {
+      "priority": 5,
+      "prompt": "Bruno. Medieval fantasy character reference. Use known household-animal form; show relaxed ears and an unadorned collar-free reference if ownership of a collar is unverified.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/bruno-thornroot.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "cinnamon-gentle-bloom": {
+      "priority": 5,
+      "prompt": "Cinnamon. Medieval fantasy character reference. Use recorded animal details; use a neutral stable reference with halter-free head and hoof studies.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/cinnamon-gentle-bloom.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "lavender-gentle-bloom": {
+      "priority": 5,
+      "prompt": "Lavender. Medieval fantasy character reference. Use the documented distinguishing coat; show walking and standing profiles without a loaded pack.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/lavender-gentle-bloom.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "ferric-stonewarden": {
+      "priority": 5,
+      "prompt": "Ferric Stonewarden. Medieval fantasy character reference. Show broad stone-working surfaces and separable joints where supported; an isolated view can show the shape without staging activation.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/ferric-stonewarden.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "broken-spire-warden": {
+      "priority": 5,
+      "prompt": "Broken Spire Warden. Medieval fantasy character reference. Preserve documented structure and condition; use an oblique view to make surviving geometry readable.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/broken-spire-warden.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "guardian-construct": {
+      "priority": 5,
+      "prompt": "Guardian Construct. Medieval fantasy character reference. Ground-pose silhouette with clean outlines around protective surfaces; illustration only.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/guardian-construct.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "reflection-construct": {
+      "priority": 5,
+      "prompt": "Reflection Construct. Medieval fantasy character reference. Use diffuse light and a separate raking-light panel to separate shape from reflections.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/reflection-construct.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "gilded-sentinel-alpha": {
+      "priority": 5,
+      "prompt": "Gilded Sentinel Alpha. Medieval fantasy character reference. Close three-quarter shell study, oblique light catches edge wear; no imagined sigils or active effects.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-alpha.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "gilded-sentinel-beta": {
+      "priority": 5,
+      "prompt": "Gilded Sentinel Beta. Medieval fantasy character reference. Straight elevation with profile inset to show existing casing and balance; no conjured parts.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-beta.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "gilded-sentinel-gamma": {
+      "priority": 5,
+      "prompt": "Gilded Sentinel Gamma. Medieval fantasy character reference. Rear-quarter reference makes documented surface breaks readable without opening its housing.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/gilded-sentinel-gamma.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vaelzoryn": {
+      "priority": 5,
+      "prompt": "Vaelzoryn. Medieval fantasy character reference. Astral Leviathan reference, panoramic body study with only documented appendages; do not use a True Dragon silhouette.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vaelzoryn.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "day117-recovered-light-bay-mare": {
+      "priority": 5,
+      "prompt": "Recovered light bay mare. Medieval fantasy character reference. Light bay mare in an unladen, standing profile; add side-view confirmation of coat and legs.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/day117-recovered-light-bay-mare.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "day117-recovered-bay-riding-gelding": {
+      "priority": 5,
+      "prompt": "Recovered bay riding gelding. Medieval fantasy character reference. Bay gelding shown in a different angle from the recovered mare; no tack or transfer inferred.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/day117-recovered-bay-riding-gelding.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vaeltharion": {
+      "priority": 2,
+      "prompt": "Vaeltharion. Medieval fantasy character reference. Approved natural-form model: low armored shoulders; wide frost-edged sails; heavy counterweight tail; 320 ft nose to tail and 490 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vaeltharion.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aurelith": {
+      "priority": 2,
+      "prompt": "Aurelith. Medieval fantasy character reference. Approved natural-form model: slender neck and scalloped wings; tapered silver tail with small terminal fins; 245 ft nose to tail and 380 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/aurelith.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "tharosyn": {
+      "priority": 2,
+      "prompt": "Tharosyn. Medieval fantasy character reference. Approved natural-form model: overlapping bronze shoulder plates; short forward horns and a flat rudder tail; 265 ft nose to tail and 390 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/tharosyn.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "rhavoryx": {
+      "priority": 2,
+      "prompt": "Rhavoryx. Medieval fantasy character reference. Approved natural-form model: salt-worn bronze scales, paired backward horns, compact chest and broad coastal soaring wings; 225 ft nose to tail and 330 ft wingtip to wingtip. Illustrative person-form only: Dwarf male 48;4'9,205 lb;48/44/45/21/25/8; barrel chest; copper skin, russet braided beard, amber eyes, sea-cloak; booming voice.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/rhavoryx.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "sylmerath": {
+      "priority": 2,
+      "prompt": "Sylmerath. Medieval fantasy character reference. Approved natural-form model: leaf-green overlapping scales, forked brow horns and a flexible vine-like tail crest; 195 ft nose to tail and 300 ft wingtip to wingtip. Illustrative person-form only: Human female 44;5'3,170 lb;36/34/46/15/29/6.8; pear-shaped; moss-brown skin, curly dark green-black hair, hazel eyes, linen gardening robes; gentle contralto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/sylmerath.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "veyrathion": {
+      "priority": 2,
+      "prompt": "Veyrathion. Medieval fantasy character reference. Approved natural-form model: deep barrel chest, short horns, lapped frost plates at flanks and wide blunt wings; 280 ft nose to tail and 420 ft wingtip to wingtip. Illustrative person-form only: Orc male 46;6'8,345 lb;60/54/55/26/35/11; heavyset muscular; charcoal-green skin, silver tusks, short black hair, amber eyes, heavy wool and steel; deep bass.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/veyrathion.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "iskalyth": {
+      "priority": 2,
+      "prompt": "Iskalyth. Medieval fantasy character reference. Approved natural-form model: narrow mirrored snout, faceted wing edges, asymmetric reflected highlights and long tapered tail; 235 ft nose to tail and 390 ft wingtip to wingtip. Illustrative person-form only: Aetherborn female 38;6'1,150 lb;33/29/34/17/35/7.5; rectangular slender; opal skin, white bob, silver eyes, crystal horns, asymmetrical robes; precise clear voice.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/iskalyth.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "ignivar": {
+      "priority": 2,
+      "prompt": "Ignivar. Medieval fantasy character reference. Approved natural-form model: basalt-black ridges with ember seams, long hock joints and sharply swept wings; 220 ft nose to tail and 335 ft wingtip to wingtip. Illustrative person-form only: Dwarf female 37;4'7,175 lb;41/37/41/19/24/7.5; muscular broad-waisted; deep brown skin, copper curls, gold eyes, soot apron and red cloak; raspy alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/ignivar.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "somnerys": {
+      "priority": 2,
+      "prompt": "Somnerys. Medieval fantasy character reference. Approved natural-form model: pale smoke-gray face, blunt recurved horns and broad moth-like trailing membranes; 185 ft nose to tail and 285 ft wingtip to wingtip. Illustrative person-form only: Human male 29;5'7,145 lb;35/32/36/16/30/7; slight soft build; warm brown skin, wavy indigo hair, lavender eyes, layered night-blue robes; quiet tenor.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/somnerys.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "eryndra": {
+      "priority": 2,
+      "prompt": "Eryndra. Medieval fantasy character reference. Approved natural-form model: pearl-green neck scales, rounded brow, deep lower ribs and long webbed tail fins; 210 ft nose to tail and 310 ft wingtip to wingtip. Illustrative person-form only: Dwarf female 51;4'6,190 lb;45/45/46/17/24/7; round full-bodied; warm umber skin, gray-green curls, jade eyes, moss linen and amber beads; soothing alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/eryndra.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nerathys": {
+      "priority": 2,
+      "prompt": "Nerathys. Medieval fantasy character reference. Approved natural-form model: deep blue flank scales and low backward fins; sleek shoulders and broad narrow membranes; 260 ft nose to tail and 340 ft wingtip to wingtip. Illustrative person-form only: Aquatic beastfolk female 35;6'0,185 lb;38/31/37/19/34/8; broad-shouldered swimmer; blue-gray skin, fin ears, dark teal braid, sea-green eyes, woven kelp-pattern robes; fluid alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/nerathys.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "caerunth": {
+      "priority": 2,
+      "prompt": "Caerunth. Medieval fantasy character reference. Approved natural-form model: dark copper breast shield, compact neck and heavy raised dorsal plates over the wing roots; 205 ft nose to tail and 330 ft wingtip to wingtip. Illustrative person-form only: Aetherborn male 54;6'4,175 lb;39/33/38/18/37/8.5; long-limbed lean; ivory skin, bronze crystalline horns, short white hair, gold eyes, travel robes; mild baritone.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/caerunth.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "thundrakar": {
+      "priority": 2,
+      "prompt": "Thundrakar. Medieval fantasy character reference. Approved natural-form model: blue-black dorsal scales, bright splintered brow ridges and thin swept wing tips; 190 ft nose to tail and 310 ft wingtip to wingtip. Illustrative person-form only: Orc male 31;6'6,230 lb;50/32/39/23/36/10; athletic V-shape; cobalt-gray skin, short silver hair, silver eyes, lightning stitched leathers; brisk baritone.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/thundrakar.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "terragorn": {
+      "priority": 2,
+      "prompt": "Terragorn. Medieval fantasy character reference. Approved natural-form model: matte earth-brown scale plates, splayed foreclaws and low sturdy wing roots; 270 ft nose to tail and 350 ft wingtip to wingtip. Illustrative person-form only: Dwarf male 65;4'10,245 lb;54/52/51/23/25/9; extremely stocky; gray-brown skin, moss-streaked beard, dark green eyes, stoneworker coat; gravel bass.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/terragorn.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vaeloria": {
+      "priority": 2,
+      "prompt": "Vaeloria. Medieval fantasy character reference. Approved natural-form model: warm gold scales with dark leading edges, crescent horns and high fan-shaped wing profile; 205 ft nose to tail and 350 ft wingtip to wingtip. Illustrative person-form only: Human female 28;5'8,125 lb;31/26/34/15/32/7; lithe small-busted; golden tan skin, short silver curls, blue-gold eyes, star-pattern cloak; airy soprano.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vaeloria.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nocthyr": {
+      "priority": 2,
+      "prompt": "Nocthyr. Medieval fantasy character reference. Approved natural-form model: matte slate edges, narrow reflective eyes and soft serrations along broad wings; 195 ft nose to tail and 295 ft wingtip to wingtip. Illustrative person-form only: Dark elf male 33;5'4,135 lb;35/28/34/15/29/7; compact wiry; deep violet-gray skin, cropped black hair, violet eyes, matte layered cloak; whispery tenor.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/nocthyr.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aevythera": {
+      "priority": 2,
+      "prompt": "Aevythera. Medieval fantasy character reference. Approved natural-form model: platinum scale rings around the neck, swept gold horns and narrow tapered fan tail; 240 ft nose to tail and 385 ft wingtip to wingtip. Illustrative person-form only: Aetherborn female 57;5'6,165 lb;39/36/42/16/30/7; mature soft body; platinum skin, gold horns, short silver waves, gold eyes, layered chronal embroidery; measured alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/aevythera.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vaelastrion": {
+      "priority": 2,
+      "prompt": "Vaelastrion. Medieval fantasy character reference. Approved natural-form model: midnight-silver scales flecked along the wing ribs, elongated tail and broad high wings; 310 ft nose to tail and 510 ft wingtip to wingtip. Illustrative person-form only: Aetherborn male 42;7'0,205 lb;42/34/40/20/41/10; tall lanky; midnight-silver skin, star-speckled horns, long white braid, dark gold eyes, indigo travel coat; distant bass.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vaelastrion.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elarathys": {
+      "priority": 2,
+      "prompt": "Elarathys. Medieval fantasy character reference. Approved natural-form model: deep green scales and copper flank patterns, rounded horns, broad hands and thick lower neck; 200 ft nose to tail and 295 ft wingtip to wingtip. Illustrative person-form only: Human female 36;5'1,205 lb;43/39/52/16/27/6.5; heavyset pear; deep brown skin, short auburn coils, leaf-green eyes, bright woven robes; warm mezzo.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/elarathys.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "nihilvar": {
+      "priority": 2,
+      "prompt": "Nihilvar. Medieval fantasy character reference. Approved natural-form model: charcoal scales with sparse violet seams, compact angular muzzle and straight blade-shaped tail; 250 ft nose to tail and 370 ft wingtip to wingtip. Illustrative person-form only: Orc female 43;6'3,260 lb;49/43/47/22/34/9; muscular thick waist; charcoal skin, violet tusks, shaved sides, black braid, silver eyes, matte robes; low contralto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/nihilvar.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "arcanthys": {
+      "priority": 2,
+      "prompt": "Arcanthys. Medieval fantasy character reference. Approved natural-form model: purple-gray small scales, deeply lobed wings and short lateral ivory horns; 175 ft nose to tail and 275 ft wingtip to wingtip. Illustrative person-form only: Gnome male 68;3'8,105 lb;34/33/34/14/19/6; short rounded build; tawny skin, white curls, purple eyes, many-pocket scholar coat; quick high baritone.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/arcanthys.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "elyndraveth": {
+      "priority": 2,
+      "prompt": "Elyndraveth. Medieval fantasy character reference. Approved natural-form model: pearl-gray scales, wide crystal horns and long translucent narrow wing vanes; 205 ft nose to tail and 340 ft wingtip to wingtip. Illustrative person-form only: Aetherborn female 62;5'9,140 lb;34/30/37/16/34/7.5; long-limbed mature; pearl gray skin, crystal horns, white braided crown, gold eyes, mourning-blue robes; soft alto.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "approved-production-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/elyndraveth.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "ilyssara": {
+      "priority": 2,
+      "prompt": "Ilyssara. Medieval fantasy character reference. Proposed true form: ivory-gold scales on long neck, short seedlike horns and petal-shaped tail crest; 185 ft nose to tail and 290 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/ilyssara.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aethren": {
+      "priority": 2,
+      "prompt": "Aethren. Medieval fantasy character reference. Proposed true form: pale gold scales and evenly paired horns; cream-colored wing panels with narrow joints; 235 ft nose to tail and 350 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/aethren.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vharos": {
+      "priority": 2,
+      "prompt": "Vharos. Medieval fantasy character reference. Proposed true form: bronze-brown scales with copper along spine, scarred heavy shoulder profile and dense claws; 300 ft nose to tail and 410 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vharos.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "vaelkorath": {
+      "priority": 2,
+      "prompt": "Vaelkorath. Medieval fantasy character reference. Proposed true form: obsidian-gray slab scales, white brow spikes and a heavy squared tail in ancestral illustration; 420 ft nose to tail and 650 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/vaelkorath.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "aelithyra": {
+      "priority": 2,
+      "prompt": "Aelithyra. Medieval fantasy character reference. Proposed true form: iridescent broad-scale plates, crystal fins and long overlapping mirror sails in ancestral illustration; 380 ft nose to tail and 610 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/aelithyra.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "seyrath": {
+      "priority": 2,
+      "prompt": "Seyrath. Medieval fantasy character reference. Proposed true form: quartz-pink facets over tan base scales, blunt crystalline horns and short angled tail; illustrative only; 175 ft nose to tail and 280 ft wingtip to wingtip.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "alternate_forms": "Separate true and proposed person forms on the same sheet; no transformation permission implied.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/seyrath.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "astraea": {
+      "priority": 2,
+      "prompt": "Astraea. Medieval fantasy character reference. Astral Wyvern. Follow the documented form and already approved reference; create a wing profile, head study and unloaded side view.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/astraea.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    },
+    "glaciera": {
+      "priority": 2,
+      "prompt": "Glaciera. Medieval fantasy character reference. Glacial Wyvern. Follow the documented form and already approved reference; create a wing profile, head study and unloaded side view.",
+      "views": {
+        "front": "Full height, neutral front pose and consistent proportions.",
+        "three_quarter": "Three-quarter stance with a clean silhouette and even light.",
+        "detail": "Facial or head study with readable features and natural material texture.",
+        "everyday": "Reference work or everyday layers with the proposed silhouette.",
+        "professional": "Documented professional or combat appearance; props only where sourced.",
+        "formal": "Where relevant, reference a formal version of the same silhouette without new insignia.",
+        "height_comparison": "Neutral ground line and a labeled, separate scale reference.",
+        "combat": "If shown, depict only era-appropriate documented gear. Use no new effects or equipment."
+      },
+      "styles": "Medieval high fantasy, natural materials, neutral reference light and consistent facial identity.",
+      "visibility": "gm_reference",
+      "design_review": "conditional-form-reference",
+      "asset_status": "production-reference",
+      "source_refs": [
+        "entities/creatures/glaciera.md",
+        "changes/chronicles/vlcs-canon-adoption.md",
+        "state/characters/phase-iii-artwork.json"
+      ]
+    }
+  }
+}

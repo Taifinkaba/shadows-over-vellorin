@@ -16,8 +16,7 @@
     "shade"
   ],
   "profiles": [
-    "state/relationships/profiles-population-enrichment.json",
-    "state/relationships/profiles-character-completion.json"
+    "state/relationships/profiles-canon-adoption.json"
   ],
   "records": [
     "state/relationships/records/rel-aeloryn--theron-ashvale.json",
