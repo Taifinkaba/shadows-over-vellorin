@@ -357,3 +357,8 @@ Added the cultural reference registry, wardrobe references, evidence-gated chara
 ## Living World Expansion 04
 
 Added the Living Agency System, sourced NPC references, independent activity validation, decision guardrails and private witness contracts. All campaign settings, authority records and the ended checkpoint remain unchanged.
+
+## Living World Expansion 05
+
+- Added sourced combat resolution, injury and mortality adjudication, independent resource pools, VLAS decisions, and shared-event receipts.
+- Added a restricted combat view, archived death references, and reproducible prospective balancing. Campaign owners and the Day 117 checkpoint are unchanged.

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "active_encounter": null,
+  "universal_rules": {
+    "defense_conversion": null,
+    "attack_tie": null,
+    "critical_faces": null,
+    "instant_death_threshold": null,
+    "deterioration_interval": null,
+    "round_minutes": null,
+    "natural_recovery_rate": null
+  },
+  "authority": {
+    "current": [
+      "state/checkpoint.json",
+      "entities/rules/combat-consequences.md",
+      "entities/rules/story-mode.md",
+      "entities/mechanics/magic-and-combat-integration.md",
+      "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    ],
+    "capability": [
+      "state/theron-capabilities.json",
+      "entities/mechanics/fourfold-combat-network.md",
+      "entities/mechanics/chronos-eye.md",
+      "entities/mechanics/sovereign-combat-combinations.md",
+      "entities/mechanics/astral-and-celestial-magic.md",
+      "entities/mechanics/shadow-legion.md",
+      "entities/items/last-encore.md"
+    ],
+    "historical": [
+      "entities/factions/crossroads-company.md",
+      "entities/creatures/thornback-boar.md",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "experimental": [
+      "entities/mechanics/vital-continuity.md",
+      "entities/mechanics/ancient-dragon-encounter-sheets-proposal.md"
+    ],
+    "integration": [
+      "state/events/registry.json",
+      "docs/shared-event-ledger.md"
+    ]
+  }
+}

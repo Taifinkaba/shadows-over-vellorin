@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "death_event_id": "thornback-boar-lockhaven-historical",
+      "actor_id": null,
+      "campaign_year": 861,
+      "campaign_day": null,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": "wg-rg-861-076-002",
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "entities/creatures/thornback-boar.md"
+      ],
+      "body_status": null,
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "wg-rg-861-076-002"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "entities/creatures/thornback-boar.md",
+        "entities/quests/wg-rg-861-076-002.md",
+        "changes/chronicles/year861-days001-078-wandering-bard.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "nerissa-hale-assistant-report",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "entities/characters/nerissa-hale.md"
+      ],
+      "body_status": "unlocated",
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "entities/characters/nerissa-hale.md",
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "death-unconfirmed"
+    },
+    {
+      "death_event_id": "day5-wagon-merchant",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": "found",
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "day5-wagon-horse",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": "found",
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "day5-charcoal-enclosure-swordsman",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": null,
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "day5-second-wagon-casualty-one",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": null,
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "day5-second-wagon-casualty-two",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": null,
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    },
+    {
+      "death_event_id": "day5-black-wolf-attacker",
+      "actor_id": null,
+      "campaign_year": 862,
+      "campaign_day": 5,
+      "campaign_time": null,
+      "timestamp_precision": "approximate",
+      "location_id": null,
+      "encounter_ref": null,
+      "cause": null,
+      "relevant_injury_refs": [],
+      "final_resource_state": null,
+      "witnesses": [],
+      "confirmation_evidence": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "body_status": null,
+      "equipment_custody_refs": [],
+      "financial_account_refs": [],
+      "related_quests": [
+        "inc-wb-862-005-001"
+      ],
+      "relationship_event_refs": [],
+      "faction_refs": [],
+      "succession_refs": [],
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference",
+      "reconciliation_status": "historical-reference",
+      "evidence_status": "confirmed-dead"
+    }
+  ]
+}

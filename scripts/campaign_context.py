@@ -42,10 +42,18 @@ def permits_ability(policy, action):
     return None
 
 
-def build_context(root, actor, topics=(), entity_ids=(), participants=()):
-    data, index = read_capabilities(root)
+def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
+                  combat_encounter=None, combat_observation=None, observer=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "combat-scene" in topics:
+        if __package__:
+            from .combat_context import public_combat_view
+        else:
+            from combat_context import public_combat_view
+        view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
+        return {"scene": scene, "actor": actor, **view}
+    data, index = read_capabilities(root)
     date = re.fullmatch(r"Year (\d+) Day (\d+)", checkpoint["date"])
     stamp = dict(year=int(date[1]), day=int(date[2]), time=checkpoint["time"]) if date else None
     entries = [dict(entry, owner_refs=[index[owner]["path"] for owner in entry["owner_ids"]])

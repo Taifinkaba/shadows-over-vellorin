@@ -94,3 +94,6 @@ The [Naming and Identity Registry](docs/naming-conventions.md) derives scoped na
 The [Living Culture System](docs/cultural-system.md) provides sourced regional and personal context and an editorial diversity audit. Use its explicit design view when developing compatible proposals.
 
 The [Living Agency System](docs/npc-agency.md) provides read-only NPC context, activity checks, and a reconciliation procedure for played decisions.
+
+See the [Living Combat System](docs/combat-system.md) for combat authority,
+event reconciliation, injury and mortality, and player-facing combat context.
