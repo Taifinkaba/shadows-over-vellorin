@@ -33,7 +33,7 @@
     "complete_combat": 6,
     "social_profiles": 294,
     "approved_artwork": 26,
-    "shipped_artwork_files": 119
+    "shipped_artwork_files": 183
   },
   "owners": [
     {
@@ -2123,7 +2123,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -2153,7 +2153,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -2689,7 +2689,7 @@
         "entities/creatures/aeloryn.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year847-day472-first-hour.md",
@@ -2720,7 +2720,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 1,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -4700,7 +4700,7 @@
         "role",
         "sex"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -4732,7 +4732,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -5803,7 +5803,7 @@
         "entities/creatures/bramble.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 1,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year848-suncrest262-end-session.md",
@@ -5839,7 +5839,7 @@
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -6354,7 +6354,7 @@
         "name",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -6400,7 +6400,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -8018,7 +8018,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -8053,7 +8053,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -8214,7 +8214,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -8248,7 +8248,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -8272,7 +8272,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -8308,7 +8308,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9016,7 +9016,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9057,7 +9057,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9175,7 +9175,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9208,7 +9208,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9457,7 +9457,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9490,7 +9490,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9514,7 +9514,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9548,7 +9548,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9572,7 +9572,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9601,7 +9601,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -9625,7 +9625,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9658,7 +9658,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9796,7 +9796,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9829,7 +9829,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9853,7 +9853,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9886,7 +9886,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -9910,7 +9910,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -9943,7 +9943,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10020,7 +10020,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10053,7 +10053,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10077,7 +10077,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10110,7 +10110,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10134,7 +10134,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10167,7 +10167,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10191,7 +10191,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10224,7 +10224,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10301,7 +10301,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10330,7 +10330,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -10354,7 +10354,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10387,7 +10387,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10411,7 +10411,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10444,7 +10444,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10468,7 +10468,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10497,7 +10497,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -10521,7 +10521,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10550,7 +10550,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -10574,7 +10574,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10607,7 +10607,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10631,7 +10631,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10664,7 +10664,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -10688,7 +10688,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10717,7 +10717,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -10741,7 +10741,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10771,7 +10771,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -10795,7 +10795,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -10829,7 +10829,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -11600,7 +11600,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -11633,7 +11633,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -12050,7 +12050,7 @@
         "entities/creatures/astraea.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 1,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12090,7 +12090,7 @@
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -12119,7 +12119,7 @@
         "entities/creatures/glaciera.md"
       ],
       "structured_identity_fields": [],
-      "structured_sections": 0,
+      "structured_sections": 1,
       "prose_candidates": [],
       "historical_candidate_refs": [
         "changes/chronicles/year859-day74-beyond-the-veil.md",
@@ -12159,7 +12159,7 @@
       "source_reference_fields": {},
       "social_profile": false,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -12195,7 +12195,7 @@
         "sex",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -12242,7 +12242,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -12266,7 +12266,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -12313,7 +12313,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -12336,7 +12336,7 @@
         "sex",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -12370,7 +12370,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -12393,7 +12393,7 @@
         "sex",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -12429,7 +12429,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -12452,7 +12452,7 @@
         "sex",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -12488,7 +12488,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -13090,7 +13090,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -13123,7 +13123,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -13147,7 +13147,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -13180,7 +13180,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -13204,7 +13204,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -13233,7 +13233,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -15298,7 +15298,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15339,7 +15339,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15363,7 +15363,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15404,7 +15404,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15428,7 +15428,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15465,7 +15465,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -15638,7 +15638,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15680,7 +15680,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15703,7 +15703,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15740,7 +15740,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15763,7 +15763,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15801,7 +15801,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15825,7 +15825,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15866,7 +15866,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15889,7 +15889,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15933,7 +15933,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -15956,7 +15956,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -15989,7 +15989,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -16011,7 +16011,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16058,7 +16058,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -16173,7 +16173,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16203,7 +16203,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -16315,7 +16315,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16357,7 +16357,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -16381,7 +16381,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16425,7 +16425,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -16449,7 +16449,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16494,7 +16494,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -16518,7 +16518,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16563,7 +16563,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -16587,7 +16587,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 4,
+      "structured_sections": 5,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16630,7 +16630,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": true,
       "complete_combat": false,
@@ -16652,7 +16652,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16689,7 +16689,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -16828,7 +16828,7 @@
         "sex",
         "age"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -16864,7 +16864,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -18474,7 +18474,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -18508,7 +18508,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -18813,7 +18813,7 @@
         "role",
         "ancestry"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -18846,7 +18846,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -22911,7 +22911,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -22945,7 +22945,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
@@ -23129,7 +23129,7 @@
         "age",
         "role"
       ],
-      "structured_sections": 3,
+      "structured_sections": 4,
       "prose_candidates": [
         "Owner has narrative context."
       ],
@@ -23163,7 +23163,7 @@
       "source_reference_fields": {},
       "social_profile": true,
       "relationship_record_count": 0,
-      "artwork_count": 0,
+      "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
       "complete_combat": false,
