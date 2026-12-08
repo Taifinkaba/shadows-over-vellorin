@@ -79,6 +79,7 @@ character_sheet:
   source_refs:
   - entities/characters/hessa-vale.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '33'
@@ -106,11 +107,68 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/hessa-vale.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Hessa Vale, feminine-presenting,
-    humanoid. Age presentation: 33. Appearance: Human female, 41; 5 ft 8 in, 160 lb. Strong lean build, golden-brown
-    skin, angular features, gray-green eyes. Dark brown short braid with silver near forehead. Clothing and
-    posed props: Weatherproof work coat, rolled cuffs, leather gloves, compact repair satchel. Match the established
-    face, build, colors and costume in artwork/character-references/hessa-vale.png if supplied as a reference
-    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic
-    fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
-    symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 33. Appearance: Human female, 41; 5 ft 8 in, 160 lb. Strong lean build,
+    golden-brown skin, angular features, gray-green eyes. Dark brown short braid with silver near forehead.
+    Clothing and posed props: Weatherproof work coat, rolled cuffs, leather gloves, compact repair satchel.
+    Match the established face, build, colors and costume in artwork/character-references/hessa-vale.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human female, 41; 5 ft 8 in, 160 lb. Strong lean build, golden-brown skin, angular features,
+            gray-green eyes. Dark brown short braid with silver near forehead.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/hessa-vale.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 68
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 160
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: gray-green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Strong lean build, golden-brown skin, angular features, gray-green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: golden-brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Weatherproof work coat, rolled cuffs, leather gloves, compact repair satchel.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/hessa-vale.md
+          scope: design-reference
+          visibility: player_known
 ```

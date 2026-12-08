@@ -132,6 +132,24 @@ def validate_vlcs(root, records, *, verify_artwork=True):
         require(design["entity_id"] in owner_ids and design["status"]=="proposed-design","design approval boundary differs")
         for ref in design["source_refs"]:
             repository_file(root,ref,"design proposal evidence")
+    phase_review = base / "phase-ii-design-review.json"
+    if phase_review.is_file():
+        review = read_json(phase_review)
+        comparisons = review["comparisons"]
+        require(review["schema_version"] == 1 and len({row["entity_id"] for row in comparisons}) == len(comparisons),
+                "invalid or duplicate design comparisons")
+        for row in comparisons:
+            require(row["entity_id"] in owner_ids and row["disposition"] and row["source_refs"],
+                    "design comparison requires a verified owner and disposition")
+            for ref in row["source_refs"]:
+                repository_file(root, ref, "design comparison evidence")
+        for candidate in review["unresolved_identity_candidates"]:
+            require(candidate["status"] == "candidate-unverified" and candidate["potential_match"] in owner_ids,
+                    "unresolved identity candidates must remain distinct from confirmed aliases")
+        prompts = read_json(base / "phase-ii-prompts.json")
+        require(prompts["schema_version"] == 1 and set(prompts["prompts"]) <= owner_ids
+                and all(isinstance(text, str) and text.strip() for text in prompts["prompts"].values()),
+                "invalid Phase II artwork prompt")
     audit = read_json(base / "completeness.json")
     public_owners = {ident for ident in owner_ids if records[ident]["visibility"] != "gm-secret"}
     require(Counter(row["id"] for row in audit["owners"]) == Counter(public_owners),

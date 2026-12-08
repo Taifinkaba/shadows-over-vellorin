@@ -15,7 +15,7 @@ Captured alive in the Greenhollow case. Individual conduct and evidence allocati
 
 ```yaml
 character_sheet:
-  age: null
+  age: 25
   level: null
   hp: null
   hp_max: null
@@ -33,8 +33,8 @@ character_sheet:
   id: kivik-reedfoot
   name: Kivik Reedfoot
   aliases: []
-  ancestry: null
-  sex: null
+  ancestry: Goblin
+  sex: male
   role: null
   rank: null
   skills: []
@@ -48,11 +48,125 @@ character_sheet:
     unverified.
   source_refs:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     appearance: Use established details only; specific features unassessed.
     wardrobe_and_props: Unassessed.
-    practice_and_professional_skills: Captured alive in the Greenhollow case. Individual conduct and
-      evidence allocation unverified.
+    practice_and_professional_skills: Captured alive in the Greenhollow case. Individual conduct and evidence
+      allocation unverified.
   image_generator_prompt: Provisional medieval fantasy reference for Kivik Reedfoot. Use the established
     record; unspecified visual details remain provisional.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        species:
+          value: Goblin
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        sex:
+          value: male
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        reference_age:
+          value: 25
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+      combat:
+        str:
+          value: 8
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        dex:
+          value: 15
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        con:
+          value: 10
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        int:
+          value: 12
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        wis:
+          value: 11
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        cha:
+          value: 10
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        rank:
+          value: E
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        level:
+          value: 3
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        hp:
+          value: 21
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        mp:
+          value: 18
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+        reported_defense:
+          value: 11
+          evidence: provisional
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: gm_reference
+      history:
+        accomplishments:
+          value: Captured alive in the Greenhollow encounter. Later custody, health and adjudication remain
+            unverified.
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: historical
+          visibility: player_known
 ```

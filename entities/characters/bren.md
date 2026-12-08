@@ -123,14 +123,15 @@ character_sheet:
   - changes/chronicles/character-reference-design-approval.md
   - entities/mechanics/independent-assignments.md
   - entities/locations/ashvale-lodge.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '42'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build, thick forearms and a modest belly. Weathered
-      ruddy skin; square face, slightly crooked nose, hazel eyes. Short chestnut hair graying at temples; close
-      uneven beard. Callused hands and small working scars.
+    appearance: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build, thick forearms and a modest belly.
+      Weathered ruddy skin; square face, slightly crooked nose, hazel eyes. Short chestnut hair graying
+      at temples; close uneven beard. Callused hands and small working scars.
     wardrobe_and_props: Faded brown wool shirt, rolled sleeves, patched trousers, heavy boots, worn leather
       tool belt; measuring cord and carpenter's square.
     character_motivation: Wants structures to survive weather and repeated use.
@@ -163,4 +164,69 @@ character_sheet:
     symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
     props: Ironhorn kit: black ram mask, charcoal work armor, reinforced bronze gauntlets, engineering
     cloak and insulated tools. Preserve the established face and physique.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build, thick forearms and a modest belly.
+            Weathered ruddy skin; square face, slightly crooked nose, hazel eyes. Short chestnut hair
+            graying at temples; close uneven beard. Callused hands and small working scars.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/bren.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 69
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 195
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: hazel eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Short chestnut hair graying at temples
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Broad, sturdy build, thick forearms and a modest belly
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Weathered ruddy skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Faded brown wool shirt, rolled sleeves, patched trousers, heavy boots, worn leather tool
+            belt; measuring cord and carpenter's square.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/bren.md
+          scope: design-reference
+          visibility: player_known
 ```

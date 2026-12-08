@@ -1,7 +1,9 @@
 {
   "schema_version": 1,
   "people": {
-    "aeloryn": {},
+    "aeloryn": {
+      "social": true
+    },
     "aevythera": {
       "species": "Dragon"
     },
@@ -9,14 +11,16 @@
     "aric-ashvale": {
       "relationship_categories": [
         "family"
-      ]
+      ],
+      "social": true
     },
     "aurelion": {},
     "aurelith": {
       "species": "Dragon",
       "history": [
         "Humanoid design references have separate approval and discovery status."
-      ]
+      ],
+      "social": true
     },
     "barrow": {},
     "borren-thornroot": {
@@ -24,10 +28,17 @@
         "Thornroot Family Farm",
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true,
+      "profession": "Experienced farmer",
+      "relationship_categories": [
+        "family"
+      ]
     },
     "bracken": {},
-    "bren": {},
+    "bren": {
+      "social": true
+    },
     "brond-ashfinger": {
       "locations": [
         "Hollow Exchange",
@@ -40,14 +51,28 @@
         "family"
       ]
     },
-    "corven": {},
-    "corven-north-return-house": {},
-    "corvin-hale": {},
+    "corven": {
+      "social": true
+    },
+    "corven-north-return-house": {
+      "social": true
+    },
+    "corvin-hale": {
+      "social": true
+    },
     "dagna-hearthbell": {},
-    "dalmor": {},
-    "dask": {},
-    "edran-vell": {},
-    "elias-renn": {},
+    "dalmor": {
+      "social": true
+    },
+    "dask": {
+      "social": true
+    },
+    "edran-vell": {
+      "social": true
+    },
+    "elias-renn": {
+      "social": true
+    },
     "elira-dawnpetal": {
       "combat": true,
       "social": true,
@@ -60,7 +85,9 @@
       ],
       "living_status": "Last verified alive"
     },
-    "elsi": {},
+    "elsi": {
+      "social": true
+    },
     "ember": {},
     "fenn-quickwhistle": {
       "combat": true,
@@ -71,7 +98,9 @@
       "profession": "Locksmith and joint inventor",
       "living_status": "Last verified alive"
     },
-    "garrick-vale": {},
+    "garrick-vale": {
+      "social": true
+    },
     "garrun-flintbeard": {
       "combat": true,
       "social": true,
@@ -89,7 +118,8 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "gribble-coppertooth": {
       "locations": [
@@ -98,9 +128,15 @@
       ],
       "region": "Caelthorne"
     },
-    "halden-marr": {},
-    "halvek": {},
-    "hessa-vale": {},
+    "halden-marr": {
+      "social": true
+    },
+    "halvek": {
+      "social": true
+    },
+    "hessa-vale": {
+      "social": true
+    },
     "ilyssara": {
       "species": "Dragon"
     },
@@ -116,13 +152,16 @@
       ],
       "living_status": "Last verified alive"
     },
-    "joren": {},
+    "joren": {
+      "social": true
+    },
     "kaedric-voss": {
       "locations": [
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "krag-ironrein": {
       "locations": [
@@ -140,44 +179,64 @@
       "region": "Caelthorne",
       "history": [
         "Public patron name. Underlying identity unverified."
-      ]
+      ],
+      "social": true
     },
     "lyanna-ashvale": {
       "relationship_categories": [
         "family"
-      ]
+      ],
+      "social": true
     },
-    "lyra-moonvale": {},
-    "maera": {},
+    "lyra-moonvale": {
+      "social": true
+    },
+    "maera": {
+      "social": true
+    },
     "maeryn-sol": {
-      "profession": "Advanced combat instructor"
+      "profession": "Advanced combat instructor",
+      "social": true
     },
     "marella-thornroot": {
       "locations": [
         "Thornroot Family Farm",
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true,
+      "profession": "Cook and household manager",
+      "relationship_categories": [
+        "family"
+      ]
     },
-    "master-beren": {},
+    "master-beren": {
+      "social": true
+    },
     "mavena-voss": {
       "profession": "Information broker",
       "locations": [
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
-    "mira-lodge-helper": {},
+    "mira-lodge-helper": {
+      "social": true
+    },
     "mira-thorne": {
-      "profession": "Day student"
+      "profession": "Day student",
+      "social": true
     },
     "morga-ironroot": {
       "relationship_categories": [
         "adventuring"
       ],
       "profession": "Formation defender",
-      "living_status": "Last verified alive"
+      "living_status": "Last verified alive",
+      "social": true,
+      "combat": true
     },
     "morrow": {},
     "nyssara-duskveil": {
@@ -185,56 +244,83 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
-    "nyx-thorne": {},
+    "nyx-thorne": {
+      "social": true
+    },
     "odran-mossback": {
       "profession": "Logistics and defensive specialist",
       "history": [
         "Temporary Hollow Iron Mines agreement concluded."
-      ]
+      ],
+      "social": true,
+      "combat": true
     },
-    "orenic": {},
-    "orven-pell": {},
-    "osric": {},
-    "perrin": {},
+    "orenic": {
+      "social": true
+    },
+    "orven-pell": {
+      "social": true
+    },
+    "osric": {
+      "social": true
+    },
+    "perrin": {
+      "social": true
+    },
     "pip-brassfinger": {
       "locations": [
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
     "rhovan-ashfang": {
       "relationship_categories": [
         "adventuring"
       ],
       "profession": "Archer and tracker",
-      "living_status": "Last verified alive"
+      "living_status": "Last verified alive",
+      "social": true,
+      "combat": true
     },
     "sarethi-vex": {
       "locations": [
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
-    "sella": {},
-    "sera-dovain": {},
-    "serrik-vale": {},
+    "sella": {
+      "social": true
+    },
+    "sera-dovain": {
+      "social": true
+    },
+    "serrik-vale": {
+      "social": true
+    },
     "shade": {},
     "sylvara-emberveil": {
       "relationship_categories": [
         "adventuring"
       ],
       "profession": "Pyromancer",
-      "living_status": "Last verified alive"
+      "living_status": "Last verified alive",
+      "social": true,
+      "combat": true
     },
     "tazari-moonstep": {
       "profession": "Mobile combat specialist",
       "history": [
         "Temporary Hollow Iron Mines agreement concluded."
-      ]
+      ],
+      "social": true,
+      "combat": true
     },
     "tharosyn": {
       "species": "Dragon",
@@ -245,24 +331,37 @@
     "therons-mother": {
       "relationship_categories": [
         "family"
-      ]
+      ],
+      "social": true
     },
     "tinkara-brasswick": {
-      "profession": "Manufacturer"
+      "profession": "Manufacturer",
+      "social": true
     },
-    "tomas": {},
+    "tomas": {
+      "social": true
+    },
     "torran-thornroot": {
       "locations": [
         "Thornroot Family Farm",
         "Greenhollow"
       ],
-      "region": "Greenhollow"
+      "region": "Greenhollow",
+      "social": true,
+      "profession": "Local repair service",
+      "relationship_categories": [
+        "family"
+      ],
+      "economics": [
+        "340 CP in reported gross repair income. Current savings unverified."
+      ]
     },
     "vaeltharion": {
       "species": "Dragon",
       "history": [
         "Humanoid design references have separate approval and discovery status."
-      ]
+      ],
+      "social": true
     },
     "varric-dorne": {
       "profession": "Freight proprietor"
@@ -273,9 +372,12 @@
         "Hollow Exchange",
         "Caelthorne"
       ],
-      "region": "Caelthorne"
+      "region": "Caelthorne",
+      "social": true
     },
-    "vennick": {},
+    "vennick": {
+      "social": true
+    },
     "veyla-thornroot": {
       "combat": true,
       "social": true,
@@ -284,6 +386,82 @@
       ],
       "profession": "Expedition sword and shield fighter",
       "living_status": "Last verified alive"
+    },
+    "selric-hayward": {
+      "profession": "Livestock merchant",
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "merrik-flintpurse": {
+      "profession": "Commercial intermediary",
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "nessa-quicktail": {
+      "profession": "Transporter",
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "derren-copperhand": {
+      "profession": "Traveling metalworker"
+    },
+    "harlan-wheatmere": {
+      "profession": "Farmers’ representative",
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "darron-bale": {
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow",
+      "history": [
+        "Historical Greenhollow encounter. Subsequent custody unverified."
+      ]
+    },
+    "kivik-reedfoot": {
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow",
+      "history": [
+        "Historical Greenhollow encounter. Subsequent custody unverified."
+      ]
+    },
+    "lethra-vale": {
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow",
+      "history": [
+        "Historical Greenhollow encounter. Subsequent custody unverified."
+      ]
+    },
+    "brannik-stonefield": {
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow",
+      "history": [
+        "Historical Greenhollow encounter. Subsequent custody unverified."
+      ]
+    },
+    "orren-blackreed": {
+      "locations": [
+        "Greenhollow"
+      ],
+      "region": "Greenhollow",
+      "history": [
+        "Historical Greenhollow encounter. Subsequent custody unverified."
+      ]
     }
   },
   "kinds": {
@@ -317,8 +495,7 @@
       "glaciera",
       "vaelkorath",
       "aelithyra",
-      "seyrath",
-      "vaelzoryn"
+      "seyrath"
     ],
     "construct": [
       "guardian-construct",
@@ -425,6 +602,20 @@
       "borren-thornroot",
       "marella-thornroot",
       "torran-thornroot"
+    ],
+    "greenhollow-encounter": [
+      "darron-bale",
+      "kivik-reedfoot",
+      "lethra-vale",
+      "brannik-stonefield",
+      "orren-blackreed"
+    ],
+    "regional-commerce": [
+      "selric-hayward",
+      "merrik-flintpurse",
+      "nessa-quicktail",
+      "derren-copperhand",
+      "harlan-wheatmere"
     ]
   },
   "public_connections": [
@@ -462,6 +653,41 @@
       "category": "companionship",
       "label": "Established companionship",
       "source_ref": "entities/creatures/ember.md"
+    },
+    {
+      "source": "borren-thornroot",
+      "target": "marella-thornroot",
+      "category": "family",
+      "label": "Spouses",
+      "source_ref": "changes/chronicles/vlcs-population-enrichment.md"
+    },
+    {
+      "source": "borren-thornroot",
+      "target": "veyla-thornroot",
+      "category": "family",
+      "label": "Father and daughter",
+      "source_ref": "changes/chronicles/vlcs-population-enrichment.md"
+    },
+    {
+      "source": "marella-thornroot",
+      "target": "veyla-thornroot",
+      "category": "family",
+      "label": "Mother and daughter",
+      "source_ref": "changes/chronicles/vlcs-population-enrichment.md"
+    },
+    {
+      "source": "borren-thornroot",
+      "target": "torran-thornroot",
+      "category": "family",
+      "label": "Father and son",
+      "source_ref": "changes/chronicles/vlcs-population-enrichment.md"
+    },
+    {
+      "source": "marella-thornroot",
+      "target": "torran-thornroot",
+      "category": "family",
+      "label": "Mother and son",
+      "source_ref": "changes/chronicles/vlcs-population-enrichment.md"
     }
   ],
   "perceptions": {

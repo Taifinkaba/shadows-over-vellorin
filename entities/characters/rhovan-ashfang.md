@@ -15,7 +15,7 @@ Permanent Crossroads member. C3. Longbow; +1 existing longbow damage on current 
 
 ```yaml
 character_sheet:
-  age: null
+  age: 32
   level: 3
   hp: null
   hp_max: 48
@@ -23,31 +23,39 @@ character_sheet:
   mp_max: 38
   defense: null
   equipped_defense: 19
-  str: null
-  dex: null
-  con: null
-  int: null
-  wis: null
-  cha: null
+  str: 14
+  dex: 19
+  con: 15
+  int: 12
+  wis: 17
+  cha: 10
   unspent_attributes: null
   id: rhovan-ashfang
   name: Rhovan Ashfang
   aliases: []
-  ancestry: null
-  sex: null
-  role: null
+  ancestry: Gnoll
+  sex: male
+  role: Ranger
   rank: C
-  skills: []
-  abilities: []
-  equipment: []
+  skills:
+  - Tracking 4/5
+  - Archery 4/5
+  - Survival 4/5
+  - Underground Tracking 1/5
+  abilities:
+  - 'Piercing Arrow: 8 MP. Adds 1d6 damage.'
+  - 'Hunter''s Mark: 10 MP. Tracks for 5 minutes.'
+  equipment:
+  - Upgraded longbow (+1 damage)
   mount: null
   personal_cash: null
   relationships: {}
-  assessment: Day 117 rank and maximum pools preserved. See living profile for supplied identity, appearance
-    and technique references pending original evidence.
+  assessment: Adopted Day 117 played references. Current HP/MP, natural DEF and undocumented base damage
+    remain unknown.
   recorded_context: Permanent Crossroads member. C3. Longbow; +1 existing longbow damage on current equipment.
   source_refs:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     appearance: Use established details only; specific features unassessed.
     wardrobe_and_props: Unassessed.
@@ -62,23 +70,30 @@ character_sheet:
       identity:
         species:
           value: Gnoll
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         sex:
           value: male
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         reference_age:
           value: 32
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        profession:
+          value: Ranger
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       appearance:
@@ -86,157 +101,177 @@ character_sheet:
           value:
             value: 80
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         weight:
           value:
             value: 238
             unit: lb
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         chest:
           value:
             value: 44
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         shoulders:
           value:
             value: 21
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         waist:
           value:
             value: 33
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hips:
           value:
             value: 38
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         inseam:
           value:
             value: 38
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hand:
           value:
             value: 9.2
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         build:
           value: Lean
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         fur:
           value: Sandy
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         mane:
           value: Dark
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         eyes:
           value: Amber
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         scars:
           value: Scarred muzzle
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         voice:
           value: Raspy baritone
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       combat:
         str:
           value: 14
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         dex:
           value: 19
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         con:
           value: 15
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         int:
           value: 12
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         wis:
           value: 17
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         cha:
           value: 10
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       skills:
@@ -246,9 +281,9 @@ character_sheet:
             Archery: 4
             Survival: 4
             Underground Tracking: 1
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       magic:
@@ -258,17 +293,18 @@ character_sheet:
             name: Piercing Arrow
             resource: personal-mp
             activation_cost: 8
-            effect: additional1d6
-            certification: unverified
+            effect: Adds 1d6 damage.
+            certification: played
           - id: hunter-s-mark
             name: Hunter's Mark
             resource: personal-mp
             activation_cost: 10
-            effect: tracking5min
-            certification: unverified
-          evidence: session-reference
+            effect: Tracks for 5 minutes.
+            certification: played
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
 ```

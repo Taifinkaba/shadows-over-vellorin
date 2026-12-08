@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "baseline": "dd54f7a",
+  "before": {
+    "count_by_type": {
+      "characters": 284,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 267,
+      "animal": 23,
+      "unclassified": 38,
+      "dragon": 31,
+      "spirit": 8,
+      "construct": 11,
+      "firbolg": 1,
+      "tabaxi": 3,
+      "tiefling": 4,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 18,
+    "reviewed_catalog_profiles": 75,
+    "missing_by_category": {
+      "appearance": 1892,
+      "identity": 892,
+      "combat": 3683
+    },
+    "conflicts": 8,
+    "complete_physical": 5,
+    "complete_combat": 6,
+    "social_profiles": 5,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "after": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 30,
+      "spirit": 8,
+      "construct": 11,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 17,
+    "reviewed_catalog_profiles": 85,
+    "missing_by_category": {
+      "appearance": 1676,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 26,
+    "historical_combat_profiles": 13,
+    "dedicated_creature_profiles": 44,
+    "complete_combat": 6,
+    "social_profiles": 63,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "character_sheets_enriched": 64,
+  "comparison_basis": "Baseline counts retained as previously reported. Combat applicability now excludes civilians lacking evidence of a combat role; historical assessments remain independent.",
+  "recovered_claims": {
+    "new_supported_claims": 393,
+    "new_qualified_claims": 119,
+    "updated_supported_claims": 4,
+    "promoted_claims": 73
+  },
+  "before_same_scope": {
+    "count_by_type": {
+      "characters": 284,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 267,
+      "animal": 23,
+      "unclassified": 38,
+      "dragon": 31,
+      "spirit": 8,
+      "construct": 11,
+      "firbolg": 1,
+      "tabaxi": 3,
+      "tiefling": 4,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 18,
+    "reviewed_catalog_profiles": 75,
+    "missing_by_category": {
+      "appearance": 1892,
+      "identity": 892,
+      "combat": 257
+    },
+    "conflicts": 8,
+    "complete_physical": 5,
+    "historical_combat_profiles": 0,
+    "dedicated_creature_profiles": 7,
+    "complete_combat": 6,
+    "social_profiles": 5,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  }
+}

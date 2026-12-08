@@ -76,14 +76,16 @@ character_sheet:
   source_refs:
   - entities/characters/sera-dovain.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '37'
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm olive skin, high cheekbones, dark green
-      eyes. Straight black hair just below jaw.
-    wardrobe_and_props: Plain slate-blue tunic, brown trousers, worn dark cloak; practical rather than ornamental.
+    appearance: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm olive skin, high cheekbones, dark
+      green eyes. Straight black hair just below jaw.
+    wardrobe_and_props: Plain slate-blue tunic, brown trousers, worn dark cloak; practical rather than
+      ornamental.
     character_motivation: Wants her circumstances assessed on evidence.
     practice_and_professional_skills:
     - clear testimony
@@ -103,11 +105,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/sera-dovain.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Sera Dovain, feminine-presenting,
-    humanoid. Age presentation: 37. Appearance: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm olive
-    skin, high cheekbones, dark green eyes. Straight black hair just below jaw. Clothing and posed props: Plain
-    slate-blue tunic, brown trousers, worn dark cloak; practical rather than ornamental. Match the established
-    face, build, colors and costume in artwork/character-references/sera-dovain.png if supplied as a reference
-    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic
-    fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
-    symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 37. Appearance: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm
+    olive skin, high cheekbones, dark green eyes. Straight black hair just below jaw. Clothing and posed
+    props: Plain slate-blue tunic, brown trousers, worn dark cloak; practical rather than ornamental.
+    Match the established face, build, colors and costume in artwork/character-references/sera-dovain.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm olive skin, high cheekbones, dark
+            green eyes. Straight black hair just below jaw.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/sera-dovain.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 67
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 145
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Straight black hair just below jaw
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Wiry build, warm olive skin, high cheekbones, dark green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: warm olive skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Plain slate-blue tunic, brown trousers, worn dark cloak; practical rather than ornamental.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/sera-dovain.md
+          scope: design-reference
+          visibility: player_known
 ```

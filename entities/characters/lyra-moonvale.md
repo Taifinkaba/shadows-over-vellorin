@@ -134,8 +134,8 @@ character_sheet:
   mount: null
   personal_cash: null
   relationships: null
-  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
-    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last measured pre-Level-6
+    references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Halden’s care and Healing Springs research
   historical_pools:
     date: Day 10
@@ -154,8 +154,8 @@ character_sheet:
   capability_evidence:
     mana_evidence: Known personal pool, maximum 190 MP. Last recorded 178 MP after Lyanna’s restoration;
       current MP unverified.
-    ability_boundary: Barrier casting training and conduit operation are recorded. No individual new
-      spell or automatic healing is granted.
+    ability_boundary: Barrier casting training and conduit operation are recorded. No individual new spell
+      or automatic healing is granted.
   source_refs:
   - changes/chronicles/year857-day173-sovereign-confluence.md
   - changes/chronicles/year853-day145-reconciliation.md
@@ -163,6 +163,7 @@ character_sheet:
   - archive/legacy-modules/people/02-i-character-registry-party-family-wolves.md
   - archive/legacy-modules/codex/02-system-2-character-inventory-mechanics-ledger.md
   - entities/mechanics/independent-assignments.md
+  - changes/chronicles/vlcs-population-enrichment.md
   historical_equipment:
   - healing supplies
   character_design_profile:
@@ -190,4 +191,24 @@ character_sheet:
     spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant
     use this wardrobe and props: Moonmoth kit: midnight robes, dark-violet fabric, silver moth-wing embroidery
     and Astral Conduit II. Preserve the established face and physique.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Healer
+          evidence: established-played
+          source_refs:
+          - entities/characters/lyra-moonvale.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: calm, attentive healer with practical expedition posture
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/lyra-moonvale.md
+          scope: design-reference
+          visibility: player_known
 ```

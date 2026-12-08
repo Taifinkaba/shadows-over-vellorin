@@ -79,14 +79,16 @@ character_sheet:
   source_refs:
   - entities/characters/dalmor.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '43'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build, strong shoulders. Sallow olive skin,
-      angular face, dark hazel eyes; thinning black hair streaked gray, short rough beard.
-    wardrobe_and_props: Plain travel-worn brown layers, weatherproof cloak; no unverified affiliation insignia.
+    appearance: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build, strong shoulders. Sallow olive
+      skin, angular face, dark hazel eyes; thinning black hair streaked gray, short rough beard.
+    wardrobe_and_props: Plain travel-worn brown layers, weatherproof cloak; no unverified affiliation
+      insignia.
     character_motivation: Wants to choose when and where to speak.
     practice_and_professional_skills:
     - cautious negotiation
@@ -106,11 +108,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/dalmor.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Dalmor, masculine-presenting,
-    humanoid. Age presentation: 43. Appearance: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build, strong
-    shoulders. Sallow olive skin, angular face, dark hazel eyes; thinning black hair streaked gray, short rough
-    beard. Clothing and posed props: Plain travel-worn brown layers, weatherproof cloak; no unverified affiliation
-    insignia. Match the established face, build, colors and costume in artwork/character-references/dalmor.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 43. Appearance: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build,
+    strong shoulders. Sallow olive skin, angular face, dark hazel eyes; thinning black hair streaked gray,
+    short rough beard. Clothing and posed props: Plain travel-worn brown layers, weatherproof cloak; no
+    unverified affiliation insignia. Match the established face, build, colors and costume in artwork/character-references/dalmor.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build, strong shoulders. Sallow olive
+            skin, angular face, dark hazel eyes; thinning black hair streaked gray, short rough beard.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/dalmor.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 72
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 185
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark hazel eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: thinning black hair streaked gray
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Lean weathered build, strong shoulders
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Sallow olive skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Plain travel-worn brown layers, weatherproof cloak; no unverified affiliation insignia.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/dalmor.md
+          scope: design-reference
+          visibility: player_known
 ```

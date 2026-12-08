@@ -83,7 +83,9 @@ function valueText(value) {
   if ("activation_cost" in value) return `${value.name}, ${value.activation_cost} ${value.resource}: ${value.effect || "Effect unassessed"}`;
   if ("evidence" in value && "value" in value) {
     const label = valueText(value.value);
-    return value.value === null ? label : `${label} · ${value.evidence.replaceAll("-", " ")}`;
+    const qualifiers = [value.evidence.replaceAll("-", " "), value.scope === "historical" ? "historical reading" : null,
+                        value.scope === "design-reference" ? "reference design" : null].filter(Boolean);
+    return value.value === null ? label : `${label} · ${qualifiers.join(" · ")}`;
   }
   return Object.entries(value).map(([key, item]) => `${readable(key)}: ${valueText(item)}`).join("; ");
 }
@@ -128,8 +130,8 @@ function selectPerson(p, focus = true) {
   showPools(p.sections.combat);
   disclosure("Identity", {species:p.species,sex:p.sex,reference_age:p.age,profession:p.profession,
                           affiliations:p.factions, reported_locations:p.locations, living_status:p.living_status, guild_rank:p.rank, level:p.level});
-  for (const name of ["appearance","social","combat","skills","magic","equipment","economics","relationships","history","species_details"]) {
-    const section=p.sections[name];
+  for (const name of ["appearance","appearance_reference","social","combat","historical_combat","skills","magic","equipment","economics","relationships","history","species_details"]) {
+    const section=p.sections[name] ?? {};
     if (Object.keys(section).length) disclosure(readable(name),section);
   }
   const links = catalog.connections.filter(edge => edge.source === p.id || edge.target === p.id);

@@ -116,6 +116,7 @@ character_sheet:
   - entities/characters/tomas.md
   - entities/mechanics/independent-assignments.md
   - entities/locations/ashvale-lodge.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '47'
@@ -141,9 +142,21 @@ character_sheet:
       cha: 14
       mp_max: 0
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Tomas, masculine-presenting,
-    humanoid. Age presentation: 47. Appearance: round-faced adult with careful eyes and practical bearing. Clothing
-    and posed props: weathered green steward’s coat and a bound ledger. Three-quarter stance, unobstructed face
-    and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are
-    illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location
-    clues.'
+    humanoid. Age presentation: 47. Appearance: round-faced adult with careful eyes and practical bearing.
+    Clothing and posed props: weathered green steward’s coat and a bound ledger. Three-quarter stance,
+    unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
+    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols,
+    or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Estate steward
+          evidence: established-played
+          source_refs:
+          - entities/characters/tomas.md
+          scope: reference
+          visibility: player_known
 ```

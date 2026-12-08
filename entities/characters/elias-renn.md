@@ -170,17 +170,15 @@ character_sheet:
   personal_cash: 28 gp
   relationships: null
   assessment: Year 848, Suncrest 260–262 academy assessment
-  recorded_context: Year 853 equipment purchases and most recent recorded Guild assessment.
-    Earlier measurements retain their original provenance.
+  recorded_context: Year 853 equipment purchases and most recent recorded Guild assessment. Earlier measurements
+    retain their original provenance.
   approved_portrait_reference:
-    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers.
-      Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead.
-      Clean-shaven.
-    clothing: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray
-      cloak. Ink-stained fingers and battered notebook.
-    personality: Earnest, observant, slightly self-conscious about adult learning.
-      Leans forward during explanations, writes margin questions, rehearses unfamiliar
-      terms under his breath.
+    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin,
+      long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven.
+    clothing: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained
+      fingers and battered notebook.
+    personality: Earnest, observant, slightly self-conscious about adult learning. Leans forward during
+      explanations, writes margin questions, rehearses unfamiliar terms under his breath.
     gaps: Previous occupation, magical aptitude and reason for joining.
     artwork_ref: artwork/character-references/elias-renn.png
   age_category: Adult
@@ -228,35 +226,90 @@ character_sheet:
   - changes/chronicles/year848-suncrest262-end-session.md
   - entities/factions/dragon-slayer-academy.md
   - entities/creatures/bramble.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
-    classification: Prospective character design; use recorded facts wherever they
-      exist
+    classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: 29
     presentation_for_art: Male
     visual_ancestry_or_form: Human
-    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers.
-      Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead.
-      Clean-shaven.
-    wardrobe_and_props: Carefully mended charcoal tunic, plain trousers, secondhand
-      blue-gray cloak. Ink-stained fingers and battered notebook.
+    appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin,
+      long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven.
+    wardrobe_and_props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained
+      fingers and battered notebook.
     character_motivation: Wants his team to finish exercises safely and together.
     practice_and_professional_skills:
     - navigation
     - team leadership
-    magic_and_healing: Personal mana pool recorded at 10 MP maximum. Use the recorded
-      spells and certifications where listed.
+    magic_and_healing: Personal mana pool recorded at 10 MP maximum. Use the recorded spells and certifications
+      where listed.
     abilities_and_techniques:
     - Controlled Dragon Essence, F Rank Level 3. Other individual spells remain unassessed.
     portrait_reference: artwork/character-references/elias-renn.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Elias
-    Renn, Male, Human. Version shown at apparent age 29. Appearance: Human male, 29;
-    5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin, long
-    face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven. Clothing
-    and posed props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray
-    cloak. Ink-stained fingers and battered notebook. Match the established face,
-    build, colors and costume in artwork/character-references/elias-renn.png if supplied
-    as a reference image. Three-quarter stance, unobstructed face and hands, even
-    natural light, muted neutral backdrop, realistic fabric and material texture.
-    Props are illustrative. No lettering, extra people, active spell effects, hidden
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Elias Renn, Male, Human.
+    Version shown at apparent age 29. Appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders,
+    long fingers. Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead.
+    Clean-shaven. Clothing and posed props: Carefully mended charcoal tunic, plain trousers, secondhand
+    blue-gray cloak. Ink-stained fingers and battered notebook. Match the established face, build, colors
+    and costume in artwork/character-references/elias-renn.png if supplied as a reference image. Three-quarter
+    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
+    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
     symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown
+            skin, long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/elias-renn.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 71
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 165
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: wavy black hair falling over forehead
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Warm brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained
+            fingers and battered notebook.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/elias-renn.md
+          scope: design-reference
+          visibility: player_known
 ```

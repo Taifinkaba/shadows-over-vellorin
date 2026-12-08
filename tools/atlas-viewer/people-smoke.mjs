@@ -26,6 +26,11 @@ try {
   await page.getByRole("button",{name:"Relationship graph"}).click();
   assert.equal(await page.locator("canvas").count(),1);
   await page.getByLabel("Directory view").selectOption("");
+  await page.getByLabel("Find a character").fill("Tazari");
+  await page.getByRole("button",{name:"Tazari Moonstep",exact:true}).click();
+  await page.locator("#people-detail summary").filter({hasText:"Historical combat"}).click();
+  assert.match(await page.locator("#people-detail details[open]").textContent(), /historical reading/);
+  assert.equal(await page.locator("#people-detail meter").count(),0);
   await page.getByLabel("Find a character").fill("Bren");
   await page.getByRole("button",{name:"Bren",exact:true}).click();
   await page.locator("#people-detail img").evaluate(image=>image.decode());

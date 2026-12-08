@@ -83,13 +83,14 @@ character_sheet:
   source_refs:
   - entities/characters/corven-north-return-house.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '44'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 44; 5 ft 8 in, 185 lb. Soft sedentary build, ruddy fair skin, round face, small
-      gray eyes. Thinning light brown hair, short mustache.
+    appearance: Human male, 44; 5 ft 8 in, 185 lb. Soft sedentary build, ruddy fair skin, round face,
+      small gray eyes. Thinning light brown hair, short mustache.
     wardrobe_and_props: Brown clerk's coat, ink-marked cuffs, narrow belt, modest key ring.
     character_motivation: Wants to give his account without being confused with someone else.
     practice_and_professional_skills:
@@ -109,12 +110,75 @@ character_sheet:
       cha: 10
       mp_max: 0
     portrait_reference: artwork/character-references/corven-north-return-house.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Corven — North Return House
-    supervisor, masculine-presenting, humanoid. Age presentation: 44. Appearance: Human male, 44; 5 ft 8 in,
-    185 lb. Soft sedentary build, ruddy fair skin, round face, small gray eyes. Thinning light brown hair, short
-    mustache. Clothing and posed props: Brown clerk''s coat, ink-marked cuffs, narrow belt, modest key ring.
-    Match the established face, build, colors and costume in artwork/character-references/corven-north-return-house.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Corven — North Return
+    House supervisor, masculine-presenting, humanoid. Age presentation: 44. Appearance: Human male, 44;
+    5 ft 8 in, 185 lb. Soft sedentary build, ruddy fair skin, round face, small gray eyes. Thinning light
+    brown hair, short mustache. Clothing and posed props: Brown clerk''s coat, ink-marked cuffs, narrow
+    belt, modest key ring. Match the established face, build, colors and costume in artwork/character-references/corven-north-return-house.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 44; 5 ft 8 in, 185 lb. Soft sedentary build, ruddy fair skin, round face,
+            small gray eyes. Thinning light brown hair, short mustache.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corven-north-return-house.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 68
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 185
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: small gray eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Thinning light brown hair
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Soft sedentary build, ruddy fair skin, round face, small gray eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: ruddy fair skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Brown clerk's coat, ink-marked cuffs, narrow belt, modest key ring.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corven-north-return-house.md
+          scope: design-reference
+          visibility: player_known
 ```

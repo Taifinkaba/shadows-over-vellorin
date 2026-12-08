@@ -70,6 +70,15 @@
       ],
       "status": "distinct-records",
       "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    },
+    {
+      "candidate": "Harlan Wheatmere / Harlan Wicks",
+      "entity_ids": [
+        "harlan-wheatmere",
+        "harlan-wicks"
+      ],
+      "status": "distinct-records",
+      "evidence_ref": "changes/chronicles/vlcs-population-enrichment.md"
     }
   ]
 }

@@ -64,23 +64,30 @@ def audit(root):
             social_refs[member].append(ref)
     history = history_matches(root, entries)
     proposals = {row["entity_id"] for row in read_json(root / STORE / "design-queue.json")["proposals"]}
+    forms = read_json(root / STORE / "forms.json")["profiles"]
     reviews = read_json(root / "state/identity-reviews.json")["reviews"]
     rows = []
     for e in entries:
         ident, ref = e["id"], e["path"]
         s = read_sheet(root / ref)
         kind = profile_kind(s, e, policy)
-        sections = s.get("living_profile", {}).get("sections", {})
+        sections = s.get("living_profile", forms.get(ident, {})).get("sections", {})
         physical = PHYSICAL.get(kind, set())
         appearance = sections.get("appearance", {})
         combat = {key for key in BASE_COMBAT if s.get(key) is not None}
-        expected_combat = set(BASE_COMBAT) if e["type"] == "characters" else set()
+        combat_roles = r"fighter|adventur|mercenary|archer|ranger|defend|combat|pyroman|sword|scout|warden|assassin|warrior"
+        combat_claims = sections.get("combat", {})
+        historical_combat = {key for key, claim in combat_claims.items() if claim["scope"] == "historical"}
+        historical_only = bool(historical_combat) and not (combat - {"level", "rank"}) and historical_combat == combat_claims.keys()
+        has_combat_evidence = bool(combat_claims or combat - {"level", "rank"} or
+                                   re.search(combat_roles, s.get("role") or "", re.IGNORECASE))
+        expected_combat = set(BASE_COMBAT) if e["type"] == "characters" and has_combat_evidence and not historical_only else set()
         identified = [key for key in ("name", "ancestry", "sex", "age", "rank", "role") if s.get(key) is not None]
         screened_appearance = {key for key, value in appearance.items()
                                if value["evidence"] in {"established-played", "player-approved-design"}}
         personal_arts = [r for r in artwork if r["entity_id"] == ident and r["file"]]
         conflicts = [r["candidate"] for r in reviews if ident in r["entity_ids"] and r["status"] == "candidate-unverified"]
-        if ident in {"fenn-quickwhistle", "garrun-flintbeard", "elira-dawnpetal", "iselle-moonbrook"}:
+        if sections.get("skills", {}).get("unverified_progression"):
             conflicts.append("Supplied progression exceeds the latest corroborated mastery reading.")
         missing = {
             "identity": sorted(set(("name", "ancestry", "sex", "age", "role")) - set(identified)) if s else ["structured identity"],
@@ -102,7 +109,11 @@ def audit(root):
             structured_identity_fields=identified, structured_sections=stable_sections, prose_candidates=prose,
             historical_candidate_refs=history.get(ident, []), conflicts=conflicts, missing=missing,
             intentional_unknowns=[k for k in ("personal_cash", "hp", "mp", "defense") if k in s and s[k] is None],
-            not_applicable=["human apparel measurements"] if kind in {"animal","dragon","construct","spirit","tortle"} else [],
+            not_applicable=(["human apparel measurements"] if kind in {"animal","dragon","construct","spirit","tortle"} else [])
+                         + (["current combat assessment not required"] if not expected_combat else []),
+            recoverable_candidates=prose if any(missing.values()) else [],
+            intentional_mysteries=["True name, exact age and appearance"] if ident == "lady-vespara" else [],
+            historical_combat_fields=sorted(historical_combat),
             restricted_fields=["claims pending visibility review"] if ident not in policy["people"] else [],
             source_reference_fields={k: sorted(name for name,v in values.items() if v["evidence"]=="session-reference")
                                      for k,values in sections.items() if any(v["evidence"]=="session-reference" for v in values.values())},
@@ -118,6 +129,8 @@ def audit(root):
         missing_by_category=dict(Counter(key for entry in rows for key, values in entry.get("missing", {}).items() for _ in values)),
         conflicts=sum(len(row.get("conflicts", [])) for row in rows),
         complete_physical=sum(row.get("complete_physical", False) for row in rows),
+        historical_combat_profiles=sum(bool(row.get("historical_combat_fields")) for row in rows),
+        dedicated_creature_profiles=len(forms),
         complete_combat=sum(row.get("complete_combat", False) for row in rows),
         social_profiles=sum(row.get("social_profile", False) for row in rows),
         approved_artwork=sum(row.get("approved_artwork", False) for row in rows),

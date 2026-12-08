@@ -79,13 +79,14 @@ character_sheet:
   source_refs:
   - entities/characters/osric.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '38'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular forearms, tawny skin, deep-set amber eyes.
-      Coarse graying black hair, heavy mustache.
+    appearance: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular forearms, tawny skin, deep-set amber
+      eyes. Coarse graying black hair, heavy mustache.
     wardrobe_and_props: Dark work tunic, reinforced apron, fingerless work gloves, small fitting tools.
     character_motivation: Wants craft claims judged against actual workmanship. Reported affiliation remains
       unverified.
@@ -107,11 +108,68 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/osric.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Osric, masculine-presenting,
-    humanoid. Age presentation: 38. Appearance: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular forearms,
-    tawny skin, deep-set amber eyes. Coarse graying black hair, heavy mustache. Clothing and posed props: Dark
-    work tunic, reinforced apron, fingerless work gloves, small fitting tools. Match the established face, build,
-    colors and costume in artwork/character-references/osric.png if supplied as a reference image. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
-    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 38. Appearance: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular
+    forearms, tawny skin, deep-set amber eyes. Coarse graying black hair, heavy mustache. Clothing and
+    posed props: Dark work tunic, reinforced apron, fingerless work gloves, small fitting tools. Match
+    the established face, build, colors and costume in artwork/character-references/osric.png if supplied
+    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted
+    neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
+    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular forearms, tawny skin, deep-set
+            amber eyes. Coarse graying black hair, heavy mustache.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/osric.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 68
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 190
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: deep-set amber eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Coarse graying black hair
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: tawny skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Dark work tunic, reinforced apron, fingerless work gloves, small fitting tools.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/osric.md
+          scope: design-reference
+          visibility: player_known
 ```

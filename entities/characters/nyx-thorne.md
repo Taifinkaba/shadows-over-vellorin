@@ -139,8 +139,8 @@ character_sheet:
   personal_cash: null
   relationships:
     bonded_wolf: ember
-  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
-    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last measured pre-Level-6
+    references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Independent scout; Ember is her wolf
   historical_pools:
     date: Day 10
@@ -167,6 +167,7 @@ character_sheet:
   - archive/legacy-modules/codex/02-system-2-character-inventory-mechanics-ledger.md
   - entities/mechanics/independent-assignments.md
   - entities/creatures/ember.md
+  - changes/chronicles/vlcs-population-enrichment.md
   historical_equipment:
   - scouting kit
   character_design_profile:
@@ -194,4 +195,24 @@ character_sheet:
     hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe
     and props: Nightowl kit: lightweight charcoal armor, owl mask, dark silver feather patterns, restrained
     violet accents and a Hollowmoon Longbow. Preserve the established face and physique.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Scout
+          evidence: established-played
+          source_refs:
+          - entities/characters/nyx-thorne.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: lithe scout with a sharp gaze and weather-ready posture
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/nyx-thorne.md
+          scope: design-reference
+          visibility: player_known
 ```

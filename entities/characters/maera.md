@@ -79,13 +79,14 @@ character_sheet:
   - entities/characters/maera.md
   - changes/chronicles/character-reference-design-approval.md
   - entities/factions/dragon-slayer-academy.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '42'
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded build. Olive-brown skin, oval
-      face, gray-green eyes. Dark brown hair in low braided bun, silver strands at temples.
+    appearance: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded build. Olive-brown skin,
+      oval face, gray-green eyes. Dark brown hair in low braided bun, silver strands at temples.
     wardrobe_and_props: Russet dress, cream sleeves, practical apron; dark shawl with plain bronze pin.
     character_motivation: Wants Mira to study safely and have choices of her own.
     practice_and_professional_skills:
@@ -106,11 +107,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/maera.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Maera, feminine-presenting,
-    humanoid. Age presentation: 42. Appearance: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded
-    build. Olive-brown skin, oval face, gray-green eyes. Dark brown hair in low braided bun, silver strands
-    at temples. Clothing and posed props: Russet dress, cream sleeves, practical apron; dark shawl with plain
-    bronze pin. Match the established face, build, colors and costume in artwork/character-references/maera.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 42. Appearance: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably
+    rounded build. Olive-brown skin, oval face, gray-green eyes. Dark brown hair in low braided bun, silver
+    strands at temples. Clothing and posed props: Russet dress, cream sleeves, practical apron; dark shawl
+    with plain bronze pin. Match the established face, build, colors and costume in artwork/character-references/maera.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded build. Olive-brown skin,
+            oval face, gray-green eyes. Dark brown hair in low braided bun, silver strands at temples.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/maera.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 66
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 165
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: gray-green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Dark brown hair in low braided bun
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Solid, comfortably rounded build
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Olive-brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Russet dress, cream sleeves, practical apron; dark shawl with plain bronze pin.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/maera.md
+          scope: design-reference
+          visibility: player_known
 ```

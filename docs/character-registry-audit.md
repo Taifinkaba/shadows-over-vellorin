@@ -1,5 +1,7 @@
 # Character registry audit
 
+The original implementation snapshot is preserved below. See [Phase II population enrichment](character-population-enrichment.md) for current coverage, recovery and design decisions.
+
 The [machine-readable audit](/state/characters/completeness.json) contains one row per indexed character and creature, with owner references, candidate historical locations, structured fields, prose candidates, evidence flags, intentional unknowns and profile coverage. Current structured records were checked alongside relevant owner provenance, artwork, species and relationships. Literal name matches in archived checkpoints, handoffs, proposals and chronicles are triage leads. Review actual passages and possible namesakes before adoption.
 
 ## Coverage

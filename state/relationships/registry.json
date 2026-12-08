@@ -16,7 +16,7 @@
     "shade"
   ],
   "profiles": [
-    "state/relationships/profiles-year862-day117.json"
+    "state/relationships/profiles-population-enrichment.json"
   ],
   "records": [
     "state/relationships/records/rel-aeloryn--theron-ashvale.json",

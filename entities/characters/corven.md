@@ -86,15 +86,16 @@ character_sheet:
   source_refs:
   - entities/characters/corven.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '39'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build, cool beige skin, narrow face, deep-set
-      brown eyes. Dark hair graying above ears; clean-shaven.
-    wardrobe_and_props: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed faction
-      emblem.
+    appearance: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build, cool beige skin, narrow face,
+      deep-set brown eyes. Dark hair graying above ears; clean-shaven.
+    wardrobe_and_props: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed
+      faction emblem.
     character_motivation: Wants room to make his own decisions.
     practice_and_professional_skills:
     - route awareness
@@ -114,11 +115,75 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/corven.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Corven, masculine-presenting,
-    humanoid. Age presentation: 39. Appearance: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build, cool
-    beige skin, narrow face, deep-set brown eyes. Dark hair graying above ears; clean-shaven. Clothing and posed
-    props: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed faction emblem.
-    Match the established face, build, colors and costume in artwork/character-references/corven.png if supplied
-    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral
-    backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
-    spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 39. Appearance: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build,
+    cool beige skin, narrow face, deep-set brown eyes. Dark hair graying above ears; clean-shaven. Clothing
+    and posed props: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed
+    faction emblem. Match the established face, build, colors and costume in artwork/character-references/corven.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build, cool beige skin, narrow face,
+            deep-set brown eyes. Dark hair graying above ears; clean-shaven.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corven.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 71
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 170
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: deep-set brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Dark hair graying above ears
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Thin upright build, cool beige skin, narrow face, deep-set brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: cool beige skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed faction
+            emblem.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corven.md
+          scope: design-reference
+          visibility: player_known
 ```

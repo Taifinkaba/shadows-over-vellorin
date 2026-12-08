@@ -82,15 +82,16 @@ character_sheet:
   - changes/chronicles/character-reference-design-approval.md
   - entities/mechanics/independent-assignments.md
   - entities/locations/ashvale-estate.md
+  - changes/chronicles/vlcs-population-enrichment.md
   last_reported_location: Ashvale Estate
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '39'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 45; 5 ft 10 in, approximately 150 lb in recovery reference. Naturally lean frame,
-      drawn features, medium brown skin, tired dark hazel eyes. Uneven dark brown hair with gray strands, short
-      beard.
+    appearance: Human male, 45; 5 ft 10 in, approximately 150 lb in recovery reference. Naturally lean
+      frame, drawn features, medium brown skin, tired dark hazel eyes. Uneven dark brown hair with gray
+      strands, short beard.
     wardrobe_and_props: Clean loose linen shirt, soft trousers, warm brown robe or blanket. No restraints.
     character_motivation: Wants privacy and choice during recovery.
     practice_and_professional_skills:
@@ -112,10 +113,69 @@ character_sheet:
     portrait_reference: artwork/character-references/halden-marr.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Halden Marr, masculine-presenting,
     humanoid. Age presentation: 39. Appearance: Human male, 45; 5 ft 10 in, approximately 150 lb in recovery
-    reference. Naturally lean frame, drawn features, medium brown skin, tired dark hazel eyes. Uneven dark brown
-    hair with gray strands, short beard. Clothing and posed props: Clean loose linen shirt, soft trousers, warm
-    brown robe or blanket. No restraints. Match the established face, build, colors and costume in artwork/character-references/halden-marr.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+    reference. Naturally lean frame, drawn features, medium brown skin, tired dark hazel eyes. Uneven
+    dark brown hair with gray strands, short beard. Clothing and posed props: Clean loose linen shirt,
+    soft trousers, warm brown robe or blanket. No restraints. Match the established face, build, colors
+    and costume in artwork/character-references/halden-marr.png if supplied as a reference image. Three-quarter
+    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric
+    and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
+    symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 45; 5 ft 10 in, approximately 150 lb in recovery reference. Naturally lean
+            frame, drawn features, medium brown skin, tired dark hazel eyes. Uneven dark brown hair with
+            gray strands, short beard.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/halden-marr.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 70
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 150
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: tired dark hazel eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Uneven dark brown hair with gray strands
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: medium brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Clean loose linen shirt, soft trousers, warm brown robe or blanket. No restraints.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/halden-marr.md
+          scope: design-reference
+          visibility: player_known
 ```

@@ -151,8 +151,8 @@ character_sheet:
     brother: theron-ashvale
     father: aric-ashvale
     uncle: caelan-ashvale
-  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
-    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last measured pre-Level-6
+    references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Theron’s younger sister; owns Dawnbreaker’s Promise
   historical_pools:
     date: Day 10
@@ -173,6 +173,7 @@ character_sheet:
   - entities/items/dawnbreakers-promise.md
   - archive/legacy-modules/world/07-7-the-ashvale-family.md
   - entities/quests/lyanna-rescue.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '25'
@@ -196,4 +197,24 @@ character_sheet:
     symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
     props: Ashwing phoenix kit: blackened silver, dark crimson feathers, restrained ember detail, practical
     fitted armor and Dawnbreaker’s Promise II. Preserve the established face and physique.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Independent swordswoman
+          evidence: established-played
+          source_refs:
+          - entities/characters/lyanna-ashvale.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: poised swordswoman with an independent gaze and careful stance
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/lyanna-ashvale.md
+          scope: design-reference
+          visibility: player_known
 ```

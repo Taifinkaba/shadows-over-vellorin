@@ -63,16 +63,34 @@ character_sheet:
   skills: []
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 9
   unspent_attributes: null
   wis: 15
   character_design_profile:
     appearance: Gnome female, 42. 3'9", 89 lb, compact rounded build.
-    wardrobe_and_props: Use only play-established gear from the character record.
-      Exact clothing unverified.
-    practice_and_professional_skills: See the played character record for observed
-      roles.
-  image_generator_prompt: Future reference for Tinkara Brasswick. Gnome female, 42.
-    3'9", 89 lb, compact rounded build. Use played details only. Keep undocumented
-    physical traits open for approval.
+    wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.
+    practice_and_professional_skills: See the played character record for observed roles.
+  image_generator_prompt: Future reference for Tinkara Brasswick. Gnome female, 42. 3'9", 89 lb, compact
+    rounded build. Use played details only. Keep undocumented physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Manufacturer
+          evidence: established-played
+          source_refs:
+          - entities/characters/tinkara-brasswick.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: Gnome female, 42. 3'9", 89 lb, compact rounded build.
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/tinkara-brasswick.md
+          scope: design-reference
+          visibility: player_known
 ```

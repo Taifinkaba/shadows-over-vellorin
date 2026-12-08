@@ -79,13 +79,14 @@ character_sheet:
   source_refs:
   - entities/characters/mira-lodge-helper.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: 15
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human girl; approximately 5 ft 2 in, slight build. Freckled fair skin, gray-blue eyes; straight
-      auburn hair securely braided back.
+    appearance: Human girl; approximately 5 ft 2 in, slight build. Freckled fair skin, gray-blue eyes;
+      straight auburn hair securely braided back.
     wardrobe_and_props: Simple blue dress or work tunic, leggings, clean apron, practical shoes.
     character_motivation: Wants chances to try different vocations.
     practice_and_professional_skills:
@@ -105,12 +106,67 @@ character_sheet:
       cha: 10
       mp_max: 0
     portrait_reference: artwork/character-references/mira-lodge-helper.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Mira — lodge helper, feminine-presenting,
-    humanoid. Version shown at apparent age 15. Appearance: Human girl; approximately 5 ft 2 in, slight build.
-    Freckled fair skin, gray-blue eyes; straight auburn hair securely braided back. Clothing and posed props:
-    Simple blue dress or work tunic, leggings, clean apron, practical shoes. Match the established face, build,
-    colors and costume in artwork/character-references/mira-lodge-helper.png if supplied as a reference image.
-    Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic
-    fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
-    symbols, or scene-specific location clues.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Mira — lodge helper,
+    feminine-presenting, humanoid. Version shown at apparent age 15. Appearance: Human girl; approximately
+    5 ft 2 in, slight build. Freckled fair skin, gray-blue eyes; straight auburn hair securely braided
+    back. Clothing and posed props: Simple blue dress or work tunic, leggings, clean apron, practical
+    shoes. Match the established face, build, colors and costume in artwork/character-references/mira-lodge-helper.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human girl; approximately 5 ft 2 in, slight build. Freckled fair skin, gray-blue eyes;
+            straight auburn hair securely braided back.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/mira-lodge-helper.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 62
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: gray-blue eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: straight auburn hair securely braided back
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: approximately 5 ft 2 in, slight build
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Freckled fair skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Simple blue dress or work tunic, leggings, clean apron, practical shoes.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/mira-lodge-helper.md
+          scope: design-reference
+          visibility: player_known
 ```

@@ -1,0 +1,2240 @@
+[
+  {
+    "schema_version": 1,
+    "character_id": "garrun-flintbeard",
+    "tracking_level": 4,
+    "personality_traits": [
+      "dependable",
+      "blunt",
+      "patient"
+    ],
+    "core_values": [],
+    "interests": [
+      "smithing"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Reopen his late father's forge."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Previously left a reckless adventuring party.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/garrun-flintbeard.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "fenn-quickwhistle",
+    "tracking_level": 3,
+    "personality_traits": [
+      "inventive",
+      "excitable",
+      "occasionally nervous"
+    ],
+    "core_values": [],
+    "interests": [
+      "mechanical instruments"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Become a dungeon surveyor."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Former locksmith and joint inventor.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/fenn-quickwhistle.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "iselle-moonbrook",
+    "tracking_level": 3,
+    "personality_traits": [
+      "reserved",
+      "scholarly"
+    ],
+    "core_values": [],
+    "interests": [
+      "hydromancy"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": null,
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/iselle-moonbrook.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "elira-dawnpetal",
+    "tracking_level": 3,
+    "personality_traits": [
+      "patient",
+      "shy",
+      "protective",
+      "observant"
+    ],
+    "core_values": [],
+    "interests": [
+      "medicinal plants"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Study medicinal plants across the continent."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "verified-adult-sapient",
+    "eligibility_source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "entities/characters/elira-dawnpetal.md"
+    ],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Former rural shelter assistant.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/elira-dawnpetal.md",
+      "changes/chronicles/vlcs-population-enrichment.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "veyla-thornroot",
+    "tracking_level": 3,
+    "personality_traits": [
+      "straightforward",
+      "humorous",
+      "protective"
+    ],
+    "core_values": [],
+    "interests": [],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [
+      "Support her parents' farm."
+    ],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "verified-adult-sapient",
+    "eligibility_source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "entities/characters/veyla-thornroot.md"
+    ],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": null,
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/veyla-thornroot.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "duskiel",
+    "tracking_level": 4,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "verified-adult-sapient",
+    "eligibility_source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-adult-eligibility",
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "visibility": "player_known"
+  },
+  {
+    "schema_version": 1,
+    "character_id": "borren-thornroot",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/borren-thornroot.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "proud",
+      "stubborn"
+    ],
+    "interests": [
+      "farming"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "marella-thornroot",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/marella-thornroot.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "warm",
+      "practical",
+      "outspoken"
+    ],
+    "interests": [
+      "cooking",
+      "household management"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "torran-thornroot",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/torran-thornroot.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "friendly",
+      "relatively inexperienced"
+    ],
+    "interests": [
+      "carpentry",
+      "equipment maintenance"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "kaedric-voss",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/kaedric-voss.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "controlled",
+      "calculating",
+      "suspicious"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "nyssara-duskveil",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/nyssara-duskveil.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "reserved",
+      "highly observant"
+    ],
+    "interests": [
+      "illusion",
+      "misdirection"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "grask-ironjaw",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/grask-ironjaw.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "direct",
+      "impatient"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "pip-brassfinger",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/pip-brassfinger.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "talkative",
+      "cautious"
+    ],
+    "interests": [
+      "mechanisms"
+    ],
+    "conflict_style": "Avoids direct combat."
+  },
+  {
+    "schema_version": 1,
+    "character_id": "sarethi-vex",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/sarethi-vex.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "confident",
+      "socially perceptive",
+      "commercially minded"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "lady-vespara",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/lady-vespara.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "refined",
+      "composed",
+      "accustomed to authority"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "rhovan-ashfang",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/rhovan-ashfang.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "tracking",
+      "survival",
+      "archery"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "morga-ironroot",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/morga-ironroot.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "shield combat",
+      "formation defense"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "sylvara-emberveil",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/sylvara-emberveil.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "pyromancy",
+      "countermagic"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "tazari-moonstep",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/tazari-moonstep.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "dual blades",
+      "pursuit",
+      "acrobatic combat"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "odran-mossback",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/odran-mossback.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "animal handling",
+      "field logistics"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "tinkara-brasswick",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/tinkara-brasswick.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "manufacturing",
+      "workshop craft"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "mavena-voss",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/mavena-voss.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "information trade"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "selric-hayward",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/selric-hayward.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "livestock trade"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "merrik-flintpurse",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/merrik-flintpurse.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "commercial brokerage"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "nessa-quicktail",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/nessa-quicktail.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "transport"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "derren-copperhand",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "changes/chronicles/vlcs-population-enrichment.md",
+      "entities/characters/derren-copperhand.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "metalworking"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "aric-ashvale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/aric-ashvale.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "swordsmanship"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "lyanna-ashvale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/lyanna-ashvale.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "swordsmanship",
+      "independent expeditions"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "tomas",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/tomas.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "estate stewardship"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "garrick-vale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/garrick-vale.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "field leadership",
+      "expedition watch"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "nyx-thorne",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/nyx-thorne.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "scouting"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "lyra-moonvale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/lyra-moonvale.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "healing"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "aurelith",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/creatures/aurelith.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "historical research",
+      "strategy games"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "vaeltharion",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/creatures/vaeltharion.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "Hollow Veil guardianship"
+    ],
+    "core_values": [
+      "Voluntary participation and independent judgment"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "caelrix",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/caelrix.md"
+    ],
+    "visibility": "player_known",
+    "core_values": [
+      "Independent service within established Nexus limits"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "aeloryn",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/creatures/aeloryn.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "First Hour guardianship"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "maeryn-sol",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/maeryn-sol.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "advanced combat instruction"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "velithra-nox",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "source-supported-qualitative",
+    "source_refs": [
+      "entities/characters/velithra-nox.md"
+    ],
+    "visibility": "player_known",
+    "interests": [
+      "magical research trade"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "bren",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/bren.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Practical, patient, quietly proud of durable work. Studies joints and rooflines while listening; hooks thumbs into belt before an estimate. Plain speech; dislikes promises before inspection."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "elias-renn",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/elias-renn.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Earnest, observant, slightly self-conscious about adult learning. Leans forward during explanations, writes margin questions, rehearses unfamiliar terms under his breath."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "mira-thorne",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/mira-thorne.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Inquisitive, precise, reluctant to admit confusion. Tilts head while studying; counts on fingers; raises hand before finding words."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "maera",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/maera.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Warm, composed, protective without overbearing behavior. Straightens objects while thinking, meets children at eye level; becomes very still when a boundary is crossed."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "master-beren",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/master-beren.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Deliberate, attentive, dry humor. Pauses before answering, folds hands behind back, explains with ordinary objects."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "mira-lodge-helper",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/mira-lodge-helper.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Organized, direct, proud of reliability. Checks tasks twice, smooths apron when nervous; confident about familiar work."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "joren",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/joren.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Sociable, eager, occasionally overconfident. Rocks on heels, gestures broadly; volunteers before considering all practical details."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "elsi",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/elsi.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Quietly funny, observant, cautious with unfamiliar adults. Watches hands and expressions, arranges belongings neatly; sideways smile before dry remarks."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "dalmor",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/dalmor.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Guarded, deliberate, hard to read. Studies exits, pauses before answers, keeps hands visible in tense conversations."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "halvek",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/halvek.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Exacting, reserved, interested in function. Turns objects toward light before judging; taps material with fingernail while considering it."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "edran-vell",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/edran-vell.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Formal, restrained. Folds hands, chooses words carefully, measured speaking rhythm under pressure."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "sera-dovain",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/sera-dovain.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Self-contained, attentive, economical speech. Steady gaze, presses lips before disagreement; sits upright when tired."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "corvin-hale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/corvin-hale.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Reserved, physically controlled. Rubs heel of hand with thumb; short sentences and direct attention to questioner."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "corven",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/corven.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Controlled, watchful, spare expression. Turns whole head toward speaker; allows silence before replying."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "corven-north-return-house",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/corven-north-return-house.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Procedural, defensive, anxious about conversational control. Straightens cuffs, clears throat, seeks precise wording."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "perrin",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/perrin.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Practical, responsive to clear danger. Shifts weight, checks colleagues before committing, visibly relaxes with clear instructions."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "dask",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/dask.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Alert, cautious, visibly nervous. Swallows before speech, grips objects tightly, looks quickly toward sudden sounds."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "sella",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/sella.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Methodical, observant, composed. Aligns papers before explaining; remembers discrepancies and requests clarification."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "orenic",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/orenic.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Patient with animals, reserved with strangers. Slow approach, low voice; checks nearby animals before conversation."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "hessa-vale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/hessa-vale.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Technically curious, attentive to wear/workmanship. Crouches to examine markings, traces shapes in air, separates observation from guess."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "orven-pell",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/orven-pell.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Courteous, orderly, protective of records. Supports book spines, marks places carefully; firm about handling rules."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "vennick",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/vennick.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Precise, professionally impersonal. Repeats names/dates for confirmation, keeps papers close, rarely interrupts."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "osric",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/osric.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Concentrated, taciturn, sensitive to imprecise workmanship. Rotates parts while listening; brushes metal dust from palms before documents."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "halden-marr",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/halden-marr.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Observant, deliberate, room to regain confidence. Takes time before answers, appreciates direct address; keeps belongings within reach."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "serrik-vale",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/serrik-vale.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Businesslike, articulate, accuracy-conscious. Checks figures before defending them, arranges documents sequentially; restrained formal acceptance of corrections."
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "therons-mother",
+    "tracking_level": 3,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {},
+    "romantic_preferences": {},
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "verification_status": "player-approved-design",
+    "source_refs": [
+      "changes/chronicles/character-reference-design-approval.md",
+      "entities/characters/therons-mother.md"
+    ],
+    "visibility": "player_known",
+    "personality_traits": [
+      "Warm, steady, perceptive. Gives people time to speak, careful movement around pain; unusually precise wording when displeased."
+    ]
+  }
+]

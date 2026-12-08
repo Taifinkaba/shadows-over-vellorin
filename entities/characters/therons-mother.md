@@ -132,8 +132,8 @@ character_sheet:
       Elven appearance is approved design, not recovered maternal genealogy.
     artwork_ref: artwork/character-references/therons-mother.png
   capability_evidence:
-    mana_evidence: Sacred healing is established. Personal resource mechanism, maximum and current
-      amount unverified.
+    mana_evidence: Sacred healing is established. Personal resource mechanism, maximum and current amount
+      unverified.
     established_abilities:
     - Rare sacred healing
   proposed_assessment:
@@ -148,25 +148,27 @@ character_sheet:
   - archive/legacy-modules/world/07-7-the-ashvale-family.md
   - entities/mechanics/independent-assignments.md
   - entities/locations/ashvale-estate.md
+  - changes/chronicles/vlcs-population-enrichment.md
   last_reported_location: Ashvale Estate
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: late 40s apparent
     presentation_for_art: Female
     visual_ancestry_or_form: Elf
-    appearance: Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb, softly
-      rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair with a few silver
-      strands, loosely braided.
-    wardrobe_and_props: Comfortable forest-green and cream layers, embroidered cuffs, practical shawl, small
-      herb pouch; no unestablished holy insignia.
+    appearance: Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb,
+      softly rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair with
+      a few silver strands, loosely braided.
+    wardrobe_and_props: Comfortable forest-green and cream layers, embroidered cuffs, practical shawl,
+      small herb pouch; no unestablished holy insignia.
     character_motivation: Wants care delivered patiently with consent.
     practice_and_professional_skills:
     - sacred healing
     - supervised restorative care
-    magic_and_healing: Rare sacred healing is established. Personal mana amount and treatment limits are unassessed.
+    magic_and_healing: Rare sacred healing is established. Personal mana amount and treatment limits are
+      unassessed.
     abilities_and_techniques:
-    - Rare sacred healing is established. Use the existing healing-wing procedures; treatment strength and costs
-      stay unassessed.
+    - Rare sacred healing is established. Use the existing healing-wing procedures; treatment strength
+      and costs stay unassessed.
     unassessed_stat_proposal:
       hp_max: 32
       base_defense: 13
@@ -177,13 +179,86 @@ character_sheet:
       wis: 17
       cha: 13
     portrait_reference: artwork/character-references/therons-mother.png
-  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Theron''s mother, Female, Elf.
-    Age presentation: late 40s apparent. Appearance: Elven female; apparent age late 40s, chronological age
-    unresolved. 5 ft 4 in, 175 lb, softly rounded build. Warm golden-brown skin, oval face, green eyes. Long
-    dark auburn hair with a few silver strands, loosely braided. Clothing and posed props: Comfortable forest-green
-    and cream layers, embroidered cuffs, practical shawl, small herb pouch; no unestablished holy insignia.
-    Match the established face, build, colors and costume in artwork/character-references/therons-mother.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  image_generator_prompt: 'Full-body medieval high fantasy character portrait of Theron''s mother, Female,
+    Elf. Age presentation: late 40s apparent. Appearance: Elven female; apparent age late 40s, chronological
+    age unresolved. 5 ft 4 in, 175 lb, softly rounded build. Warm golden-brown skin, oval face, green
+    eyes. Long dark auburn hair with a few silver strands, loosely braided. Clothing and posed props:
+    Comfortable forest-green and cream layers, embroidered cuffs, practical shawl, small herb pouch; no
+    unestablished holy insignia. Match the established face, build, colors and costume in artwork/character-references/therons-mother.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb,
+            softly rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair
+            with a few silver strands, loosely braided.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/therons-mother.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 64
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 175
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: green eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Long dark auburn hair with a few silver strands
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: 5 ft 4 in, 175 lb, softly rounded build
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Warm golden-brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Comfortable forest-green and cream layers, embroidered cuffs, practical shawl, small
+            herb pouch; no unestablished holy insignia.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/therons-mother.md
+          scope: design-reference
+          visibility: player_known
+      identity:
+        profession:
+          value: Sacred healer
+          evidence: established-played
+          source_refs:
+          - entities/characters/therons-mother.md
+          scope: reference
+          visibility: player_known
 ```

@@ -80,13 +80,14 @@ character_sheet:
   source_refs:
   - entities/characters/elsi.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: 14
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human girl; approximately 4 ft 11 in, small sturdy build. Deep brown skin, dark eyes; tightly
-      curled black hair under patterned kerchief.
+    appearance: Human girl; approximately 4 ft 11 in, small sturdy build. Deep brown skin, dark eyes;
+      tightly curled black hair under patterned kerchief.
     wardrobe_and_props: Ochre tunic, dark skirt or trousers, knitted vest, practical boots.
     character_motivation: Wants to choose which work and interests to pursue.
     practice_and_professional_skills:
@@ -107,11 +108,66 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/elsi.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Elsi, feminine-presenting,
-    humanoid. Version shown at apparent age 14. Appearance: Human girl; approximately 4 ft 11 in, small sturdy
-    build. Deep brown skin, dark eyes; tightly curled black hair under patterned kerchief. Clothing and posed
-    props: Ochre tunic, dark skirt or trousers, knitted vest, practical boots. Match the established face, build,
-    colors and costume in artwork/character-references/elsi.png if supplied as a reference image. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
-    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Version shown at apparent age 14. Appearance: Human girl; approximately 4 ft 11 in, small
+    sturdy build. Deep brown skin, dark eyes; tightly curled black hair under patterned kerchief. Clothing
+    and posed props: Ochre tunic, dark skirt or trousers, knitted vest, practical boots. Match the established
+    face, build, colors and costume in artwork/character-references/elsi.png if supplied as a reference
+    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop,
+    realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
+    spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human girl; approximately 4 ft 11 in, small sturdy build. Deep brown skin, dark eyes;
+            tightly curled black hair under patterned kerchief.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/elsi.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 59
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: tightly curled black hair under patterned kerchief
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: approximately 4 ft 11 in, small sturdy build
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Deep brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Ochre tunic, dark skirt or trousers, knitted vest, practical boots.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/elsi.md
+          scope: design-reference
+          visibility: player_known
 ```

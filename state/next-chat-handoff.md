@@ -11,3 +11,5 @@ Retrieve [checkpoint](checkpoint.json), [chronicle](/changes/chronicles/year862-
 ## Character retrieval
 
 Use the [Living Character System](/entities/mechanics/living-character-system.md) before assigning dialogue, pronouns, professional tasks, artwork or combat. Keep supplied session references and pending designs separate from played assessments. Consult the canonical checkpoint, capability and relationship owners for current state.
+
+[Phase II population evidence](/docs/character-population-enrichment.md) adds played reference details and retains provisional encounter assessments separately from ongoing state.

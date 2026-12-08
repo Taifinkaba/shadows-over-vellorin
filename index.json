@@ -9711,6 +9711,17 @@
         "characters",
         "vlcs"
       ]
+    },
+    {
+      "id": "harlan-wheatmere",
+      "type": "characters",
+      "title": "Harlan Wheatmere",
+      "path": "entities/characters/harlan-wheatmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "vlcs-population-handoff"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

@@ -15,7 +15,7 @@ Named as potential buyer. Knowing involvement in the case remains unresolved.
 
 ```yaml
 character_sheet:
-  age: null
+  age: 44
   level: null
   hp: null
   hp_max: null
@@ -33,9 +33,9 @@ character_sheet:
   id: selric-hayward
   name: Selric Hayward
   aliases: []
-  ancestry: null
-  sex: null
-  role: null
+  ancestry: Human
+  sex: male
+  role: Livestock merchant
   rank: null
   skills: []
   abilities: []
@@ -47,6 +47,7 @@ character_sheet:
   recorded_context: Named as potential buyer. Knowing involvement in the case remains unresolved.
   source_refs:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     appearance: Use established details only; specific features unassessed.
     wardrobe_and_props: Unassessed.
@@ -54,4 +55,37 @@ character_sheet:
       unresolved.
   image_generator_prompt: Provisional medieval fantasy reference for Selric Hayward. Use the established
     record; unspecified visual details remain provisional.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        species:
+          value: Human
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        sex:
+          value: male
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        reference_age:
+          value: 44
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        profession:
+          value: Livestock merchant
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
 ```
