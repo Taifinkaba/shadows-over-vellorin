@@ -73,8 +73,14 @@ try {
   assert.equal((await page.request.get(imagePath+"?review=1")).headers()["content-type"],"image/webp");
   await page.goto(base+"/artwork-review");
   await page.getByLabel("Find artwork").fill("Veyla");
-  await page.getByRole("heading",{name:"Veyla Thornroot",exact:true}).waitFor();
-  assert.equal(await page.locator("#gallery img").evaluate(img=>img.decode().then(()=>img.naturalWidth)),1024);
+  const veylaCard = page.locator("#gallery article").filter({
+    has:page.getByRole("heading",{name:"Veyla Thornroot",exact:true}),
+  });
+  await veylaCard.waitFor();
+  assert.equal(await veylaCard.locator("img").evaluate(img=>img.decode().then(()=>img.naturalWidth)),1024);
+  await assert.doesNotReject(async () => {
+    await page.waitForFunction(() => document.querySelectorAll("#gallery article").length === 1);
+  });
   console.log("People directory desktop, mobile, artwork and disclosure checks passed");
 } finally {
   if (browser) await browser.close();

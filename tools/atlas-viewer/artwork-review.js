@@ -63,7 +63,8 @@ try {
     element.addEventListener("input", render);
   }
   if (rows.some(row => row.status === candidate)) controls.status.value = candidate;
-  controls.query.value = new URLSearchParams(location.search).get("character") || "";
+  const character = new URLSearchParams(location.search).get("character");
+  if (character && !controls.query.value) controls.query.value = character;
   render();
 } catch (error) {
   count.textContent = error.message;

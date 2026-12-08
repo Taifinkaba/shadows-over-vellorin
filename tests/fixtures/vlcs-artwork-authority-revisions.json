@@ -51,7 +51,7 @@
     },
     "tools/atlas-viewer/people-smoke.mjs": {
       "before_sha256": "c9c4dc885093479fb997fc19a2f4f6a4688ec058d31469b288b42dee1bb8c09b",
-      "after_sha256": "05c6091965292178a6ec96410b4d9dac2bef29b5e69e6d34de965d2c4e0ee106"
+      "after_sha256": "9399d489c8f9781a235232e8fb4f2b1507d588ae81cde8e709967bc5fe6c69f6"
     },
     "tools/atlas-viewer/people.css": {
       "before_sha256": "0ced5494961eb75de359b9a9bdaf9f55c3f754d834b2a674c52cf6717c49fbad",
