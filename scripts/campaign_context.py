@@ -55,7 +55,20 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=()):
         require(ident in index and index[ident]["visibility"] != "gm-secret", "unknown or restricted scene owner")
         owner = index[ident]
         owners.append({key: owner[key] for key in ("id", "type", "title", "path")})
-    return dict(scene=scene, actor=actor, capabilities=entries, owners=owners,
+    character_profiles = []
+    if (root / "state/characters/access.json").is_file():
+        if __package__:
+            from .character_context import directory
+        else:
+            from character_context import directory
+        participants = set(participants)
+        relevant = participants | set(entity_ids)
+        if relevant:
+            for row in directory(root)["people"]:
+                if row["id"] in relevant:
+                    character_profiles.append({key: row[key] for key in ("id", "name", "species", "profession", "source_refs")}
+                                              | {"combat": row["sections"]["combat"], "social": row["sections"]["social"]})
+    return dict(scene=scene, actor=actor, capabilities=entries, owners=owners, character_profiles=character_profiles,
                 stats={"true_character": checkpoint["theron"], "equipped_defense": checkpoint["resources"]["equipped_defense"]}
                 if actor in {"duskiel", "venom", "theron-ashvale"} else None,
                 persona_policy=data["venom_policy"] if actor == "venom" else None,

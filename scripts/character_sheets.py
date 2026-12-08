@@ -48,3 +48,14 @@ def validate_sheet(root, path, ident, require, repository_file, load_yaml):
     for field in ("social_profile_ref", "relationship_registry_ref"):
         if field in sheet:
             repository_file(root, sheet[field], f"{ident} {field}")
+
+    if "living_profile" in sheet:
+        if __package__:
+            from .validate_characters import validate_profile
+            from .validate import read_json
+        else:
+            from validate_characters import validate_profile
+            from validate import read_json
+        schema = read_json(root / "state/characters/profile.schema.json")
+        validate_profile(sheet["living_profile"], sheet, ident,
+                         lambda ref: repository_file(root, ref, f"{ident} profile evidence"), schema)

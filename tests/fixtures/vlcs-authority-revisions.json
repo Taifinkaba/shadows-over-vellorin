@@ -1,0 +1,101 @@
+{
+  "source_ref": "changes/chronicles/vellorin-living-character-system.md",
+  "revisions": {
+    ".github/workflows/validate.yml": {
+      "before_sha256": "578bc8cfd1179c5b8177e8db79a8cea0f6511f19cf7093cd8d255355df359cb7",
+      "after_sha256": "9d02d751b83868bea7ec0531fac3a765d2ee1d585236751ec17a2e7c1617c841"
+    },
+    "README.md": {
+      "before_sha256": "a56ce9eb9e4d5702b84cf5530065b17b8fba901b380682f9a3ec7deb91dbc741",
+      "after_sha256": "ddfb02e391a9f9b2ce206c681ac8ed5bf5faa787c059358b52f436ee65c0254a"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "2cc0690d77e5afc8bbdc50e1c0f4ee49c9d40973da6ef7724d0c83e60dd57c69",
+      "after_sha256": "d8772a2dfaaef1df3d8fd71dd288bb80cf6ef88d440ff215b016f19bca14a85c"
+    },
+    "docs/validation.md": {
+      "before_sha256": "210070d8e0ac354fb40bc7ac6c6b652362d40a4c91e2999c0a025c49337da4b6",
+      "after_sha256": "00c9e35cab8b500e0bdc4757af80e4dd0f039ee83705b17d8e82f697919a75c7"
+    },
+    "entities/characters/elira-dawnpetal.md": {
+      "before_sha256": "042259e3e7a031ddc9e12a9e91405468ca3eed69b19c94eb57d88a1cffa9c889",
+      "after_sha256": "baf0b98ac88e457829ac14761aa62420c7d740d7c02239cd4556b0e226fb0115"
+    },
+    "entities/characters/fenn-quickwhistle.md": {
+      "before_sha256": "6f62205d32e23f805d854bcf7f4c3d7d320b361e2a11be4642e8acfebc723b47",
+      "after_sha256": "1a509f1f30a1696840e991d436e859d01062cf68f4df33de6352daaca12af3e8"
+    },
+    "entities/characters/garrun-flintbeard.md": {
+      "before_sha256": "bb3e43f3785360d2e72695af2c5240b8de9850b36d95ae45288a40eddcd80553",
+      "after_sha256": "360ecddb5c21f74c84d9bbab71d935d5ac3d08847eba4e1acf019d65398d2193"
+    },
+    "entities/characters/iselle-moonbrook.md": {
+      "before_sha256": "fc5488715a80ecd36b0ea435ed0b4d3324d2201ef94ca3eb74247f51f2fb49c1",
+      "after_sha256": "3221199f23db3527acee2353c555775c5e3c543f65de6dab4256e4d1fdf25129"
+    },
+    "entities/characters/morga-ironroot.md": {
+      "before_sha256": "81f1d6266de0424d444a6fea1ecdbe86f036c081a182979b6f1b92bcc517ec82",
+      "after_sha256": "a11b751aa33ba0bad9a5af5a4fded77b1f22e8465c7e4b61849a2e98be1e3fc4"
+    },
+    "entities/characters/rhovan-ashfang.md": {
+      "before_sha256": "e0b77713bc76c24909c29d1dda96c5ee94bafaa9c8fbfb39d1841f1ca131bca4",
+      "after_sha256": "e551a0f9b8414361fb958ed51f6683db53cae9d7e6a07e3e87655792c5f7a40b"
+    },
+    "entities/characters/sylvara-emberveil.md": {
+      "before_sha256": "6994bc997ff53603b06a0c106454ef0fa2d304915a127b2163e6fdf347e75c80",
+      "after_sha256": "8178f4074ee2938d51d8d38ca318120f4af265c06f8dda0e2d9a6eb9078c21ec"
+    },
+    "entities/characters/veyla-thornroot.md": {
+      "before_sha256": "c3045f03e874c5e28b423c8577af7ceb125d202b3f2c7fa39731800b14d9eab2",
+      "after_sha256": "02072209797d783e3a7f03ad42f926a5b23527925e28a87b79dd2f942d4a0b4d"
+    },
+    "index.json": {
+      "before_sha256": "851937c66e22b6fee77e333b542e111d29efae1010f8c761f119735a9ca09fc7",
+      "after_sha256": "b1433378db72c129ec94f6a6018ad9dbe53b06ed6fcf7adf0aeb68087e2a2121"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "afd3942f260d5a8c5986c1b0c9fea142dff9030277d697ed1689dd5140c35b49",
+      "after_sha256": "09ab93a63a4777dfec41f88320d3ec1085a4caa5d02b7517af0744b047f60c35"
+    },
+    "scripts/character_sheets.py": {
+      "before_sha256": "42d02e43e65b599a05e9af53edf29b9799cb6ff2f56bb4c3d5ee7d1dbd0de787",
+      "after_sha256": "672f651af4f13eeb677bf615e0feb737f175b9e7903ce5ebb61baba81553d7c3"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "ebd35687071a1214bc3bf942bf16121bc59d9c41a84bef9c945e22dd392975d7",
+      "after_sha256": "4d40bbe299c6ed9fa13d6d8560fba971ffe566dbd959d66d77a13615d419f936"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "e5a09d06baf389836a7070f379a5efaa9267cd16e0f2cf18b8d141145780edeb",
+      "after_sha256": "bd0661f265061207f26500358af2a88e66d5f62f5256c981d63996f94175d9c9"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "c65fb5c5ec7893555a04467b53d50cd5244dc05d2ed30a2bce4ab5336f2f22cd",
+      "after_sha256": "1ac75e710342a0e31fce6f99957dd715f7dde43597726f4800401de4fd8ce83e"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "83bc83c2e66be6d37a030fe81a6845dc0313832e8e08b520d5b46c62ffc47c40",
+      "after_sha256": "08902191c1a38fff00b2bbbf71c748c5e4e9b8d48bb4722bbb826aa36f917de0"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3c09a0be2d05e11e85db9c058cd1ab7d9326e07090ff0140cacc897f79d95309",
+      "after_sha256": "ab4a679b9c7a3ee41c49db2afb79af2ff9f200f473a29ace1cdc90c7f8b1ec4b"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "90f6e34926700228c3379d24d73ba446f052723d08604843e9faf0f8b817e669",
+      "after_sha256": "28171682c65adfc97f3aa037ccf5d72e61e09f8cb156a1feba11e0adbab4196d"
+    },
+    "tools/atlas-viewer/index.html": {
+      "before_sha256": "20552b174d3a868d57228d144055bebde9286f4bec70549d4649e3c5f8bc0a0a",
+      "after_sha256": "45f893c87aefbdefcfbbd8e81fc8b3e73be501ae17ee40398f8d2e0b64a8df27"
+    },
+    "tools/atlas-viewer/package.json": {
+      "before_sha256": "b1a0e29e80100173df04b1b039e12a8b8fb8ab95f6a9e1336aeced620289edf4",
+      "after_sha256": "f33ea5c5b01e81c94f4aca28e9ad32bc3058d966b4ea844c1f8e3659ccc267c4"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "5ee88265c01dd5e6a3dc9a87af1ae09c8abc783cd8ace50643a445fd8eb9f4ca",
+      "after_sha256": "6dc8ab5e0992f5363a43ed69ad8ef9923b46a59180cb86ce6e8becc9ed774992"
+    }
+  }
+}

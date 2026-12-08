@@ -1,3 +1,7 @@
+# Vellorin Living Character System
+
+Adopted the versioned character evidence schema, recovered Crossroads profiles, atlas encyclopedia, artwork index and audit. [Adoption](/changes/chronicles/vellorin-living-character-system.md).
+
 # Year 862 Day 117 · The Mind Behind the Mask
 
 Adopted the played session close, persona, research, party, relationships, properties, inventory and separate account records. [Chronicle](/changes/chronicles/year862-days062-117-mind-behind-the-mask.md).

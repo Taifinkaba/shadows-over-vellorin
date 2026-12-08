@@ -50,9 +50,10 @@ Current equipped DEF 25. Sword 1d8+3, spent 4,400 CP. Earlier equipment remains 
 
 ```yaml
 character_sheet:
-  social_profile_ref: state/relationships/profiles.json
   relationship_registry_ref: state/relationships/registry.json
-  abilities: []
+  abilities:
+  - 'Braced Guard: 6 MP. Absorbs 8 frontal damage over 20 seconds.'
+  - 'Heavy Strike: 8 MP. Adds 1d4 damage.'
   age: 27
   aliases: []
   ancestry: Half-orc
@@ -61,7 +62,8 @@ character_sheet:
   con: 16
   defense: 15
   dex: 11
-  equipment: []
+  equipment:
+  - Longsword 1d8+3
   equipped_defense: 25
   hp: 42
   hp_max: 42
@@ -78,19 +80,201 @@ character_sheet:
   relationships: []
   role: null
   sex: female
-  skills: []
+  skills:
+  - Swordsmanship 3/5
+  - Shield Combat 3/5
+  - Conditioning 4/5
+  - Reinforcement 1/5
+  - Dungeon Exploration 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
+  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vellorin-living-character-system.md
   str: 16
   unspent_attributes: null
   wis: 12
   character_design_profile:
     appearance: Half-orc female, 27. 6'1", 209 lb, broad muscular build.
-    wardrobe_and_props: Use only play-established gear from the character record.
-      Exact clothing unverified.
-    practice_and_professional_skills: See the played character record for observed
-      roles.
-  image_generator_prompt: Future reference for Veyla Thornroot. Half-orc female, 27.
-    6'1", 209 lb, broad muscular build. Use played details only. Keep undocumented
-    physical traits open for approval.
+    wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.
+    practice_and_professional_skills: See the played character record for observed roles.
+  image_generator_prompt: Future reference for Veyla Thornroot. Half-orc female, 27. 6'1", 209 lb, broad
+    muscular build. Use played details only. Keep undocumented physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity: {}
+      appearance:
+        height:
+          value:
+            value: 73
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        weight:
+          value:
+            value: 209
+            unit: lb
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        bust:
+          value:
+            value: 43
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        waist:
+          value:
+            value: 36
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hips:
+          value:
+            value: 42
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        shoulders:
+          value:
+            value: 20
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        inseam:
+          value:
+            value: 34
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hand:
+          value:
+            value: 8.2
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        build:
+          value: Broad, muscular
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        skin:
+          value: Olive
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hair:
+          value: Black braided ponytail
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        eyes:
+          value: Copper
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        tusks:
+          value: Small
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        scars:
+          value: Eyebrow scar
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        voice:
+          value: Alto
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        underbust:
+          value:
+            value: 38
+            unit: in
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+        bra_size:
+          value:
+            label: 38DD
+            convention: null
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+      magic:
+        abilities:
+          value:
+          - id: braced-guard
+            name: Braced Guard
+            resource: personal-mp
+            activation_cost: 6
+            effect: Absorbs 8 frontal damage over 20 seconds.
+            certification: played
+          - id: heavy-strike
+            name: Heavy Strike
+            resource: personal-mp
+            activation_cost: 8
+            effect: Adds 1d4 damage.
+            certification: played
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      skills:
+        mastery:
+          value:
+            swordsmanship: 3
+            shield combat: 3
+            conditioning: 4
+            reinforcement: 1
+            dungeon exploration: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
 ```

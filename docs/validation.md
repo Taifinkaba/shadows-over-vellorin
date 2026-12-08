@@ -369,3 +369,7 @@ Run `python scripts/validate_relationships.py` for schema, public knowledge, fac
 Ledger 17 preserves archived Day 61 postings and reconciles known Days 62–117 transactions against integer copper milestones. The disclosed difference before Day 96 is an unposted comparison. Domestic cash remains a historical report. Legal evidence, NPC funds, noncash goods and the Day 118 receivable remain separate.
 
 Run `python scripts/campaign_context.py venom --topic equipment --participant mavena-voss` and `python scripts/identity_review.py` to inspect targeted context and duplicate-name warnings. Relationship migration verification preserves the initial Day 61 registry and permits later evidence overlays.
+
+## Living character system
+
+Run `python scripts/validate_characters.py`, `python scripts/character_audit.py`, and the atlas browser suite. The stand-alone VLCS validator checks on-disk artwork against the manifest. Core validation checks schema, IDs, source links and access policy in representative historical fixtures, which omit artwork binaries.

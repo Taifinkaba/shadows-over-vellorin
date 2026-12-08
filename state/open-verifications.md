@@ -450,3 +450,10 @@ Historical verification entries above retain their original scope. Additional op
 - Farm material quantities, gift provenance, veterinary and title records, Gentle Bloom COGS and exact current business cash.
 - Intermediate relationship arithmetic and original weights. The closing provisional observations are recorded as assessments, with no invented prior values. Veyla’s honesty boundary does not establish exclusivity.
 - Warden’s historical identity, Gilded Triad origin and related installation, and Lady Vespara’s identity remain unverified. No new commission accepted.
+
+## Character recovery and design
+
+- Recover original progression evidence for Veyla’s companions: Garrun dungeon exploration, Fenn mechanisms, Iselle mana efficiency and Elira dungeon exploration. Latest corroborated ratings remain authoritative.
+- Verify supplied Rhovan, Morga and Sylvara identity, numeric attributes, mastery and tariffs against original scenes. Retain corroborated ranks, maximum pools and equipped DEF. Base weapon damage and natural DEF gaps remain open.
+- Confirm adult garment sizing conventions before comparison. Reported Veyla, Elira and Iselle portrait candidates require actual bytes and approval.
+- Use the [per-owner audit](/state/characters/completeness.json) to distinguish possible source recovery, unavailable detail, and pending character designs.

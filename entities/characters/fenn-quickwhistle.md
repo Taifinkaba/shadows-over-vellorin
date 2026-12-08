@@ -51,9 +51,9 @@ Current equipped DEF 13. Bow 1d6+2, spent 3,500 CP. Earlier equipment remains in
 
 ```yaml
 character_sheet:
-  social_profile_ref: state/relationships/profiles.json
   relationship_registry_ref: state/relationships/registry.json
-  abilities: []
+  abilities:
+  - 'Quiet Footfall: 5 MP. 30 seconds.'
   age: 24
   aliases: []
   ancestry: Goblin
@@ -62,7 +62,8 @@ character_sheet:
   con: 10
   defense: 8
   dex: 17
-  equipment: []
+  equipment:
+  - Shortbow 1d6+2
   equipped_defense: 13
   hp: 22
   hp_max: 22
@@ -79,20 +80,187 @@ character_sheet:
   relationships: []
   role: null
   sex: male
-  skills: []
+  skills:
+  - Stealth 3/5
+  - Traps 3/5
+  - Mechanisms 2/5
+  - Archery 2/5
+  - Tracking 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
+  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vellorin-living-character-system.md
   str: 7
   unspent_attributes: null
   wis: 13
   character_design_profile:
-    appearance: Goblin male, 24. 3'8", 64 lb, wiry. Chest/waist/hips 27/24/27. Shoulders
-      11, inseam 19, hand 4.9.
-    wardrobe_and_props: Use only play-established gear from the character record.
-      Exact clothing unverified.
-    practice_and_professional_skills: See the played character record for observed
-      roles.
-  image_generator_prompt: Future reference for Fenn Quickwhistle. Goblin male, 24.
-    3'8", 64 lb, wiry. Chest/waist/hips 27/24/27. Shoulders 11, inseam 19, hand 4.9.
-    Use played details only. Keep undocumented physical traits open for approval.
+    appearance: Goblin male, 24. 3'8", 64 lb, wiry. Chest/waist/hips 27/24/27. Shoulders 11, inseam 19,
+      hand 4.9.
+    wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.
+    practice_and_professional_skills: See the played character record for observed roles.
+  image_generator_prompt: Future reference for Fenn Quickwhistle. Goblin male, 24. 3'8", 64 lb, wiry.
+    Chest/waist/hips 27/24/27. Shoulders 11, inseam 19, hand 4.9. Use played details only. Keep undocumented
+    physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        pronouns:
+          value: he/him
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        height:
+          value:
+            value: 44
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        weight:
+          value:
+            value: 64
+            unit: lb
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        chest:
+          value:
+            value: 27
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        shoulders:
+          value:
+            value: 11
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        waist:
+          value:
+            value: 24
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hips:
+          value:
+            value: 27
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        inseam:
+          value:
+            value: 19
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hand:
+          value:
+            value: 4.9
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        build:
+          value: Wiry
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        skin:
+          value: Moss-green
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hair:
+          value: Messy brown
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        eyes:
+          value: Yellow
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        distinctive_features:
+          value: Chipped tooth
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        voice:
+          value: Tenor
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      magic:
+        abilities:
+          value:
+          - id: quiet-footfall
+            name: Quiet Footfall
+            resource: personal-mp
+            activation_cost: 5
+            effect: 30 seconds.
+            certification: played
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      skills:
+        mastery:
+          value:
+            stealth: 3
+            traps: 3
+            mechanisms: 2
+            archery: 2
+            tracking: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        unverified_progression:
+          value:
+            mechanisms: 3
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: reference
+          visibility: player_known
 ```

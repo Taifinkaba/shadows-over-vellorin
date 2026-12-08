@@ -1,0 +1,910 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "character-references-bren",
+      "entity_id": "bren",
+      "file": "artwork/character-references/bren.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Bren, masculine-presenting, humanoid. Age presentation: 42. Appearance: Human male, 43; 5 ft 9 in, 195 lb. Broad, sturdy build, thick forearms and a modest belly. Weathered ruddy skin; square face, slightly crooked nose, hazel eyes. Short chestnut hair graying at temples; close uneven beard. Callused hands and small working scars. Clothing and posed props: Faded brown wool shirt, rolled sleeves, patched trousers, heavy boots, worn leather tool belt; measuring cord and carpenter's square. Match the established face, build, colors and costume in artwork/character-references/bren.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and props: Ironhorn kit: black ram mask, charcoal work armor, reinforced bronze gauntlets, engineering cloak and insulated tools. Preserve the established face and physique.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/bren.md"
+      ],
+      "public": true,
+      "subjects": [
+        "bren"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-elias-renn",
+      "entity_id": "elias-renn",
+      "file": "artwork/character-references/elias-renn.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Elias Renn, Male, Human. Version shown at apparent age 29. Appearance: Human male, 29; 5 ft 11 in, 165 lb. Lean, narrow shoulders, long fingers. Warm brown skin, long face, dark brown eyes; wavy black hair falling over forehead. Clean-shaven. Clothing and posed props: Carefully mended charcoal tunic, plain trousers, secondhand blue-gray cloak. Ink-stained fingers and battered notebook. Match the established face, build, colors and costume in artwork/character-references/elias-renn.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/elias-renn.md"
+      ],
+      "public": true,
+      "subjects": [
+        "elias-renn"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon.",
+      "reference_age": 29
+    },
+    {
+      "id": "character-references-mira-thorne",
+      "entity_id": "mira-thorne",
+      "file": "artwork/character-references/mira-thorne.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Mira Thorne, feminine-presenting, humanoid. Age presentation: 12 apparent design reference. Appearance: Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown skin, round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids. Clothing and posed props: Moss-green wool dress over leggings, sturdy ankle boots; small satchel with oversized wooden fastening. Match the established face, build, colors and costume in artwork/character-references/mira-thorne.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/mira-thorne.md"
+      ],
+      "public": true,
+      "subjects": [
+        "mira-thorne"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-maera",
+      "entity_id": "maera",
+      "file": "artwork/character-references/maera.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Maera, feminine-presenting, humanoid. Age presentation: 42. Appearance: Human female, 38; 5 ft 6 in, 165 lb. Solid, comfortably rounded build. Olive-brown skin, oval face, gray-green eyes. Dark brown hair in low braided bun, silver strands at temples. Clothing and posed props: Russet dress, cream sleeves, practical apron; dark shawl with plain bronze pin. Match the established face, build, colors and costume in artwork/character-references/maera.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/maera.md"
+      ],
+      "public": true,
+      "subjects": [
+        "maera"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-master-beren",
+      "entity_id": "master-beren",
+      "file": "artwork/character-references/master-beren.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Master Beren, masculine-presenting, humanoid. Age presentation: 59. Appearance: Human male, 61; 5 ft 8 in, 155 lb. Spare build, slightly stooped shoulders. Light brown skin, deep-set blue-gray eyes, prominent brows. Receding silver hair, high forehead; neatly trimmed white beard. Clothing and posed props: Faded navy scholar's robe over practical layers, patched elbows, sturdy shoes; chalk and notes pouch. Match the established face, build, colors and costume in artwork/character-references/master-beren.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/master-beren.md"
+      ],
+      "public": true,
+      "subjects": [
+        "master-beren"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-mira-lodge-helper",
+      "entity_id": "mira-lodge-helper",
+      "file": "artwork/character-references/mira-lodge-helper.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Mira — lodge helper, feminine-presenting, humanoid. Version shown at apparent age 15. Appearance: Human girl; approximately 5 ft 2 in, slight build. Freckled fair skin, gray-blue eyes; straight auburn hair securely braided back. Clothing and posed props: Simple blue dress or work tunic, leggings, clean apron, practical shoes. Match the established face, build, colors and costume in artwork/character-references/mira-lodge-helper.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/mira-lodge-helper.md"
+      ],
+      "public": true,
+      "subjects": [
+        "mira-lodge-helper"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon.",
+      "reference_age": 15
+    },
+    {
+      "id": "character-references-joren",
+      "entity_id": "joren",
+      "file": "artwork/character-references/joren.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Joren, masculine-presenting, humanoid. Version shown at apparent age 16. Appearance: Human boy; approximately 5 ft 9 in, lanky adolescent build, long limbs. Tan skin, brown eyes, unruly sandy-brown hair; open expressive face. Clothing and posed props: Loose oatmeal shirt, patched green vest, brown trousers; boots nearly outgrown. Match the established face, build, colors and costume in artwork/character-references/joren.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/joren.md"
+      ],
+      "public": true,
+      "subjects": [
+        "joren"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon.",
+      "reference_age": 16
+    },
+    {
+      "id": "character-references-elsi",
+      "entity_id": "elsi",
+      "file": "artwork/character-references/elsi.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Elsi, feminine-presenting, humanoid. Version shown at apparent age 14. Appearance: Human girl; approximately 4 ft 11 in, small sturdy build. Deep brown skin, dark eyes; tightly curled black hair under patterned kerchief. Clothing and posed props: Ochre tunic, dark skirt or trousers, knitted vest, practical boots. Match the established face, build, colors and costume in artwork/character-references/elsi.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/elsi.md"
+      ],
+      "public": true,
+      "subjects": [
+        "elsi"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon.",
+      "reference_age": 14
+    },
+    {
+      "id": "character-references-dalmor",
+      "entity_id": "dalmor",
+      "file": "artwork/character-references/dalmor.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Dalmor, masculine-presenting, humanoid. Age presentation: 43. Appearance: Human male, 48; 6 ft 0 in, 185 lb. Lean weathered build, strong shoulders. Sallow olive skin, angular face, dark hazel eyes; thinning black hair streaked gray, short rough beard. Clothing and posed props: Plain travel-worn brown layers, weatherproof cloak; no unverified affiliation insignia. Match the established face, build, colors and costume in artwork/character-references/dalmor.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/dalmor.md"
+      ],
+      "public": true,
+      "subjects": [
+        "dalmor"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-halvek",
+      "entity_id": "halvek",
+      "file": "artwork/character-references/halvek.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Halvek, masculine-presenting, humanoid. Age presentation: 112 apparent design reference. Appearance: Dwarf male, reference-design age 112; 4 ft 7 in, 190 lb. Broad dense build, powerful hands. Copper-brown skin, dark amber eyes, heavy brows. Iron-gray hair tied back; thick beard in two short working braids. Clothing and posed props: Soot-darkened linen, heavy leather apron, reinforced boots, simple copper beard clasps; fine chisels and magnifying lens. Match the established face, build, colors and costume in artwork/character-references/halvek.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/halvek.md"
+      ],
+      "public": true,
+      "subjects": [
+        "halvek"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-edran-vell",
+      "entity_id": "edran-vell",
+      "file": "artwork/character-references/edran-vell.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Brother Edran Vell, masculine-presenting, humanoid. Age presentation: 40. Appearance: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow face, medium brown skin, gray eyes. Short graying brown hair, clean-shaven. Clothing and posed props: Plain travel-worn gray robe, simple shoes; no invented religious emblem or order insignia. Match the established face, build, colors and costume in artwork/character-references/edran-vell.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/edran-vell.md"
+      ],
+      "public": true,
+      "subjects": [
+        "edran-vell"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-sera-dovain",
+      "entity_id": "sera-dovain",
+      "file": "artwork/character-references/sera-dovain.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Sera Dovain, feminine-presenting, humanoid. Age presentation: 37. Appearance: Human female, 34; 5 ft 7 in, 145 lb. Wiry build, warm olive skin, high cheekbones, dark green eyes. Straight black hair just below jaw. Clothing and posed props: Plain slate-blue tunic, brown trousers, worn dark cloak; practical rather than ornamental. Match the established face, build, colors and costume in artwork/character-references/sera-dovain.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/sera-dovain.md"
+      ],
+      "public": true,
+      "subjects": [
+        "sera-dovain"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-corvin-hale",
+      "entity_id": "corvin-hale",
+      "file": "artwork/character-references/corvin-hale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Corvin Hale, masculine-presenting, humanoid. Age presentation: 32. Appearance: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders, fair skin, square jaw, pale brown eyes. Short dark blond hair; close beard with early gray chin patch. Clothing and posed props: Plain brown wool coat, dark trousers, serviceable boots; no unverified insignia. Match the established face, build, colors and costume in artwork/character-references/corvin-hale.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/corvin-hale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "corvin-hale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-corven",
+      "entity_id": "corven",
+      "file": "artwork/character-references/corven.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Corven, masculine-presenting, humanoid. Age presentation: 39. Appearance: Human male, 50; 5 ft 11 in, 170 lb. Thin upright build, cool beige skin, narrow face, deep-set brown eyes. Dark hair graying above ears; clean-shaven. Clothing and posed props: Restrained charcoal clothing, high-collared wool coat, worn gloves; no confirmed faction emblem. Match the established face, build, colors and costume in artwork/character-references/corven.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/corven.md"
+      ],
+      "public": true,
+      "subjects": [
+        "corven"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-corven-north-return-house",
+      "entity_id": "corven-north-return-house",
+      "file": "artwork/character-references/corven-north-return-house.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Corven — North Return House supervisor, masculine-presenting, humanoid. Age presentation: 44. Appearance: Human male, 44; 5 ft 8 in, 185 lb. Soft sedentary build, ruddy fair skin, round face, small gray eyes. Thinning light brown hair, short mustache. Clothing and posed props: Brown clerk's coat, ink-marked cuffs, narrow belt, modest key ring. Match the established face, build, colors and costume in artwork/character-references/corven-north-return-house.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/corven-north-return-house.md"
+      ],
+      "public": true,
+      "subjects": [
+        "corven-north-return-house"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-perrin",
+      "entity_id": "perrin",
+      "file": "artwork/character-references/perrin.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Perrin, masculine-presenting, humanoid. Age presentation: 33. Appearance: Human male, 32; 5 ft 10 in, 180 lb. Compact sturdy build, medium tan skin, brown eyes, broken-looking nose. Cropped dark brown hair, short stubble. Clothing and posed props: Worn padded jack, plain wool layers, scuffed boots. Historical guard depiction may include simple spear and belt knife. Match the established face, build, colors and costume in artwork/character-references/perrin.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/perrin.md"
+      ],
+      "public": true,
+      "subjects": [
+        "perrin"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-dask",
+      "entity_id": "dask",
+      "file": "artwork/character-references/dask.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Dask, masculine-presenting, humanoid. Age presentation: 34. Appearance: Human male, 25; 6 ft 2 in, 175 lb. Tall lean build, slightly rounded shoulders. Dark brown skin, dark eyes; short tightly curled black hair, clean-shaven. Clothing and posed props: Faded green tunic, ill-fitting padded vest, patched trousers, practical boots. Match the established face, build, colors and costume in artwork/character-references/dask.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/dask.md"
+      ],
+      "public": true,
+      "subjects": [
+        "dask"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-sella",
+      "entity_id": "sella",
+      "file": "artwork/character-references/sella.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Sella, feminine-presenting, humanoid. Age presentation: 32. Appearance: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown skin, heart-shaped face, dark brown eyes. Black hair in tidy braided crown. Clothing and posed props: Muted plum dress, cream sleeves, practical waist pouch; ink-stained fingertips. Match the established face, build, colors and costume in artwork/character-references/sella.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/sella.md"
+      ],
+      "public": true,
+      "subjects": [
+        "sella"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-orenic",
+      "entity_id": "orenic",
+      "file": "artwork/character-references/orenic.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Orenic, masculine-presenting, humanoid. Age presentation: 31. Appearance: Human male, 37; 5 ft 7 in, 170 lb. Stocky, strong-legged build, weathered bronze skin, hazel eyes. Thick brown hair under wool cap, short beard, broad hands. Clothing and posed props: Rough flax shirt, patched vest, sturdy trousers, muddy boots; grooming brush in belt. Match the established face, build, colors and costume in artwork/character-references/orenic.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/orenic.md"
+      ],
+      "public": true,
+      "subjects": [
+        "orenic"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-hessa-vale",
+      "entity_id": "hessa-vale",
+      "file": "artwork/character-references/hessa-vale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Hessa Vale, feminine-presenting, humanoid. Age presentation: 33. Appearance: Human female, 41; 5 ft 8 in, 160 lb. Strong lean build, golden-brown skin, angular features, gray-green eyes. Dark brown short braid with silver near forehead. Clothing and posed props: Weatherproof work coat, rolled cuffs, leather gloves, compact repair satchel. Match the established face, build, colors and costume in artwork/character-references/hessa-vale.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/hessa-vale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "hessa-vale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-orven-pell",
+      "entity_id": "orven-pell",
+      "file": "artwork/character-references/orven-pell.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Orven Pell, masculine-presenting, humanoid. Age presentation: 45. Appearance: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale freckled skin, blue eyes, prominent ears, long fingers. Sparse sandy-gray hair, clean-shaven. Clothing and posed props: Faded olive robe, brown sleeveless overcoat; small reading lens on cord. Match the established face, build, colors and costume in artwork/character-references/orven-pell.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/orven-pell.md"
+      ],
+      "public": true,
+      "subjects": [
+        "orven-pell"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-vennick",
+      "entity_id": "vennick",
+      "file": "artwork/character-references/vennick.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Vennick, masculine-presenting, humanoid. Age presentation: 37. Appearance: Human male, 36; 5 ft 9 in, 155 lb. Slender build, light olive skin, narrow nose, gray-brown eyes. Neatly side-parted straight dark hair; clean-shaven. Clothing and posed props: Unremarkable dark green clerk's tunic, brown coat, document wallet. Match the established face, build, colors and costume in artwork/character-references/vennick.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/vennick.md"
+      ],
+      "public": true,
+      "subjects": [
+        "vennick"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-osric",
+      "entity_id": "osric",
+      "file": "artwork/character-references/osric.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Osric, masculine-presenting, humanoid. Age presentation: 38. Appearance: Human male, 47; 5 ft 8 in, 190 lb. Thickset, muscular forearms, tawny skin, deep-set amber eyes. Coarse graying black hair, heavy mustache. Clothing and posed props: Dark work tunic, reinforced apron, fingerless work gloves, small fitting tools. Match the established face, build, colors and costume in artwork/character-references/osric.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/osric.md"
+      ],
+      "public": true,
+      "subjects": [
+        "osric"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-halden-marr",
+      "entity_id": "halden-marr",
+      "file": "artwork/character-references/halden-marr.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Halden Marr, masculine-presenting, humanoid. Age presentation: 39. Appearance: Human male, 45; 5 ft 10 in, approximately 150 lb in recovery reference. Naturally lean frame, drawn features, medium brown skin, tired dark hazel eyes. Uneven dark brown hair with gray strands, short beard. Clothing and posed props: Clean loose linen shirt, soft trousers, warm brown robe or blanket. No restraints. Match the established face, build, colors and costume in artwork/character-references/halden-marr.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/halden-marr.md"
+      ],
+      "public": true,
+      "subjects": [
+        "halden-marr"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-serrik-vale",
+      "entity_id": "serrik-vale",
+      "file": "artwork/character-references/serrik-vale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Serrik Vale, masculine-presenting, humanoid. Age presentation: 43. Appearance: Human male, 40; 5 ft 11 in, 180 lb. Average build with slight middle-aged softness. Warm beige skin, brown eyes, broad nose. Dark chestnut hair graying at temples, neatly trimmed beard. Clothing and posed props: Well-maintained brown wool coat, muted burgundy tunic, leather document case, practical boots. Match the established face, build, colors and costume in artwork/character-references/serrik-vale.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/serrik-vale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "serrik-vale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "character-references-therons-mother",
+      "entity_id": "therons-mother",
+      "file": "artwork/character-references/therons-mother.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body medieval high fantasy character portrait of Theron's mother, Female, Elf. Age presentation: late 40s apparent. Appearance: Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb, softly rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair with a few silver strands, loosely braided. Clothing and posed props: Comfortable forest-green and cream layers, embroidered cuffs, practical shawl, small herb pouch; no unestablished holy insignia. Match the established face, build, colors and costume in artwork/character-references/therons-mother.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/character-references/manifest.json",
+        "entities/characters/therons-mother.md"
+      ],
+      "public": true,
+      "subjects": [
+        "therons-mother"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "characters-aric-ashvale",
+      "entity_id": "aric-ashvale",
+      "file": "artwork/characters/aric-ashvale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Aric Ashvale, masculine-presenting, humanoid. Age presentation: 53. Appearance: broad shoulders, graying temples and a weathered expression. Clothing and posed props: deep-green traveling coat with a plain sword belt. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/characters/README.md",
+        "entities/characters/aric-ashvale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "aric-ashvale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "characters-caelan-ashvale",
+      "entity_id": "caelan-ashvale",
+      "file": "artwork/characters/caelan-ashvale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Caelan Ashvale, masculine-presenting, humanoid. Age presentation: 48. Appearance: tired eyes, swept-back hair and a guarded but gentle expression. Clothing and posed props: soft russet layers and a plain shawl. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/characters/README.md",
+        "entities/characters/caelan-ashvale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "caelan-ashvale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "characters-lyanna-ashvale",
+      "entity_id": "lyanna-ashvale",
+      "file": "artwork/characters/lyanna-ashvale.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Lyanna Ashvale, feminine-presenting, humanoid. Age presentation: 25. Appearance: poised swordswoman with an independent gaze and careful stance. Clothing and posed props: practical fine travel layers and Dawnbreaker’s Promise. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and props: Ashwing phoenix kit: blackened silver, dark crimson feathers, restrained ember detail, practical fitted armor and Dawnbreaker’s Promise II. Preserve the established face and physique.",
+      "source_refs": [
+        "artwork/characters/README.md",
+        "entities/characters/lyanna-ashvale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "lyanna-ashvale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "characters-therons-mother",
+      "entity_id": "therons-mother",
+      "file": "artwork/characters/therons-mother.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Theron's mother, Female, Elf. Age presentation: late 40s apparent. Appearance: Elven female; apparent age late 40s, chronological age unresolved. 5 ft 4 in, 175 lb, softly rounded build. Warm golden-brown skin, oval face, green eyes. Long dark auburn hair with a few silver strands, loosely braided. Clothing and posed props: Comfortable forest-green and cream layers, embroidered cuffs, practical shawl, small herb pouch; no unestablished holy insignia. Match the established face, build, colors and costume in artwork/character-references/therons-mother.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/characters/README.md",
+        "entities/characters/therons-mother.md"
+      ],
+      "public": true,
+      "subjects": [
+        "therons-mother"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "characters-tomas-and-hounds",
+      "entity_id": "tomas",
+      "file": "artwork/characters/tomas-and-hounds.png",
+      "type": "group",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Tomas, masculine-presenting, humanoid. Age presentation: 47. Appearance: round-faced adult with careful eyes and practical bearing. Clothing and posed props: weathered green steward’s coat and a bound ledger. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.",
+      "source_refs": [
+        "artwork/characters/README.md",
+        "entities/characters/tomas.md"
+      ],
+      "public": true,
+      "subjects": [
+        "tomas",
+        "hounds-tomas"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-shade",
+      "entity_id": "shade",
+      "file": "artwork/companions/shade.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Shade. Use the documented individual form and era from entities/creatures/shade.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/shade.md"
+      ],
+      "public": true,
+      "subjects": [
+        "shade"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-ember",
+      "entity_id": "ember",
+      "file": "artwork/companions/ember.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Ember. Use the documented individual form and era from entities/creatures/ember.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/ember.md"
+      ],
+      "public": true,
+      "subjects": [
+        "ember"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-alpha",
+      "entity_id": "alpha",
+      "file": "artwork/companions/alpha.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Alpha. Use the documented individual form and era from entities/creatures/alpha.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/alpha.md"
+      ],
+      "public": true,
+      "subjects": [
+        "alpha"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-aurelion",
+      "entity_id": "aurelion",
+      "file": "artwork/companions/aurelion.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Aurelion. Use the documented individual form and era from entities/creatures/aurelion.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/aurelion.md"
+      ],
+      "public": true,
+      "subjects": [
+        "aurelion"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-bracken",
+      "entity_id": "bracken",
+      "file": "artwork/companions/bracken.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Bracken. Use the documented individual form and era from entities/creatures/bracken.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/bracken.md"
+      ],
+      "public": true,
+      "subjects": [
+        "bracken"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "companions-morrow",
+      "entity_id": "morrow",
+      "file": "artwork/companions/morrow.png",
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Morrow. Use the documented individual form and era from entities/creatures/morrow.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/companions/README.md",
+        "entities/creatures/morrow.md"
+      ],
+      "public": true,
+      "subjects": [
+        "morrow"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "player-cards-garrick-vale",
+      "entity_id": "garrick-vale",
+      "file": "artwork/player-cards/garrick-vale.png",
+      "type": "character-card",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Garrick Vale, masculine-presenting, humanoid. Age presentation: 37. Appearance: solid build, square jaw and calm, watchful eyes. Clothing and posed props: functional travel armor and field belt. Match the established face, build, colors and costume in artwork/player-cards/garrick-vale.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and props: Blackhart stag kit: heavy black armor, stag mask, bronze and forest-green runes, Ironwood Oathblade and shield. Preserve the established face and physique.",
+      "source_refs": [
+        "artwork/player-cards/README.md",
+        "entities/characters/garrick-vale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "garrick-vale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "player-cards-nyx-thorne",
+      "entity_id": "nyx-thorne",
+      "file": "artwork/player-cards/nyx-thorne.png",
+      "type": "character-card",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Nyx Thorne, feminine-presenting, humanoid. Age presentation: 30. Appearance: lithe scout with a sharp gaze and weather-ready posture. Clothing and posed props: layered travel leathers and trail clothing. Match the established face, build, colors and costume in artwork/player-cards/nyx-thorne.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and props: Nightowl kit: lightweight charcoal armor, owl mask, dark silver feather patterns, restrained violet accents and a Hollowmoon Longbow. Preserve the established face and physique.",
+      "source_refs": [
+        "artwork/player-cards/README.md",
+        "entities/characters/nyx-thorne.md"
+      ],
+      "public": true,
+      "subjects": [
+        "nyx-thorne"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "player-cards-lyra-moonvale",
+      "entity_id": "lyra-moonvale",
+      "file": "artwork/player-cards/lyra-moonvale.png",
+      "type": "character-card",
+      "form": "individual",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Full-body medieval high fantasy character portrait of Lyra Moonvale, feminine-presenting, humanoid. Age presentation: 33. Appearance: calm, attentive healer with practical expedition posture. Clothing and posed props: healer’s traveling layers and organized field supplies. Match the established face, build, colors and costume in artwork/player-cards/lyra-moonvale.png if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and props: Moonmoth kit: midnight robes, dark-violet fabric, silver moth-wing embroidery and Astral Conduit II. Preserve the established face and physique.",
+      "source_refs": [
+        "artwork/player-cards/README.md",
+        "entities/characters/lyra-moonvale.md"
+      ],
+      "public": true,
+      "subjects": [
+        "lyra-moonvale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "player-cards-theron-ashvale",
+      "entity_id": "theron-ashvale",
+      "file": "artwork/player-cards/theron-ashvale.png",
+      "type": "character-card",
+      "form": "historical-blackscale",
+      "era": null,
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Use the approved Theron Ashvale / Blackscale player-card face in artwork/player-cards/theron-ashvale.png, height and distinctive heavyset build, 5 ft 5 in and about 400 lb. Depict the Blackscale Sovereign Regalia Mark II with functional black dragon-scale plates, blackened silver, dark crimson lining, frost-blue runes and hood. Full body, optional established black dragon mask, Sovereign Nexus XII and paired Runeblades. No automatic draconic transformation.",
+      "source_refs": [
+        "artwork/player-cards/README.md",
+        "entities/characters/theron-ashvale.md"
+      ],
+      "public": false,
+      "subjects": [
+        "theron-ashvale"
+      ],
+      "notes": "Artistic interpretation stays separate from character canon."
+    },
+    {
+      "id": "dragons-vaeltharion",
+      "entity_id": "vaeltharion",
+      "file": "artwork/dragons/vaeltharion.png",
+      "type": "portrait",
+      "form": "true-dragon",
+      "era": "Chained Hollow Veil era",
+      "design_revision": 1,
+      "approval": "existing-gallery",
+      "prompt": "Medieval high-fantasy reference of Vaeltharion. Use the documented individual form and era from entities/creatures/vaeltharion.md. Use the existing illustration for pose and silhouette. Leave unrecorded anatomy, markings and attire provisional.",
+      "source_refs": [
+        "artwork/dragons/README.md",
+        "entities/creatures/vaeltharion.md"
+      ],
+      "public": true,
+      "subjects": [
+        "vaeltharion"
+      ],
+      "notes": "Historical attached chains. Current canon records their removal and seven retained protective anchors."
+    },
+    {
+      "id": "pending-veyla-thornroot",
+      "entity_id": "veyla-thornroot",
+      "file": null,
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": null,
+      "approval": "pending-bytes-and-review",
+      "prompt": null,
+      "public": false,
+      "subjects": [
+        "veyla-thornroot"
+      ],
+      "source_refs": [
+        "changes/chronicles/vellorin-living-character-system.md"
+      ],
+      "reserved_destination": "artwork/character-references/veyla-thornroot.png",
+      "notes": "Reported candidate. No uploaded bytes or approved publication."
+    },
+    {
+      "id": "pending-elira-dawnpetal",
+      "entity_id": "elira-dawnpetal",
+      "file": null,
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": null,
+      "approval": "pending-bytes-and-review",
+      "prompt": null,
+      "public": false,
+      "subjects": [
+        "elira-dawnpetal"
+      ],
+      "source_refs": [
+        "changes/chronicles/vellorin-living-character-system.md"
+      ],
+      "reserved_destination": "artwork/character-references/elira-dawnpetal.png",
+      "notes": "Reported candidate. No uploaded bytes or approved publication."
+    },
+    {
+      "id": "pending-iselle-moonbrook",
+      "entity_id": "iselle-moonbrook",
+      "file": null,
+      "type": "portrait",
+      "form": "individual",
+      "era": null,
+      "design_revision": null,
+      "approval": "pending-bytes-and-review",
+      "prompt": null,
+      "public": false,
+      "subjects": [
+        "iselle-moonbrook"
+      ],
+      "source_refs": [
+        "changes/chronicles/vellorin-living-character-system.md"
+      ],
+      "reserved_destination": "artwork/character-references/iselle-moonbrook.png",
+      "notes": "Reported candidate. No uploaded bytes or approved publication."
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "people": {
+    "aeloryn": {},
+    "aevythera": {
+      "species": "Dragon"
+    },
+    "alpha": {},
+    "aric-ashvale": {
+      "relationship_categories": [
+        "family"
+      ]
+    },
+    "aurelion": {},
+    "aurelith": {
+      "species": "Dragon",
+      "history": [
+        "Humanoid design references have separate approval and discovery status."
+      ]
+    },
+    "barrow": {},
+    "borren-thornroot": {
+      "locations": [
+        "Thornroot Family Farm",
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "bracken": {},
+    "bren": {},
+    "brond-ashfinger": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "caelan-ashvale": {
+      "relationship_categories": [
+        "family"
+      ]
+    },
+    "corven": {},
+    "corven-north-return-house": {},
+    "corvin-hale": {},
+    "dagna-hearthbell": {},
+    "dalmor": {},
+    "dask": {},
+    "edran-vell": {},
+    "elias-renn": {},
+    "elira-dawnpetal": {
+      "combat": true,
+      "social": true,
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Healer and mobile dispensary owner",
+      "economics": [
+        "Exclusive owner of The Gentle Bloom. Personal cash unverified."
+      ]
+    },
+    "elsi": {},
+    "ember": {},
+    "fenn-quickwhistle": {
+      "combat": true,
+      "social": true,
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Locksmith and joint inventor"
+    },
+    "garrick-vale": {},
+    "garrun-flintbeard": {
+      "combat": true,
+      "social": true,
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Independent expedition captain",
+      "history": [
+        "Independent captain of the Crossroads Company."
+      ]
+    },
+    "grask-ironjaw": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "gribble-coppertooth": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "halden-marr": {},
+    "halvek": {},
+    "hessa-vale": {},
+    "ilyssara": {
+      "species": "Dragon"
+    },
+    "iselle-moonbrook": {
+      "combat": true,
+      "social": true,
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Hydromancer",
+      "history": [
+        "Restoration research is an ambition. Certified functional healing unestablished."
+      ]
+    },
+    "joren": {},
+    "kaedric-voss": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "krag-ironrein": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "lady-vespara": {
+      "profession": "Masked patron",
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne",
+      "history": [
+        "Public patron name. Underlying identity unverified."
+      ]
+    },
+    "lyanna-ashvale": {
+      "relationship_categories": [
+        "family"
+      ]
+    },
+    "lyra-moonvale": {},
+    "maera": {},
+    "maeryn-sol": {
+      "profession": "Advanced combat instructor"
+    },
+    "marella-thornroot": {
+      "locations": [
+        "Thornroot Family Farm",
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "master-beren": {},
+    "mavena-voss": {
+      "profession": "Information broker",
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "mira-lodge-helper": {},
+    "mira-thorne": {
+      "profession": "Day student"
+    },
+    "morga-ironroot": {
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Formation defender"
+    },
+    "morrow": {},
+    "nyssara-duskveil": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "nyx-thorne": {},
+    "odran-mossback": {
+      "profession": "Logistics and defensive specialist",
+      "history": [
+        "Temporary Hollow Iron Mines agreement concluded."
+      ]
+    },
+    "orenic": {},
+    "orven-pell": {},
+    "osric": {},
+    "perrin": {},
+    "pip-brassfinger": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "rhovan-ashfang": {
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Archer and tracker"
+    },
+    "sarethi-vex": {
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "sella": {},
+    "sera-dovain": {},
+    "serrik-vale": {},
+    "shade": {},
+    "sylvara-emberveil": {
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Pyromancer"
+    },
+    "tazari-moonstep": {
+      "profession": "Mobile combat specialist",
+      "history": [
+        "Temporary Hollow Iron Mines agreement concluded."
+      ]
+    },
+    "tharosyn": {
+      "species": "Dragon",
+      "history": [
+        "Humanoid design references have separate approval and discovery status."
+      ]
+    },
+    "therons-mother": {
+      "relationship_categories": [
+        "family"
+      ]
+    },
+    "tinkara-brasswick": {
+      "profession": "Manufacturer"
+    },
+    "tomas": {},
+    "torran-thornroot": {
+      "locations": [
+        "Thornroot Family Farm",
+        "Greenhollow"
+      ],
+      "region": "Greenhollow"
+    },
+    "vaeltharion": {
+      "species": "Dragon",
+      "history": [
+        "Humanoid design references have separate approval and discovery status."
+      ]
+    },
+    "varric-dorne": {
+      "profession": "Freight proprietor"
+    },
+    "velithra-nox": {
+      "profession": "Research merchant",
+      "locations": [
+        "Hollow Exchange",
+        "Caelthorne"
+      ],
+      "region": "Caelthorne"
+    },
+    "vennick": {},
+    "veyla-thornroot": {
+      "combat": true,
+      "social": true,
+      "relationship_categories": [
+        "adventuring"
+      ],
+      "profession": "Expedition sword and shield fighter"
+    }
+  },
+  "kinds": {
+    "dragon": [
+      "vaeltharion",
+      "aurelith",
+      "tharosyn",
+      "ilyssara",
+      "aevythera",
+      "aethren",
+      "vharos",
+      "rhavoryx",
+      "sylmerath",
+      "veyrathion",
+      "iskalyth",
+      "ignivar",
+      "somnerys",
+      "eryndra",
+      "nerathys",
+      "caerunth",
+      "thundrakar",
+      "terragorn",
+      "vaeloria",
+      "nocthyr",
+      "vaelastrion",
+      "elarathys",
+      "nihilvar",
+      "arcanthys",
+      "elyndraveth",
+      "astraea",
+      "glaciera",
+      "vaelkorath",
+      "aelithyra",
+      "seyrath",
+      "vaelzoryn"
+    ],
+    "construct": [
+      "guardian-construct",
+      "reflection-construct",
+      "broken-spire-warden",
+      "ferric-stonewarden",
+      "gilded-sentinel-alpha",
+      "gilded-sentinel-beta",
+      "gilded-sentinel-gamma"
+    ],
+    "spirit": [
+      "caelrix",
+      "aeloryn",
+      "ss084",
+      "ss085",
+      "ss086",
+      "ss087"
+    ],
+    "animal": [
+      "shade",
+      "ember",
+      "alpha",
+      "frostmoon",
+      "aurelion",
+      "bracken",
+      "morrow",
+      "frost",
+      "bramble",
+      "cinder",
+      "flint",
+      "willow",
+      "barrow",
+      "flint-crossroads",
+      "bramble-crossroads",
+      "cinder-salvage-horse",
+      "onyx-salvage-horse",
+      "mist-salvage-horse",
+      "cinnamon-gentle-bloom",
+      "lavender-gentle-bloom",
+      "bruno-thornroot",
+      "day117-recovered-light-bay-mare",
+      "day117-recovered-bay-riding-gelding"
+    ]
+  },
+  "views": {
+    "crossroads-company": [
+      "garrun-flintbeard",
+      "veyla-thornroot",
+      "fenn-quickwhistle",
+      "iselle-moonbrook",
+      "elira-dawnpetal",
+      "rhovan-ashfang",
+      "morga-ironroot",
+      "sylvara-emberveil"
+    ],
+    "ashvale-family": [
+      "aric-ashvale",
+      "caelan-ashvale",
+      "lyanna-ashvale",
+      "therons-mother"
+    ],
+    "dragon-slayer-academy": [
+      "master-beren",
+      "maeryn-sol",
+      "mira-thorne"
+    ],
+    "copper-serpents": [
+      "kaedric-voss",
+      "nyssara-duskveil",
+      "grask-ironjaw",
+      "pip-brassfinger",
+      "sarethi-vex"
+    ],
+    "hollow-exchange": [
+      "kaedric-voss",
+      "nyssara-duskveil",
+      "grask-ironjaw",
+      "pip-brassfinger",
+      "sarethi-vex",
+      "mavena-voss",
+      "lady-vespara",
+      "velithra-nox",
+      "gribble-coppertooth",
+      "brond-ashfinger",
+      "krag-ironrein"
+    ],
+    "business-owners": [
+      "elira-dawnpetal",
+      "tinkara-brasswick",
+      "varric-dorne",
+      "dagna-hearthbell",
+      "borren-thornroot",
+      "marella-thornroot",
+      "torran-thornroot"
+    ],
+    "dragon-directory": [
+      "vaeltharion",
+      "aurelith",
+      "tharosyn",
+      "ilyssara",
+      "aevythera"
+    ]
+  },
+  "public_connections": [
+    {
+      "source": "aric-ashvale",
+      "target": "lyanna-ashvale",
+      "category": "family",
+      "label": "Father and daughter",
+      "source_ref": "entities/characters/lyanna-ashvale.md"
+    },
+    {
+      "source": "therons-mother",
+      "target": "lyanna-ashvale",
+      "category": "family",
+      "label": "Mother and daughter",
+      "source_ref": "entities/characters/therons-mother.md"
+    },
+    {
+      "source": "garrun-flintbeard",
+      "target": "veyla-thornroot",
+      "category": "adventuring",
+      "label": "Company captain and member",
+      "source_ref": "entities/factions/crossroads-company.md"
+    },
+    {
+      "source": "garrun-flintbeard",
+      "target": "fenn-quickwhistle",
+      "category": "adventuring",
+      "label": "Company captain and member",
+      "source_ref": "entities/factions/crossroads-company.md"
+    },
+    {
+      "source": "nyx-thorne",
+      "target": "ember",
+      "category": "companionship",
+      "label": "Established companionship",
+      "source_ref": "entities/creatures/ember.md"
+    }
+  ]
+}
