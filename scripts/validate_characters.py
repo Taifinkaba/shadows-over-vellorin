@@ -41,6 +41,22 @@ def validate_profile(profile, sheet, ident, evidence_file, schema):
                 require(value is None, f"{ident}: unknown or restricted value exported")
             else:
                 require(value is not None, f"{ident}: evidence claim requires a value")
+            if section == "culture":
+                if __package__:
+                    from .validate_cultures import validate_individual_field
+                else:
+                    from validate_cultures import validate_individual_field
+                validate_individual_field(ident, key, value)
+                if key == "language_references" and value:
+                    references = read_json(evidence_file("state/cultures/registry.json"))["domains"]["language_references"]["entries"]
+                    available = {row["language_id"] for row in references
+                                 if evidence["visibility"] != "player_known" or row["visibility"] == "reviewed-reference"}
+                    require(all(row["language_id"] in available for row in value), f"{ident}: unknown or unpublished language")
+                if key in {"ancestral_region", "current_residence"} and value is not None:
+                    locations = {row["id"] for row in read_json(evidence_file("index.json"))["entries"]
+                                 if row["type"] == "locations" and (evidence["visibility"] != "player_known"
+                                                                  or row["visibility"] != "gm-secret")}
+                    require(isinstance(value, str) and value in locations, f"{ident}: unknown or restricted location")
             if section == "appearance" and key in MEASUREMENTS and value is not None:
                 units = {"lb","kg"} if key == "weight" else {"in","ft","cm","m"}
                 require(isinstance(value, dict) and type(value.get("value")) in (int,float)

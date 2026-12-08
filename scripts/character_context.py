@@ -21,9 +21,9 @@ BASE_COMBAT = ("rank", "level", "hp", "hp_max", "mp", "mp_max", "defense", "equi
 ADULT_APPAREL = {"bust", "underbust", "bra_size"}
 APPEARANCE_FIELDS = {
     "height", "weight", "body_type", "body_shape", "build", "musculature", "chest", "bust", "underbust", "bra_size",
-    "waist", "hips", "shoulders", "inseam", "arm_length", "hand", "foot_size", "neck", "skin", "skin_texture",
+    "waist", "hips", "shoulders", "inseam", "arm_length", "hand", "foot_size", "neck", "skin", "skin_texture", "skin_undertone", "pigmentation", "freckles",
     "fur", "scales", "mane", "muzzle", "digit_structure", "hair", "hair_length", "hair_texture", "hairstyle",
-    "eyes", "face", "nose", "ears", "horns", "horn_size", "tusks", "claws", "tail", "wings", "shell",
+    "eyes", "eye_shape", "face", "jawline", "cheekbones", "lips", "facial_hair", "grooming", "disabilities", "nose", "ears", "horns", "horn_size", "tusks", "claws", "tail", "wings", "shell",
     "scars", "tattoos", "birthmarks", "distinctive_features", "posture", "gait", "voice", "accent", "speech",
     "visual_reference", "bearing_reference", "length", "wingspan", "shell_dimensions", "shell_color", "shell_condition", "limb_structure",
 }
@@ -33,6 +33,9 @@ SECTION_FIELDS = {
                  "reference_age", "birth_date", "birthplace", "citizenship", "languages", "occupation", "profession",
                  "social_standing", "living_status", "sapience", "adult_eligibility", "breed"},
     "appearance": APPEARANCE_FIELDS,
+    "culture": {"ethnic_heritage", "ancestral_backgrounds", "mixed_heritage", "ancestral_region", "nationality",
+                "current_residence", "cultural_upbringing", "family_traditions", "language_references",
+                "religious_observance", "social_circumstances", "personal_preferences", "speech_characteristics"},
     "combat": set(BASE_COMBAT) | {"separate_pools", "class", "conditional_defense", "unspent_attributes",
                 "physical_resistance", "magical_resistance", "elemental_resistances", "movement",
                 "prospective_assessment", "weapon_damage", "reported_defense", "defensive_capabilities", "behavior", "vulnerabilities", "transformations"},
@@ -55,6 +58,7 @@ SECTION_FIELDS = {
 }
 MODES = {
     "naming": ("identity",),
+    "culture": ("identity", "culture", "appearance", "artwork"),
     "compact": ("identity", "identity_reference", "appearance", "social", "combat"),
     "full": ("identity", "identity_reference", "appearance", "visual_attire", "social", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment", "economics",
              "relationships", "history", "species_details", "historical_skills", "artwork"),
@@ -115,6 +119,14 @@ def known_claims(sheet, section, *, reference_design=False):
         admitted.update({"session-reference", "provisional", "historical"})
     return {key: value for key, value in claims.items()
             if value["visibility"] == "player_known" and value["evidence"] in admitted and key not in ADULT_APPAREL}
+
+
+def cultural_claims(sheet):
+    claims = {}
+    for section, fields in (("identity", {"subspecies", "birthplace", "citizenship", "languages"}),
+                            ("skills", {"literacy"}), ("culture", SECTION_FIELDS["culture"])):
+        claims.update({key: value for key, value in known_claims(sheet, section).items() if key in fields})
+    return claims
 
 
 def owned_value(value, source, scope="reference"):
@@ -213,6 +225,7 @@ def directory(root, *, include_candidates=False):
         combat = {key: owned_value(s.get(key), e["path"], "last verified sheet reading") for key in BASE_COMBAT} if review.get("combat") else {}
         appearance = known_claims(evidence_sheet, "appearance")
         historical_combat = historical_readings(evidence_sheet, "combat")
+        cultural_identity = cultural_claims(evidence_sheet)
         reviewed_identity = {k: identity_evidence[k] for k in ("reference_age", "pronouns", "species", "profession")
                              if k in identity_evidence}
         rank = s.get("rank") if combat else None
@@ -235,7 +248,7 @@ def directory(root, *, include_candidates=False):
                       level=(s.get("level") if combat else None) or historical_combat.get("level", {}).get("value"), artwork=portrait, source_refs=list(dict.fromkeys(sources)),
                       verification=("historical-assessment" if historical_combat else "source-supported" if combat or appearance else "limited-reference"),
                       completeness="detailed" if appearance and combat else "partial",
-                      sections={"identity_reference": reviewed_identity, "appearance": appearance, "social": public_social, "combat": combat,
+                      sections={"identity_reference": reviewed_identity, "culture_reference": cultural_identity, "appearance": appearance, "social": public_social, "combat": combat,
                                 "historical_combat": historical_combat,
                                 "appearance_reference": known_claims(evidence_sheet, "equipment").get("clothing", {}),
                                 "visual_attire": known_claims(evidence_sheet, "equipment").get("visual_attire", {}),
@@ -289,6 +302,12 @@ def get_context(root, ident, mode="compact", sections=None):
     if len(matches) != 1:
         raise ValueError("character not in reviewed player context" if not matches else "ambiguous reviewed character name")
     record = matches[0]
+    if mode == "culture":
+        if __package__:
+            from .culture_context import character_culture
+        else:
+            from culture_context import character_culture
+        return character_culture(root, record)
     if mode not in MODES or mode == "design-review":
         raise ValueError("unsupported player context mode")
     selected = set(sections or MODES[mode])
@@ -429,8 +448,8 @@ def main():
     parser.add_argument("--gm-local", action="store_true", help="read GM references locally with no secret backend")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
-    if args.gm_local and args.mode == "naming":
-        parser.error("naming mode serves the reviewed public identity view")
+    if args.gm_local and args.mode in {"naming", "culture"}:
+        parser.error("naming and culture modes serve the reviewed public view")
     if args.gm_local and not args.character:
         parser.error("--gm-local requires an exact entity ID")
     if args.mode == "design-review" and not args.gm_local:
@@ -440,6 +459,14 @@ def main():
             result = local_context(args.root, args.character, args.mode) if args.gm_local else get_context(args.root, args.character, args.mode, args.section)
         except ValueError as exc:
             parser.error(str(exc))
+    elif args.mode == "culture":
+        if not args.location:
+            parser.error("culture mode requires a character or --location")
+        if __package__:
+            from .culture_context import regional_context
+        else:
+            from culture_context import regional_context
+        result = regional_context(args.root, args.location)
     elif args.mode == "naming":
         if __package__:
             from .name_registry import naming_context

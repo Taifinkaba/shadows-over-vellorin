@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "outfits": [
+    {
+      "outfit_id": "veyla-documented-field-reference",
+      "owner_id": "veyla-thornroot",
+      "outfit_name": "Documented field armor reference",
+      "outfit_category": "combat",
+      "constituent_items": [
+        "leather armor"
+      ],
+      "materials": [
+        "leather"
+      ],
+      "colors": null,
+      "cultural_influences": null,
+      "appropriate_occasions": [
+        "field reference"
+      ],
+      "climate_suitability": null,
+      "condition": null,
+      "ownership_refs": [],
+      "equipment_refs": [
+        "entities/characters/veyla-thornroot.md"
+      ],
+      "artwork_refs": [
+        "phase-vi-veyla-thornroot-primary"
+      ],
+      "personal_preferences": null,
+      "source_refs": [
+        "entities/characters/veyla-thornroot.md"
+      ],
+      "verification_status": "supported-reference",
+      "visibility": "reviewed-reference"
+    }
+  ]
+}
