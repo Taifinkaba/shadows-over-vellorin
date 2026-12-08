@@ -82,8 +82,17 @@ def validate_vlcs(root, records, *, verify_artwork=True):
     for ident, review in access["people"].items():
         require(records[ident]["visibility"] != "gm-secret" and set(review) <= PUBLIC_REVIEW_FIELDS,
                 "restricted or unreviewed field in public character policy")
+    perceptions = access.get("perceptions", {})
+    known = read_json(root / "state/relationships/registry.json")["public_identity_refs"]
+    require(set(perceptions) <= set(known) and not set(perceptions) & owner_ids,
+            "public perceptions must use the relationship registry’s distinct references")
+    for ident, ref in perceptions.items():
+        require(set(ref) == {"name","profession","rank","source_ref","living_status"} and ref["name"] == known[ident],
+                "perception has an unreviewed field or a different public name")
+        repository_file(root, ref["source_ref"], "public perception evidence")
+    public_ids = set(access["people"]) | set(perceptions)
     for view, members in access["views"].items():
-        require(len(set(members)) == len(members) and set(members) <= set(access["people"]), f"invalid people view {view}")
+        require(len(set(members)) == len(members) and set(members) <= public_ids, f"invalid people view {view}")
     for edge in access["public_connections"]:
         require({edge["source"],edge["target"]} <= set(access["people"]), "hidden character graph endpoint")
         repository_file(root, edge["source_ref"], "character graph evidence")

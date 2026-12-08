@@ -57,7 +57,8 @@
       "profession": "Healer and mobile dispensary owner",
       "economics": [
         "Exclusive owner of The Gentle Bloom. Personal cash unverified."
-      ]
+      ],
+      "living_status": "Last verified alive"
     },
     "elsi": {},
     "ember": {},
@@ -67,7 +68,8 @@
       "relationship_categories": [
         "adventuring"
       ],
-      "profession": "Locksmith and joint inventor"
+      "profession": "Locksmith and joint inventor",
+      "living_status": "Last verified alive"
     },
     "garrick-vale": {},
     "garrun-flintbeard": {
@@ -79,7 +81,8 @@
       "profession": "Independent expedition captain",
       "history": [
         "Independent captain of the Crossroads Company."
-      ]
+      ],
+      "living_status": "Last verified alive"
     },
     "grask-ironjaw": {
       "locations": [
@@ -110,7 +113,8 @@
       "profession": "Hydromancer",
       "history": [
         "Restoration research is an ambition. Certified functional healing unestablished."
-      ]
+      ],
+      "living_status": "Last verified alive"
     },
     "joren": {},
     "kaedric-voss": {
@@ -172,7 +176,8 @@
       "relationship_categories": [
         "adventuring"
       ],
-      "profession": "Formation defender"
+      "profession": "Formation defender",
+      "living_status": "Last verified alive"
     },
     "morrow": {},
     "nyssara-duskveil": {
@@ -204,7 +209,8 @@
       "relationship_categories": [
         "adventuring"
       ],
-      "profession": "Archer and tracker"
+      "profession": "Archer and tracker",
+      "living_status": "Last verified alive"
     },
     "sarethi-vex": {
       "locations": [
@@ -221,7 +227,8 @@
       "relationship_categories": [
         "adventuring"
       ],
-      "profession": "Pyromancer"
+      "profession": "Pyromancer",
+      "living_status": "Last verified alive"
     },
     "tazari-moonstep": {
       "profession": "Mobile combat specialist",
@@ -275,7 +282,8 @@
       "relationship_categories": [
         "adventuring"
       ],
-      "profession": "Expedition sword and shield fighter"
+      "profession": "Expedition sword and shield fighter",
+      "living_status": "Last verified alive"
     }
   },
   "kinds": {
@@ -364,7 +372,8 @@
       "elira-dawnpetal",
       "rhovan-ashfang",
       "morga-ironroot",
-      "sylvara-emberveil"
+      "sylvara-emberveil",
+      "duskiel"
     ],
     "ashvale-family": [
       "aric-ashvale",
@@ -403,8 +412,7 @@
       "varric-dorne",
       "dagna-hearthbell",
       "borren-thornroot",
-      "marella-thornroot",
-      "torran-thornroot"
+      "marella-thornroot"
     ],
     "dragon-directory": [
       "vaeltharion",
@@ -412,6 +420,11 @@
       "tharosyn",
       "ilyssara",
       "aevythera"
+    ],
+    "thornroot-household": [
+      "borren-thornroot",
+      "marella-thornroot",
+      "torran-thornroot"
     ]
   },
   "public_connections": [
@@ -450,5 +463,14 @@
       "label": "Established companionship",
       "source_ref": "entities/creatures/ember.md"
     }
-  ]
+  ],
+  "perceptions": {
+    "duskiel": {
+      "name": "Duskiel",
+      "profession": "Traveling bard and adventurer",
+      "rank": "E",
+      "source_ref": "entities/factions/crossroads-company.md",
+      "living_status": "Last verified alive"
+    }
+  }
 }

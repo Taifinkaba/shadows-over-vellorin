@@ -8,7 +8,7 @@ The [machine-readable audit](/state/characters/completeness.json) contains one r
 |---|---:|
 | Indexed characters | 284 |
 | Indexed creature records | 104 |
-| Player-reviewed catalog entries | 74 |
+| Player-reviewed catalog entries | 75 |
 | Significant Crossroads sheets enriched | 8 |
 | Additional form and companionship profiles | 7 |
 | Core structured physical profiles | 5 |
@@ -30,6 +30,6 @@ The audit identified 892 identity, 1,892 appearance and 3,683 combat fields with
 
 ## Encyclopedia and authority
 
-Use **People of Vellorin** from the atlas header. The same server publishes the reviewed directory and known relationship edges. Human-readable audit and local GM records have greater coverage than the encyclopedia. Public profiles require reviewed identities and approved fields. Art and relationships are filtered before serialization. No client toggle can load a private profile.
+Use **People of Vellorin** from the atlas header. The same server publishes the reviewed directory and known relationship edges. Human-readable audit and local GM records have greater coverage than the encyclopedia. Public profiles require reviewed identities and approved fields. Duskiel’s directory entry uses the public perception and withholds underlying identity and statistics. Art and relationships are filtered before serialization. No client toggle can load a private profile.
 
 Use `python scripts/character_context.py --faction crossroads-company`, `--location caelthorne` or `--species dragon` to select presentable references. Individual lookup supports compact, appearance, artwork, combat, social, professional, relationship, party, faction and history modes. The explicit `--gm-local` switch reads GM-reference owners locally by ID and preserves session-reference evidence. Private backends and secret owners remain outside this reader. See the [recovery report](character-recovery-report.md) and [design review](character-design-review.md).

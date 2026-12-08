@@ -13,7 +13,7 @@ try {
   await page.goto(base+"/people");
   await page.getByRole("button",{name:"Veyla Thornroot",exact:true}).waitFor();
   await page.getByLabel("Directory view").selectOption("crossroads-company");
-  assert.equal(await page.locator("#people-results button").count(),8);
+  assert.equal(await page.locator("#people-results button").count(),9);
   await page.getByRole("button",{name:"Veyla Thornroot",exact:true}).click();
   assert.match(await page.locator("#people-detail h2").textContent(),/Veyla/);
   assert.equal(await page.locator("#people-detail details[open]").count(),0);

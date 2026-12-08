@@ -117,7 +117,7 @@ def audit(root):
             next_review="Compare owner prose and historical candidates before adopting values." if any(missing.values()) else "Review provenance before promoting references."))
     summary = dict(count_by_type=dict(Counter(row["type"] for row in rows)),
         count_by_kind=dict(Counter(row.get("kind", "restricted") for row in rows)),
-        pending_designs=len(proposals), reviewed_catalog_profiles=len(policy["people"]),
+        pending_designs=len(proposals), reviewed_catalog_profiles=len(policy["people"])+len(policy.get("perceptions", {})),
         missing_by_category=dict(Counter(key for entry in rows for key, values in entry.get("missing", {}).items() for _ in values)),
         conflicts=sum(len(row.get("conflicts", [])) for row in rows),
         complete_physical=sum(row.get("complete_physical", False) for row in rows),

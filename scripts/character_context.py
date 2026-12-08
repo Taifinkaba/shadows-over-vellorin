@@ -163,6 +163,16 @@ def directory(root):
                                 "species_details": known_claims(s if ident not in forms else {"living_profile": forms[ident]}, "species_details"),
                                 "artwork": {"approved": portrait, "source_refs": art_sources}})
         result.append(record)
+    for ident, review in policy.get("perceptions", {}).items():
+        result.append(dict(id=ident, kind="public-perception", name=review["name"], aliases=[],
+                           species=None, sex=None, age=None, profession=review["profession"],
+                           factions=[name for name, members in groups.items() if ident in members],
+                           locations=[], region=None, living_status=review["living_status"],
+                           relationship_categories=["adventuring"], rank=review["rank"], level=None,
+                           artwork=[], source_refs=[review["source_ref"]], verification="source-supported",
+                           completeness="partial", sections={key: {} for key in ("appearance", "social", "combat",
+                               "skills", "magic", "equipment", "economics", "relationships", "history",
+                               "species_details", "artwork")}))
     return {"schema_version": 1, "people": sorted(result, key=lambda row: row["name"].casefold()),
             "connections": policy["public_connections"], "views": list(groups)}
 
