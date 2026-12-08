@@ -58,6 +58,7 @@ SECTION_FIELDS = {
 }
 MODES = {
     "naming": ("identity",),
+    "agency": ("identity", "social"),
     "culture": ("identity", "culture", "appearance", "artwork"),
     "compact": ("identity", "identity_reference", "appearance", "social", "combat"),
     "full": ("identity", "identity_reference", "appearance", "visual_attire", "social", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment", "economics",
@@ -302,6 +303,12 @@ def get_context(root, ident, mode="compact", sections=None):
     if len(matches) != 1:
         raise ValueError("character not in reviewed player context" if not matches else "ambiguous reviewed character name")
     record = matches[0]
+    if mode == "agency":
+        if __package__:
+            from .agency_context import agency_context
+        else:
+            from agency_context import agency_context
+        return agency_context(root, record["id"], catalog=catalog)
     if mode == "culture":
         if __package__:
             from .culture_context import character_culture
@@ -448,8 +455,8 @@ def main():
     parser.add_argument("--gm-local", action="store_true", help="read GM references locally with no secret backend")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
-    if args.gm_local and args.mode in {"naming", "culture"}:
-        parser.error("naming and culture modes serve the reviewed public view")
+    if args.gm_local and args.mode in {"naming", "culture", "agency"}:
+        parser.error("naming, culture, and agency modes serve the reviewed public view")
     if args.gm_local and not args.character:
         parser.error("--gm-local requires an exact entity ID")
     if args.mode == "design-review" and not args.gm_local:
@@ -459,6 +466,8 @@ def main():
             result = local_context(args.root, args.character, args.mode) if args.gm_local else get_context(args.root, args.character, args.mode, args.section)
         except ValueError as exc:
             parser.error(str(exc))
+    elif args.mode == "agency":
+        parser.error("agency mode requires an NPC")
     elif args.mode == "culture":
         if not args.location:
             parser.error("culture mode requires a character or --location")

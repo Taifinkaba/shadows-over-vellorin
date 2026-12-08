@@ -127,3 +127,5 @@ Reconcile the ordered gameplay event record with the [shared event ledger](share
 For new identities and sourced changes of name, check the [Naming and Identity Registry](naming-conventions.md), preserve the owner ID and former spellings where supported, and identify the relevant authorization or discovery. Use shared event references for actual played or approved outcomes. Keep restricted operations and identity links in private receipts.
 
 Reconcile sourced changes to residence, cultural preferences, language learning, observance, or clothing against the original owners, with an appropriate [cultural reference](cultural-system.md). Record only played or explicitly approved changes. Use the existing event and relationship authorities where applicable and keep undiscovered identity or family information out of the public handoff.
+
+Record supported [NPC agency outcomes](npc-agency.md) against the independent actor and original event, assignment, or relationship owners. Distinguish proposals, interruptions and actual outcomes; preserve refusal, persona knowledge and unresolved availability. Use private receipts for undisclosed witnesses and agendas.

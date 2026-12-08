@@ -68,11 +68,21 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=()):
                 if row["id"] in relevant:
                     character_profiles.append({key: row[key] for key in ("id", "name", "species", "profession", "source_refs")}
                                               | {"combat": row["sections"]["combat"], "social": row["sections"]["social"]})
-    return dict(scene=scene, actor=actor, capabilities=entries, owners=owners, character_profiles=character_profiles,
+    result = dict(scene=scene, actor=actor, capabilities=entries, owners=owners, character_profiles=character_profiles,
                 stats={"true_character": checkpoint["theron"], "equipped_defense": checkpoint["resources"]["equipped_defense"]}
                 if actor in {"duskiel", "venom", "theron-ashvale"} else None,
                 persona_policy=data["venom_policy"] if actor == "venom" else None,
                 relationships=build_relationship_context(root, actor, participants, "player", stamp) if participants else None)
+    if "agency" in topics:
+        if __package__:
+            from .agency_context import agency_context
+        else:
+            from agency_context import agency_context
+        result["agency"] = [agency_context(root, row["id"], persona=actor if actor in {"duskiel", "venom"} else None)
+                            for row in character_profiles
+                            if row["id"] not in {"duskiel", "venom", "theron-ashvale"}]
+    return result
+
 
 
 def main():

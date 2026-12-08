@@ -92,3 +92,5 @@ Use the [shared event ledger and reconciliation guide](docs/shared-event-ledger.
 The [Naming and Identity Registry](docs/naming-conventions.md) derives scoped names from existing owners. Use it to resolve reviewed aliases, check a proposed name, or retrieve naming context for a scene.
 
 The [Living Culture System](docs/cultural-system.md) provides sourced regional and personal context and an editorial diversity audit. Use its explicit design view when developing compatible proposals.
+
+The [Living Agency System](docs/npc-agency.md) provides read-only NPC context, activity checks, and a reconciliation procedure for played decisions.

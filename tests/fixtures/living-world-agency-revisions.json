@@ -1,0 +1,49 @@
+{
+  "source_ref": "docs/npc-agency.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "c430394247b26e18c3649c88016791c2ae2dc4f5feb776eb8d7c978a399101e1",
+      "after_sha256": "e09a470bdaa6334a830d6c0985e4dcd7c70f18748455be62b0dd57ef643ce5e2"
+    },
+    "README.md": {
+      "before_sha256": "6e8eb0bf1e82d45db2e45dc5f507de1437fce5021d24e9e8eb1a6c7a99a9e7a2",
+      "after_sha256": "b4f47998d4fcdf28b034af4cc8e26daf490a1f67843be0f1eeb0e4fd8925d706"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "86f2224891cfaa1cf57c796a531096ee039c3fb088528e420970800c053ae4df",
+      "after_sha256": "d37babf302659f01bdec72c59bcd8dc30a20ef0995976a1911c4369c7b8ff44f"
+    },
+    "docs/end-session-codex-template.md": {
+      "before_sha256": "d8f0e7710e79bd2d6ec4e065198f34220913614e91175917d492d1f75242d08a",
+      "after_sha256": "31c26383b3bb0436bd4a8747c3a2e923820d01a0ade3da9572578acee6af8137"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "653e850756fb2d9f9928ac7ae19356c5095a3dee51903ec2af36c08613df530f",
+      "after_sha256": "93cee94215736b9ec7c2630f8a5d8b4a3de30f3204ea5777134516cb539782ad"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "09ab93a63a4777dfec41f88320d3ec1085a4caa5d02b7517af0744b047f60c35",
+      "after_sha256": "44abde13d885be2af12f0dd15fd0226b12feedc2c9dca982303acc95c29f0ecc"
+    },
+    "scripts/character_context.py": {
+      "before_sha256": "483f32a195a28667758467b7e428496a000433b8db91027cfdd505ef6e9a0813",
+      "after_sha256": "365cca35bad96272ae4d06714ddf15f6ae22b3e61c8df3e2ce6f60712cab33a8"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "5a8c06fb025b384118efe90b4ed960cc74fe458bc51487badae86ba01a5b5162",
+      "after_sha256": "7c4bcd0f850fcbed6ffe36d1883606a9a6516ee734510b72924be0fb26a576f4"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "bf0958cd75c2d5f3b933f4ca947d2196890827cfa93e0aa4e285d80b3a359cfb",
+      "after_sha256": "2404418fb0ba7ed87d7a33be27d91cf099b13cb9514a9d1da78973d06ceabae7"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "edd66f0aefec6e49d8b0656a7a9827f2aef7ea271679770c9c47d050bcfb9f32",
+      "after_sha256": "3358a216b6a5d13448d771dfaa9e8b0cdbfbbf4604ca7696c253e535d7237e0a"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "488187f4726428971b15ec6010473e72035d76aecdb6a36f8b97ab804abc1eb3",
+      "after_sha256": "272d8cfba6b15a63a7507a88942233c7c12b4196efc951eef266bb1c4273f654"
+    }
+  }
+}

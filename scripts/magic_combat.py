@@ -186,7 +186,8 @@ def audit(root):
                          'vlcs-completion-authority-revisions.json', 'vlcs-adoption-authority-revisions.json',
                          'vlcs-population-completion-authority-revisions.json', 'vlcs-artwork-authority-revisions.json',
                          'vlcs-finalization-authority-revisions.json', 'living-world-event-foundation-revisions.json',
-                         'living-world-naming-revisions.json', 'living-world-culture-revisions.json'):
+                         'living-world-naming-revisions.json', 'living-world-culture-revisions.json',
+                         'living-world-agency-revisions.json'):
             session_manifest = manifest.with_name(filename)
             revisions = json.loads(session_manifest.read_text())['revisions'] if session_manifest.is_file() else {}
             for path in set(expected) & set(revisions):
