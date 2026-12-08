@@ -35,15 +35,15 @@
     },
     "tests/test_character_adoption.py": {
       "before_sha256": "7d5c6e25c7f6bc4ff9823f34c8171b3c138686e75ef61a90c57e077b2fa1e8f9",
-      "after_sha256": "3d8e76dffe91b132118e6ed1616c0d85d588840b0e1bf637987ac507e9da6d46"
+      "after_sha256": "64cd19f1fce1219b69a686b48cbf37466966068bcd03bf39cc346fbf9b503cef"
     },
     "tests/test_character_population.py": {
       "before_sha256": "6d44d1a5c2389b1218e0668ba46eb8771915c7cee13b11311451ead58d1b6ce1",
-      "after_sha256": "f443592742d7c392f21c7e55299fba28d8e22c69c0dc54bc981d5b45d6046b97"
+      "after_sha256": "a7521e43be65155b7978fb348b06a0cc570fc53035339443739d30d9ecdc260a"
     },
     "tests/test_living_characters.py": {
       "before_sha256": "2ce7b63f149abd8da9987683abc6f18904613e3e7c8e8739d9b6f3da5685d1a2",
-      "after_sha256": "0fedf98a5b0ba0a3df2806795a4101318ff54553a15b64ebdba635358439a0ff"
+      "after_sha256": "6d8d43649f0d373c43a2c08f2a1a655150a2753b6a62897abefa86e1c628091b"
     },
     "tests/test_preservation.py": {
       "before_sha256": "1b919807220d67ce8e1dcc4f433de5a0357621e34082dda2d02bcf97a7b38722",
