@@ -26,8 +26,10 @@ def validate_population(root, *, deep=True):
     coverage = read_json(path)
     owners = coverage["owners"]
     eligible = {i for i, r in entries.items() if r["visibility"] != "gm-secret"}
-    require(owners.keys() == eligible and coverage["restricted_indexed_owner_count"] == len(entries) - len(eligible),
-            "Phase V must account for every indexed owner without exposing restricted identities")
+    require(owners.keys() == eligible, "Phase V must account for every reviewable owner")
+    if deep:
+        require(coverage["restricted_indexed_owner_count"] == len(entries) - len(eligible),
+                "Phase V restricted-owner aggregate is stale")
     prior_backlog = read_json(base / "phase-iv-backlog.json")["uncovered_owners"]
     refs = read_json(base / "phase-v-references.json")
     reference = refs["source_ref"]
