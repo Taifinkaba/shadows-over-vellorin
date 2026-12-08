@@ -23,11 +23,11 @@
     },
     "state/characters/artwork.json": {
       "before_sha256": "2b04cffa183602374d20579ff033c7df6a68a66452d6fcbcc53953f055d85f18",
-      "after_sha256": "9c0c41c73fceefa176c8d05242f03ad4a56b3b9da8dbe36bac870a8399f292dd"
+      "after_sha256": "433e7e9ca6b79b97e862f152104923ebb755efb209ed39ec5289585c031aad15"
     },
     "state/characters/completeness.json": {
       "before_sha256": "19325cc18f9490a6df88249a1143336f7f6bd2fb4d12156db293e0e2c0c68d04",
-      "after_sha256": "35cf7b66e335be443f89ced0abde189b481bfc4bf3a5aab653c6c5feced582f9"
+      "after_sha256": "db4f944942e3c3f47122d7e254131e6307842450a5eb9ecd0e055158f8f9c62a"
     },
     "tests/snapshot_helpers.py": {
       "before_sha256": "3b83e893734d17e601019bee10da8e91c899df8e10f8857d3779e1e84013e84f",

@@ -13,8 +13,7 @@
       },
       "III": {
         "existing-primary": 1,
-        "candidate": 7,
-        "ready": 1,
+        "candidate": 8,
         "publication-restricted": 21
       },
       "IV": {
@@ -22,57 +21,52 @@
         "publication-restricted": 3
       },
       "V": {
-        "candidate": 12,
-        "generated-awaiting-qc": 2,
+        "candidate": 14,
         "publication-restricted": 1
       },
       "VI": {
-        "candidate": 10,
-        "ready": 3,
+        "candidate": 13,
         "publication-restricted": 1
       },
       "VII": {
         "existing-primary": 3,
-        "candidate": 15,
-        "publication-restricted": 11,
-        "ready": 1
+        "candidate": 16,
+        "publication-restricted": 11
       },
       "VIII": {
         "existing-primary": 6,
-        "candidate": 10,
-        "publication-restricted": 39,
-        "ready": 1
+        "candidate": 11,
+        "publication-restricted": 39
       },
       "IX": {
-        "ready": 41,
+        "candidate": 120,
         "publication-restricted": 56,
-        "candidate": 77,
-        "existing-primary": 21,
-        "quality-rejected": 2
+        "existing-primary": 21
       }
     },
     "eligible_primary_total": 191,
-    "accepted_candidates": 141,
-    "generated_images": 155,
+    "eligible_primaries_completed": 191,
+    "remaining_eligible_primaries": 0,
+    "accepted_candidates": 192,
+    "generated_images": 205,
+    "raw_generated_files": 248,
+    "unattributed_files": 43,
     "imported_existing_images": 0,
-    "unique_character_candidates": 125,
-    "unique_creature_candidates": 16,
+    "unique_character_candidates": 174,
+    "unique_creature_candidates": 18,
     "unique_artwork_owners_before": 41,
-    "unique_artwork_owners_after": 181,
-    "unique_new_artwork_owners": 140,
+    "unique_artwork_owners_after": 231,
+    "unique_new_artwork_owners": 190,
     "existing_approved_portraits": 26,
-    "optimized_asset_bytes": 36505498,
+    "optimized_asset_bytes": 49353228,
     "alternate_forms_completed": 0,
-    "rejected_generation_attempts": 8,
+    "rejected_generation_attempts": 9,
     "generation_failures": 0,
-    "collections_primary_complete": 3,
+    "collections_primary_complete": 9,
     "queue_dispositions": {
       "existing-primary": 39,
-      "candidate": 141,
-      "generated-awaiting-qc": 2,
-      "ready": 47,
-      "publication-restricted": 132,
-      "quality-rejected": 2
+      "candidate": 192,
+      "publication-restricted": 132
     }
   },
   "owners": {
@@ -580,19 +574,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "generated-awaiting-qc",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/grask-ironjaw.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
+      "remaining_views": [],
       "attempts": 1,
       "generation_failures": 0,
-      "review_status": "pending"
+      "candidate_artwork": "phase-vi-grask-ironjaw-primary",
+      "file": "artwork/characters/grask-ironjaw-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "pip-brassfinger": {
       "entity_id": "pip-brassfinger",
@@ -601,19 +596,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "generated-awaiting-qc",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/pip-brassfinger.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
+      "remaining_views": [],
       "attempts": 1,
       "generation_failures": 0,
-      "review_status": "pending"
+      "candidate_artwork": "phase-vi-pip-brassfinger-primary",
+      "file": "artwork/characters/pip-brassfinger-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "sarethi-vex": {
       "entity_id": "sarethi-vex",
@@ -688,18 +684,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/torran-thornroot.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-torran-thornroot-primary",
+      "file": "artwork/characters/torran-thornroot-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "mavena-voss": {
       "entity_id": "mavena-voss",
@@ -708,18 +706,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/mavena-voss.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-mavena-voss-primary",
+      "file": "artwork/characters/mavena-voss-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "tinkara-brasswick": {
       "entity_id": "tinkara-brasswick",
@@ -728,18 +728,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/tinkara-brasswick.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-tinkara-brasswick-primary",
+      "file": "artwork/characters/tinkara-brasswick-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "selric-hayward": {
       "entity_id": "selric-hayward",
@@ -1059,18 +1061,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/tobin-marsh.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-tobin-marsh-primary",
+      "file": "artwork/characters/tobin-marsh-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "elowen-briar": {
       "entity_id": "elowen-briar",
@@ -1403,18 +1407,20 @@
       ],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/tomas.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-tomas-primary",
+      "file": "artwork/characters/tomas-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "riven-ashford": {
       "entity_id": "riven-ashford",
@@ -1937,18 +1943,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/creatures/bruno-thornroot.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-bruno-thornroot-primary",
+      "file": "artwork/companions/bruno-thornroot-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "cinnamon-gentle-bloom": {
       "entity_id": "cinnamon-gentle-bloom",
@@ -2259,18 +2267,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/creatures/sylmerath.md",
         "changes/chronicles/vlcs-canon-adoption.md",
         "state/characters/phase-iii-artwork.json"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-sylmerath-true-form",
+      "file": "artwork/dragons/sylmerath-true-form.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "veyrathion": {
       "entity_id": "veyrathion",
@@ -4640,19 +4650,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "quality-rejected",
-      "reason": "The output treated practical shipboard cloth as a revealing ceremonial dress.",
+      "primary_status": "candidate",
+      "reason": null,
       "source_refs": [
         "entities/characters/mira-seawind.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 1,
+      "remaining_views": [],
+      "attempts": 2,
       "generation_failures": 0,
       "rejected_attempt_reason": "The output treated practical shipboard cloth as a revealing ceremonial dress.",
-      "review_status": "rejected"
+      "review_status": "visual-review-passed",
+      "candidate_artwork": "phase-vi-mira-seawind-primary",
+      "file": "artwork/characters/mira-seawind-primary.webp",
+      "approval_status": "awaiting-player-approval"
     },
     "darian-saltblade": {
       "entity_id": "darian-saltblade",
@@ -5133,19 +5144,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "quality-rejected",
-      "reason": "Modern sleeveless exercise top and shorts conflict with the medieval arena practice reference.",
+      "primary_status": "candidate",
+      "reason": null,
       "source_refs": [
         "entities/characters/darius-stoneheart.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 1,
+      "remaining_views": [],
+      "attempts": 2,
       "generation_failures": 0,
       "rejected_attempt_reason": "Modern sleeveless exercise top and shorts conflict with the medieval arena practice reference.",
-      "review_status": "rejected"
+      "review_status": "visual-review-passed",
+      "candidate_artwork": "phase-vi-darius-stoneheart-primary",
+      "file": "artwork/characters/darius-stoneheart-primary.webp",
+      "approval_status": "awaiting-player-approval"
     },
     "selene-nightwhisper": {
       "entity_id": "selene-nightwhisper",
@@ -5710,17 +5722,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/nell.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-nell-primary",
+      "file": "artwork/characters/nell-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "hilda": {
       "entity_id": "hilda",
@@ -5729,17 +5743,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/hilda.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-hilda-primary",
+      "file": "artwork/characters/hilda-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "oswin": {
       "entity_id": "oswin",
@@ -5786,17 +5802,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/cedric.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-cedric-primary",
+      "file": "artwork/characters/cedric-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "brakka": {
       "entity_id": "brakka",
@@ -5805,17 +5823,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/brakka.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-brakka-primary",
+      "file": "artwork/characters/brakka-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "tobias": {
       "entity_id": "tobias",
@@ -5824,17 +5844,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/tobias.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-tobias-primary",
+      "file": "artwork/characters/tobias-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "ilyan": {
       "entity_id": "ilyan",
@@ -5843,17 +5865,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/ilyan.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-ilyan-primary",
+      "file": "artwork/characters/ilyan-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "grommel": {
       "entity_id": "grommel",
@@ -5862,17 +5886,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/grommel.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-grommel-primary",
+      "file": "artwork/characters/grommel-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "edmund-quillbrook": {
       "entity_id": "edmund-quillbrook",
@@ -5881,17 +5907,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/edmund-quillbrook.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-edmund-quillbrook-primary",
+      "file": "artwork/characters/edmund-quillbrook-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "borin-stringwright": {
       "entity_id": "borin-stringwright",
@@ -5900,17 +5928,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/borin-stringwright.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-borin-stringwright-primary",
+      "file": "artwork/characters/borin-stringwright-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "vespera-amberveil": {
       "entity_id": "vespera-amberveil",
@@ -5936,17 +5966,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/merrick-copperwell.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-merrick-copperwell-primary",
+      "file": "artwork/characters/merrick-copperwell-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "darrin-stoneweaver": {
       "entity_id": "darrin-stoneweaver",
@@ -5955,17 +5987,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/darrin-stoneweaver.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-darrin-stoneweaver-primary",
+      "file": "artwork/characters/darrin-stoneweaver-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "hollowfang-stalker": {
       "entity_id": "hollowfang-stalker",
@@ -6178,17 +6212,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/marna-reedwhistle.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-marna-reedwhistle-primary",
+      "file": "artwork/characters/marna-reedwhistle-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "orrik-deepwater": {
       "entity_id": "orrik-deepwater",
@@ -6197,17 +6233,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/orrik-deepwater.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-orrik-deepwater-primary",
+      "file": "artwork/characters/orrik-deepwater-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "astrid-timberhall": {
       "entity_id": "astrid-timberhall",
@@ -6216,17 +6254,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/astrid-timberhall.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-astrid-timberhall-primary",
+      "file": "artwork/characters/astrid-timberhall-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "pippa-cogwhistle": {
       "entity_id": "pippa-cogwhistle",
@@ -6235,17 +6275,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/pippa-cogwhistle.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-pippa-cogwhistle-primary",
+      "file": "artwork/characters/pippa-cogwhistle-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "maelis-inkweaver": {
       "entity_id": "maelis-inkweaver",
@@ -6254,17 +6296,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/maelis-inkweaver.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-maelis-inkweaver-primary",
+      "file": "artwork/characters/maelis-inkweaver-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "thoren-oakhand": {
       "entity_id": "thoren-oakhand",
@@ -6273,17 +6317,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/thoren-oakhand.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-thoren-oakhand-primary",
+      "file": "artwork/characters/thoren-oakhand-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "elspeth-bramblehaven": {
       "entity_id": "elspeth-bramblehaven",
@@ -6313,17 +6359,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/vareth.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-vareth-primary",
+      "file": "artwork/characters/vareth-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "elyra": {
       "entity_id": "elyra",
@@ -6332,17 +6380,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/elyra.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-elyra-primary",
+      "file": "artwork/characters/elyra-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "korran": {
       "entity_id": "korran",
@@ -6351,17 +6401,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/korran.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-korran-primary",
+      "file": "artwork/characters/korran-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "maren-holt": {
       "entity_id": "maren-holt",
@@ -6370,17 +6422,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/maren-holt.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-maren-holt-primary",
+      "file": "artwork/characters/maren-holt-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "aldren-vale": {
       "entity_id": "aldren-vale",
@@ -6478,17 +6532,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/sella-marrick.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-sella-marrick-primary",
+      "file": "artwork/characters/sella-marrick-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "tamsin-reed": {
       "entity_id": "tamsin-reed",
@@ -6518,17 +6574,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/nerissa-hale.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-nerissa-hale-primary",
+      "file": "artwork/characters/nerissa-hale-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "oren-marshwell": {
       "entity_id": "oren-marshwell",
@@ -6537,17 +6595,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/oren-marshwell.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-oren-marshwell-primary",
+      "file": "artwork/characters/oren-marshwell-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "edmund-wicker": {
       "entity_id": "edmund-wicker",
@@ -6556,17 +6616,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/edmund-wicker.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-edmund-wicker-primary",
+      "file": "artwork/characters/edmund-wicker-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "helena-wickford": {
       "entity_id": "helena-wickford",
@@ -6575,17 +6637,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/helena-wickford.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-helena-wickford-primary",
+      "file": "artwork/characters/helena-wickford-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "berrik-stonehand": {
       "entity_id": "berrik-stonehand",
@@ -6810,17 +6874,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/borin-saltbeard.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-borin-saltbeard-primary",
+      "file": "artwork/characters/borin-saltbeard-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "marra-tideforge": {
       "entity_id": "marra-tideforge",
@@ -6846,17 +6912,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/lysara-deepcurrent.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-lysara-deepcurrent-primary",
+      "file": "artwork/characters/lysara-deepcurrent-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "maera-stormwake": {
       "entity_id": "maera-stormwake",
@@ -6865,17 +6933,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/maera-stormwake.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-maera-stormwake-primary",
+      "file": "artwork/characters/maera-stormwake-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "selka-moonstitch": {
       "entity_id": "selka-moonstitch",
@@ -6901,17 +6971,20 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/kaelen-thousand-faces.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 2,
+      "generation_failures": 0,
+      "rejected_attempt_reason": "The illustration guessed an unsupported number of tails for the publicly known kitsune form.",
+      "review_status": "visual-review-passed",
+      "candidate_artwork": "phase-vi-kaelen-thousand-faces-primary",
+      "file": "artwork/characters/kaelen-thousand-faces-primary.webp",
+      "approval_status": "awaiting-player-approval"
     },
     "orwin-tidepage": {
       "entity_id": "orwin-tidepage",
@@ -6920,17 +6993,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/orwin-tidepage.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-orwin-tidepage-primary",
+      "file": "artwork/characters/orwin-tidepage-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "oswald-greyfin": {
       "entity_id": "oswald-greyfin",
@@ -6939,17 +7014,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/oswald-greyfin.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-oswald-greyfin-primary",
+      "file": "artwork/characters/oswald-greyfin-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "nahara-silverstep": {
       "entity_id": "nahara-silverstep",
@@ -6958,17 +7035,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/nahara-silverstep.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-nahara-silverstep-primary",
+      "file": "artwork/characters/nahara-silverstep-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "amirah-duskwind": {
       "entity_id": "amirah-duskwind",
@@ -6977,17 +7056,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/amirah-duskwind.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-amirah-duskwind-primary",
+      "file": "artwork/characters/amirah-duskwind-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "zahir-al-rih": {
       "entity_id": "zahir-al-rih",
@@ -7047,17 +7128,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/seraphyra-eternal-question.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-seraphyra-eternal-question-primary",
+      "file": "artwork/characters/seraphyra-eternal-question-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "sareth-receptionist": {
       "entity_id": "sareth-receptionist",
@@ -7066,17 +7149,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/sareth-receptionist.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-sareth-receptionist-primary",
+      "file": "artwork/characters/sareth-receptionist-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "lethariel-willowheart": {
       "entity_id": "lethariel-willowheart",
@@ -7106,17 +7191,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/harun-brassscale.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-harun-brassscale-primary",
+      "file": "artwork/characters/harun-brassscale-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "edric-wagonwell": {
       "entity_id": "edric-wagonwell",
@@ -7125,17 +7212,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/edric-wagonwell.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-edric-wagonwell-primary",
+      "file": "artwork/characters/edric-wagonwell-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "tavren-holt": {
       "entity_id": "tavren-holt",
@@ -7144,17 +7233,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/tavren-holt.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-tavren-holt-primary",
+      "file": "artwork/characters/tavren-holt-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     },
     "sable-quickstep": {
       "entity_id": "sable-quickstep",
@@ -7180,17 +7271,19 @@
       "existing_artwork": [],
       "approved_artwork": [],
       "required_primary": true,
-      "primary_status": "ready",
+      "primary_status": "candidate",
       "reason": null,
       "source_refs": [
         "entities/characters/marwen-copperfield.md",
         "changes/chronicles/vlcs-population-completion.md"
       ],
-      "remaining_views": [
-        "primary"
-      ],
-      "attempts": 0,
-      "generation_failures": 0
+      "remaining_views": [],
+      "attempts": 1,
+      "generation_failures": 0,
+      "candidate_artwork": "phase-vi-marwen-copperfield-primary",
+      "file": "artwork/characters/marwen-copperfield-primary.webp",
+      "review_status": "visual-review-passed",
+      "approval_status": "awaiting-player-approval"
     }
   }
 }
