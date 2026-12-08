@@ -1,0 +1,2308 @@
+{
+  "schema_version": 1,
+  "source_ref": "changes/chronicles/vlcs-population-completion.md",
+  "owners": {
+    "theron-ashvale": {
+      "proposed_social": {
+        "status": "pending-player-controlled-choice",
+        "reason": "Optional player portrayal only.",
+        "source_refs": [
+          "entities/characters/theron-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.chest": {
+        "status": "missing-historical-evidence",
+        "reason": "Height, approximate weight and approved artwork remain authoritative. The specific torso or neck fitting cannot be corroborated.",
+        "source_refs": [
+          "entities/characters/theron-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.waist": {
+        "status": "missing-historical-evidence",
+        "reason": "Height, approximate weight and approved artwork remain authoritative. The specific torso or neck fitting cannot be corroborated.",
+        "source_refs": [
+          "entities/characters/theron-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.hips": {
+        "status": "missing-historical-evidence",
+        "reason": "Height, approximate weight and approved artwork remain authoritative. The specific torso or neck fitting cannot be corroborated.",
+        "source_refs": [
+          "entities/characters/theron-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.neck": {
+        "status": "missing-historical-evidence",
+        "reason": "Height, approximate weight and approved artwork remain authoritative. The specific torso or neck fitting cannot be corroborated.",
+        "source_refs": [
+          "entities/characters/theron-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "sylvara-emberveil": {
+      "technique.sylvara-emberveil--cinder-trace": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/characters/sylvara-emberveil.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylvara-emberveil--heat-sink-seal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/characters/sylvara-emberveil.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "aric-ashvale": {
+      "appearance.height": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.weight": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.chest": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.waist": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.hips": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.shoulders": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.arm_length": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.inseam": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.hand": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "appearance.neck": {
+        "status": "missing-historical-evidence",
+        "reason": "Era-specific likeness is approved. The measurements cannot be assigned to an authenticated reference era.",
+        "source_refs": [
+          "entities/characters/aric-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "caelan-ashvale": {
+      "proposed_profession": {
+        "status": "not-applicable",
+        "reason": "Memory organization is a voluntary aid and does not establish Caelan’s profession.",
+        "source_refs": [
+          "entities/characters/caelan-ashvale.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "shade": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Show voluntary position relative to the owner only where established; retain prior operational limits.",
+        "source_refs": [
+          "entities/creatures/shade.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "ember": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Keep the documented caretaker relationship and avoid suggesting a new combat command.",
+        "source_refs": [
+          "entities/creatures/ember.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "alpha": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Separate observed behavior from any new training proposal and keep its existing bond.",
+        "source_refs": [
+          "entities/creatures/alpha.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "barrow": {
+      "operational_boundary": {
+        "status": "already-established-elsewhere",
+        "reason": "Keep documented companionship and leave carrying or pulling capacity open.",
+        "source_refs": [
+          "entities/creatures/barrow.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "frostmoon": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Age and present health require owner evidence.",
+        "source_refs": [
+          "entities/creatures/frostmoon.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "bruno-thornroot": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Separate farm companionship from proposed training.",
+        "source_refs": [
+          "entities/creatures/bruno-thornroot.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "cinnamon-gentle-bloom": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Do not infer a new load, route, or employee custodian.",
+        "source_refs": [
+          "entities/creatures/cinnamon-gentle-bloom.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "lavender-gentle-bloom": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Keep capacity and current condition under the existing stable authority.",
+        "source_refs": [
+          "entities/creatures/lavender-gentle-bloom.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "ferric-stonewarden": {
+      "operational_boundary": {
+        "status": "already-established-elsewhere",
+        "reason": "Propose external inspection access only. Do not infer consciousness, repair priority, power or custody.",
+        "source_refs": [
+          "entities/creatures/ferric-stonewarden.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "broken-spire-warden": {
+      "operational_boundary": {
+        "status": "already-established-elsewhere",
+        "reason": "Do not infer repair, reactivation or consciousness.",
+        "source_refs": [
+          "entities/creatures/broken-spire-warden.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "guardian-construct": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Existing power and engagement rules remain authoritative; consciousness unresolved.",
+        "source_refs": [
+          "entities/creatures/guardian-construct.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "reflection-construct": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Exterior inspection does not certify power storage, consciousness or a mirrored combat ability.",
+        "source_refs": [
+          "entities/creatures/reflection-construct.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "gilded-sentinel-alpha": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Keep role and external maintenance observations distinct from cognition.",
+        "source_refs": [
+          "entities/creatures/gilded-sentinel-alpha.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "gilded-sentinel-beta": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "No proposed upgrade or automatic activation follows a casing study.",
+        "source_refs": [
+          "entities/creatures/gilded-sentinel-beta.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "gilded-sentinel-gamma": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Capture a proposed maintenance view only; authority and condition remain with the owner.",
+        "source_refs": [
+          "entities/creatures/gilded-sentinel-gamma.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vaelzoryn": {
+      "operational_boundary": {
+        "status": "already-established-elsewhere",
+        "reason": "Separate astral movement reference from ancestry, form permission, attacks, or resource design.",
+        "source_refs": [
+          "entities/creatures/vaelzoryn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "day117-recovered-light-bay-mare": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Keep recovered status and separate custody owner, no newly assigned work or capacity.",
+        "source_refs": [
+          "entities/creatures/day117-recovered-light-bay-mare.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "day117-recovered-bay-riding-gelding": {
+      "operational_boundary": {
+        "status": "missing-historical-evidence",
+        "reason": "Riding description remains separate from actual current fitness or use.",
+        "source_refs": [
+          "entities/creatures/day117-recovered-bay-riding-gelding.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vaeltharion": {
+      "species_details.person_form_reference": {
+        "status": "already-established-elsewhere",
+        "reason": "Keep the earlier individual humanoid reference at its existing approval and knowledge scope.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--frostbrand-spear": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--steelhide-ward": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--cold-star-prison": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--silver-bastion": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--winter-s-last-sanctuary": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeltharion--sovereign-frost-dominion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/vaeltharion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "aurelith": {
+      "species_details.person_form_reference": {
+        "status": "already-established-elsewhere",
+        "reason": "Keep the earlier individual humanoid reference at its existing approval and knowledge scope.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--moonbeam-lance": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--silver-reprieve": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--lunar-binding": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--silverwake-restoration": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--moonlit-sanctuary": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aurelith--silver-mirror-dominion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/aurelith.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "tharosyn": {
+      "species_details.person_form_reference": {
+        "status": "already-established-elsewhere",
+        "reason": "Keep the earlier individual humanoid reference at its existing approval and knowledge scope.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--driving-palm": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--counterstep-array": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--momentum-breaker": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--hundred-forms": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--perfect-counterflow": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.tharosyn--sovereign-battle-instinct": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/tharosyn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "rhavoryx": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--pebble-lance": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--cliff-anchor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--stonebreak-wave": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--harbor-bastion": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--mountain-rescue": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.rhavoryx--mountainheart-fortress": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/rhavoryx.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "sylmerath": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--root-thread": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--herbal-renewal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--vine-citadel": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--forest-communion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--living-refuge": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.sylmerath--ancient-forest-communion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/sylmerath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "veyrathion": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--shield-shard": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--guardian-anchor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--winter-rampart": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--guardian-intercession": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--citadel-of-winter": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.veyrathion--guardian-winter-sanctuary": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/veyrathion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "iskalyth": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--mirror-shard": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--split-current": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--mirror-ward": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--winterglass-reversal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--thousand-mirror-paths": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.iskalyth--winterglass-reflection": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/iskalyth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "ignivar": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--cinder-dart": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--heat-mantle": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--furnace-wave": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--flame-crucible": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--solar-furnace": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ignivar--primordial-inferno": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/ignivar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "somnerys": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--drowsing-thread": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--dream-screen": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--lucid-labyrinth": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--shared-dream": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--waking-dream-court": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.somnerys--sovereign-dreamscape": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/somnerys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "eryndra": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--mend-thread": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--restorative-ward": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--deep-renewal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--sanctuary-current": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--merciful-reconstitution": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.eryndra--sanctuary-renewal": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/eryndra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "nerathys": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--current-dart": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--pressure-ward": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--tidal-grasp": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--deepwater-vortex": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--ocean-refuge": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nerathys--abyssal-ocean-dominion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/nerathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "caerunth": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--ward-spark": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--shelter-dome": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--windbreak-wall": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--aegis-corridor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--refuge-of-many": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.caerunth--sovereign-bastion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/caerunth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "thundrakar": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--spark-lance": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--static-step": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--thunder-lattice": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--storm-circuit": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--heaven-s-descent": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.thundrakar--heaven-thunder-dominion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/thundrakar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "terragorn": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--stone-shard": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--rooted-stance": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--faultline-guard": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--continental-anchor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--living-mountain": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.terragorn--continental-foundation": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/terragorn.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vaeloria": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--star-glint": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--skyward-lift": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--radiant-gale": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--celestial-orbit": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--starfall-canopy": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaeloria--celestial-crown": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/vaeloria.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "nocthyr": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--shadow-thread": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--silent-passage": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--umbral-bind": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--nightfall-domain": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--unseen-pursuit": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nocthyr--sovereign-umbral-dominion": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/nocthyr.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "aevythera": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--interval-mark": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--preservation-seal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--local-tempo-shift": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--chronal-anchor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--still-hour-refuge": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aevythera--eternal-hour": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/aevythera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vaelastrion": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--star-needle": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--spatial-marker": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--orbit-field": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--firmament-passage": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--astral-corridor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelastrion--infinite-firmament": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/vaelastrion.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "elarathys": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--life-spark": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--vital-shield": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--growth-weave": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--living-canopy": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--renewal-grove": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elarathys--eternal-spring": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/elarathys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "nihilvar": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--void-pin": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--isolation-shell": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--null-current": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--boundary-severance": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--silent-expanse": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.nihilvar--absolute-boundary": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/nihilvar.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "arcanthys": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--rune-dart": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--counterseal": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--spell-matrix": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--arcane-lattice": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--grand-formula": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.arcanthys--primordial-arcanum": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/arcanthys.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "elyndraveth": {
+      "proposed_combat": {
+        "status": "pending-mechanical-certification",
+        "reason": "Draft maxima, defenses, recovery and resistance never replace sourced historical measures or active pools.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--echo-thread": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--soul-ward": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--identity-anchor": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--spirit-chorus": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--memory-sanctuary": {
+        "status": "pending-mechanical-certification",
+        "reason": "No functional certification or mastery by maintenance.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.elyndraveth--eternal-echo": {
+        "status": "already-established-elsewhere",
+        "reason": "Existing owner remains authoritative.",
+        "source_refs": [
+          "entities/creatures/elyndraveth.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "ilyssara": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "qualified-reference. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--seed-spark": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--garden-ward": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--root-renewal": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--everlasting-grove": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--seedkeeper-refuge": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.ilyssara--garden-of-continuity": {
+        "status": "adopted-definition-pending-certification",
+        "reason": "Independent dragon and botanical adviser established. The bounded design fits that domain. Reserve, personal mastery and transformation remain unverified.",
+        "source_refs": [
+          "entities/creatures/ilyssara.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "aethren": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "qualified-reference. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--oath-mark": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--balance-ward": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--covenant-anchor": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--harmony-field": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--witness-sanctuary": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aethren--third-covenant-dominion": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; reported dragon classification and Third Covenant teaching await corroboration.",
+        "source_refs": [
+          "entities/creatures/aethren.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vharos": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "qualified-reference. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--iron-breath": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--endurance-stance": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--mountain-fist": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--unbroken-march": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--trial-of-fortitude": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vharos--endless-bastion": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical lead; no authenticated person encounter or established martial-dragon classification.",
+        "source_refs": [
+          "entities/creatures/vharos.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "vaelkorath": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "ancestral-tradition. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--foundation-mark": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--stoneheart-ward": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--root-stabilization": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--worldroot-bastion": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--unbroken-foundations": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.vaelkorath--primordial-guardian-dominion": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity, survival and original lineage remain unresolved.",
+        "source_refs": [
+          "entities/creatures/vaelkorath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "aelithyra": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "ancestral-tradition. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--first-mirror": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--split-stream": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--reflection-anchor": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--thousandfold-mirror": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--equilibrium-current": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.aelithyra--primordial-reflection-dominion": {
+        "status": "missing-historical-evidence",
+        "reason": "Ancestral tradition; exact identity and current existence remain unresolved.",
+        "source_refs": [
+          "entities/creatures/aelithyra.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "seyrath": {
+      "form_packet": {
+        "status": "missing-historical-evidence",
+        "reason": "historical-lead. Keep original classification and independent form authority.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "proposed_social": {
+        "status": "missing-historical-evidence",
+        "reason": "Identity or form classification remains qualified.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--quartz-dart": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--facet-ward": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--crystal-lattice": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--glasslands-prism": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--resonant-cathedral": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      },
+      "technique.seyrath--crystal-horizon": {
+        "status": "missing-historical-evidence",
+        "reason": "Historical chat lead with no original transcript or verified roster membership.",
+        "source_refs": [
+          "entities/creatures/seyrath.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "astraea": {
+      "form_packet": {
+        "status": "not-applicable",
+        "reason": "Use the existing wyvern or shared illustration authority. This packet establishes no additional individual or transformation.",
+        "source_refs": [
+          "entities/creatures/astraea.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "glaciera": {
+      "form_packet": {
+        "status": "not-applicable",
+        "reason": "Use the existing wyvern or shared illustration authority. This packet establishes no additional individual or transformation.",
+        "source_refs": [
+          "entities/creatures/glaciera.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    },
+    "dragon-humanoid-forms": {
+      "form_packet": {
+        "status": "not-applicable",
+        "reason": "Use the existing wyvern or shared illustration authority. This packet establishes no additional individual or transformation.",
+        "source_refs": [
+          "entities/creatures/dragon-humanoid-forms.md",
+          "changes/chronicles/vlcs-population-completion.md",
+          "state/characters/phase-iv-decisions.json"
+        ]
+      }
+    }
+  }
+}

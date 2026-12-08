@@ -1,5 +1,7 @@
 # VLCS Phase IV canon adoption
 
+See [Phase V population completion](character-population-completion.md) for backlog closure and subsequent rulings.
+
 Phase IV adopts compatible prospective reference designs from all 133 Phase III review packets. The [dated adoption chronicle](/changes/chronicles/vlcs-canon-adoption.md) and the [individual decision ledger](/state/characters/phase-iv-decisions.json) identify which fields were adopted, revised, rejected, or held. The [authoritative reference registry](/state/characters/phase-iv-references.json) supplements each existing character or creature owner. Source-supported descriptions remain first in character context. The [older Phase III packets](/state/characters/phase-iii-designs.json) retain their original status as historical evidence.
 
 All 17 carried visual directions are adopted. Outfit references illustrate design and never write inventory. The implementation preserves Tazari's charcoal coat and pale markings and Torran's lean muscular profile. Plot knowledge, true names, historical measurements and chronology stay with their respective evidence owners. Theron's new visual reference preserves his recorded height and weight. Optional portrayal remains in the Phase III packet, outside his approved personality, choices and skills.

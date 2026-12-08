@@ -470,3 +470,7 @@ Historical verification entries above retain their original scope. Additional op
 ## VLCS Phase IV adoption
 
 The Phase IV review preserves the same four identity flags and the existing Ashvale and Vespara mysteries. Available portrait files are unchanged. Obtain the original Veyla, Elira and Iselle files for visual review. Review exact equipment DEF by individual item, conditional dragon form designs and original mastery evidence independently of the adopted reference registry. The [coverage backlog](/state/characters/phase-iv-backlog.json) routes uncovered owners to existing sources.
+
+## VLCS Phase V population coverage
+
+Four unresolved identity flags retain separate records in the [comparison report](/state/characters/phase-v-identity-comparisons.json). The [remaining owner gaps](/state/characters/phase-v-coverage.json) distinguish covered compact designs from exempt catalog, collective and unresolved identities. Verified current readiness still requires direct readings. Thirty deferred technique definitions await corroboration of their historical or proposed owners. Three previously reserved portraits still require original files and review.

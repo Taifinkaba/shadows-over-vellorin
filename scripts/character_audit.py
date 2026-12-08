@@ -6,10 +6,10 @@ from pathlib import Path
 import re
 
 if __package__:
-    from .character_context import BASE_COMBAT, ROOT, STORE, active_social, art_manifest, profile_kind, read_sheet, reference_sheet, supplemental_registry
+    from .character_context import BASE_COMBAT, ROOT, STORE, active_social, art_manifest, profile_kind, read_sheet, population_sheet, supplemental_registry
     from .validate import read_json
 else:
-    from character_context import BASE_COMBAT, ROOT, STORE, active_social, art_manifest, profile_kind, read_sheet, reference_sheet, supplemental_registry
+    from character_context import BASE_COMBAT, ROOT, STORE, active_social, art_manifest, profile_kind, read_sheet, population_sheet, supplemental_registry
     from validate import read_json
 
 PHYSICAL = {
@@ -67,6 +67,7 @@ def audit(root):
     proposals = {row["entity_id"] for row in read_json(root / STORE / "design-queue.json")["proposals"]}
     forms = read_json(root / STORE / "forms.json")["profiles"]
     adopted = supplemental_registry(root, "phase-iv-references.json", "profiles")
+    population = supplemental_registry(root, "phase-v-references.json", "profiles")
     decisions = supplemental_registry(root, "phase-iv-decisions.json", "owners")
     proposals -= {i for i,d in decisions.items() if "equipment.visual_attire" in d["adopted"]}
     pending_path = root / STORE / "phase-iii-designs.json"
@@ -76,7 +77,7 @@ def audit(root):
     for e in entries:
         ident, ref = e["id"], e["path"]
         s = read_sheet(root / ref)
-        reference = reference_sheet(s, forms.get(ident, {}), adopted.get(ident))
+        reference = population_sheet(ident, s, forms, adopted, population)
         kind = profile_kind(reference, e, policy)
         sections = reference.get("living_profile", {}).get("sections", {})
         physical = PHYSICAL.get(kind, set())
@@ -90,6 +91,10 @@ def audit(root):
                                    re.search(combat_roles, s.get("role") or "", re.IGNORECASE))
         expected_combat = set(BASE_COMBAT) if e["type"] == "characters" and has_combat_evidence and not historical_only else set()
         identified = [key for key in ("name", "ancestry", "sex", "age", "rank", "role") if s.get(key) is not None]
+        if ident in population and s:
+            new_identity = population[ident]["sections"].get("identity", {})
+            route = {"ancestry": "species", "sex": "sex", "age": "reference_age", "role": "profession"}
+            identified.extend(key for key, field in route.items() if key not in identified and field in new_identity)
         screened_appearance = {key for key, value in appearance.items()
                                if value["evidence"] in {"established-played", "player-approved-design"}}
         personal_arts = [r for r in artwork if r["entity_id"] == ident and r["file"]]
@@ -130,7 +135,7 @@ def audit(root):
             complete_combat=bool(expected_combat) and expected_combat <= combat and bool(s.get("abilities")) and bool(s.get("skills")),
             pending_design=ident in proposals,
             next_review="Compare owner prose and historical candidates before adopting values." if any(missing.values()) else "Review provenance before promoting references."))
-    adopted_creatures = {row["id"] for row in rows if row["type"] == "creatures" and row["id"] in adopted}
+    adopted_creatures = {row["id"] for row in rows if row["type"] == "creatures" and row["id"] in adopted.keys() | population.keys()}
     summary = dict(count_by_type=dict(Counter(row["type"] for row in rows)),
         count_by_kind=dict(Counter(row.get("kind", "restricted") for row in rows)),
         pending_designs=len(proposals), reviewed_catalog_profiles=len(policy["people"])+len(policy.get("perceptions", {})),

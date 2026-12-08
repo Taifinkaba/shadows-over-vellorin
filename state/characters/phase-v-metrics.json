@@ -1,0 +1,110 @@
+{
+  "baseline_revision": "fb4044a47e29cf15cd203cc9e55fc01c0543b800",
+  "before": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 28,
+      "spirit": 8,
+      "construct": 11,
+      "wyvern": 2,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 0,
+    "reviewed_catalog_profiles": 105,
+    "missing_by_category": {
+      "appearance": 1541,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 29,
+    "historical_combat_profiles": 16,
+    "dedicated_creature_profiles": 50,
+    "complete_combat": 6,
+    "social_profiles": 128,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "after": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 28,
+      "spirit": 8,
+      "construct": 11,
+      "wyvern": 2,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 0,
+    "reviewed_catalog_profiles": 232,
+    "missing_by_category": {
+      "appearance": 679,
+      "identity": 337,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 77,
+    "historical_combat_profiles": 40,
+    "dedicated_creature_profiles": 78,
+    "complete_combat": 6,
+    "social_profiles": 294,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "baseline_additional": {
+    "professional_profiles": 95,
+    "complete_identity_profiles": 43,
+    "prospective_combat_assessments": 3
+  },
+  "after_additional": {
+    "professional_profiles": 152,
+    "complete_identity_profiles": 156,
+    "prospective_combat_assessments": 8
+  },
+  "indexed_owners": 389,
+  "owners_reviewed": 389,
+  "owners_enriched": 236,
+  "previously_uncovered_owners_completed": 232,
+  "remaining_unreviewed_applicable_owners": 0,
+  "exempt_source_bound_owners": 24,
+  "restricted_indexed_owners": 0,
+  "new_canonical_reference_fields": 3566,
+  "revised_fields": 6,
+  "rejected_fields": 0,
+  "deferred_fields": 210,
+  "prior_decisions_reviewed": 244,
+  "decision_dispositions": {
+    "pending-player-controlled-choice": 1,
+    "missing-historical-evidence": 70,
+    "pending-mechanical-certification": 133,
+    "not-applicable": 4,
+    "already-established-elsewhere": 30,
+    "adopted-definition-pending-certification": 6
+  },
+  "technique_definitions_reviewed": 36,
+  "newly_approved_technique_definitions": 6,
+  "remaining_deferred_definitions": 30,
+  "new_functional_certifications": 0,
+  "artwork_production_prompts": 363,
+  "new_artwork_production_prompts": 231,
+  "artwork_files_imported": 0
+}

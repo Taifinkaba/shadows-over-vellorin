@@ -48,6 +48,12 @@ try {
   await page.getByText("Skills",{exact:true}).click();
   assert.match(await page.locator("#people-detail details[open]").textContent(),/Defensive magic theory/);
   await page.getByLabel("Directory view").selectOption("");
+  await page.getByLabel("Find a character").fill("Tamsin Reed");
+  await page.getByRole("button",{name:"Tamsin Reed",exact:true}).click();
+  await page.getByText("Identity reference",{exact:true}).click();
+  assert.match(await page.locator("#people-detail details[open]").textContent(), /she\/her/);
+  await page.getByText("Skills",{exact:true}).click();
+  assert.match(await page.locator("#people-detail details[open]").filter({hasText:"Skills"}).textContent(), /lay out a joint/);
   await page.getByLabel("Find a character").fill("Bren");
   await page.getByRole("button",{name:"Bren",exact:true}).click();
   await page.locator("#people-detail img").evaluate(image=>image.decode());
