@@ -4,8 +4,8 @@ Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritati
 
 | PR | Phase and system | Status | Depends on | Validation | Design decision to resolve |
 | --- | --- | --- | --- | --- | --- |
-| 01 | I · Shared events and reconciliation | Implemented on review branch | Current campaign owners | Schema, staging, idempotency, privacy and preservation | Incremental migration beyond the scoped private export |
-| 02 | I · VNIR, Naming and Identity Registry | Planned | 01, VLCS, VLRS | Stable IDs, unresolved matches, observer visibility | Alias collision and intentional anonymity policy |
+| 01 | I · Shared events and reconciliation | Merged in #75 | Current campaign owners | Schema, staging, idempotency, privacy and preservation | Incremental migration beyond the scoped private export |
+| 02 | I · VNIR, Naming and Identity Registry | Implemented on review branch | 01, VLCS, VLRS | Stable IDs, unresolved matches, observer visibility | Alias collision and intentional anonymity policy |
 | 03 | I · VLCuS, Living Culture System | Planned | 01–02 | Sourced cultural references and separation of individual traits | Scope of cultural versus regional authorities |
 | 04 | I · VLAS, Living Agency System | Planned | 01–03 | Independent clock triggers, causality and player choice | Approval model for autonomous resolutions |
 | 05 | II · VLCoS, Living Combat System | Planned | 01, 04, VLCS | Pools, outcomes, mortality and replay prevention | Supported combat modes and evidentiary limits |

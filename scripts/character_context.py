@@ -54,6 +54,7 @@ SECTION_FIELDS = {
                         "owner", "custodian", "companions"},
 }
 MODES = {
+    "naming": ("identity",),
     "compact": ("identity", "identity_reference", "appearance", "social", "combat"),
     "full": ("identity", "identity_reference", "appearance", "visual_attire", "social", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment", "economics",
              "relationships", "history", "species_details", "historical_skills", "artwork"),
@@ -270,11 +271,24 @@ def directory(root, *, include_candidates=False):
 
 
 def get_context(root, ident, mode="compact", sections=None):
+    if __package__:
+        from .name_registry import derive_registry, find_name, name_key
+    else:
+        from name_registry import derive_registry, find_name, name_key
     catalog = directory(root)
-    record = next((row for row in catalog["people"] if row["id"] == ident or
-                   ident.casefold() in [alias.casefold() for alias in row["aliases"]]), None)
-    if record is None:
-        raise ValueError("character not in reviewed player context")
+    if mode == "naming":
+        matches = find_name(derive_registry(root, catalog=catalog), ident)
+        if len(matches) != 1:
+            raise ValueError("name does not resolve to one reviewed owner or public identity")
+        return matches[0]
+    people = catalog["people"]
+    matches = [row for row in people if row["id"] == ident]
+    if not matches:
+        key = name_key(ident)
+        matches = [row for row in people if key and key in {name_key(label) for label in [row["name"], *row["aliases"]]}]
+    if len(matches) != 1:
+        raise ValueError("character not in reviewed player context" if not matches else "ambiguous reviewed character name")
+    record = matches[0]
     if mode not in MODES or mode == "design-review":
         raise ValueError("unsupported player context mode")
     selected = set(sections or MODES[mode])
@@ -415,6 +429,8 @@ def main():
     parser.add_argument("--gm-local", action="store_true", help="read GM references locally with no secret backend")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
+    if args.gm_local and args.mode == "naming":
+        parser.error("naming mode serves the reviewed public identity view")
     if args.gm_local and not args.character:
         parser.error("--gm-local requires an exact entity ID")
     if args.mode == "design-review" and not args.gm_local:
@@ -424,6 +440,12 @@ def main():
             result = local_context(args.root, args.character, args.mode) if args.gm_local else get_context(args.root, args.character, args.mode, args.section)
         except ValueError as exc:
             parser.error(str(exc))
+    elif args.mode == "naming":
+        if __package__:
+            from .name_registry import naming_context
+        else:
+            from name_registry import naming_context
+        result = naming_context(args.root, faction=args.faction, location=args.location, species=args.species, limit=max(0, args.limit))
     else:
         rows = directory(args.root)["people"]
         for field in ("faction", "species", "location"):

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "reviewed_base_revision": "d2b17a9",
+  "thresholds": {
+    "similarity": 0.86,
+    "local_similarity": 0.78,
+    "min_similarity_length": 5,
+    "affix_length": 4,
+    "frequency": 4
+  },
+  "indexed_coverage_and_aggregate_audit": {
+    "by_type": {
+      "mechanics": 102,
+      "quests": 58,
+      "creatures": 104,
+      "characters": 285,
+      "locations": 185,
+      "factions": 31,
+      "rules": 21,
+      "items": 43
+    },
+    "owners": 829,
+    "named_owners": 825,
+    "distinct_spellings": 828,
+    "distinct_canonical_spellings": 817,
+    "exact_canonical_group_count": 8,
+    "alias_collision_group_count": 0,
+    "similar_canonical_pair_count": 16,
+    "sealed_label_count": 4,
+    "watchlist_counts": {
+      "voss": 11,
+      "vance": 0,
+      "vane": 1,
+      "vale": 20,
+      "thorn": 8,
+      "ash": 11,
+      "vael": 6,
+      "ael": 3,
+      "ely": 3,
+      "dusk": 3,
+      "shadow": 0,
+      "iron": 7,
+      "frost": 0,
+      "ember": 3,
+      "veil": 6,
+      "kael": 4,
+      "lyra": 2,
+      "garrick": 1,
+      "mira": 5,
+      "elara": 3,
+      "vesper": 1,
+      "silas": 0,
+      "sovereign": 21,
+      "eternal": 2,
+      "ancient": 7,
+      "grand": 6
+    }
+  },
+  "reviewed_public_audit": {
+    "by_type": {
+      "characters": 206,
+      "creatures": 25,
+      "locations": 12,
+      "factions": 2,
+      "public-persona": 2
+    },
+    "owners": 247,
+    "named_owners": 247,
+    "distinct_spellings": 245,
+    "distinct_canonical_spellings": 245,
+    "exact": {
+      "bramble": [
+        "bramble",
+        "bramble-crossroads"
+      ],
+      "flint": [
+        "flint",
+        "flint-crossroads"
+      ]
+    },
+    "alias_collisions": {},
+    "frequencies": {
+      "given_name_proxies": {
+        "borin": 3,
+        "corvin": 3,
+        "elowen": 3,
+        "kaelen": 3,
+        "mira": 3,
+        "selene": 3,
+        "sera": 3,
+        "corven": 2,
+        "darian": 2,
+        "darius": 2,
+        "edmund": 2,
+        "edric": 2
+      },
+      "surname_proxies": {
+        "voss": 6,
+        "vale": 5,
+        "thornroot": 4,
+        "holt": 4,
+        "ashvale": 3,
+        "vaenor": 2,
+        "hale": 2,
+        "reed": 2,
+        "willowmere": 2,
+        "thorne": 2,
+        "brook": 1,
+        "fairborne": 1
+      },
+      "prefixes": {
+        "vale": 9,
+        "thor": 8,
+        "ston": 6,
+        "voss": 6,
+        "iron": 6,
+        "sera": 6,
+        "corv": 5,
+        "reed": 5,
+        "blac": 4,
+        "ashf": 4,
+        "dari": 4,
+        "copp": 4
+      },
+      "suffixes": {
+        "vale": 11,
+        "orne": 6,
+        "root": 6,
+        "voss": 6,
+        "mere": 6,
+        "rook": 5,
+        "dric": 5,
+        "reth": 5,
+        "rick": 5,
+        "rrik": 4,
+        "hand": 4,
+        "orin": 4
+      },
+      "roots": {
+        "vale": 15,
+        "ash": 8,
+        "thorn": 7,
+        "voss": 6,
+        "iron": 6,
+        "ely": 3,
+        "vael": 3,
+        "kael": 3,
+        "mira": 3,
+        "ael": 2,
+        "dusk": 2,
+        "ember": 2
+      },
+      "structures": {
+        "2-word": 163,
+        "1-word": 33,
+        "3-word": 7,
+        "4-word": 2,
+        "6-word": 1
+      },
+      "compound_endings": {
+        "thornroot": 4,
+        "ashvale": 3,
+        "willowmere": 2,
+        "stonefield": 1,
+        "millstone": 1,
+        "mossvale": 1,
+        "seabrook": 1,
+        "quillbrook": 1,
+        "dawnfield": 1,
+        "whitestone": 1,
+        "ashwood": 1,
+        "wheatmere": 1
+      },
+      "noncharacter_terms": {}
+    },
+    "similar_pair_count": 1,
+    "publicly_clear_exceptions": [
+      {
+        "case_id": "identity-review-5",
+        "entity_ids": [
+          "sareth-receptionist",
+          "sarethi-vex"
+        ],
+        "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "identity-review-8",
+        "entity_ids": [
+          "elira-dawnfield",
+          "elira-dawnpetal"
+        ],
+        "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "identity-review-9",
+        "entity_ids": [
+          "harlan-wheatmere",
+          "harlan-wicks"
+        ],
+        "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "bramble",
+        "entity_ids": [
+          "bramble",
+          "bramble-crossroads"
+        ],
+        "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "flint",
+        "entity_ids": [
+          "flint",
+          "flint-crossroads"
+        ],
+        "classification": "confirmed-distinct"
+      }
+    ]
+  },
+  "identity_review_count": 9,
+  "unresolved_identity_reviews": 3,
+  "existing_distinct_record_reviews": 6
+}

@@ -27,3 +27,5 @@ Include new and corrected artwork in the normal session reconciliation PR. Updat
 ## Close the session
 
 In the [END SESSION handoff](end-session-codex-template.md), account for new and changed people, creatures, equipment and custody, played progression, finances, relationships, assignments, artwork status and unresolved evidence. Reconcile all applicable registries, atlas, encyclopedia, GPT context, checkpoint and changelog. Preserve current values and time when the work is maintenance only.
+
+Before offering a new name, check the [Naming and Identity Registry](naming-conventions.md) globally and in the relevant scene, record temporary named participants in session notes, and register a recurring or significant identity on its canonical owner during reconciliation. An existing match is a prompt to verify identity from evidence.

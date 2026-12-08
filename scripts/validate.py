@@ -660,6 +660,13 @@ def validate(root):
             from validate_characters import validate_vlcs
         validate_vlcs(root, records, verify_artwork=False)
 
+    if (root / "state/naming/publication.json").is_file():
+        if __package__:
+            from .validate_names import validate_naming
+        else:
+            from validate_names import validate_naming
+        validate_naming(root, deep=False)
+
     if (root / "state/events/registry.json").is_file():
         if __package__:
             from .shared_events import validate_ledger

@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "packs": {
+    "west-african-sahelian": {
+      "label": "West African and Sahelian",
+      "inspiration_model": "Yorùbá given-name and family-name model",
+      "guidance": "orúkọ naming, tones, and the independence of given names and family names",
+      "reference_url": "https://www.britannica.com/topic/Yoruba-language",
+      "structures": [
+        "given-family"
+      ],
+      "mode": "reference"
+    },
+    "east-african": {
+      "label": "East African",
+      "inspiration_model": "Amharic personal name and parent-name sequence",
+      "guidance": "personal and parent names may be recorded in sequence without inherited surnames",
+      "reference_url": "https://www.britannica.com/topic/Amharic-language",
+      "structures": [
+        "patronymic"
+      ],
+      "mode": "reference"
+    },
+    "southern-african": {
+      "label": "Southern African",
+      "inspiration_model": "isiZulu personal name and family-name model",
+      "guidance": "keep clan-praise forms separate from ordinary personal address",
+      "reference_url": "https://www.britannica.com/topic/Zulu-language",
+      "structures": [
+        "given-family"
+      ],
+      "mode": "reference"
+    },
+    "north-african-amazigh": {
+      "label": "North African and Amazigh",
+      "inspiration_model": "Tashelhit-inspired personal name and affiliation",
+      "guidance": "check the specific Berber language and transliteration convention",
+      "reference_url": "https://www.britannica.com/topic/Amazigh",
+      "structures": [
+        "geographic-byname"
+      ],
+      "mode": "reference"
+    },
+    "middle-eastern": {
+      "label": "Middle Eastern",
+      "inspiration_model": "Arabic personal name and descriptive affiliation",
+      "guidance": "choose one transliteration and distinguish a personal name, a lineage element and a byname",
+      "reference_url": "https://www.britannica.com/topic/Arabic-language",
+      "structures": [
+        "geographic-byname"
+      ],
+      "mode": "reference"
+    },
+    "south-asian": {
+      "label": "South Asian",
+      "inspiration_model": "Tamil personal name and parent-name model",
+      "guidance": "avoid assuming an inherited surname or inferring caste",
+      "reference_url": "https://www.britannica.com/topic/Tamil-language",
+      "structures": [
+        "patronymic"
+      ],
+      "mode": "reference"
+    },
+    "east-asian": {
+      "label": "East Asian",
+      "inspiration_model": "Korean family-first personal name model",
+      "guidance": "family-first presentation and consistent romanization",
+      "reference_url": "https://www.britannica.com/topic/Korean-language",
+      "structures": [
+        "family-given"
+      ],
+      "mode": "reference"
+    },
+    "southeast-asian": {
+      "label": "Southeast Asian",
+      "inspiration_model": "Javanese mononym or multiple personal names",
+      "guidance": "a second name need not be a surname",
+      "reference_url": "https://www.britannica.com/topic/Javanese-language",
+      "structures": [
+        "mononym"
+      ],
+      "mode": "reference"
+    },
+    "central-asian": {
+      "label": "Central Asian",
+      "inspiration_model": "Kazakh personal and parent-name model",
+      "guidance": "check the specific period and language before choosing lineage markers",
+      "reference_url": "https://www.britannica.com/topic/Kazakh-language",
+      "structures": [
+        "patronymic"
+      ],
+      "mode": "reference"
+    },
+    "pacific-island": {
+      "label": "Pacific Island",
+      "inspiration_model": "Māori-inspired personal name research",
+      "guidance": "respect vowel length and macrons; avoid appropriating genealogical names",
+      "reference_url": "https://teara.govt.nz/en/te-reo-maori-the-maori-language",
+      "structures": [
+        "mononym"
+      ],
+      "mode": "reference"
+    },
+    "mesoamerican": {
+      "label": "Mesoamerican",
+      "inspiration_model": "Nahuatl-inspired personal-name research",
+      "guidance": "choose a period and a specific Nahuatl variety",
+      "reference_url": "https://www.britannica.com/topic/Nahuatl-language",
+      "structures": [
+        "mononym"
+      ],
+      "mode": "reference"
+    },
+    "andean": {
+      "label": "Andean",
+      "inspiration_model": "Quechua-inspired personal-name research",
+      "guidance": "choose a single language variety and consistent orthography",
+      "reference_url": "https://www.britannica.com/topic/Quechuan-languages",
+      "structures": [
+        "mononym"
+      ],
+      "mode": "reference"
+    },
+    "indigenous-american": {
+      "label": "Other Indigenous American",
+      "inspiration_model": "Cherokee-inspired personal-name research",
+      "guidance": "use language-specific community sources and distinguish public naming from ceremonial traditions",
+      "reference_url": "https://language.cherokee.org/",
+      "structures": [
+        "mononym"
+      ],
+      "mode": "reference"
+    },
+    "slavic-baltic": {
+      "label": "Slavic and Baltic",
+      "inspiration_model": "Lithuanian personal name and family-name model",
+      "guidance": "respect diacritics and assess historical family-name morphology",
+      "reference_url": "https://www.britannica.com/topic/Lithuanian-language",
+      "structures": [
+        "given-family"
+      ],
+      "mode": "reference"
+    },
+    "celtic": {
+      "label": "Celtic",
+      "inspiration_model": "Welsh given name and parent-name sequence",
+      "guidance": "verify historical patronymic or matronymic markers rather than applying them universally",
+      "reference_url": "https://www.britannica.com/topic/Welsh-language",
+      "structures": [
+        "patronymic"
+      ],
+      "mode": "reference"
+    },
+    "mediterranean": {
+      "label": "Mediterranean",
+      "inspiration_model": "Greek personal name plus descriptive byname",
+      "guidance": "select a period and check inflection and transliteration",
+      "reference_url": "https://www.britannica.com/topic/Greek-language",
+      "structures": [
+        "occupational-byname"
+      ],
+      "mode": "reference"
+    },
+    "germanic": {
+      "label": "Germanic",
+      "inspiration_model": "Old Norse personal name plus parent-name model",
+      "guidance": "treat source-era bynames and later inherited surnames as distinct conventions",
+      "reference_url": "https://www.britannica.com/topic/Old-Norse-language",
+      "structures": [
+        "patronymic"
+      ],
+      "mode": "reference"
+    },
+    "dutch-frisian": {
+      "label": "Dutch and Frisian",
+      "inspiration_model": "West Frisian personal and family-name model",
+      "guidance": "check name particles, word order and orthography in the relevant language",
+      "reference_url": "https://www.britannica.com/topic/Frisian-language",
+      "structures": [
+        "given-family"
+      ],
+      "mode": "reference"
+    },
+    "french-norman": {
+      "label": "French and Norman",
+      "inspiration_model": "Norman French personal name plus geographic byname",
+      "guidance": "choose a single historical register and keep place particles meaningful",
+      "reference_url": "https://www.britannica.com/topic/Norman-French",
+      "structures": [
+        "geographic-byname"
+      ],
+      "mode": "reference"
+    },
+    "other-european": {
+      "label": "Other European",
+      "inspiration_model": "Basque personal and household-name model",
+      "guidance": "check attested spellings and keep household identification contextual",
+      "reference_url": "https://www.britannica.com/topic/Basque-language",
+      "structures": [
+        "given-family"
+      ],
+      "mode": "reference"
+    },
+    "mixed": {
+      "label": "Mixed naming traditions",
+      "inspiration_model": "Documented individual or family choice",
+      "guidance": "select ordering and spelling based on independently evidenced background; never randomly splice packs",
+      "reference_url": "https://www.w3.org/International/questions/qa-personal-names",
+      "structures": [
+        "multiple-family"
+      ],
+      "mode": "reference"
+    },
+    "vellorin-original": {
+      "label": "Original fictional Vellorin",
+      "inspiration_model": "Unassigned fictional phonotactics",
+      "guidance": "generate synthetic candidates only and vary structures without assigning them to an established culture",
+      "reference_url": null,
+      "structures": [
+        "given-family",
+        "mononym",
+        "multiple-given",
+        "geographic-byname",
+        "occupational-byname",
+        "family-given",
+        "earned-epithet",
+        "place-name",
+        "organization-name",
+        "vessel-name",
+        "item-name",
+        "quest-name",
+        "botanical-name"
+      ],
+      "mode": "synthetic",
+      "phonotactics": {
+        "onsets": [
+          "Br",
+          "Cel",
+          "Dr",
+          "Esh",
+          "Jor",
+          "Leth",
+          "N",
+          "Odr",
+          "Pell",
+          "Qu",
+          "R",
+          "Tov",
+          "Ulm",
+          "Zer"
+        ],
+        "medials": [
+          "a",
+          "e",
+          "ei",
+          "i",
+          "o",
+          "oa",
+          "u",
+          "y"
+        ],
+        "codas": [
+          "dan",
+          "del",
+          "esh",
+          "et",
+          "in",
+          "ir",
+          "lin",
+          "mor",
+          "ren",
+          "set",
+          "th",
+          "ven",
+          "yel",
+          "zen"
+        ],
+        "bynames": [
+          "Cobbler",
+          "Reedwright",
+          "Limestower",
+          "Bargekeeper",
+          "of the Upper Lock",
+          "of the White Ford",
+          "of the South Stairs"
+        ]
+      },
+      "entity_forms": {
+        "place-name": [
+          "Ford",
+          "Crossing",
+          "Terrace",
+          "Basin",
+          "Landing",
+          "Heath",
+          "Quay"
+        ],
+        "organization-name": [
+          "Survey Company",
+          "Charter",
+          "Society",
+          "Circle",
+          "Association",
+          "Court"
+        ],
+        "vessel-name": [
+          "Voyager",
+          "Mariner",
+          "Windward",
+          "Tern",
+          "Bell",
+          "Albatross"
+        ],
+        "item-name": [
+          "Ledger",
+          "Lantern",
+          "Bow",
+          "Horn",
+          "Codex",
+          "Seal",
+          "Compass"
+        ],
+        "quest-name": [
+          "Inquiry",
+          "Survey",
+          "Commission",
+          "Crossing",
+          "Search",
+          "Expedition"
+        ],
+        "botanical-name": [
+          "sedge",
+          "reed",
+          "lichen",
+          "orchid",
+          "vetch",
+          "fern",
+          "moss"
+        ]
+      }
+    }
+  },
+  "regions": {
+    "caelthorne": {
+      "source_path": "entities/locations/caelthorne.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "valedorn": {
+      "source_path": "entities/locations/valedorn.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "rivermere-league": {
+      "source_path": "entities/locations/rivermere-league.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "ironhollow-holds": {
+      "source_path": "entities/locations/ironhollow-holds.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "elyndor": {
+      "source_path": "entities/locations/elyndor.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "frostmarch": {
+      "source_path": "entities/locations/frostmarch.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "northern-marches": {
+      "source_path": "entities/locations/northern-marches.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "worldroot": {
+      "source_path": "entities/locations/worldroot.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "aetherion": {
+      "source_path": "entities/locations/aetherion.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "velshore": {
+      "source_path": "entities/locations/velshore.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    },
+    "tiravel": {
+      "source_path": "entities/locations/tiravel.md",
+      "confirmed_convention": null,
+      "inspiration_packs": []
+    }
+  },
+  "species_reference": "entities/mechanics/species-and-lineage-registry.md",
+  "species_guidance": {
+    "dragon": "Preserve named individuals and lineage terminology. Check existing draconic roots before reusing them.",
+    "spirit": "Use mononyms, titles or epithets only where appropriate to the underlying identity.",
+    "construct": "Allow designation, role name or chosen name according to the individual record."
+  },
+  "thresholds": {
+    "similarity": 0.86,
+    "local_similarity": 0.78,
+    "min_similarity_length": 5,
+    "affix_length": 4,
+    "frequency": 4
+  }
+}
