@@ -244,18 +244,21 @@ Existence, anatomy completeness, ability completeness, certification, population
       "aliases": [],
       "family_id": null,
       "classification": "ancestry",
-      "canon_existence": "proposed",
+      "canon_existence": "confirmed",
       "anatomy_completeness": "unknown",
       "ability_completeness": "unknown",
       "mechanics_certification": "not-certified",
-      "population_evidence": "unknown",
+      "population_evidence": "individual-presence",
       "culture_evidence": "unknown",
       "source_label": "Halfling",
       "source_publication": "Player's Handbook and classic lineages",
       "source_refs": [
-        "docs/species-expansion-research.md"
+        "docs/species-expansion-research.md",
+        "entities/characters/pip-brassfinger.md"
       ],
-      "character_refs": [],
+      "character_refs": [
+        "pip-brassfinger"
+      ],
       "anatomy": null,
       "maturity": null,
       "lifespan": null,
@@ -3382,18 +3385,21 @@ Existence, anatomy completeness, ability completeness, certification, population
       "aliases": [],
       "family_id": null,
       "classification": "ancestry",
-      "canon_existence": "proposed",
+      "canon_existence": "confirmed",
       "anatomy_completeness": "unknown",
       "ability_completeness": "unknown",
       "mechanics_certification": "not-certified",
-      "population_evidence": "unknown",
+      "population_evidence": "individual-presence",
       "culture_evidence": "unknown",
       "source_label": "Gnoll",
       "source_publication": "Partner publications: Valda, Exploring Eberron, Northlands, Steinhardt, Floral Dragons and Frontiers of Eberron",
       "source_refs": [
-        "docs/species-expansion-research.md"
+        "docs/species-expansion-research.md",
+        "entities/characters/rhovan-ashfang.md"
       ],
-      "character_refs": [],
+      "character_refs": [
+        "rhovan-ashfang"
+      ],
       "anatomy": null,
       "maturity": null,
       "lifespan": null,

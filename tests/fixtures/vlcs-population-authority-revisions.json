@@ -269,6 +269,10 @@
       "before_sha256": "02072209797d783e3a7f03ad42f926a5b23527925e28a87b79dd2f942d4a0b4d",
       "after_sha256": "014f5ba83fb1d25df34e45f4eeb3b274b197c0032247e81b62d2244abc818066"
     },
+    "entities/mechanics/species-and-lineage-registry.md": {
+      "before_sha256": "ec5d91c5c5f2dba7522473233420bd988d63942c7c690b09c8ceaa9bffc50f6e",
+      "after_sha256": "b4d41c4c1228ee6dfe6e07316b79b8adb5a9c5687c70891be1e3b68f1f0a07f5"
+    },
     "index.json": {
       "before_sha256": "b1433378db72c129ec94f6a6018ad9dbe53b06ed6fcf7adf0aeb68087e2a2121",
       "after_sha256": "42178783126bc7b83dde11c28ed87bbb148ee71a484d75cac153450ff5eb86e6"
