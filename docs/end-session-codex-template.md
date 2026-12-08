@@ -119,3 +119,7 @@ Fill the following fields only from actual sources when later using this templat
   "verified_as_of": null
 }
 ```
+
+## Shared event reconciliation
+
+Reconcile the ordered gameplay event record with the [shared event ledger](shared-event-ledger.md). Cite the played evidence, stable event and effect identifiers, owner updates and any unresolved or private receipts. Validate the complete candidate commit before publishing it. Historical references and maintenance corrections carry no new gameplay effects.

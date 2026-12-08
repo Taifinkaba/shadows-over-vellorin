@@ -1,0 +1,23 @@
+# Living World Expansion roadmap
+
+Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
+
+| PR | Phase and system | Status | Depends on | Validation | Design decision to resolve |
+| --- | --- | --- | --- | --- | --- |
+| 01 | I · Shared events and reconciliation | Implemented on review branch | Current campaign owners | Schema, staging, idempotency, privacy and preservation | Incremental migration beyond the scoped private export |
+| 02 | I · VNIR, Naming and Identity Registry | Planned | 01, VLCS, VLRS | Stable IDs, unresolved matches, observer visibility | Alias collision and intentional anonymity policy |
+| 03 | I · VLCuS, Living Culture System | Planned | 01–02 | Sourced cultural references and separation of individual traits | Scope of cultural versus regional authorities |
+| 04 | I · VLAS, Living Agency System | Planned | 01–03 | Independent clock triggers, causality and player choice | Approval model for autonomous resolutions |
+| 05 | II · VLCoS, Living Combat System | Planned | 01, 04, VLCS | Pools, outcomes, mortality and replay prevention | Supported combat modes and evidentiary limits |
+| 06 | II · VLEcS, Living Economy System | Planned | 01, 04 | Integer CP, transfers, account separation and cash-flow checks | Regional accounting granularity |
+| 07 | II · VLILS, Living Inventory and Logistics System | Planned | 01, 06 | Custody, duplicate transfers and capacity | Treatment of unknown quantities and bulk stock |
+| 08 | II · VLMS, Living Magic System | Planned | 01, 05, 07 | Mastery, certification, resources and effects | Certification workflow for new abilities |
+| 09 | III · VLES, Living Ecology System | Planned | 03–04, 07 | Species authority, effects of time and information limits | Observation and population resolution |
+| 10 | III · VLMyS, Living Mythology System | Planned | 02–03, 08 | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
+| 11 | III · VLReS, Living Religion System | Planned | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
+| 12 | III · VLFS, Living Faction System | Planned | 04, 06–07 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
+| 13 | III · VLUS, Living Underworld System | Planned | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
+| 14 | IV · VLGS, Living Guild System | Planned | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
+| 15 | IV · VLQS, Living Quest System | Planned | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
+| 16 | IV · VLTS, Living Travel System | Planned | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
+| 17 | V · Integration, campaign UI and GPT context | Planned | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |

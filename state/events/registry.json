@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "event_id": "y862-d117-checkpoint-reference",
+      "schema_version": 1,
+      "event_type": "checkpoint-reference",
+      "campaign_year": 862,
+      "campaign_day": 117,
+      "campaign_time": "21:00",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": null,
+      "session_id": null,
+      "location_id": "hollow-exchange",
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "historical-reference"
+    }
+  ]
+}

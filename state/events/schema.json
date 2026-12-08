@@ -1,0 +1,502 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared event ledger v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "events"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "event_id",
+          "schema_version",
+          "event_type",
+          "campaign_year",
+          "campaign_day",
+          "campaign_time",
+          "timestamp_precision",
+          "chronological_sequence",
+          "session_id",
+          "location_id",
+          "actor_ids",
+          "affected_entity_ids",
+          "public_persona_id",
+          "visibility",
+          "audience",
+          "source_refs",
+          "related_event_ids",
+          "originating_system",
+          "state_changes",
+          "resource_changes",
+          "financial_transaction_refs",
+          "inventory_transaction_refs",
+          "relationship_event_refs",
+          "quest_refs",
+          "faction_refs",
+          "confirmation_status",
+          "correction_of",
+          "correction_note",
+          "reconciliation_status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "schema_version": {
+            "const": 1
+          },
+          "event_type": {
+            "enum": [
+              "combat",
+              "financial-transaction",
+              "inventory-transfer",
+              "quest-progression",
+              "relationship-development",
+              "injury",
+              "death",
+              "faction-operation",
+              "guild-activity",
+              "magical-training",
+              "research-development",
+              "business-operation",
+              "travel-encounter",
+              "religious-activity",
+              "ecological-development",
+              "discovery",
+              "calendar-progression",
+              "administrative-correction",
+              "checkpoint-reference"
+            ]
+          },
+          "campaign_year": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "campaign_day": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 365
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "campaign_time": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "timestamp_precision": {
+            "enum": [
+              "confirmed",
+              "estimated",
+              "unknown"
+            ]
+          },
+          "chronological_sequence": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "session_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "location_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "actor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "uniqueItems": true
+          },
+          "affected_entity_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "uniqueItems": true
+          },
+          "public_persona_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "discovered",
+              "identity-restricted",
+              "gm-restricted"
+            ]
+          },
+          "audience": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "observer_id",
+                "persona_id",
+                "source_ref"
+              ],
+              "properties": {
+                "observer_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                },
+                "persona_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9-]*$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source_ref": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "related_event_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "uniqueItems": true
+          },
+          "originating_system": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "state_changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "domain",
+                "claim_id",
+                "owner_path",
+                "before_sha256",
+                "after_sha256"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "domain": {
+                  "enum": [
+                    "combat",
+                    "finance",
+                    "inventory",
+                    "quest",
+                    "relationship",
+                    "character",
+                    "faction",
+                    "guild",
+                    "magic",
+                    "research",
+                    "business",
+                    "travel",
+                    "religion",
+                    "ecology",
+                    "discovery",
+                    "calendar"
+                  ]
+                },
+                "claim_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                },
+                "owner_path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "before_sha256": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "after_sha256": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "resource_changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "domain",
+                "claim_id",
+                "owner_path",
+                "before_sha256",
+                "after_sha256"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "domain": {
+                  "enum": [
+                    "combat",
+                    "finance",
+                    "inventory",
+                    "quest",
+                    "relationship",
+                    "character",
+                    "faction",
+                    "guild",
+                    "magic",
+                    "research",
+                    "business",
+                    "travel",
+                    "religion",
+                    "ecology",
+                    "discovery",
+                    "calendar"
+                  ]
+                },
+                "claim_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9][a-z0-9-]*$"
+                },
+                "owner_path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "before_sha256": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "after_sha256": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "financial_transaction_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "id"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "inventory_transaction_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "id"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "relationship_event_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "id"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "uniqueItems": true
+          },
+          "quest_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "uniqueItems": true
+          },
+          "faction_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            },
+            "uniqueItems": true
+          },
+          "confirmation_status": {
+            "enum": [
+              "confirmed",
+              "reported",
+              "unverified"
+            ]
+          },
+          "correction_of": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "correction_note": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reconciliation_status": {
+            "enum": [
+              "historical-reference",
+              "scheduled",
+              "staged",
+              "reconciled"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
