@@ -54,9 +54,12 @@ Current equipped DEF 15. +1 compatible hydromancy checks, spent 3,700 CP. Earlie
 
 ```yaml
 character_sheet:
-  social_profile_ref: state/relationships/profiles.json
   relationship_registry_ref: state/relationships/registry.json
-  abilities: []
+  abilities:
+  - 'Water Bolt: 7 MP. 2d6 damage; 40 ft.'
+  - 'Water Bind: 10 MP. Restraint up to 10 seconds.'
+  - 'Ripple Shield: 12 MP. Absorbs 10 damage over 30 seconds.'
+  - 'Water Purification: 8 MP. Water purification.'
   age: 41
   aliases: []
   ancestry: High elf
@@ -82,19 +85,214 @@ character_sheet:
   relationships: []
   role: null
   sex: female
-  skills: []
+  skills:
+  - Hydromancy 4/5
+  - Magical Control 3/5
+  - Mana Efficiency 2/5
+  - Concentration 3/5
+  - Defensive Magic 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
+  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vellorin-living-character-system.md
   str: 7
   unspent_attributes: null
   wis: 15
   character_design_profile:
     appearance: High elf female, 41. 5'2", 113 lb, slender, small bust.
-    wardrobe_and_props: Use only play-established gear from the character record.
-      Exact clothing unverified.
-    practice_and_professional_skills: See the played character record for observed
-      roles.
-  image_generator_prompt: Future reference for Iselle Moonbrook. High elf female,
-    41. 5'2", 113 lb, slender, small bust. Use played details only. Keep undocumented
-    physical traits open for approval.
+    wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.
+    practice_and_professional_skills: See the played character record for observed roles.
+  image_generator_prompt: Future reference for Iselle Moonbrook. High elf female, 41. 5'2", 113 lb, slender,
+    small bust. Use played details only. Keep undocumented physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity: {}
+      appearance:
+        height:
+          value:
+            value: 62
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        weight:
+          value:
+            value: 113
+            unit: lb
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        bust:
+          value:
+            value: 30
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        waist:
+          value:
+            value: 25
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hips:
+          value:
+            value: 31
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        shoulders:
+          value:
+            value: 13
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        inseam:
+          value:
+            value: 28
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hand:
+          value:
+            value: 6.3
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        build:
+          value: Petite and slender
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        skin:
+          value: Fair and freckled
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hair:
+          value: Silver-blond
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        eyes:
+          value: Blue-gray
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        voice:
+          value: Soprano
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        underbust:
+          value:
+            value: 28
+            unit: in
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+        bra_size:
+          value:
+            label: 28B
+            convention: null
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+      magic:
+        abilities:
+          value:
+          - id: water-bolt
+            name: Water Bolt
+            resource: personal-mp
+            activation_cost: 7
+            effect: 2d6 damage; 40 ft.
+            certification: played
+          - id: water-bind
+            name: Water Bind
+            resource: personal-mp
+            activation_cost: 10
+            effect: Restraint up to 10 seconds.
+            certification: played
+          - id: ripple-shield
+            name: Ripple Shield
+            resource: personal-mp
+            activation_cost: 12
+            effect: Absorbs 10 damage over 30 seconds.
+            certification: played
+          - id: water-purification
+            name: Water Purification
+            resource: personal-mp
+            activation_cost: 8
+            effect: Water purification.
+            certification: played
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        healing_certification:
+          value: No certified functional healing spell
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      skills:
+        mastery:
+          value:
+            hydromancy: 4
+            magical control: 3
+            mana efficiency: 2
+            concentration: 3
+            defensive magic: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        unverified_progression:
+          value:
+            mana efficiency: 3
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: reference
+          visibility: player_known
 ```

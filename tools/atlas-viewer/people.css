@@ -1,0 +1,32 @@
+:root{color-scheme:light;--ink:#221d19;--muted:#65564a;--paper:#fffaf0;--parchment:#f2e9d9;--line:#cfbfa9;--accent:#6a3029;font:16px/1.5 Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--parchment)}
+.masthead{background:#2b2522;color:var(--paper);padding:1.5rem max(1.25rem,calc((100vw - 1200px)/2))}
+.masthead a{color:#f6d5aa;text-underline-offset:.2em}
+h1{font-size:clamp(2rem,4vw,3.5rem);font-weight:normal;margin:.2rem 0}
+main{max-width:1200px;margin:1.5rem auto;display:grid;grid-template-columns:minmax(245px,330px) minmax(0,1fr);gap:1.5rem;padding:0 1.25rem}
+.navigation,article{padding:1.2rem;background:var(--paper);border:1px solid var(--line);min-width:0}
+.navigation label{display:block;margin-top:.55rem;font-size:.9rem}
+input,select,button{font:inherit;color:inherit;max-width:100%;border:1px solid var(--line);background:white;border-radius:.2rem;padding:.4rem .55rem}
+input,select{width:100%}
+button{cursor:pointer}
+.switches{display:flex;gap:.35rem;flex-wrap:wrap;margin:1rem 0}
+.switches button{font-size:.84rem}
+#people-results{padding:0;list-style:none;max-height:60vh;overflow:auto}
+#people-results button{display:block;width:100%;text-align:left;margin:.3rem 0;background:var(--paper)}
+#people-results button[aria-current=true]{border-color:var(--accent);box-shadow:inset .22rem 0 var(--accent);font-weight:bold}
+small,#people-status,.muted{color:var(--muted)}
+h2{font-size:clamp(1.55rem,3vw,2.5rem);line-height:1.1;font-weight:normal}
+details{border-top:1px solid var(--line);padding:.6rem 0;margin-top:.65rem}
+summary{cursor:pointer;font-weight:bold}
+.portrait{display:block;width:min(100%,17rem);max-height:25rem;object-fit:contain;object-position:left;margin:.6rem 0}
+dl{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(0,2fr);gap:.35rem 1rem}
+dt{font-weight:bold}
+dd{margin:0;overflow-wrap:anywhere}
+.resource{display:grid;grid-template-columns:3rem minmax(6rem,1fr) auto;gap:.7rem;align-items:center}
+meter{width:100%;accent-color:var(--accent)}
+.comparison{display:grid;grid-template-columns:minmax(5rem,1fr) minmax(5rem,2fr) auto;align-items:center;gap:.4rem}
+.comparison span{display:block;min-height:.5rem;background:var(--accent)}
+canvas{width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
+:focus-visible{outline:2px solid #a34c3a;outline-offset:2px}
+@media(max-width:740px){main{grid-template-columns:1fr;margin:.75rem auto;padding:0 .65rem;gap:.75rem}#people-results{max-height:14rem}dl{grid-template-columns:minmax(5.5rem,1fr) minmax(0,1.6fr)}.navigation,article{padding:.9rem}}

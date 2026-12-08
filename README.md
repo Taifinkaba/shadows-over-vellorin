@@ -82,3 +82,5 @@ This is a **curated entity extraction**, not a verified transcription of every h
 [Browse all campaign artwork](artwork/README.md), including family, animal companions, Vaeltharion, and location concepts.
 
 [Living Relationships System](docs/relationship-system-guide.md) routes social rules, scene context, evidence migration and relationship bookkeeping.
+
+[Living Character System](docs/character-registry-audit.md) adds the People of Vellorin atlas directory and selective context retrieval.

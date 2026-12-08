@@ -653,6 +653,13 @@ def validate(root):
         read_capabilities(root)
         validate_reviews(root)
 
+    if "living-character-system" in records:
+        if __package__:
+            from .validate_characters import validate_vlcs
+        else:
+            from validate_characters import validate_vlcs
+        validate_vlcs(root, records, verify_artwork=False)
+
     archive_path = repository_file(root, idx["archive_index"], "index.archive_index")
     legacy = read_json(archive_path)
     keys(legacy, {"schema_version", "modules"}, "archive index")

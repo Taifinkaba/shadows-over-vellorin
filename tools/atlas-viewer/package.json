@@ -1,1 +1,1 @@
-{"name":"vellorin-atlas-viewer","private":true,"type":"module","scripts":{"dev":"python server.py","test":"node smoke.mjs"},"dependencies":{"leaflet":"1.9.4"},"devDependencies":{"playwright":"1.56.1"}}
+{"name":"vellorin-atlas-viewer","private":true,"type":"module","scripts":{"dev":"python server.py","test":"node smoke.mjs && node people-smoke.mjs"},"dependencies":{"leaflet":"1.9.4"},"devDependencies":{"playwright":"1.56.1"}}

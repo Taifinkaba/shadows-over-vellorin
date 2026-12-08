@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "vaeltharion": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "true_form": {
+            "value": "Ancient black-steel and silver-frost dragon. Amber eyes.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/vaeltharion.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "autonomy": {
+            "value": "Independent and voluntarily participating.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/vaeltharion.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "aurelith": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "humanoid_form": {
+            "value": "Reported elf woman, silver hair and sapphire eyes. Additional appearance awaits review.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/dragon-humanoid-forms.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "aeloryn": {
+      "schema_version": 1,
+      "kind": "spirit",
+      "sections": {
+        "species_details": {
+          "autonomy": {
+            "value": "Independent Guardian of the First Hour.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/aeloryn.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "caelrix": {
+      "schema_version": 1,
+      "kind": "spirit",
+      "sections": {
+        "species_details": {
+          "manifestation": {
+            "value": "Nexus spirit",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/characters/caelrix.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "autonomy": {
+            "value": "Independent within existing action limits.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/characters/caelrix.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "restrictions": {
+            "value": "Use separate staff pool and established Nexus limitations.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/characters/caelrix.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "barrow": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Duskiel",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/barrow.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "restrictions": {
+            "value": "Ordinary equipment carrier. Follow the owner’s carrying and welfare limits.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/barrow.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "bruno-thornroot": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Thornroot household",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/bruno-thornroot.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "training": {
+            "value": "Trained working ox.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/bruno-thornroot.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "broken-spire-warden": {
+      "schema_version": 1,
+      "kind": "construct",
+      "sections": {
+        "species_details": {
+          "condition": {
+            "value": "Preserved after containment repairs.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/broken-spire-warden.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    }
+  }
+}

@@ -59,9 +59,13 @@ Current equipped DEF 16. +1 compatible restoration checks, spent 4,600 CP. Owns 
 
 ```yaml
 character_sheet:
-  social_profile_ref: state/relationships/profiles.json
   relationship_registry_ref: state/relationships/registry.json
-  abilities: []
+  abilities:
+  - 'Gentle Restoration: 10 MP. Touch, restores up to 11 HP.'
+  - 'Field Stabilization: 7 MP. Field stabilization.'
+  - 'Healing Weave: 18 MP. Restores up to 18 HP over 30 seconds.'
+  - 'Verdant Ward: 12 MP. Absorbs 10 damage over 30 seconds.'
+  - 'Herbal Diagnosis: 5 MP. Herbal diagnosis.'
   age: 34
   aliases: []
   ancestry: Firbolg
@@ -87,19 +91,229 @@ character_sheet:
   relationships: []
   role: null
   sex: female
-  skills: []
+  skills:
+  - Restoration 3/5
+  - Medicine 4/5
+  - Herbalism 4/5
+  - Protection 2/5
+  - Concentration 3/5
+  - Dungeon Exploration 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
+  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vellorin-living-character-system.md
   str: 12
   unspent_attributes: null
   wis: 18
   character_design_profile:
     appearance: Firbolg female, 34. 7'0", 263 lb, tall soft pear-shaped body.
-    wardrobe_and_props: Use only play-established gear from the character record.
-      Exact clothing unverified.
-    practice_and_professional_skills: See the played character record for observed
-      roles.
-  image_generator_prompt: Future reference for Elira Dawnpetal. Firbolg female, 34.
-    7'0", 263 lb, tall soft pear-shaped body. Use played details only. Keep undocumented
-    physical traits open for approval.
+    wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.
+    practice_and_professional_skills: See the played character record for observed roles.
+  image_generator_prompt: Future reference for Elira Dawnpetal. Firbolg female, 34. 7'0", 263 lb, tall
+    soft pear-shaped body. Use played details only. Keep undocumented physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: firbolg
+    sections:
+      identity: {}
+      appearance:
+        height:
+          value:
+            value: 84
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        weight:
+          value:
+            value: 263
+            unit: lb
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        bust:
+          value:
+            value: 43
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        waist:
+          value:
+            value: 37
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hips:
+          value:
+            value: 49
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        shoulders:
+          value:
+            value: 20
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        inseam:
+          value:
+            value: 39
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hand:
+          value:
+            value: 9
+            unit: in
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        build:
+          value: Tall, soft, pear-shaped
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        skin:
+          value: Pale lavender-gray
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        hair:
+          value: Auburn braid
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        eyes:
+          value: Moss-green
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        ears:
+          value: Broad bovine
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        nose:
+          value: Rounded
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        voice:
+          value: Contralto
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        underbust:
+          value:
+            value: 36
+            unit: in
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+        bra_size:
+          value:
+            label: 36F
+            convention: null
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: design-reference
+          visibility: player_known
+      magic:
+        abilities:
+          value:
+          - id: gentle-restoration
+            name: Gentle Restoration
+            resource: personal-mp
+            activation_cost: 10
+            effect: Touch, restores up to 11 HP.
+            certification: played
+          - id: field-stabilization
+            name: Field Stabilization
+            resource: personal-mp
+            activation_cost: 7
+            effect: Field stabilization.
+            certification: played
+          - id: healing-weave
+            name: Healing Weave
+            resource: personal-mp
+            activation_cost: 18
+            effect: Restores up to 18 HP over 30 seconds.
+            certification: played
+          - id: verdant-ward
+            name: Verdant Ward
+            resource: personal-mp
+            activation_cost: 12
+            effect: Absorbs 10 damage over 30 seconds.
+            certification: played
+          - id: herbal-diagnosis
+            name: Herbal Diagnosis
+            resource: personal-mp
+            activation_cost: 5
+            effect: Herbal diagnosis.
+            certification: played
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+      skills:
+        mastery:
+          value:
+            restoration: 3
+            medicine: 4
+            herbalism: 4
+            protection: 2
+            concentration: 3
+            dungeon exploration: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: reference
+          visibility: player_known
+        unverified_progression:
+          value:
+            dungeon exploration: 2
+          evidence: session-reference
+          source_refs:
+          - changes/chronicles/vellorin-living-character-system.md
+          scope: reference
+          visibility: player_known
 ```

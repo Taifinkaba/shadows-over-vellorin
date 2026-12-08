@@ -1,0 +1,295 @@
+"""Read character authorities for VLCS and build a reviewed encyclopedia view."""
+import argparse
+import json
+from pathlib import Path
+import re
+
+import yaml
+
+if __package__:
+    from .validate import read_json
+else:
+    from validate import read_json
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE = "state/characters"
+KINDS = {"humanoid", "tiefling", "firbolg", "tabaxi", "gnoll", "tortle", "dragon", "construct", "spirit", "animal", "unclassified"}
+EVIDENCE = {"established-played", "player-approved-design", "historical", "provisional",
+            "proposed-design", "session-reference", "unknown", "not-applicable", "conflicting", "restricted"}
+ATTRIBUTES = ("str", "dex", "con", "int", "wis", "cha")
+BASE_COMBAT = ("rank", "level", "hp", "hp_max", "mp", "mp_max", "defense", "equipped_defense", *ATTRIBUTES)
+ADULT_APPAREL = {"bust", "underbust", "bra_size"}
+APPEARANCE_FIELDS = {
+    "height", "weight", "body_type", "body_shape", "build", "musculature", "chest", "bust", "underbust", "bra_size",
+    "waist", "hips", "shoulders", "inseam", "arm_length", "hand", "foot_size", "neck", "skin", "skin_texture",
+    "fur", "scales", "mane", "muzzle", "digit_structure", "hair", "hair_length", "hair_texture", "hairstyle",
+    "eyes", "face", "nose", "ears", "horns", "horn_size", "tusks", "claws", "tail", "wings", "shell",
+    "scars", "tattoos", "birthmarks", "distinctive_features", "posture", "gait", "voice", "accent", "speech",
+    "length", "wingspan", "shell_dimensions", "shell_color", "shell_condition", "limb_structure",
+}
+SECTION_FIELDS = {
+    "identity": {"given_name", "family_name", "titles", "nicknames", "aliases", "perceived_identities", "species",
+                 "subspecies", "lineage", "sex", "pronouns", "gender_identity", "chronological_age", "apparent_age",
+                 "reference_age", "birth_date", "birthplace", "citizenship", "languages", "occupation", "profession",
+                 "social_standing", "living_status", "sapience", "adult_eligibility", "breed"},
+    "appearance": APPEARANCE_FIELDS,
+    "combat": set(BASE_COMBAT) | {"separate_pools", "class", "conditional_defense", "unspent_attributes",
+                "physical_resistance", "magical_resistance", "elemental_resistances", "movement",
+                "weapon_damage", "defensive_capabilities", "behavior", "vulnerabilities", "transformations"},
+    "skills": {"mastery", "unverified_progression", "training", "literacy", "certification", "research",
+               "theoretical_mastery", "practical_mastery", "transferable_knowledge", "techniques"},
+    "magic": {"abilities", "healing_certification", "affinity", "forms", "breath", "resistances", "constraints"},
+    "equipment": {"equipped", "stored", "clothing", "tools", "books", "consumables", "integrity", "ownership",
+                  "custody", "enchantments", "mounts", "wagons", "bonuses"},
+    "economics": {"ledger_ref", "employment", "income", "salary", "expenses", "businesses", "property",
+                  "debts", "investments", "receivables", "obligations", "sharing"},
+    "history": {"background", "family", "education", "first_appearance", "last_appearance", "residence",
+                "last_location", "current_location", "factions", "former_affiliations", "responsibilities", "objectives",
+                "assignments", "accomplishments", "injuries", "milestones", "schedule"},
+    "species_details": {"true_form", "humanoid_form", "lifespan", "territory", "cultural_background", "locomotion",
+                        "materials", "core", "purpose", "creator", "authorization", "autonomy", "sapience",
+                        "memory", "communication", "power_source", "repair", "maintenance", "condition",
+                        "manifestation", "consciousness", "bond_owner", "bond_strength", "resources", "restrictions",
+                        "markings", "temperament", "training", "health", "carrying_capacity", "pulling_capacity",
+                        "owner", "custodian", "companions"},
+}
+MODES = {
+    "compact": ("identity", "appearance", "social", "combat"),
+    "full": ("identity", "appearance", "social", "combat", "skills", "magic", "equipment", "economics",
+             "relationships", "history", "species_details", "artwork"),
+    "appearance": ("identity", "appearance", "species_details"),
+    "artwork": ("identity", "appearance", "artwork", "species_details"),
+    "combat": ("identity", "combat", "skills", "magic", "equipment"),
+    "social": ("identity", "social", "relationships"),
+    "professional": ("identity", "skills", "economics", "history"),
+    "relationship": ("identity", "relationships"),
+    "history": ("identity", "history"),
+    "party": ("identity", "social", "combat", "skills"),
+    "faction": ("identity", "history", "social"),
+}
+
+
+def read_sheet(path):
+    if not path.is_file():
+        return {}
+    match = re.search(r"\n## Character sheet\s*\n```yaml\n(.*?)\n```", path.read_text(), re.S)
+    return yaml.safe_load(match[1])["character_sheet"] if match else {}
+
+
+def art_manifest(root):
+    return read_json(root / STORE / "artwork.json")
+
+
+def profile_kind(sheet, entity, policy):
+    if sheet.get("living_profile"):
+        return sheet["living_profile"]["kind"]
+    for kind, ids in policy["kinds"].items():
+        if entity["id"] in ids:
+            return kind
+    ancestry = str(sheet.get("ancestry", "")).casefold()
+    if ancestry in KINDS:
+        return ancestry
+    if "construct" in ancestry or "sentinel" in ancestry:
+        return "construct"
+    if "spirit" in ancestry or ancestry == "dryad":
+        return "spirit"
+    return "humanoid" if entity["type"] == "characters" else "unclassified"
+
+
+def active_social(root):
+    registry = read_json(root / "state/relationships/registry.json")
+    profiles = {}
+    for ref in registry["profiles"]:
+        payload = read_json(root / ref)
+        profiles.update((p["character_id"], p) for p in payload)
+    return profiles
+
+
+def known_claims(sheet, section, *, reference_design=False):
+    claims = sheet.get("living_profile", {}).get("sections", {}).get(section, {})
+    admitted = {"established-played", "player-approved-design"}
+    if reference_design:
+        admitted.update({"session-reference", "provisional", "historical"})
+    return {key: value for key, value in claims.items()
+            if value["visibility"] == "player_known" and value["evidence"] in admitted and key not in ADULT_APPAREL}
+
+
+def owned_value(value, source, scope="reference"):
+    return dict(value=value, evidence="owner-record" if value is not None else "unknown", scope=scope, source_refs=[source])
+
+
+def directory(root):
+    """Build public data with reviewed IDs and an explicit section projection."""
+    root = Path(root)
+    rows = {e["id"]: e for e in read_json(root / "index.json")["entries"]}
+    policy = read_json(root / STORE / "access.json")
+    artwork = art_manifest(root)["records"]
+    forms = read_json(root / STORE / "forms.json")["profiles"]
+    social = active_social(root)
+    groups = policy["views"]
+    result = []
+    for ident, review in policy["people"].items():
+        e = rows[ident]
+        if e["visibility"] == "gm-secret":
+            continue
+        s = read_sheet(root / e["path"])
+        kind = profile_kind(s, e, policy)
+        portrait = [
+            {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes")}
+            for art in artwork if art["entity_id"] == ident and art["file"] and art["public"]
+        ]
+        labels = dict(name=review.get("display_name", s.get("name", e["title"])),
+                      aliases=review.get("aliases", []), species=review.get("species") or s.get("ancestry"),
+                      sex=s.get("sex"), age=s.get("age"), profession=review.get("profession"),
+                      factions=[name for name, members in groups.items() if ident in members],
+                      locations=review.get("locations", []), region=review.get("region"), living_status=review.get("living_status"),
+                      relationship_categories=review.get("relationship_categories", []))
+        combat = {key: owned_value(s.get(key), e["path"], "last verified sheet reading") for key in BASE_COMBAT} if review.get("combat") else {}
+        appearance = known_claims(s, "appearance")
+        art_sources = list(dict.fromkeys(source for item in artwork if item["entity_id"] == ident and item["public"]
+                                         for source in item["source_refs"]))
+        profile = social.get(ident, {})
+        public_social = {key: profile[key] for key in ("personality_traits", "ambitions", "interests")
+                         if review.get("social") and profile.get("visibility") == "player_known" and profile.get(key)}
+        record = dict(id=ident, kind=kind, **labels, rank=(s.get("rank") if combat else None),
+                      level=(s.get("level") if combat else None), artwork=portrait, source_refs=[e["path"]],
+                      verification="source-supported" if combat or appearance else "limited-reference",
+                      completeness="detailed" if appearance and combat else "partial",
+                      sections={"appearance": appearance, "social": public_social, "combat": combat,
+                                "skills": known_claims(s, "skills"), "magic": known_claims(s, "magic"),
+                                "equipment": s.get("equipment", []) if review.get("combat") else [],
+                                "economics": review.get("economics", []), "history": review.get("history", []),
+                                "relationships": review.get("relationships", []),
+                                "species_details": known_claims(s if ident not in forms else {"living_profile": forms[ident]}, "species_details"),
+                                "artwork": {"approved": portrait, "source_refs": art_sources}})
+        result.append(record)
+    for ident, review in policy.get("perceptions", {}).items():
+        result.append(dict(id=ident, kind="public-perception", name=review["name"], aliases=[],
+                           species=None, sex=None, age=None, profession=review["profession"],
+                           factions=[name for name, members in groups.items() if ident in members],
+                           locations=[], region=None, living_status=review["living_status"],
+                           relationship_categories=["adventuring"], rank=review["rank"], level=None,
+                           artwork=[], source_refs=[review["source_ref"]], verification="source-supported",
+                           completeness="partial", sections={key: {} for key in ("appearance", "social", "combat",
+                               "skills", "magic", "equipment", "economics", "relationships", "history",
+                               "species_details", "artwork")}))
+    return {"schema_version": 1, "people": sorted(result, key=lambda row: row["name"].casefold()),
+            "connections": policy["public_connections"], "views": list(groups)}
+
+
+def get_context(root, ident, mode="compact", sections=None):
+    catalog = directory(root)
+    record = next((row for row in catalog["people"] if row["id"] == ident or
+                   ident.casefold() in [alias.casefold() for alias in row["aliases"]]), None)
+    if record is None:
+        raise ValueError("character not in reviewed player context")
+    if mode not in MODES:
+        raise ValueError("unsupported context mode")
+    selected = set(sections or MODES[mode])
+    result = {key: record[key] for key in ("id", "name", "kind", "verification", "source_refs")}
+    if "identity" in selected:
+        result["identity"] = {k: record[k] for k in ("aliases", "species", "sex", "age", "profession", "factions", "locations")}
+    result.update((key, value) for key, value in record["sections"].items() if key in selected and value)
+    if mode == "artwork":
+        parts = [f"Medieval high-fantasy portrait of {record['name']}."]
+        for key, claim in record["sections"]["appearance"].items():
+            value = claim["value"]
+            figure = f'{value["value"]} {value["unit"]}' if isinstance(value, dict) and "unit" in value else value
+            parts.append(f"{key.replace('_', ' ').capitalize()}: {figure}.")
+        if record["species"]:
+            parts.append(f"Species: {record['species']}.")
+        if record["sections"]["equipment"]:
+            parts.append("Documented equipment: " + ", ".join(record["sections"]["equipment"]))
+        traits = record["sections"]["social"].get("personality_traits", [])
+        if traits:
+            parts.append("Character bearing: " + ", ".join(traits) + ".")
+        parts.append("Use the referenced form and era. Leave undocumented visual traits, attire and posture provisional.")
+        result["prompt"] = " ".join(parts)
+    return result
+
+
+
+def local_context(root, ident, mode="full"):
+    """Local repository reference. Keep private stores and secret owners outside this reader."""
+    root = Path(root)
+    rows = {row["id"]: row for row in read_json(root / "index.json")["entries"]}
+    entity = rows.get(ident)
+    if entity is None or entity["type"] not in {"characters", "creatures"} or entity["visibility"] == "gm-secret":
+        raise ValueError("unknown or restricted local character reference")
+    sheet = read_sheet(root / entity["path"])
+    forms = read_json(root / STORE / "forms.json")["profiles"]
+    relation_registry = read_json(root / "state/relationships/registry.json")
+    social = active_social(root).get(ident)
+    references = [ref for ref in relation_registry["records"] if ident in read_json(root / ref)["participants"]]
+    result = {"id": ident, "name": sheet.get("name", entity["title"]), "mode": mode,
+              "source_refs": list(dict.fromkeys([entity["path"]] + sheet.get("source_refs", [])))}
+    selected = set(MODES[mode])
+    if "identity" in selected:
+        result["identity"] = {key: sheet.get(key) for key in ("name","aliases","ancestry","sex","age","role")}
+    if "combat" in selected:
+        if ident == "theron-ashvale":
+            checkpoint = read_json(root / "state/checkpoint.json")
+            result["combat"] = dict(checkpoint["theron"], source_ref="state/checkpoint.json")
+            result["separate_resources"] = checkpoint["resources"]
+            result["capability_ref"] = "state/theron-capabilities.json"
+        else:
+            result["combat"] = {key: sheet.get(key) for key in BASE_COMBAT}
+    for section, fields in sheet.get("living_profile", {}).get("sections", {}).items():
+        if section in selected:
+            result.setdefault("profile_evidence", {})[section] = fields
+    if ident in forms and "species_details" in selected:
+        result["species_details"] = forms[ident]["sections"]["species_details"]
+    if "social" in selected and social:
+        result["social_profile"] = social
+    if "relationships" in selected:
+        result["relationship_refs"] = references
+    if "history" in selected:
+        result["recorded_context"] = sheet.get("recorded_context")
+        result["assignment_owner_ref"] = "entities/mechanics/independent-assignments.md"
+    if "economics" in selected:
+        result["cash"] = sheet.get("personal_cash")
+        if ident == "theron-ashvale":
+            result["financial_owner_ref"] = "state/finance-ledger.json"
+    if "equipment" in selected:
+        result["equipment"] = sheet.get("equipment", [])
+    if "skills" in selected:
+        result["skills"] = sheet.get("skills", [])
+    if "magic" in selected:
+        result["abilities"] = sheet.get("abilities", [])
+    if "artwork" in selected:
+        result["artwork"] = [art for art in art_manifest(root)["records"] if art["entity_id"] == ident]
+        result["image_prompt"] = sheet.get("image_generator_prompt")
+    return result
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("character", nargs="?")
+    for field in ("faction", "species", "location"):
+        parser.add_argument("--" + field)
+    parser.add_argument("--mode", choices=MODES, default="compact")
+    parser.add_argument("--section", action="append")
+    parser.add_argument("--limit", type=int, default=12)
+    parser.add_argument("--gm-local", action="store_true", help="read GM references locally with no secret backend")
+    parser.add_argument("--root", type=Path, default=ROOT)
+    args = parser.parse_args()
+    if args.gm_local and not args.character:
+        parser.error("--gm-local requires an exact entity ID")
+    if args.character:
+        try:
+            result = local_context(args.root, args.character, args.mode) if args.gm_local else get_context(args.root, args.character, args.mode, args.section)
+        except ValueError as exc:
+            parser.error(str(exc))
+    else:
+        rows = directory(args.root)["people"]
+        for field in ("faction", "species", "location"):
+            value = getattr(args, field)
+            if value:
+                key = {"faction": "factions", "species": "species", "location": "locations"}[field]
+                rows = [r for r in rows if value.casefold() in str(r[key]).casefold()]
+        result = [{k: r[k] for k in ("id", "name", "species", "profession", "kind", "source_refs")}
+                  for r in rows[:max(0, args.limit)]]
+    print(json.dumps(result, indent=2, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

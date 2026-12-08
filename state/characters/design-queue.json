@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "proposals": [
+    {
+      "entity_id": "rhovan-ashfang",
+      "status": "proposed-design",
+      "appearance": "Long, angular muzzle and a few uneven mane locks. Mottled travel cloak and profile that shows his longbow without obscuring his face.",
+      "scene_hint": "Cautious trail reading in a new scene could show his method through concrete observations.",
+      "source_refs": [
+        "entities/characters/rhovan-ashfang.md"
+      ]
+    },
+    {
+      "entity_id": "morga-ironroot",
+      "status": "proposed-design",
+      "appearance": "Heavy rectangular silhouette with practical upright stance. Muted earth-tone bench attire, distinct from tower-shield field kit.",
+      "scene_hint": "Show calm routine shield inspection in a prospective portrait scene.",
+      "source_refs": [
+        "entities/characters/morga-ironroot.md"
+      ]
+    },
+    {
+      "entity_id": "sylvara-emberveil",
+      "status": "proposed-design",
+      "appearance": "Slender posture and curved horns. Use simple flame-resistant traveling robes with subdued brass trim as a visual proposal.",
+      "scene_hint": "Show precise focus handling with a measured stance.",
+      "source_refs": [
+        "entities/characters/sylvara-emberveil.md"
+      ]
+    },
+    {
+      "entity_id": "tazari-moonstep",
+      "status": "proposed-design",
+      "appearance": "Light, long-limbed Tabaxi silhouette and proposed spotted fur. Compact travel wardrobe and clear foot placement.",
+      "scene_hint": "Illustrate mobile footing without certifying a new technique.",
+      "source_refs": [
+        "entities/characters/tazari-moonstep.md"
+      ]
+    },
+    {
+      "entity_id": "odran-mossback",
+      "status": "proposed-design",
+      "appearance": "Broad, low silhouette with weathered olive shell and restrained field straps. Keep humanoid tailoring off the shell.",
+      "scene_hint": "Show careful logistics preparation using ordinary equipment.",
+      "source_refs": [
+        "entities/characters/odran-mossback.md"
+      ]
+    },
+    {
+      "entity_id": "borren-thornroot",
+      "status": "proposed-design",
+      "appearance": "Older, stocky farmworker design with a weathered face and practical wool sleeves.",
+      "scene_hint": "Show an ordinary farm planning task without adding land rights.",
+      "source_refs": [
+        "entities/characters/borren-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "marella-thornroot",
+      "status": "proposed-design",
+      "appearance": "Rounded silhouette with cropped gray-streaked hair and an apron in muted indigo.",
+      "scene_hint": "Show optional recipe preparation in a proposed everyday visual.",
+      "source_refs": [
+        "entities/characters/marella-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "torran-thornroot",
+      "status": "proposed-design",
+      "appearance": "Lanky silhouette with narrow shoulders and a practical woodworking apron.",
+      "scene_hint": "Show measured inspection of an ordinary joint. Leave past training unchanged.",
+      "source_refs": [
+        "entities/characters/torran-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "lady-vespara",
+      "status": "proposed-design",
+      "appearance": "Keep the mask and omit identifiable facial anatomy, kinship cues and true-identity assumptions.",
+      "scene_hint": "Neutral pose suited to a meeting invitation.",
+      "source_refs": [
+        "entities/characters/lady-vespara.md"
+      ]
+    },
+    {
+      "entity_id": "mavena-voss",
+      "status": "proposed-design",
+      "appearance": "Upright posture with a hand resting near folded ordinary trade notes. Keep clothing neutral and omit unverified allegiances.",
+      "scene_hint": "Attentive listening suggested in a prospective scene.",
+      "source_refs": [
+        "entities/characters/mavena-voss.md"
+      ]
+    },
+    {
+      "entity_id": "kaedric-voss",
+      "status": "proposed-design",
+      "appearance": "Use a narrow silhouette and deliberate posture. Leave ancestry and distinguishing marks unassessed.",
+      "scene_hint": "Quiet visual alertness; maintain separate Voss identities.",
+      "source_refs": [
+        "entities/characters/kaedric-voss.md"
+      ]
+    },
+    {
+      "entity_id": "nyssara-duskveil",
+      "status": "proposed-design",
+      "appearance": "Use a compact silhouette and relaxed stance with layered everyday clothing.",
+      "scene_hint": "Consider a measured speaking manner only as a design proposal.",
+      "source_refs": [
+        "entities/characters/nyssara-duskveil.md"
+      ]
+    },
+    {
+      "entity_id": "grask-ironjaw",
+      "status": "proposed-design",
+      "appearance": "Use a broad upper silhouette without inferring species from the name. Ordinary travel attire.",
+      "scene_hint": "Present reserved body language without assigning motives.",
+      "source_refs": [
+        "entities/characters/grask-ironjaw.md"
+      ]
+    },
+    {
+      "entity_id": "pip-brassfinger",
+      "status": "proposed-design",
+      "appearance": "Lean silhouette and slightly uneven ordinary sleeves. No assumed crafted prosthesis or trade from the name.",
+      "scene_hint": "Offer an alert listening pose as a design choice.",
+      "source_refs": [
+        "entities/characters/pip-brassfinger.md"
+      ]
+    },
+    {
+      "entity_id": "sarethi-vex",
+      "status": "proposed-design",
+      "appearance": "Offer a tall upright silhouette with a restrained charcoal palette and separate face reference.",
+      "scene_hint": "Keep distinct from Sareth and leave speech rhythms subject to design review.",
+      "source_refs": [
+        "entities/characters/sarethi-vex.md"
+      ]
+    },
+    {
+      "entity_id": "tinkara-brasswick",
+      "status": "proposed-design",
+      "appearance": "A workbench portrait with rolled sleeves, grounded stance and ordinary workshop props.",
+      "scene_hint": "Use documented manufacturing role while keeping background details provisional.",
+      "source_refs": [
+        "entities/characters/tinkara-brasswick.md"
+      ]
+    },
+    {
+      "entity_id": "aric-ashvale",
+      "status": "proposed-design",
+      "appearance": "Proposed comparison sheet with his existing portrait beside neutral everyday and historically referenced attire.",
+      "scene_hint": "Carry established appearance and separate era labels.",
+      "source_refs": [
+        "entities/characters/aric-ashvale.md"
+      ]
+    },
+    {
+      "entity_id": "aurelith",
+      "status": "proposed-design",
+      "appearance": "Draft a form comparison using the established dragon owner and the separately qualified person-form reference.",
+      "scene_hint": "Preserve form-specific evidence and keep access mechanics outside art.",
+      "source_refs": [
+        "entities/creatures/aurelith.md"
+      ]
+    }
+  ]
+}

@@ -9699,6 +9699,18 @@
       "tags": [
         "year862-day117"
       ]
+    },
+    {
+      "id": "living-character-system",
+      "type": "mechanics",
+      "title": "Vellorin Living Character System",
+      "path": "entities/mechanics/living-character-system.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "characters",
+        "vlcs"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"
