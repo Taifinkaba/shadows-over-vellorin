@@ -11,11 +11,14 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from character_context import art_manifest, directory
+from character_artwork import ART_MIMES, CANDIDATE
 from cartography import default_theme, scene
 from worldforge import ACTIVE_EDITION, approved, edition_inputs, journey, load_atlas, player_export, straight_line
 
 STATIC={
     "/people": (HERE/"people.html","text/html"),
+    "/artwork-review": (HERE/"artwork-review.html","text/html"),
+    "/artwork-review.js": (HERE/"artwork-review.js","text/javascript"),
     "/people.js": (HERE/"people.js","text/javascript"),
     "/people.css": (HERE/"people.css","text/css"),
     "/cartography.json": (ROOT/"maps/cartography/design-system.json","application/json"),
@@ -50,16 +53,17 @@ class Handler(BaseHTTPRequestHandler):
             if path.is_file():
                 return self.send(200,mime,path.read_bytes())
         if target.path == "/api/people":
-            data = directory(ROOT)
+            data = directory(ROOT, include_candidates=query.get("review") == "1")
             return self.send(200, "application/json", json.dumps(data, ensure_ascii=False).encode())
         if target.path.startswith("/people-art/"):
             art_id = target.path.removeprefix("/people-art/")
             record = next((row for row in art_manifest(ROOT)["records"]
-                           if row["id"] == art_id and row["public"] and row["file"]), None)
+                           if row["id"] == art_id and row["public"] and row["file"]
+                           and (row["approval"] != CANDIDATE or query.get("review") == "1")), None)
             if record:
                 path = (ROOT / record["file"]).resolve()
-                if path.is_relative_to(ROOT / "artwork") and path.is_file() and path.suffix == ".png":
-                    return self.send(200, "image/png", path.read_bytes())
+                if path.is_relative_to(ROOT / "artwork") and path.is_file() and path.suffix in ART_MIMES:
+                    return self.send(200, ART_MIMES[path.suffix], path.read_bytes())
         if target.path in {"/api/atlas","/api/route","/api/distance","/api/scene"}:
             try:
                 atlas=load_atlas(query.get("draft")=="1", edition=query.get("edition",ACTIVE_EDITION))

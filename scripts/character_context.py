@@ -165,12 +165,14 @@ def population_sheet(ident, sheet, forms, adopted, population):
     return reference_sheet(reference, {}, population.get(ident))
 
 
-def directory(root):
+def directory(root, *, include_candidates=False):
     """Build public data with reviewed IDs and an explicit section projection."""
     root = Path(root)
     rows = {e["id"]: e for e in read_json(root / "index.json")["entries"]}
     policy = read_json(root / STORE / "access.json")
     artwork = art_manifest(root)["records"]
+    if not include_candidates:
+        artwork = [item for item in artwork if item["approval"] != "quality-reviewed-candidate"]
     forms = read_json(root / STORE / "forms.json")["profiles"]
     social = active_social(root)
     adoption = supplemental_registry(root, "phase-iv-references.json", "profiles")
@@ -185,7 +187,8 @@ def directory(root):
         evidence_sheet = population_sheet(ident, s, forms, adoption, population)
         kind = profile_kind(evidence_sheet, e, policy)
         portrait = [
-            {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes")}
+            {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes",
+                                       "collection", "priority", "width", "height") if key in art}
             for art in artwork if art["entity_id"] == ident and art["file"] and art["public"]
         ]
         identity_evidence = known_claims(evidence_sheet, "identity")
@@ -262,6 +265,12 @@ def get_context(root, ident, mode="compact", sections=None):
         result["identity"] = {k: record[k] for k in ("aliases", "species", "sex", "age", "profession", "factions", "locations")}
     result.update((key, value) for key, value in record["sections"].items() if key in selected and value)
     if mode == "artwork":
+        result["approved_artwork_files"] = [
+            {key: art[key] for key in ("id", "file", "form", "era", "source_refs")}
+            for art in art_manifest(Path(root))["records"]
+            if art["entity_id"] == record["id"] and art["file"] and art["public"]
+            and art["approval"] == "approved-reference"
+        ]
         parts = [f"Medieval high-fantasy portrait of {record['name']}."]
         for key, claim in record["sections"]["appearance"].items():
             value = claim["value"]
@@ -353,6 +362,7 @@ def local_context(root, ident, mode="full"):
         result["abilities"] = sheet.get("abilities", [])
     if "artwork" in selected:
         result["artwork"] = [art for art in art_manifest(root)["records"] if art["entity_id"] == ident]
+        result["approved_artwork"] = [art for art in result["artwork"] if art["approval"] == "approved-reference"]
         prompts = root / STORE / "phase-ii-prompts.json"
         drafts = read_json(prompts)["prompts"] if prompts.is_file() else {}
         production = supplemental_registry(root, "phase-v-artwork.json", "items").get(ident)

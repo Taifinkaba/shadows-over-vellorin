@@ -75,7 +75,7 @@ class CharacterPopulationTests(unittest.TestCase):
         _, _, relationships, events, _ = load_store(ROOT)
         self.assertEqual((len(relationships), len(events)), (55, 29))
         art = read_json(STORE / "artwork.json")["records"]
-        self.assertEqual(sum(bool(row["file"]) for row in art), 42)
+        self.assertEqual(sum(bool(row["file"]) for row in art if row["approval"] != "quality-reviewed-candidate"), 42)
         self.assertTrue(all((ROOT / row["file"]).is_file() for row in art if row["file"]))
         self.assertIn("Borin Stringwright", local_context(ROOT, "borin-stringwright", "artwork")["image_prompt"])
         checkpoint = read_json(ROOT / "state/checkpoint.json")

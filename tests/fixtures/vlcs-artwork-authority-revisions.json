@@ -1,0 +1,73 @@
+{
+  "source_ref": "changes/chronicles/vlcs-character-artwork.md",
+  "revisions": {
+    "changes/CHANGELOG.md": {
+      "before_sha256": "b1e5fa3af222e2918b5de9f38a0b3f87462bb7596ad1b085ac1aba3a8726b147",
+      "after_sha256": "3cab543e6f0250953d8f76ab8248ddadf1a72aa497350b5c2ce33e0837f2b9b2"
+    },
+    "requirements-dev.txt": {
+      "before_sha256": "a25155d17c235bf2cb3eaf9394b2aeef3e888cd47b542ee66f42a8e53b45a336",
+      "after_sha256": "21b657721e16632cd42fda25a6f81dbba20c73faaaeb95358cdf3f66af96bd8a"
+    },
+    "scripts/character_context.py": {
+      "before_sha256": "e29a6c21e81d48fe8edd4002f4e604217b7f535f4d98b6181762655598a1cb1e",
+      "after_sha256": "25a1ce961ba6f9a0d118ed8f863502311fb614beeea6deb0cc07a5355b0df591"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "5f511c937d8831cffd58c32e903be36d9f1c71051716de791c1f40926f4a8c1a",
+      "after_sha256": "91f81364f25706732c8d1577e608e510df484a19380bc56b1b12b797eefc83d5"
+    },
+    "scripts/validate_characters.py": {
+      "before_sha256": "e59786e23da2e68eb4fc8487433c39830ea3dfdc0c614c787bdda18181637dc7",
+      "after_sha256": "7c7b426a5aacf1011ed8c810d04811035d4a72de380a5409f279dfb91ec1d939"
+    },
+    "state/characters/artwork.json": {
+      "before_sha256": "2b04cffa183602374d20579ff033c7df6a68a66452d6fcbcc53953f055d85f18",
+      "after_sha256": "a900432118e611c3b5a838c54d93d4baaf56fc0af9d98af0fcbb406a2ec1dd28"
+    },
+    "state/characters/completeness.json": {
+      "before_sha256": "19325cc18f9490a6df88249a1143336f7f6bd2fb4d12156db293e0e2c0c68d04",
+      "after_sha256": "ef50d5fd6a5da42816bc8125b7477a1856292a33c1de09dda16b42b21172161a"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3b83e893734d17e601019bee10da8e91c899df8e10f8857d3779e1e84013e84f",
+      "after_sha256": "81330c4dc473fdf4c845457485d0cce365af81676b34836e92497f9b3e7f4189"
+    },
+    "tests/test_character_adoption.py": {
+      "before_sha256": "7d5c6e25c7f6bc4ff9823f34c8171b3c138686e75ef61a90c57e077b2fa1e8f9",
+      "after_sha256": "3d8e76dffe91b132118e6ed1616c0d85d588840b0e1bf637987ac507e9da6d46"
+    },
+    "tests/test_character_population.py": {
+      "before_sha256": "6d44d1a5c2389b1218e0668ba46eb8771915c7cee13b11311451ead58d1b6ce1",
+      "after_sha256": "f443592742d7c392f21c7e55299fba28d8e22c69c0dc54bc981d5b45d6046b97"
+    },
+    "tests/test_living_characters.py": {
+      "before_sha256": "2ce7b63f149abd8da9987683abc6f18904613e3e7c8e8739d9b6f3da5685d1a2",
+      "after_sha256": "0fedf98a5b0ba0a3df2806795a4101318ff54553a15b64ebdba635358439a0ff"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "1b919807220d67ce8e1dcc4f433de5a0357621e34082dda2d02bcf97a7b38722",
+      "after_sha256": "bd61b20d3555c7b6e8cce16cd249153f5b1867d2846b35ef69318bc228bcbe8e"
+    },
+    "tools/atlas-viewer/people-smoke.mjs": {
+      "before_sha256": "c9c4dc885093479fb997fc19a2f4f6a4688ec058d31469b288b42dee1bb8c09b",
+      "after_sha256": "05c6091965292178a6ec96410b4d9dac2bef29b5e69e6d34de965d2c4e0ee106"
+    },
+    "tools/atlas-viewer/people.css": {
+      "before_sha256": "0ced5494961eb75de359b9a9bdaf9f55c3f754d834b2a674c52cf6717c49fbad",
+      "after_sha256": "b8b3ffb7a7732534070c8ac15ae5cd24348abad5d39cbad5f570c9626697e333"
+    },
+    "tools/atlas-viewer/people.html": {
+      "before_sha256": "24ccd4e2427592b4d11f3543f415bca7fa9b57fa7a3ef7111023c76b4d98ad58",
+      "after_sha256": "780c1987fd1e670d6b970eaa4d268811f12cac9f98af66c9550b5d1938d55e02"
+    },
+    "tools/atlas-viewer/people.js": {
+      "before_sha256": "7177853ad7a8906651ab026993fb10f3d7ccef0619eb02131701f140b4442785",
+      "after_sha256": "a43cedd28c62a82b3a342d152c2adcf0e3b19efdd8b28170c24a33e53eb96b27"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "6dc8ab5e0992f5363a43ed69ad8ef9923b46a59180cb86ce6e8becc9ed774992",
+      "after_sha256": "b8a06ac96f6edcc4f7091e47b23d2d093d9201b7c3344bce2db67cd96d063d3a"
+    }
+  }
+}

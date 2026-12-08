@@ -67,7 +67,7 @@ class CharacterAdoptionTests(unittest.TestCase):
         self.assertEqual(len(relationships), 55)
         self.assertEqual(len(events), 29)
         original = read_json(STORE / "artwork.json")["records"]
-        self.assertEqual(sum(bool(row["file"]) for row in original), 42)
+        self.assertEqual(sum(bool(row["file"]) for row in original if row["approval"] != "quality-reviewed-candidate"), 42)
         self.assertTrue(all((ROOT / row["file"]).is_file() for row in original if row["file"]))
         queue = read_json(STORE / "phase-iv-artwork.json")["items"]
         self.assertEqual(queue["veyla-thornroot"]["asset_status"], "awaiting-original-bytes-and-review")

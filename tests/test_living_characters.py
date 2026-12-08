@@ -109,7 +109,10 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertEqual(completion["after"], adoption["before"])
         population = read_json(ROOT / STORE / "phase-v-metrics.json")
         self.assertEqual(adoption["after"], population["before"])
-        self.assertEqual(population["after"], audit_data["summary"])
+        current = dict(audit_data["summary"])
+        production = read_json(ROOT / STORE / "phase-vi-production.json")["summary"]
+        current["shipped_artwork_files"] -= production["accepted_candidates"]
+        self.assertEqual(population["after"], current)
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         civilians = {row["id"]: row for row in audit_data["owners"]}
         self.assertIn("current combat assessment not required", civilians["harlan-wheatmere"]["not_applicable"])
@@ -126,7 +129,7 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertIn("true_form",forms["vaeltharion"]["sections"]["species_details"])
         self.assertEqual(forms["aurelith"]["sections"]["species_details"]["humanoid_form"]["evidence"],"historical")
         self.assertNotIn("humanoid_form",self.people["aurelith"]["sections"]["species_details"])
-        self.assertEqual(sum(bool(row["file"]) for row in art_manifest(ROOT)["records"]),42)
+        self.assertEqual(sum(bool(row["file"]) for row in art_manifest(ROOT)["records"] if row["approval"] != "quality-reviewed-candidate"),42)
         drafts=read_json(ROOT/STORE/"design-queue.json")["proposals"]
         self.assertTrue(all(row["status"]=="proposed-design" for row in drafts))
         validate_vlcs(ROOT,self.index)

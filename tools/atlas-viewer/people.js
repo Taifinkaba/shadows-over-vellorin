@@ -123,9 +123,11 @@ function selectPerson(p, focus = true) {
   node("h2", p.name, detail);
   node("p", [p.species,p.profession].filter(Boolean).join(" · ") || "Reference profile", detail);
   for (const artwork of p.artwork) {
-    const image = node("img",undefined,detail);
-    Object.assign(image,{src:`/people-art/${encodeURIComponent(artwork.id)}`,alt:`${p.name} · ${artwork.form}`,className:"portrait",loading:"lazy"});
-    node("small", [artwork.era,artwork.notes].filter(Boolean).join(" · "),detail);
+    const link = node("a",undefined,detail);
+    link.href = `/people-art/${encodeURIComponent(artwork.id)}`;
+    const image = node("img",undefined,link);
+    Object.assign(image,{src:link.href,alt:`${p.name} · ${artwork.form}`,className:"portrait",loading:"lazy"});
+    node("small", [readable(artwork.approval.replaceAll("-", "_")),artwork.era,artwork.notes].filter(Boolean).join(" · "),detail);
   }
   showPools(p.sections.combat);
   disclosure("Identity", {species:p.species,sex:p.sex,reference_age:p.age,profession:p.profession,
@@ -139,6 +141,8 @@ function selectPerson(p, focus = true) {
     const other = catalog.people.find(person => person.id === (edge.source === p.id ? edge.target : edge.source));
     return `${other.name} · ${edge.label}`;
   }));
+  const review = node("a", "Review artwork candidates", detail);
+  review.href = `/artwork-review?character=${encodeURIComponent(p.name)}`;
   disclosure("Source references",p.source_refs);
   for (const button of list.querySelectorAll("button")) {
     if (button.dataset.id === selected) button.setAttribute("aria-current","true");

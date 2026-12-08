@@ -10,9 +10,11 @@ from jsonschema import Draft202012Validator
 if __package__:
     from .character_context import ADULT_APPAREL, EVIDENCE, KINDS, SECTION_FIELDS, STORE, ROOT, art_manifest, directory
     from .validate import read_json, repository_file, require
+    from .character_artwork import ART_MIMES, CANDIDATE, validate_image
 else:
     from character_context import ADULT_APPAREL, EVIDENCE, KINDS, SECTION_FIELDS, STORE, ROOT, art_manifest, directory
     from validate import read_json, repository_file, require
+    from character_artwork import ART_MIMES, CANDIDATE, validate_image
 
 
 MEASUREMENTS = {"height", "weight", "length", "wingspan", "chest", "bust", "underbust", "waist",
@@ -98,7 +100,7 @@ def validate_vlcs(root, records, *, verify_artwork=True):
         repository_file(root, edge["source_ref"], "character graph evidence")
     art = art_manifest(root)
     require(art["schema_version"] == 1, "invalid artwork version")
-    seen_ids,files=set(),set()
+    seen_ids, files, digests = set(), set(), set()
     for row in art["records"]:
         ident, ref = row["id"], row["file"]
         require(ident not in seen_ids and row["entity_id"] in owner_ids and set(row["subjects"]) <= owner_ids,
@@ -113,12 +115,19 @@ def validate_vlcs(root, records, *, verify_artwork=True):
                     "pending artwork must have a repository reservation and no public URL")
         else:
             require(str(Path(ref).parent) in SAFE_ART_DIRS and ref not in files
-                    and row["approval"] in {"existing-gallery","approved-reference"}, "invalid artwork resource or approval")
+                    and row["approval"] in {"existing-gallery", "approved-reference", CANDIDATE}, "invalid artwork resource or approval")
+            if row["approval"] == CANDIDATE:
+                require(row["public"] and row["entity_id"] in access["people"]
+                        and row["subjects"] == [row["entity_id"]] and row["review_status"] == "visual-review-passed"
+                        and row["collection"] in {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"}
+                        and row["visibility"] == "public-review",
+                        f"{ident}: missing or restricted candidate review")
             if verify_artwork:
-                repository_file(root,ref,"artwork file")
+                image_file = repository_file(root, ref, "artwork file")
+                validate_image(image_file, row, digests, require)
             require(not row["public"] or row["entity_id"] in access["people"],"artwork exposes an unreviewed identity")
             files.add(ref)
-    gallery = {p.relative_to(root).as_posix() for folder in SAFE_ART_DIRS for p in (root/folder).glob("*.png")}
+    gallery = {p.relative_to(root).as_posix() for folder in SAFE_ART_DIRS if (root/folder).is_dir() for p in (root/folder).iterdir() if p.is_file() and p.suffix in ART_MIMES}
     if verify_artwork:
         require(gallery == files, "character artwork manifest coverage differs")
     forms=read_json(base/"forms.json")
