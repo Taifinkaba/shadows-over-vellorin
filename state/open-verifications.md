@@ -459,3 +459,10 @@ Historical verification entries above retain their original scope. Additional op
 - Use the [per-owner audit](/state/characters/completeness.json) to distinguish possible source recovery, unavailable detail, and pending character designs.
 
 - Edrin Mossvale and Edrin Mosswell: identity reconciliation remains open. Temporary and encounter-only reported DEF remains unclassified; current pools and custody are unverified.
+
+## VLCS Phase III character completion
+
+- The audit still identifies candidate matches for Varric Dellen and Varric Dorne under Varrick Hollowmere, Edrin Mosswell under Edrin Mossvale, and Nyssara Duskveil’s unresolved reuse of her own name. They require original evidence before identity adoption.
+- Lady Vespara and Vespera Amberveil retain separate records. Harlan Wheatmere and Harlan Wicks retain separate records. Theron’s mother’s personal name and unresolved genealogy remain protected.
+- Remaining historical and combat gaps require original evidence or a separate, explicitly approved prospective ruling. The Phase III draft figures do not confer certifications, actual resources or retrospective training.
+- Veyla, Elira and Iselle still require actual image files and approval. Use the [Phase III review batches](/docs/character-completion.md) for prospective designs.

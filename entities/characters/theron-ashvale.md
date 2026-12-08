@@ -802,4 +802,45 @@ character_sheet:
     equipped_defense_contributions:
       sovereign-regalia-viii: 134
     with_frostguard_bracers_and_night_sovereign: null
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        height:
+          value:
+            value: 65
+            unit: in
+          evidence: established-played
+          source_refs:
+          - entities/characters/theron-ashvale.md
+          - changes/chronicles/year860-day365-eternal-legacy.md
+          scope: reference
+          visibility: player_known
+        weight:
+          value:
+            value: 400
+            unit: lb
+          evidence: established-played
+          source_refs:
+          - entities/characters/theron-ashvale.md
+          - changes/chronicles/year860-day365-eternal-legacy.md
+          scope: reference
+          visibility: player_known
+        build:
+          value: Very heavyset
+          evidence: established-played
+          source_refs:
+          - entities/characters/theron-ashvale.md
+          - changes/chronicles/year860-day365-eternal-legacy.md
+          scope: reference
+          visibility: player_known
+      identity:
+        reference_age:
+          value: 25
+          evidence: established-played
+          source_refs:
+          - entities/characters/theron-ashvale.md
+          scope: reference
+          visibility: player_known
 ```

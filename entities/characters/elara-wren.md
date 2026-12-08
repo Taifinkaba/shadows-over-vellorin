@@ -65,4 +65,17 @@ character_sheet:
     practice_and_professional_skills:
     - Restoration magic aspirations
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Restoration magic aspiration
+          evidence: established-played
+          source_refs:
+          - entities/characters/elara-wren.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

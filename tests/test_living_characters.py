@@ -103,7 +103,9 @@ class LivingCharacterTests(unittest.TestCase):
     def test_population_coverage_and_graph_do_not_rewrite_relationships(self):
         metrics = read_json(ROOT / STORE / "phase-ii-metrics.json")
         audit_data = read_json(ROOT / STORE / "completeness.json")
-        self.assertEqual(metrics["after"], audit_data["summary"])
+        completion = read_json(ROOT / STORE / "phase-iii-metrics.json")
+        self.assertEqual(metrics["after"], completion["before"])
+        self.assertEqual(completion["after"], audit_data["summary"])
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         civilians = {row["id"]: row for row in audit_data["owners"]}
         self.assertIn("current combat assessment not required", civilians["harlan-wheatmere"]["not_applicable"])

@@ -66,4 +66,17 @@ character_sheet:
     - Masonry
     - Defensive combat studies
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Masonry and defensive combat study
+          evidence: established-played
+          source_refs:
+          - entities/characters/iris-stone.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

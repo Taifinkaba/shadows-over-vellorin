@@ -462,6 +462,62 @@
       "history": [
         "Historical Greenhollow encounter. Subsequent custody unverified."
       ]
+    },
+    "dalen-reed": {
+      "profession": "Academy student"
+    },
+    "sera-willow": {
+      "profession": "Academy student"
+    },
+    "tobin-marsh": {
+      "profession": "Academy student"
+    },
+    "elowen-briar": {
+      "profession": "Academy student"
+    },
+    "perrin-oak": {
+      "profession": "Academy student"
+    },
+    "faye-linden": {
+      "profession": "Academy student"
+    },
+    "alden-brook": {
+      "profession": "Academy student"
+    },
+    "selene-voss": {
+      "profession": "Academy student"
+    },
+    "kieran-holt": {
+      "profession": "Academy student"
+    },
+    "iris-stone": {
+      "profession": "Academy student"
+    },
+    "fenrick-ashwood": {
+      "profession": "Academy student"
+    },
+    "garran-flint": {
+      "profession": "Academy student"
+    },
+    "elara-wren": {
+      "profession": "Academy student"
+    },
+    "soren-ashford": {
+      "profession": "Academy student"
+    },
+    "rhavoryx": {
+      "social": true,
+      "species": "True Dragon"
+    },
+    "sylmerath": {
+      "social": true,
+      "species": "True Dragon"
+    },
+    "astraea": {
+      "species": "Astral Wyvern"
+    },
+    "glaciera": {
+      "species": "Glacial Wyvern"
     }
   },
   "kinds": {
@@ -491,8 +547,6 @@
       "nihilvar",
       "arcanthys",
       "elyndraveth",
-      "astraea",
-      "glaciera",
       "vaelkorath",
       "aelithyra",
       "seyrath"
@@ -538,6 +592,10 @@
       "bruno-thornroot",
       "day117-recovered-light-bay-mare",
       "day117-recovered-bay-riding-gelding"
+    ],
+    "wyvern": [
+      "astraea",
+      "glaciera"
     ]
   },
   "views": {
@@ -561,7 +619,21 @@
     "dragon-slayer-academy": [
       "master-beren",
       "maeryn-sol",
-      "mira-thorne"
+      "mira-thorne",
+      "dalen-reed",
+      "sera-willow",
+      "tobin-marsh",
+      "elowen-briar",
+      "perrin-oak",
+      "faye-linden",
+      "alden-brook",
+      "selene-voss",
+      "kieran-holt",
+      "iris-stone",
+      "fenrick-ashwood",
+      "garran-flint",
+      "elara-wren",
+      "soren-ashford"
     ],
     "copper-serpents": [
       "kaedric-voss",
@@ -596,7 +668,9 @@
       "aurelith",
       "tharosyn",
       "ilyssara",
-      "aevythera"
+      "aevythera",
+      "rhavoryx",
+      "sylmerath"
     ],
     "thornroot-household": [
       "borren-thornroot",

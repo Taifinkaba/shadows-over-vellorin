@@ -66,4 +66,17 @@ character_sheet:
     - Wilderness survival
     - Archery
     magic_and_healing: Personal spellcasting, healing and mana unassessed.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Wilderness survival and archery
+          evidence: established-played
+          source_refs:
+          - entities/characters/fenrick-ashwood.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: reference
+          visibility: player_known
 ```

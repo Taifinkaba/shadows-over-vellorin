@@ -48,7 +48,7 @@ def validate_profile(profile, sheet, ident, evidence_file, schema):
                         ident in {"morga-ironroot","sylvara-emberveil"} and
                         sections["identity"]["reference_age"]["value"] >= 18 and evidence["scope"] == "design-reference",
                         f"{ident}: adult apparel eligibility unverified")
-                require(kind not in {"animal","construct","dragon","tortle","spirit"}, f"{ident}: inappropriate apparel field")
+                require(kind not in {"animal","construct","dragon","wyvern","tortle","spirit"}, f"{ident}: inappropriate apparel field")
                 if key == "bra_size":
                     require(isinstance(value, dict) and re.fullmatch(r"[0-9]+[A-Z]+", value.get("label","")) is not None
                             and "convention" in value and evidence["scope"] == "design-reference",
@@ -132,6 +132,12 @@ def validate_vlcs(root, records, *, verify_artwork=True):
         require(design["entity_id"] in owner_ids and design["status"]=="proposed-design","design approval boundary differs")
         for ref in design["source_refs"]:
             repository_file(root,ref,"design proposal evidence")
+    if (base / "phase-iii-designs.json").is_file():
+        if __package__:
+            from .character_designs import validate_completion
+        else:
+            from character_designs import validate_completion
+        validate_completion(root, records, designs)
     phase_review = base / "phase-ii-design-review.json"
     if phase_review.is_file():
         review = read_json(phase_review)

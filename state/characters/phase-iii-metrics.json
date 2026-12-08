@@ -1,0 +1,116 @@
+{
+  "baseline_commit": "14e305cf65df8b4412baf1e94e30968898b124a2",
+  "before": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 30,
+      "spirit": 8,
+      "construct": 11,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 17,
+    "reviewed_catalog_profiles": 85,
+    "missing_by_category": {
+      "appearance": 1676,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 26,
+    "historical_combat_profiles": 13,
+    "dedicated_creature_profiles": 44,
+    "complete_combat": 6,
+    "social_profiles": 63,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "after": {
+    "count_by_type": {
+      "characters": 285,
+      "creatures": 104
+    },
+    "count_by_kind": {
+      "humanoid": 266,
+      "animal": 23,
+      "unclassified": 39,
+      "dragon": 28,
+      "spirit": 8,
+      "construct": 11,
+      "wyvern": 2,
+      "firbolg": 1,
+      "tabaxi": 4,
+      "tiefling": 5,
+      "gnoll": 1,
+      "tortle": 1
+    },
+    "pending_designs": 17,
+    "reviewed_catalog_profiles": 103,
+    "missing_by_category": {
+      "appearance": 1673,
+      "identity": 806,
+      "combat": 239
+    },
+    "conflicts": 4,
+    "complete_physical": 26,
+    "historical_combat_profiles": 16,
+    "dedicated_creature_profiles": 47,
+    "complete_combat": 6,
+    "social_profiles": 66,
+    "approved_artwork": 26,
+    "shipped_artwork_files": 42
+  },
+  "recovered_design_claims": 10,
+  "recovered_training_claims": 14,
+  "approved_authority_owners_changed": 17,
+  "proposed_design_owners": 133,
+  "proposed_creature_and_form_owners": 49,
+  "source_supported_form_owners_enriched": 6,
+  "pending_standard_designs": 17,
+  "proposed_personality_profiles": 111,
+  "proposed_abilities": 170,
+  "artwork_prompts": 132,
+  "intentional_mysteries": [
+    {
+      "id": "lady-vespara",
+      "items": [
+        "True name, exact age and appearance"
+      ]
+    }
+  ],
+  "unresolved_conflicts": [
+    {
+      "id": "varric-dellen",
+      "flags": [
+        "Varrick Hollowmere"
+      ]
+    },
+    {
+      "id": "varric-dorne",
+      "flags": [
+        "Varrick Hollowmere"
+      ]
+    },
+    {
+      "id": "edrin-mosswell",
+      "flags": [
+        "Edrin Mossvale"
+      ]
+    },
+    {
+      "id": "nyssara-duskveil",
+      "flags": [
+        "Nyssara Duskveil"
+      ]
+    }
+  ]
+}

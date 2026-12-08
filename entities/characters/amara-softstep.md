@@ -59,4 +59,49 @@ character_sheet:
       roles.
   image_generator_prompt: Future reference for Amara Softstep.  Use played details
     only. Keep undocumented physical traits open for approval.
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        reference_age:
+          value: 36
+          evidence: historical
+          source_refs:
+          - entities/characters/amara-softstep.md
+          scope: historical
+          visibility: player_known
+      combat:
+        hp_max:
+          value: 45
+          evidence: historical
+          source_refs:
+          - entities/characters/amara-softstep.md
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: historical
+          visibility: player_known
+        mp_max:
+          value: 125
+          evidence: historical
+          source_refs:
+          - entities/characters/amara-softstep.md
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: historical
+          visibility: player_known
+        defense:
+          value: 12
+          evidence: historical
+          source_refs:
+          - entities/characters/amara-softstep.md
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: historical
+          visibility: player_known
+        equipped_defense:
+          value: 18
+          evidence: historical
+          source_refs:
+          - entities/characters/amara-softstep.md
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          scope: historical
+          visibility: player_known
 ```

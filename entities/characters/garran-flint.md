@@ -88,4 +88,17 @@ character_sheet:
     individual_form_certification: null
     mastery: null
     nutritional_reserve_percent: null
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Prior caravan guard experience
+          evidence: historical
+          source_refs:
+          - entities/characters/garran-flint.md
+          - entities/factions/dragon-slayer-academy.md
+          scope: historical
+          visibility: player_known
 ```

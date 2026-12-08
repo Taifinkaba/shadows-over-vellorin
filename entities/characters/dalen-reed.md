@@ -110,4 +110,16 @@ character_sheet:
     posed props: simple training gambeson and field boots. Three-quarter stance, unobstructed face and hands,
     even natural light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative.
     No lettering, extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      skills:
+        training:
+          value: Woodworking and equipment care
+          evidence: established-played
+          source_refs:
+          - entities/characters/dalen-reed.md
+          scope: reference
+          visibility: player_known
 ```

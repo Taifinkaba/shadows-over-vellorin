@@ -1,0 +1,191 @@
+[
+  {
+    "schema_version": 1,
+    "character_id": "rhavoryx",
+    "tracking_level": 2,
+    "personality_traits": [
+      "sociable",
+      "competitive",
+      "adventurous"
+    ],
+    "core_values": [],
+    "interests": [
+      "personal stories"
+    ],
+    "hobbies": [],
+    "likes": [
+      "smoked fish"
+    ],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Established qualitative description and voluntary testimony.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/creatures/rhavoryx.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "sylmerath",
+    "tracking_level": 2,
+    "personality_traits": [
+      "thoughtful",
+      "reserved",
+      "observant",
+      "knowledgeable"
+    ],
+    "core_values": [],
+    "interests": [
+      "medicinal plants"
+    ],
+    "hobbies": [],
+    "likes": [],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Established gardener and medical collaborator.",
+    "verification_status": "established-qualitative",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/creatures/sylmerath.md"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "character_id": "liora-thistlebloom",
+    "tracking_level": 2,
+    "personality_traits": [
+      "observant",
+      "deliberate"
+    ],
+    "core_values": [],
+    "interests": [
+      "woodland regeneration",
+      "careful plant identification"
+    ],
+    "hobbies": [],
+    "likes": [
+      "quiet field notes",
+      "patient community discussion"
+    ],
+    "dislikes": [],
+    "fears": [],
+    "ambitions": [],
+    "dealbreakers": [],
+    "conversation_preferences": [],
+    "lifestyle_preferences": [],
+    "social_needs": [],
+    "communication_style": null,
+    "conflict_style": null,
+    "emotional_expression": null,
+    "humor_style": null,
+    "personality_dimensions": {
+      "agreeableness": null,
+      "ambition": null,
+      "courage": null,
+      "empathy": null,
+      "impulsiveness": null,
+      "independence": null,
+      "openness": null,
+      "patience": null,
+      "playfulness": null,
+      "sociability": null
+    },
+    "gift_preferences": {
+      "favorites": [],
+      "liked": [],
+      "disliked": []
+    },
+    "romantic_eligibility": "unassessed",
+    "eligibility_source_refs": [],
+    "romantic_preferences": {
+      "orientation": null,
+      "preferred_traits": [],
+      "appearance_preferences": [],
+      "courtship_preferences": [],
+      "exclusivity_preference": null
+    },
+    "compatibility_preferences": {},
+    "compatibility_traits": {},
+    "context": "Approved public design reference. Future stewardship remains prospective.",
+    "verification_status": "player-approved-design",
+    "visibility": "player_known",
+    "source_refs": [
+      "entities/characters/liora-thistlebloom.md"
+    ]
+  }
+]
