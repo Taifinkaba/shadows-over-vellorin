@@ -19,7 +19,8 @@ class ArtworkCandidateTests(unittest.TestCase):
         candidates = [r for r in manifest if r["approval"] == CANDIDATE]
         self.assertGreater(len(candidates), 0)
         self.assertEqual(len(candidates), ledger["summary"]["accepted_candidates"])
-        self.assertEqual(sum(r["approval"] == "approved-reference" for r in manifest), 26)
+        self.assertEqual(sum(r["approval"] == "approved-reference" and r["entity_id"] != "duskiel"
+                             for r in manifest), 26)
         for row in candidates:
             self.assertEqual(ledger["owners"][row["entity_id"]]["candidate_artwork"], row["id"])
             self.assertEqual(ledger["owners"][row["entity_id"]]["approval_status"], "awaiting-player-approval")
@@ -31,6 +32,8 @@ class ArtworkCandidateTests(unittest.TestCase):
         self.assertEqual(public[veyla]["artwork"], [])
         self.assertEqual(review[veyla]["artwork"][0]["approval"], CANDIDATE)
         self.assertNotIn("theron-ashvale", review)
+        self.assertEqual([item["id"] for item in public["duskiel"]["artwork"]], ["phase-vi-duskiel-bard"])
+        self.assertEqual(public["duskiel"]["artwork"][0]["approval"], "approved-reference")
         self.assertEqual(get_context(ROOT, veyla, "artwork")["approved_artwork_files"], [])
         bren = get_context(ROOT, "bren", "artwork")["approved_artwork_files"]
         self.assertTrue(bren)

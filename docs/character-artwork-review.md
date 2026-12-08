@@ -93,7 +93,7 @@ See the production ledger for existing primary artwork and outstanding entries.
 - [Barrow](../artwork/companions/barrow-primary.webp) · animal · priority 5 · awaiting player approval. Unloaded bay riding horse, full side profile with dark mane and tail.
 - [Bramble](../artwork/companions/bramble-primary.webp) · Riding horse · priority 5 · awaiting player approval. Corrected individual bay riding gelding reference without accessory panels or tack.
 - [Bramble](../artwork/companions/bramble-crossroads-primary.webp) · Draft horse · priority 5 · awaiting player approval. Chestnut draft mare with wide chest. The unladen harness is illustrative.
-- [Bruno](../artwork/companions/bruno-thornroot-primary.webp) · animal · priority 5 · awaiting player approval. Black-and-tan domestic dog with a sturdy build and natural four-legged anatomy.
+- [Bruno](../artwork/companions/bruno-thornroot-primary.webp) · animal · priority 5 · awaiting player approval. Trained working ox. The reddish-brown coat is an illustration choice.
 - [Cinder](../artwork/companions/cinder-primary.webp) · Riding horse · priority 5 · awaiting player approval. Chestnut riding mare with conventional tack.
 - [Flint](../artwork/companions/flint-primary.webp) · Riding horse · priority 5 · awaiting player approval. Dark-brown riding gelding with standing conformation and period tack. Tack details are illustrative.
 - [Flint](../artwork/companions/flint-crossroads-primary.webp) · Draft horse · priority 5 · awaiting player approval. Solid black draft horse with dense lower-leg hair, shown unloaded.
@@ -223,5 +223,9 @@ See the production ledger for existing primary artwork and outstanding entries.
 - [Vaelorian Starweaver](../artwork/characters/vaelorian-starweaver-primary.webp) · High elf · priority 4 · awaiting player approval. Rangy high elf in dark blue practice cloak, without new insignia.
 - [Valerius Ironwake](../artwork/characters/valerius-ironwake-primary.webp) · Dwarf · priority 4 · awaiting player approval. Barrel-chested dwarf captain in maritime gray-green layers.
 - [Vareth](../artwork/characters/vareth-primary.webp) · Lizardfolk · priority 4 · awaiting player approval. Lizardfolk cultivator with moss scales, extended tail and wrap with tail clearance.
+
+## Approved bard portrait
+
+- [Duskiel](../artwork/characters/duskiel-bard.webp) · player-approved traveling bard portrait.
 
 [Production ledger](../state/characters/phase-vi-production.json) · [Artwork authority](../state/characters/artwork.json)

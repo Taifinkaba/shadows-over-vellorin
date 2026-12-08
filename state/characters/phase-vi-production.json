@@ -48,26 +48,27 @@
     "eligible_primaries_completed": 191,
     "remaining_eligible_primaries": 0,
     "accepted_candidates": 192,
-    "generated_images": 205,
-    "raw_generated_files": 248,
+    "generated_images": 207,
+    "raw_generated_files": 250,
     "unattributed_files": 43,
     "imported_existing_images": 0,
     "unique_character_candidates": 174,
     "unique_creature_candidates": 18,
     "unique_artwork_owners_before": 41,
-    "unique_artwork_owners_after": 231,
-    "unique_new_artwork_owners": 190,
+    "unique_artwork_owners_after": 232,
+    "unique_new_artwork_owners": 191,
     "existing_approved_portraits": 26,
-    "optimized_asset_bytes": 49353228,
+    "optimized_asset_bytes": 49695398,
     "alternate_forms_completed": 0,
-    "rejected_generation_attempts": 9,
+    "rejected_generation_attempts": 10,
     "generation_failures": 0,
     "collections_primary_complete": 9,
     "queue_dispositions": {
       "existing-primary": 39,
       "candidate": 192,
       "publication-restricted": 132
-    }
+    },
+    "approved_public_perception_portraits": 1
   },
   "owners": {
     "theron-ashvale": {
@@ -1951,12 +1952,13 @@
         "state/characters/phase-iii-artwork.json"
       ],
       "remaining_views": [],
-      "attempts": 1,
+      "attempts": 2,
       "generation_failures": 0,
       "candidate_artwork": "phase-vi-bruno-thornroot-primary",
       "file": "artwork/companions/bruno-thornroot-primary.webp",
       "review_status": "visual-review-passed",
-      "approval_status": "awaiting-player-approval"
+      "approval_status": "awaiting-player-approval",
+      "rejected_attempt_reason": "Earlier illustration depicted a dog. Player confirmed Bruno is a working ox."
     },
     "cinnamon-gentle-bloom": {
       "entity_id": "cinnamon-gentle-bloom",
@@ -7284,6 +7286,13 @@
       "file": "artwork/characters/marwen-copperfield-primary.webp",
       "review_status": "visual-review-passed",
       "approval_status": "awaiting-player-approval"
+    }
+  },
+  "public_perception_artwork": {
+    "duskiel": {
+      "artwork": "phase-vi-duskiel-bard",
+      "file": "artwork/characters/duskiel-bard.webp",
+      "approval_status": "player-approved"
     }
   }
 }

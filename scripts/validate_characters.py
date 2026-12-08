@@ -103,7 +103,8 @@ def validate_vlcs(root, records, *, verify_artwork=True):
     seen_ids, files, digests = set(), set(), set()
     for row in art["records"]:
         ident, ref = row["id"], row["file"]
-        require(ident not in seen_ids and row["entity_id"] in owner_ids and set(row["subjects"]) <= owner_ids,
+        require(ident not in seen_ids and row["entity_id"] in owner_ids | set(perceptions)
+                and set(row["subjects"]) <= owner_ids | set(perceptions),
                 "duplicate artwork or invalid subject")
         seen_ids.add(ident)
         for source in row["source_refs"]:
@@ -125,7 +126,11 @@ def validate_vlcs(root, records, *, verify_artwork=True):
             if verify_artwork:
                 image_file = repository_file(root, ref, "artwork file")
                 validate_image(image_file, row, digests, require)
-            require(not row["public"] or row["entity_id"] in access["people"],"artwork exposes an unreviewed identity")
+            if row["entity_id"] in perceptions:
+                require(row["approval"] == "approved-reference" and row["subjects"] == [row["entity_id"]]
+                        and row["source_refs"] == [perceptions[row["entity_id"]]["source_ref"]],
+                        "public perception artwork must cite only its public identity")
+            require(not row["public"] or row["entity_id"] in public_ids,"artwork exposes an unreviewed identity")
             files.add(ref)
     gallery = {p.relative_to(root).as_posix() for folder in SAFE_ART_DIRS if (root/folder).is_dir() for p in (root/folder).iterdir() if p.is_file() and p.suffix in ART_MIMES}
     if verify_artwork:

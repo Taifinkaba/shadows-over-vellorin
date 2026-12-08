@@ -11,7 +11,7 @@
     },
     "scripts/character_context.py": {
       "before_sha256": "e29a6c21e81d48fe8edd4002f4e604217b7f535f4d98b6181762655598a1cb1e",
-      "after_sha256": "25a1ce961ba6f9a0d118ed8f863502311fb614beeea6deb0cc07a5355b0df591"
+      "after_sha256": "b34d0bf95902da55aa6885a21dcdecabfeb9a4934762784bb648f9a7e6a7d557"
     },
     "scripts/magic_combat.py": {
       "before_sha256": "5f511c937d8831cffd58c32e903be36d9f1c71051716de791c1f40926f4a8c1a",
@@ -19,15 +19,15 @@
     },
     "scripts/validate_characters.py": {
       "before_sha256": "e59786e23da2e68eb4fc8487433c39830ea3dfdc0c614c787bdda18181637dc7",
-      "after_sha256": "7c7b426a5aacf1011ed8c810d04811035d4a72de380a5409f279dfb91ec1d939"
+      "after_sha256": "0197caa6357b42c95f7152cd669edeed77fa777e3957474b8bde4d963b93abae"
     },
     "state/characters/artwork.json": {
       "before_sha256": "2b04cffa183602374d20579ff033c7df6a68a66452d6fcbcc53953f055d85f18",
-      "after_sha256": "433e7e9ca6b79b97e862f152104923ebb755efb209ed39ec5289585c031aad15"
+      "after_sha256": "b67a39fd231616a4e29fc87cb9529e56c22c30414ff494e1530b61bfdb57bfe1"
     },
     "state/characters/completeness.json": {
       "before_sha256": "19325cc18f9490a6df88249a1143336f7f6bd2fb4d12156db293e0e2c0c68d04",
-      "after_sha256": "db4f944942e3c3f47122d7e254131e6307842450a5eb9ecd0e055158f8f9c62a"
+      "after_sha256": "802828c5f24488b59b95bbbe3bbbcdde3f6a36d613ede07864909318958d9030"
     },
     "tests/snapshot_helpers.py": {
       "before_sha256": "3b83e893734d17e601019bee10da8e91c899df8e10f8857d3779e1e84013e84f",

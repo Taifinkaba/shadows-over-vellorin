@@ -6769,9 +6769,9 @@
       "type": "portrait",
       "form": "primary",
       "era": null,
-      "design_revision": 1,
+      "design_revision": 2,
       "approval": "quality-reviewed-candidate",
-      "prompt": "One subject, full-body or full form, polished semi-realistic medieval high-fantasy digital painting with cinematic natural light, tangible period materials, readable individual silhouette, no lettering, signage, modern garments, frame, other figures, panel borders, speculative magical effects or invented insignia. Bruno. Medieval fantasy character reference. Use known household-animal form; show relaxed ears and an unadorned collar-free reference if ownership of a collar is unverified. Use practical era-appropriate attire when applicable. Anatomically faithful full-form reference. Do not add humanoid anatomy.",
+      "prompt": "Individual full-body portrait of Bruno, the Thornroot household’s trained working ox, with bovine anatomy in a medieval farmyard.",
       "source_refs": [
         "entities/creatures/bruno-thornroot.md",
         "changes/chronicles/vlcs-canon-adoption.md",
@@ -6782,15 +6782,15 @@
       "subjects": [
         "bruno-thornroot"
       ],
-      "notes": "Black-and-tan domestic dog with a sturdy build and natural four-legged anatomy.",
+      "notes": "Trained working ox. The reddish-brown coat is an illustration choice.",
       "review_status": "visual-review-passed",
       "visibility": "public-review",
       "generation_source": "Codex image generation",
-      "width": 1199,
-      "height": 1312,
+      "width": 1536,
+      "height": 1024,
       "format": "WEBP",
-      "bytes": 293092,
-      "sha256": "fa028d188691cc584f579860f0e7cfd925dcc70099a9568028655c78b1cac8fd",
+      "bytes": 345778,
+      "sha256": "e6242082bdb15f937ab3750618b9f32fa8e05377a5d8020aadf10f2e37f55f5a",
       "collection": "VIII",
       "priority": 5,
       "visual_continuity": []
@@ -7115,6 +7115,30 @@
       "collection": "IX",
       "priority": 4,
       "visual_continuity": []
+    },
+    {
+      "id": "phase-vi-duskiel-bard",
+      "entity_id": "duskiel",
+      "file": "artwork/characters/duskiel-bard.webp",
+      "type": "portrait",
+      "form": "bard",
+      "era": null,
+      "design_revision": 1,
+      "approval": "approved-reference",
+      "prompt": "Full-body portrait of Duskiel, a short, broad-bodied elven traveling bard in practical clothing with a wooden lute.",
+      "source_refs": [
+        "entities/factions/crossroads-company.md"
+      ],
+      "public": true,
+      "subjects": [
+        "duskiel"
+      ],
+      "notes": "Player-approved likeness. Traveling clothes and the lute are illustration choices.",
+      "width": 1024,
+      "height": 1536,
+      "format": "WEBP",
+      "bytes": 289484,
+      "sha256": "4e6847e5d87f14bb3a35c353015bc0425296229b3f1625c4fa4cc7f03e22c845"
     }
   ]
 }
