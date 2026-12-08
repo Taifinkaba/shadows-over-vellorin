@@ -83,18 +83,19 @@ character_sheet:
   rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
-  role: null
+  role: Hydromancer
   sex: female
   skills:
   - Hydromancy 4/5
   - Magical Control 3/5
-  - Mana Efficiency 2/5
+  - Mana Efficiency 3/5
   - Concentration 3/5
   - Defensive Magic 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 7
   unspent_attributes: null
   wis: 15
@@ -279,20 +280,25 @@ character_sheet:
           value:
             hydromancy: 4
             magical control: 3
+            mana efficiency: 3
+            concentration: 3
+            defensive magic: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        previous_mastery:
+          value:
+            hydromancy: 4
+            magical control: 3
             mana efficiency: 2
             concentration: 3
             defensive magic: 1
           evidence: established-played
           source_refs:
           - changes/chronicles/year861-days079-102-wandering-bard.md
-          scope: reference
-          visibility: player_known
-        unverified_progression:
-          value:
-            mana efficiency: 3
-          evidence: session-reference
-          source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
-          scope: reference
+          scope: historical
           visibility: player_known
 ```

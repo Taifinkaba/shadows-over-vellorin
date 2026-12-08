@@ -138,8 +138,8 @@ character_sheet:
   mount: null
   personal_cash: null
   relationships: null
-  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last
-    measured pre-Level-6 references. Current pools and post-advance maxima remain unassessed.
+  assessment: Y857 D66 rank and level confirmed. HP and MP maxima below are the last measured pre-Level-6
+    references. Current pools and post-advance maxima remain unassessed.
   recorded_context: Caelthorne Crown inquiry
   historical_pools:
     date: Day 10
@@ -163,6 +163,7 @@ character_sheet:
   - archive/legacy-modules/people/02-i-character-registry-party-family-wolves.md
   - archive/legacy-modules/codex/02-system-2-character-inventory-mechanics-ledger.md
   - entities/mechanics/independent-assignments.md
+  - changes/chronicles/vlcs-population-enrichment.md
   historical_equipment:
   - own arms
   - field kit
@@ -191,4 +192,24 @@ character_sheet:
     symbols, or scene-specific location clues. For the Day 173 equipment variant use this wardrobe and
     props: Blackhart stag kit: heavy black armor, stag mask, bronze and forest-green runes, Ironwood Oathblade
     and shield. Preserve the established face and physique.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Warrior and expedition watch leader
+          evidence: established-played
+          source_refs:
+          - entities/characters/garrick-vale.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: solid build, square jaw and calm, watchful eyes
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/garrick-vale.md
+          scope: design-reference
+          visibility: player_known
 ```

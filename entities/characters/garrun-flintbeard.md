@@ -78,18 +78,19 @@ character_sheet:
   rank: C
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
-  role: null
+  role: Independent expedition captain
   sex: male
   skills:
   - Axe Combat 4/5
   - Armor 4/5
   - Blacksmithing 3/5
   - Defense 3/5
-  - Dungeon Exploration 3/5
+  - Dungeon Exploration 4/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 17
   unspent_attributes: null
   wis: 13
@@ -242,18 +243,23 @@ character_sheet:
             armor: 4
             blacksmithing: 3
             defense: 3
+            dungeon exploration: 4
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        previous_mastery:
+          value:
+            axe combat: 4
+            armor: 4
+            blacksmithing: 3
+            defense: 3
             dungeon exploration: 3
           evidence: established-played
           source_refs:
           - changes/chronicles/year861-days079-102-wandering-bard.md
-          scope: reference
-          visibility: player_known
-        unverified_progression:
-          value:
-            dungeon exploration: 4
-          evidence: session-reference
-          source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
-          scope: reference
+          scope: historical
           visibility: player_known
 ```

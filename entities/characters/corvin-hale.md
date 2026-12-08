@@ -77,13 +77,14 @@ character_sheet:
   source_refs:
   - entities/characters/corvin-hale.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '32'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders, fair skin, square jaw, pale brown
-      eyes. Short dark blond hair; close beard with early gray chin patch.
+    appearance: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders, fair skin, square jaw, pale
+      brown eyes. Short dark blond hair; close beard with early gray chin patch.
     wardrobe_and_props: Plain brown wool coat, dark trousers, serviceable boots; no unverified insignia.
     character_motivation: Wants to be identified and heard on his own record.
     practice_and_professional_skills:
@@ -104,11 +105,68 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/corvin-hale.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Corvin Hale, masculine-presenting,
-    humanoid. Age presentation: 32. Appearance: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders, fair
-    skin, square jaw, pale brown eyes. Short dark blond hair; close beard with early gray chin patch. Clothing
-    and posed props: Plain brown wool coat, dark trousers, serviceable boots; no unverified insignia. Match
-    the established face, build, colors and costume in artwork/character-references/corvin-hale.png if supplied
-    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral
-    backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
-    spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 32. Appearance: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders,
+    fair skin, square jaw, pale brown eyes. Short dark blond hair; close beard with early gray chin patch.
+    Clothing and posed props: Plain brown wool coat, dark trousers, serviceable boots; no unverified insignia.
+    Match the established face, build, colors and costume in artwork/character-references/corvin-hale.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 39; 6 ft 1 in, 205 lb. Broad heavy shoulders, fair skin, square jaw, pale
+            brown eyes. Short dark blond hair; close beard with early gray chin patch.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corvin-hale.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 73
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 205
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: pale brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Short dark blond hair
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: fair skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Plain brown wool coat, dark trousers, serviceable boots; no unverified insignia.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/corvin-hale.md
+          scope: design-reference
+          visibility: player_known
 ```

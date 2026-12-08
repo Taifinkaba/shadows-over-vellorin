@@ -1,5 +1,7 @@
 # Character evidence recovery
 
+The original implementation snapshot is preserved below. See [Phase II population enrichment](character-population-enrichment.md) for current coverage, recovery and design decisions.
+
 The Day 117 checkpoint and financial and relationship ledgers are preserved byte-for-byte. The existing entity remains the authoritative sheet for identity and settled details. The new `living_profile` fields record supplementary evidence in a versioned shape.
 
 Five existing Crossroads companions had empty ability and skill arrays despite established prose. Their observed skill ranges, fourteen abilities, 26 corroborated mastery entries, and documented equipment were routed into the sheets. Veyla’s weapon is a longsword, with the recorded Day 117 upgraded damage. Fenn uses he/him. Iselle's restoration research supplies no certified healing spell. Elira remains sole owner of The Gentle Bloom. The original VLRS profile path on those sheets now points to the active relationship registry.

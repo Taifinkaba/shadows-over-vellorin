@@ -63,7 +63,7 @@ def migrate(root):
     relation_ids = defaultdict(set)
     candidates = {"characters", "creatures", "factions"}
     for ident, entry in entries.items():
-        if entry["type"] not in candidates or "year862-day117" in entry.get("tags", []):
+        if entry["type"] not in candidates or {"year862-day117", "vlcs-population-handoff"}.intersection(entry.get("tags", [])):
             continue
         path = root / entry["path"]
         # Read each candidate. Restricted owners are accounted for without exporting their contents.

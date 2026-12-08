@@ -89,7 +89,7 @@ character_sheet:
   rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
-  role: null
+  role: Healer and dispensary owner
   sex: female
   skills:
   - Restoration 3/5
@@ -97,11 +97,12 @@ character_sheet:
   - Herbalism 4/5
   - Protection 2/5
   - Concentration 3/5
-  - Dungeon Exploration 1/5
+  - Dungeon Exploration 2/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 12
   unspent_attributes: null
   wis: 18
@@ -302,18 +303,24 @@ character_sheet:
             herbalism: 4
             protection: 2
             concentration: 3
+            dungeon exploration: 2
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        previous_mastery:
+          value:
+            restoration: 3
+            medicine: 4
+            herbalism: 4
+            protection: 2
+            concentration: 3
             dungeon exploration: 1
           evidence: established-played
           source_refs:
           - changes/chronicles/year861-days079-102-wandering-bard.md
-          scope: reference
-          visibility: player_known
-        unverified_progression:
-          value:
-            dungeon exploration: 2
-          evidence: session-reference
-          source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
-          scope: reference
+          scope: historical
           visibility: player_known
 ```

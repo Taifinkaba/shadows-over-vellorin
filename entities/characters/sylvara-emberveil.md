@@ -15,7 +15,7 @@ Permanent Crossroads member. C2. +1 compatible pyromancy checks; assisted contai
 
 ```yaml
 character_sheet:
-  age: null
+  age: 28
   level: 2
   hp: null
   hp_max: 31
@@ -23,32 +23,41 @@ character_sheet:
   mp_max: 120
   defense: null
   equipped_defense: 15
-  str: null
-  dex: null
-  con: null
-  int: null
-  wis: null
-  cha: null
+  str: 8
+  dex: 12
+  con: 11
+  int: 20
+  wis: 16
+  cha: 14
   unspent_attributes: null
   id: sylvara-emberveil
   name: Sylvara Emberveil
   aliases: []
-  ancestry: null
-  sex: null
-  role: null
+  ancestry: Tiefling
+  sex: female
+  role: Pyromancer
   rank: C
-  skills: []
-  abilities: []
-  equipment: []
+  skills:
+  - Pyromancy 4/5
+  - Countermagic 4/5
+  - Magical Control 3/5
+  abilities:
+  - 'Flame Lance: 12 MP. 3d6 damage.'
+  - 'Counterweave: 18 MP'
+  - 'Ember Ward: 14 MP. Absorbs 10 damage.'
+  equipment:
+  - Flame-resistant robes
+  - Upgraded pyromantic focus (+1 compatible fire checks)
   mount: null
   personal_cash: null
   relationships: {}
-  assessment: Day 117 rank and maximum pools preserved. See living profile for supplied identity, appearance
-    and technique references pending original evidence.
+  assessment: Adopted Day 117 played references. Current HP/MP, natural DEF and undocumented base damage
+    remain unknown.
   recorded_context: Permanent Crossroads member. C2. +1 compatible pyromancy checks; assisted containment
     restoration.
   source_refs:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     appearance: Use established details only; specific features unassessed.
     wardrobe_and_props: Unassessed.
@@ -63,23 +72,30 @@ character_sheet:
       identity:
         species:
           value: Tiefling
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         sex:
           value: female
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         reference_age:
           value: 28
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        profession:
+          value: Pyromancer
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       appearance:
@@ -87,18 +103,20 @@ character_sheet:
           value:
             value: 66
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         weight:
           value:
             value: 132
             unit: lb
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         bust:
@@ -123,45 +141,50 @@ character_sheet:
           value:
             value: 27
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hips:
           value:
             value: 35
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         shoulders:
           value:
             value: 14
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         inseam:
           value:
             value: 31
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hand:
           value:
             value: 6.8
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         bra_size:
@@ -175,87 +198,99 @@ character_sheet:
           visibility: player_known
         build:
           value: Slender, straight
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         skin:
           value: Rust-red
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         horns:
           value: Curved
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hair:
           value: Dark violet
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         eyes:
           value: Amber
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         voice:
           value: Mezzo
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       combat:
         str:
           value: 8
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         dex:
           value: 12
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         con:
           value: 11
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         int:
           value: 20
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         wis:
           value: 16
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         cha:
           value: 14
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       skills:
@@ -264,9 +299,9 @@ character_sheet:
             Pyromancy: 4
             Countermagic: 4
             Magical Control: 3
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       magic:
@@ -276,23 +311,24 @@ character_sheet:
             name: Flame Lance
             resource: personal-mp
             activation_cost: 12
-            effect: 3d6 damage
-            certification: unverified
+            effect: 3d6 damage.
+            certification: played
           - id: counterweave
             name: Counterweave
             resource: personal-mp
             activation_cost: 18
             effect: null
-            certification: unverified
+            certification: played
           - id: ember-ward
             name: Ember Ward
             resource: personal-mp
             activation_cost: 14
-            effect: absorbs10 damage
-            certification: unverified
-          evidence: session-reference
+            effect: Absorbs 10 damage.
+            certification: played
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
 ```

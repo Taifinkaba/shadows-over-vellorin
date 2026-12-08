@@ -79,15 +79,16 @@ character_sheet:
   source_refs:
   - entities/characters/serrik-vale.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '43'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 40; 5 ft 11 in, 180 lb. Average build with slight middle-aged softness. Warm beige
-      skin, brown eyes, broad nose. Dark chestnut hair graying at temples, neatly trimmed beard.
-    wardrobe_and_props: Well-maintained brown wool coat, muted burgundy tunic, leather document case, practical
-      boots.
+    appearance: Human male, 40; 5 ft 11 in, 180 lb. Average build with slight middle-aged softness. Warm
+      beige skin, brown eyes, broad nose. Dark chestnut hair graying at temples, neatly trimmed beard.
+    wardrobe_and_props: Well-maintained brown wool coat, muted burgundy tunic, leather document case,
+      practical boots.
     character_motivation: Wants his records corrected through a transparent process.
     practice_and_professional_skills:
     - distribution records
@@ -107,11 +108,77 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/serrik-vale.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Serrik Vale, masculine-presenting,
-    humanoid. Age presentation: 43. Appearance: Human male, 40; 5 ft 11 in, 180 lb. Average build with slight
-    middle-aged softness. Warm beige skin, brown eyes, broad nose. Dark chestnut hair graying at temples, neatly
-    trimmed beard. Clothing and posed props: Well-maintained brown wool coat, muted burgundy tunic, leather
-    document case, practical boots. Match the established face, build, colors and costume in artwork/character-references/serrik-vale.png
-    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural light,
-    muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
-    people, active spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 43. Appearance: Human male, 40; 5 ft 11 in, 180 lb. Average build with
+    slight middle-aged softness. Warm beige skin, brown eyes, broad nose. Dark chestnut hair graying at
+    temples, neatly trimmed beard. Clothing and posed props: Well-maintained brown wool coat, muted burgundy
+    tunic, leather document case, practical boots. Match the established face, build, colors and costume
+    in artwork/character-references/serrik-vale.png if supplied as a reference image. Three-quarter stance,
+    unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
+    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols,
+    or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 40; 5 ft 11 in, 180 lb. Average build with slight middle-aged softness. Warm
+            beige skin, brown eyes, broad nose. Dark chestnut hair graying at temples, neatly trimmed
+            beard.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/serrik-vale.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 71
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 180
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Dark chestnut hair graying at temples
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Average build with slight middle-aged softness
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Warm beige skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Well-maintained brown wool coat, muted burgundy tunic, leather document case, practical
+            boots.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/serrik-vale.md
+          scope: design-reference
+          visibility: player_known
 ```

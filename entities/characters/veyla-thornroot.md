@@ -78,7 +78,7 @@ character_sheet:
   rank: C
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
-  role: null
+  role: Expedition sword and shield fighter
   sex: female
   skills:
   - Swordsmanship 3/5
@@ -90,6 +90,7 @@ character_sheet:
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 16
   unspent_attributes: null
   wis: 12

@@ -23,6 +23,24 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "affinity": {
+            "value": "Frost",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/vaeltharion.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          },
+          "humanoid_form": {
+            "value": "Owner contains an unapproved design or historically qualified reference; access mechanics remain separate.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/vaeltharion.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
           }
         }
       }
@@ -39,6 +57,15 @@
               "entities/creatures/dragon-humanoid-forms.md"
             ],
             "scope": "reference",
+            "visibility": "player_known"
+          },
+          "affinity": {
+            "value": "Silver/Radiant",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/aurelith.md"
+            ],
+            "scope": "historical",
             "visibility": "player_known"
           }
         }
@@ -144,6 +171,15 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "condition": {
+            "value": "Working ox. Last reference weight about 1,480 lb.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/bruno-thornroot.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
           }
         }
       }
@@ -161,6 +197,682 @@
             ],
             "scope": "reference",
             "visibility": "player_known"
+          },
+          "autonomy": {
+            "value": "Permitted non-disruptive archive examination subject to existing restrictions.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/broken-spire-warden.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "tharosyn": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Martial",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/tharosyn.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          },
+          "humanoid_form": {
+            "value": "Owner contains an unapproved design or historically qualified reference; access mechanics remain separate.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/tharosyn.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "ilyssara": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "humanoid_form": {
+            "value": "Owner contains an unapproved design or historically qualified reference; access mechanics remain separate.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/ilyssara.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "aevythera": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Time",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/aevythera.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "aethren": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "humanoid_form": {
+            "value": "Owner contains an unapproved design or historically qualified reference; access mechanics remain separate.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/aethren.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "vharos": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "humanoid_form": {
+            "value": "Owner contains an unapproved design or historically qualified reference; access mechanics remain separate.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/vharos.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "rhavoryx": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Stone",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/rhavoryx.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "sylmerath": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Nature",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/sylmerath.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "veyrathion": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Guardian Frost",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/veyrathion.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "iskalyth": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Reflection Frost",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/iskalyth.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "ignivar": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Fire",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/ignivar.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "somnerys": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Dream",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/somnerys.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "eryndra": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Restoration",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/eryndra.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "nerathys": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Water",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/nerathys.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "caerunth": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Protection",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/caerunth.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "thundrakar": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Lightning",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/thundrakar.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "terragorn": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Earth",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/terragorn.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "vaeloria": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Celestial",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/vaeloria.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "nocthyr": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Shadow",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/nocthyr.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "vaelastrion": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Cosmic/Space",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/vaelastrion.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "elarathys": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Life",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/elarathys.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "nihilvar": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Void",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/nihilvar.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "arcanthys": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Arcane",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/arcanthys.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "elyndraveth": {
+      "schema_version": 1,
+      "kind": "dragon",
+      "sections": {
+        "species_details": {
+          "affinity": {
+            "value": "Soul",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/elyndraveth.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "cinnamon-gentle-bloom": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Elira Dawnpetal",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/cinnamon-gentle-bloom.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "markings": {
+            "value": "Chestnut gelding.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/cinnamon-gentle-bloom.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "lavender-gentle-bloom": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Elira Dawnpetal",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/lavender-gentle-bloom.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          },
+          "markings": {
+            "value": "Dark gray mare.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/lavender-gentle-bloom.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "shade": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "companions": {
+            "value": "Theron’s bonded gray wolf. Bond and whereabouts follow their own sources.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/shade.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "ember": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "companions": {
+            "value": "Nyx’s bonded wolf. Preserve the independent bond and current uncertainty.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/ember.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "alpha": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "autonomy": {
+            "value": "Independent Frostfang alpha wolf.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/alpha.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "flint-crossroads": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Joint Crossroads property.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/flint-crossroads.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "bramble-crossroads": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "owner": {
+            "value": "Joint Crossroads property.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/bramble-crossroads.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "day117-recovered-light-bay-mare": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "markings": {
+            "value": "Light bay mare. Title unverified.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/day117-recovered-light-bay-mare.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "day117-recovered-bay-riding-gelding": {
+      "schema_version": 1,
+      "kind": "animal",
+      "sections": {
+        "species_details": {
+          "markings": {
+            "value": "Bay riding gelding. Title unverified.",
+            "evidence": "established-played",
+            "source_refs": [
+              "entities/creatures/day117-recovered-bay-riding-gelding.md"
+            ],
+            "scope": "reference",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "gilded-sentinel-alpha": {
+      "schema_version": 1,
+      "kind": "construct",
+      "sections": {
+        "species_details": {
+          "condition": {
+            "value": "Defeated at the Gilded Vault.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/gilded-sentinel-alpha.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "gilded-sentinel-beta": {
+      "schema_version": 1,
+      "kind": "construct",
+      "sections": {
+        "species_details": {
+          "condition": {
+            "value": "Defeated at the Gilded Vault.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/gilded-sentinel-beta.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "gilded-sentinel-gamma": {
+      "schema_version": 1,
+      "kind": "construct",
+      "sections": {
+        "species_details": {
+          "condition": {
+            "value": "Defeated at the Gilded Vault.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/gilded-sentinel-gamma.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "ferric-stonewarden": {
+      "schema_version": 1,
+      "kind": "construct",
+      "sections": {
+        "species_details": {
+          "condition": {
+            "value": "Defeated by the Hollow Iron Mines expedition.",
+            "evidence": "historical",
+            "source_refs": [
+              "entities/creatures/ferric-stonewarden.md"
+            ],
+            "scope": "historical",
+            "visibility": "player_known"
+          }
+        }
+      }
+    },
+    "vaelzoryn": {
+      "schema_version": 1,
+      "kind": "unclassified",
+      "sections": {
+        "identity": {
+          "species": {
+            "value": "Astral Leviathan",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/vaelzoryn.md"
+            ]
+          }
+        },
+        "species_details": {
+          "autonomy": {
+            "value": "Sapient, independent Keeper of the Upper Currents. Not a True Dragon.",
+            "evidence": "established-played",
+            "scope": "reference",
+            "visibility": "player_known",
+            "source_refs": [
+              "entities/creatures/vaelzoryn.md"
+            ]
           }
         }
       }

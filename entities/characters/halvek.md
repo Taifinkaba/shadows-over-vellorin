@@ -82,16 +82,17 @@ character_sheet:
   source_refs:
   - entities/characters/halvek.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: 112 apparent design reference
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
     appearance: Dwarf male, reference-design age 112; 4 ft 7 in, 190 lb. Broad dense build, powerful hands.
-      Copper-brown skin, dark amber eyes, heavy brows. Iron-gray hair tied back; thick beard in two short working
-      braids.
-    wardrobe_and_props: Soot-darkened linen, heavy leather apron, reinforced boots, simple copper beard clasps;
-      fine chisels and magnifying lens.
+      Copper-brown skin, dark amber eyes, heavy brows. Iron-gray hair tied back; thick beard in two short
+      working braids.
+    wardrobe_and_props: Soot-darkened linen, heavy leather apron, reinforced boots, simple copper beard
+      clasps; fine chisels and magnifying lens.
     character_motivation: Wants an inquiry grounded in artifacts and workmanship.
     practice_and_professional_skills:
     - runesmithing
@@ -111,12 +112,77 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/halvek.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Halvek, masculine-presenting,
-    humanoid. Age presentation: 112 apparent design reference. Appearance: Dwarf male, reference-design age
-    112; 4 ft 7 in, 190 lb. Broad dense build, powerful hands. Copper-brown skin, dark amber eyes, heavy brows.
-    Iron-gray hair tied back; thick beard in two short working braids. Clothing and posed props: Soot-darkened
-    linen, heavy leather apron, reinforced boots, simple copper beard clasps; fine chisels and magnifying lens.
-    Match the established face, build, colors and costume in artwork/character-references/halvek.png if supplied
-    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral
-    backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
-    spell effects, hidden symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 112 apparent design reference. Appearance: Dwarf male, reference-design
+    age 112; 4 ft 7 in, 190 lb. Broad dense build, powerful hands. Copper-brown skin, dark amber eyes,
+    heavy brows. Iron-gray hair tied back; thick beard in two short working braids. Clothing and posed
+    props: Soot-darkened linen, heavy leather apron, reinforced boots, simple copper beard clasps; fine
+    chisels and magnifying lens. Match the established face, build, colors and costume in artwork/character-references/halvek.png
+    if supplied as a reference image. Three-quarter stance, unobstructed face and hands, even natural
+    light, muted neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering,
+    extra people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Dwarf male, reference-design age 112; 4 ft 7 in, 190 lb. Broad dense build, powerful
+            hands. Copper-brown skin, dark amber eyes, heavy brows. Iron-gray hair tied back; thick beard
+            in two short working braids.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/halvek.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 55
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 190
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark amber eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Iron-gray hair tied back
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Broad dense build, powerful hands
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Copper-brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Soot-darkened linen, heavy leather apron, reinforced boots, simple copper beard clasps;
+            fine chisels and magnifying lens.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/halvek.md
+          scope: design-reference
+          visibility: player_known
 ```

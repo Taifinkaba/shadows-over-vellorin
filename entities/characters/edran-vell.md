@@ -76,14 +76,16 @@ character_sheet:
   source_refs:
   - entities/characters/edran-vell.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '40'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow face, medium brown skin, gray eyes.
-      Short graying brown hair, clean-shaven.
-    wardrobe_and_props: Plain travel-worn gray robe, simple shoes; no invented religious emblem or order insignia.
+    appearance: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow face, medium brown skin, gray
+      eyes. Short graying brown hair, clean-shaven.
+    wardrobe_and_props: Plain travel-worn gray robe, simple shoes; no invented religious emblem or order
+      insignia.
     character_motivation: Wants to give an accurate account in his own words.
     practice_and_professional_skills:
     - careful recollection
@@ -103,11 +105,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/edran-vell.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Brother Edran Vell, masculine-presenting,
-    humanoid. Age presentation: 40. Appearance: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow face,
-    medium brown skin, gray eyes. Short graying brown hair, clean-shaven. Clothing and posed props: Plain travel-worn
-    gray robe, simple shoes; no invented religious emblem or order insignia. Match the established face, build,
-    colors and costume in artwork/character-references/edran-vell.png if supplied as a reference image. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
-    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 40. Appearance: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow
+    face, medium brown skin, gray eyes. Short graying brown hair, clean-shaven. Clothing and posed props:
+    Plain travel-worn gray robe, simple shoes; no invented religious emblem or order insignia. Match the
+    established face, build, colors and costume in artwork/character-references/edran-vell.png if supplied
+    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted
+    neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
+    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 46; 5 ft 10 in, 175 lb. Average build, narrow face, medium brown skin, gray
+            eyes. Short graying brown hair, clean-shaven.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/edran-vell.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 70
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 175
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: gray eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Short graying brown hair
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Average build, narrow face, medium brown skin, gray eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: medium brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Plain travel-worn gray robe, simple shoes; no invented religious emblem or order insignia.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/edran-vell.md
+          scope: design-reference
+          visibility: player_known
 ```

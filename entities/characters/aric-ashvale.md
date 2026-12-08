@@ -145,6 +145,7 @@ character_sheet:
   - archive/legacy-modules/world/07-7-the-ashvale-family.md
   - entities/mechanics/independent-assignments.md
   - entities/locations/ashvale-estate.md
+  - changes/chronicles/vlcs-population-enrichment.md
   last_reported_location: Ashvale Estate
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
@@ -176,8 +177,28 @@ character_sheet:
       mp_max: 0
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Aric Ashvale, masculine-presenting,
     humanoid. Age presentation: 53. Appearance: broad shoulders, graying temples and a weathered expression.
-    Clothing and posed props: deep-green traveling coat with a plain sword belt. Three-quarter stance, unobstructed
-    face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture. Props
-    are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific location
-    clues.'
+    Clothing and posed props: deep-green traveling coat with a plain sword belt. Three-quarter stance,
+    unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
+    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols,
+    or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      identity:
+        profession:
+          value: Former adventurer and swordsman
+          evidence: established-played
+          source_refs:
+          - entities/characters/aric-ashvale.md
+          scope: reference
+          visibility: player_known
+      appearance:
+        distinctive_features:
+          value: broad shoulders, graying temples and a weathered expression
+          evidence: proposed-design
+          source_refs:
+          - entities/characters/aric-ashvale.md
+          scope: design-reference
+          visibility: player_known
 ```

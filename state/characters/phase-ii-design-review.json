@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "comparisons": [
+    {
+      "entity_id": "rhovan-ashfang",
+      "original": "Long, angular muzzle and a few uneven mane locks. Mottled travel cloak and profile that shows his longbow without obscuring his face.",
+      "disposition": "Retain gnoll and lean build.",
+      "pending_addition": "Angular muzzle, uneven mane and practical travel cloak.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/rhovan-ashfang.md"
+      ]
+    },
+    {
+      "entity_id": "morga-ironroot",
+      "original": "Heavy rectangular silhouette with practical upright stance. Muted earth-tone bench attire, distinct from tower-shield field kit.",
+      "disposition": "Retain heavy rectangular build and separate tower-shield kit.",
+      "pending_addition": "Earth-tone everyday attire.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/morga-ironroot.md"
+      ]
+    },
+    {
+      "entity_id": "sylvara-emberveil",
+      "original": "Slender posture and curved horns. Use simple flame-resistant traveling robes with subdued brass trim as a visual proposal.",
+      "disposition": "Preserve slender straight shape, curved horns, rust-red skin and violet hair.",
+      "pending_addition": "Restrained brass trim on practical robes.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/sylvara-emberveil.md"
+      ]
+    },
+    {
+      "entity_id": "tazari-moonstep",
+      "original": "Light, long-limbed Tabaxi silhouette and proposed spotted fur. Compact travel wardrobe and clear foot placement.",
+      "disposition": "Reject spotted replacement. Retain charcoal fur with pale markings and green eyes.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/tazari-moonstep.md"
+      ]
+    },
+    {
+      "entity_id": "odran-mossback",
+      "original": "Broad, low silhouette with weathered olive shell and restrained field straps. Keep humanoid tailoring off the shell.",
+      "disposition": "Retain tortle build, green coloration and heavy shell.",
+      "pending_addition": "Weathered olive shell finish and ordinary field straps.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/odran-mossback.md"
+      ]
+    },
+    {
+      "entity_id": "borren-thornroot",
+      "original": "Older, stocky farmworker design with a weathered face and practical wool sleeves.",
+      "disposition": "Retain heavy muscular agricultural worker build.",
+      "pending_addition": "Weathered face and practical wool attire.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/borren-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "marella-thornroot",
+      "original": "Rounded silhouette with cropped gray-streaked hair and an apron in muted indigo.",
+      "disposition": "Keep sturdy broad-hipped build, brown skin and graying dark hair. Hair length is unknown.",
+      "pending_addition": "Indigo apron.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/marella-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "torran-thornroot",
+      "original": "Lanky silhouette with narrow shoulders and a practical woodworking apron.",
+      "disposition": "Keep lean muscular build. Reject unsupported narrow shoulder redesign.",
+      "pending_addition": "Woodworking apron.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/torran-thornroot.md"
+      ]
+    },
+    {
+      "entity_id": "lady-vespara",
+      "original": "Keep the mask and omit identifiable facial anatomy, kinship cues and true-identity assumptions.",
+      "disposition": "Keep masked public appearance. True face, ancestry and relation to Vespera remain unknown.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/lady-vespara.md"
+      ]
+    },
+    {
+      "entity_id": "mavena-voss",
+      "original": "Upright posture with a hand resting near folded ordinary trade notes. Keep clothing neutral and omit unverified allegiances.",
+      "disposition": "Reuse the existing individual and her information trade.",
+      "pending_addition": "Ordinary attire with folded trade notes.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/mavena-voss.md"
+      ]
+    },
+    {
+      "entity_id": "kaedric-voss",
+      "original": "Use a narrow silhouette and deliberate posture. Leave ancestry and distinguishing marks unassessed.",
+      "disposition": "Replace incomplete anatomy guidance with human reference and recorded features.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/kaedric-voss.md"
+      ]
+    },
+    {
+      "entity_id": "nyssara-duskveil",
+      "original": "Use a compact silhouette and relaxed stance with layered everyday clothing.",
+      "disposition": "Retain dark elf identity, silver hair, violet eyes and slender build.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/nyssara-duskveil.md"
+      ]
+    },
+    {
+      "entity_id": "grask-ironjaw",
+      "original": "Use a broad upper silhouette without inferring species from the name. Ordinary travel attire.",
+      "disposition": "Retain orc identity and broad muscular silhouette.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/grask-ironjaw.md"
+      ]
+    },
+    {
+      "entity_id": "pip-brassfinger",
+      "original": "Lean silhouette and slightly uneven ordinary sleeves. No assumed crafted prosthesis or trade from the name.",
+      "disposition": "Retain halfling identity, compact stature, curly brown hair and green eyes.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/pip-brassfinger.md"
+      ]
+    },
+    {
+      "entity_id": "sarethi-vex",
+      "original": "Offer a tall upright silhouette with a restrained charcoal palette and separate face reference.",
+      "disposition": "Keep established tiefling appearance and athletic build. Retain separate identity from Sareth.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/sarethi-vex.md"
+      ]
+    },
+    {
+      "entity_id": "tinkara-brasswick",
+      "original": "A workbench portrait with rolled sleeves, grounded stance and ordinary workshop props.",
+      "disposition": "Reuse the existing manufacturer and role.",
+      "pending_addition": "Ordinary workshop attire and professional tools.",
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/tinkara-brasswick.md"
+      ]
+    },
+    {
+      "entity_id": "aric-ashvale",
+      "original": "Proposed comparison sheet with his existing portrait beside neutral everyday and historically referenced attire.",
+      "disposition": "Keep existing approved reference and historical equipment distinctions.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/characters/aric-ashvale.md"
+      ]
+    },
+    {
+      "entity_id": "aurelith",
+      "original": "Draft a form comparison using the established dragon owner and the separately qualified person-form reference.",
+      "disposition": "Maintain separately sourced true and humanoid forms. No new visual or transformation approval.",
+      "pending_addition": null,
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md",
+        "entities/creatures/aurelith.md"
+      ]
+    }
+  ],
+  "unresolved_identity_candidates": [
+    {
+      "name": "Edrin Mossvale",
+      "potential_match": "edrin-mosswell",
+      "status": "candidate-unverified",
+      "supplied_reference": {
+        "species": "Wood elf",
+        "sex": "male",
+        "reference_age": 58,
+        "height": {
+          "value": 68,
+          "unit": "in"
+        },
+        "weight": {
+          "value": 147,
+          "unit": "lb"
+        },
+        "occupation": "Botanical specialist",
+        "mastery": {
+          "cultivation": 5,
+          "identification": 4,
+          "preservation": 4,
+          "commercial organization": 3
+        }
+      },
+      "source_refs": [
+        "changes/chronicles/vlcs-population-enrichment.md"
+      ]
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+# VLCS Phase II population enrichment
+
+Recovers played references, enriches the character and social registries, reconciles design proposals and updates the People of Vellorin encyclopedia. [Evidence adoption](/changes/chronicles/vlcs-population-enrichment.md).
+
 # Vellorin Living Character System
 
 Adopted the versioned character evidence schema, recovered Crossroads profiles, atlas encyclopedia, artwork index and audit. [Adoption](/changes/chronicles/vellorin-living-character-system.md).

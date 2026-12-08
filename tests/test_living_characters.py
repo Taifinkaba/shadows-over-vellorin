@@ -36,15 +36,53 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertEqual(names,["water-bolt","water-bind","ripple-shield","water-purification"])
         self.assertIn("Exclusive owner",self.people["elira-dawnpetal"]["sections"]["economics"][0])
 
-    def test_provisional_profiles_do_not_override_owner_stats(self):
-        for ident in ("rhovan-ashfang","morga-ironroot","sylvara-emberveil"):
-            s=self.sheet(ident)
+    def test_adopted_profiles_keep_unverified_stats_unknown(self):
+        expected = {"rhovan-ashfang": 14, "morga-ironroot": 19, "sylvara-emberveil": 8}
+        for ident, strength in expected.items():
+            s = self.sheet(ident)
             self.assertIsNone(s["defense"])
-            self.assertIsNone(s["str"])
-            self.assertGreater(s["equipped_defense"],0)
-            claims=s["living_profile"]["sections"]
-            self.assertEqual(claims["combat"]["str"]["evidence"],"session-reference")
-            self.assertTrue(all(ability["certification"]=="unverified" for ability in claims["magic"]["abilities"]["value"]))
+            self.assertIsNone(s["hp"])
+            self.assertIsNone(s["mp"])
+            self.assertEqual(s["str"], strength)
+            claims = s["living_profile"]["sections"]
+            self.assertEqual(claims["combat"]["str"]["evidence"], "established-played")
+            self.assertTrue(all(ability["certification"] == "played" for ability in claims["magic"]["abilities"]["value"]))
+
+    def test_historical_and_estimated_combat_gates(self):
+        temp = self.people["tazari-moonstep"]["sections"]
+        self.assertIsNone(temp["combat"]["hp_max"]["value"])
+        self.assertEqual(temp["historical_combat"]["hp_max"]["value"], 42)
+        self.assertEqual(temp["historical_combat"]["reported_defense"]["value"], 17)
+        copper = self.people["nyssara-duskveil"]
+        self.assertIsNone(copper["rank"])
+        self.assertFalse(copper["sections"]["historical_combat"])
+        reference = local_context(ROOT, "nyssara-duskveil", "combat")["profile_evidence"]["combat"]
+        self.assertEqual(reference["mp_max"]["value"], 155)
+        self.assertEqual(reference["rank"]["evidence"], "provisional")
+
+    def test_phase_two_review_and_identity_conflict_remain_qualified(self):
+        review = read_json(ROOT / STORE / "phase-ii-design-review.json")
+        self.assertEqual(len(review["comparisons"]), 18)
+        decisions = {row["entity_id"]: row for row in review["comparisons"]}
+        self.assertIn("Reject spotted", decisions["tazari-moonstep"]["disposition"])
+        self.assertIsNone(decisions["tazari-moonstep"]["pending_addition"])
+        self.assertIn("remain", decisions["lady-vespara"]["disposition"])
+        self.assertIn("Charcoal with pale markings",
+                      self.people["tazari-moonstep"]["sections"]["appearance"]["fur"]["value"])
+        self.assertNotIn("edrin-mossvale", self.index)
+        self.assertIn("edrin-mosswell", self.index)
+        self.assertIn("harlan-wheatmere", self.index)
+        self.assertIn("harlan-wicks", self.index)
+
+    def test_in_mines_mastery_changes_keep_review_provenance(self):
+        for ident, key, value in [
+            ("garrun-flintbeard", "dungeon exploration", 4), ("fenn-quickwhistle", "mechanisms", 3),
+            ("iselle-moonbrook", "mana efficiency", 3), ("elira-dawnpetal", "dungeon exploration", 2),
+        ]:
+            skills = self.sheet(ident)["living_profile"]["sections"]["skills"]
+            self.assertEqual(skills["mastery"]["value"][key], value)
+            self.assertEqual(skills["previous_mastery"]["scope"], "historical")
+            self.assertIn("changes/chronicles/vlcs-population-enrichment.md", skills["mastery"]["source_refs"])
 
     def test_private_identity_and_profile_fields_are_not_serialized(self):
         payload=json.dumps(self.data)
@@ -61,6 +99,21 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertNotIn("social_profile_ref",self.sheet("elira-dawnpetal"))
         for ident in ("tazari-moonstep","odran-mossback"):
             self.assertNotIn("crossroads-company",self.people[ident]["factions"])
+
+    def test_population_coverage_and_graph_do_not_rewrite_relationships(self):
+        metrics = read_json(ROOT / STORE / "phase-ii-metrics.json")
+        audit_data = read_json(ROOT / STORE / "completeness.json")
+        self.assertEqual(metrics["after"], audit_data["summary"])
+        self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
+        civilians = {row["id"]: row for row in audit_data["owners"]}
+        self.assertIn("current combat assessment not required", civilians["harlan-wheatmere"]["not_applicable"])
+        self.assertIn("current combat assessment not required", civilians["tazari-moonstep"]["not_applicable"])
+        self.assertTrue(any(edge["source"] == "borren-thornroot" and edge["target"] == "veyla-thornroot"
+                            for edge in self.data["connections"]))
+        context = local_context(ROOT, "torran-thornroot", "professional")
+        income = context["profile_evidence"]["economics"]["income"]["value"]
+        self.assertEqual(income["amount"], 340)
+        self.assertIsNone(income["current_balance"])
 
     def test_forms_art_and_proposals_keep_distinct_authority(self):
         forms=read_json(ROOT/STORE/"forms.json")["profiles"]

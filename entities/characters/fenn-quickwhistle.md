@@ -78,18 +78,19 @@ character_sheet:
   rank: D
   recorded_context: See the preceding narrative record and dated source.
   relationships: []
-  role: null
+  role: Locksmith and joint inventor
   sex: male
   skills:
   - Stealth 3/5
   - Traps 3/5
-  - Mechanisms 2/5
+  - Mechanisms 3/5
   - Archery 2/5
   - Tracking 1/5
   source_refs:
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
+  - changes/chronicles/vlcs-population-enrichment.md
   str: 7
   unspent_attributes: null
   wis: 13
@@ -247,20 +248,25 @@ character_sheet:
           value:
             stealth: 3
             traps: 3
+            mechanisms: 3
+            archery: 2
+            tracking: 1
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/year861-days079-102-wandering-bard.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        previous_mastery:
+          value:
+            stealth: 3
+            traps: 3
             mechanisms: 2
             archery: 2
             tracking: 1
           evidence: established-played
           source_refs:
           - changes/chronicles/year861-days079-102-wandering-bard.md
-          scope: reference
-          visibility: player_known
-        unverified_progression:
-          value:
-            mechanisms: 3
-          evidence: session-reference
-          source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
-          scope: reference
+          scope: historical
           visibility: player_known
 ```

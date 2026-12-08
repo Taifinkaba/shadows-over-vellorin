@@ -78,13 +78,14 @@ character_sheet:
   source_refs:
   - entities/characters/orven-pell.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '45'
     presentation_for_art: masculine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale freckled skin, blue eyes, prominent ears,
-      long fingers. Sparse sandy-gray hair, clean-shaven.
+    appearance: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale freckled skin, blue eyes, prominent
+      ears, long fingers. Sparse sandy-gray hair, clean-shaven.
     wardrobe_and_props: Faded olive robe, brown sleeveless overcoat; small reading lens on cord.
     character_motivation: Wants controlled access to leave original materials intact.
     practice_and_professional_skills:
@@ -105,11 +106,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/orven-pell.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Orven Pell, masculine-presenting,
-    humanoid. Age presentation: 45. Appearance: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale freckled
-    skin, blue eyes, prominent ears, long fingers. Sparse sandy-gray hair, clean-shaven. Clothing and posed
-    props: Faded olive robe, brown sleeveless overcoat; small reading lens on cord. Match the established face,
-    build, colors and costume in artwork/character-references/orven-pell.png if supplied as a reference image.
-    Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic
-    fabric and material texture. Props are illustrative. No lettering, extra people, active spell effects, hidden
-    symbols, or scene-specific location clues.'
+    humanoid. Age presentation: 45. Appearance: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale
+    freckled skin, blue eyes, prominent ears, long fingers. Sparse sandy-gray hair, clean-shaven. Clothing
+    and posed props: Faded olive robe, brown sleeveless overcoat; small reading lens on cord. Match the
+    established face, build, colors and costume in artwork/character-references/orven-pell.png if supplied
+    as a reference image. Three-quarter stance, unobstructed face and hands, even natural light, muted
+    neutral backdrop, realistic fabric and material texture. Props are illustrative. No lettering, extra
+    people, active spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human male, 58; 5 ft 6 in, 150 lb. Narrow build, pale freckled skin, blue eyes, prominent
+            ears, long fingers. Sparse sandy-gray hair, clean-shaven.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/orven-pell.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 66
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 150
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: blue eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Sparse sandy-gray hair
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Narrow build, pale freckled skin, blue eyes, prominent ears, long fingers
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: pale freckled skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Faded olive robe, brown sleeveless overcoat; small reading lens on cord.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/orven-pell.md
+          scope: design-reference
+          visibility: player_known
 ```

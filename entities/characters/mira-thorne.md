@@ -84,21 +84,19 @@ character_sheet:
   relationships:
     guardian: maera
   assessment: null
-  recorded_context: DSI minor day student under Maera’s guardianship. No guild card
-    or current eligibility for combat missions. Exact historical age and combat attributes
-    remain unverified. Mira Thorne and the lodge helper are distinct, and no kinship
-    with Nyx is established.
+  recorded_context: DSI minor day student under Maera’s guardianship. No guild card or current eligibility
+    for combat missions. Exact historical age and combat attributes remain unverified. Mira Thorne and
+    the lodge helper are distinct, and no kinship with Nyx is established.
   guild_status: No guild card; minor day student
   approved_portrait_reference:
-    appearance: Human girl, reference-design age 12; approximately 4 ft 10 in, slight
-      build. Medium brown skin, round cheeks, amber-brown eyes. Thick dark brown curls
-      in two practical braids.
-    clothing: Moss-green wool dress over leggings, sturdy ankle boots; small satchel
-      with oversized wooden fastening.
-    personality: Inquisitive, precise, reluctant to admit confusion. Tilts head while
-      studying; counts on fingers; raises hand before finding words.
-    gaps: Historical exact age, parents, earlier history, abilities and precise relationship
-      to Maera. Age 12 is approved design, not a recovered historical age.
+    appearance: Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown
+      skin, round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids.
+    clothing: Moss-green wool dress over leggings, sturdy ankle boots; small satchel with oversized wooden
+      fastening.
+    personality: Inquisitive, precise, reluctant to admit confusion. Tilts head while studying; counts
+      on fingers; raises hand before finding words.
+    gaps: Historical exact age, parents, earlier history, abilities and precise relationship to Maera.
+      Age 12 is approved design, not a recovered historical age.
     artwork_ref: artwork/character-references/mira-thorne.png
   source_refs:
   - changes/chronicles/year853-day145-reconciliation.md
@@ -106,14 +104,15 @@ character_sheet:
   - entities/characters/mira-thorne.md
   - changes/chronicles/character-reference-design-approval.md
   - entities/factions/dragon-slayer-academy.md
+  - changes/chronicles/vlcs-population-enrichment.md
   age_category: Minor
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: 12 apparent design reference
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown skin,
-      round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids.
+    appearance: Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown
+      skin, round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids.
     wardrobe_and_props: Moss-green wool dress over leggings, sturdy ankle boots; small satchel with oversized
       wooden fastening.
     character_motivation: Wants to learn alongside peers in a safe setting.
@@ -125,12 +124,62 @@ character_sheet:
     - 'Foundational study: practical proficiency for roleplay and assessment.'
     portrait_reference: artwork/character-references/mira-thorne.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Mira Thorne, feminine-presenting,
-    humanoid. Age presentation: 12 apparent design reference. Appearance: Human girl, reference-design age 12;
-    approximately 4 ft 10 in, slight build. Medium brown skin, round cheeks, amber-brown eyes. Thick dark brown
-    curls in two practical braids. Clothing and posed props: Moss-green wool dress over leggings, sturdy ankle
-    boots; small satchel with oversized wooden fastening. Match the established face, build, colors and costume
-    in artwork/character-references/mira-thorne.png if supplied as a reference image. Three-quarter stance,
-    unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material texture.
-    Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 12 apparent design reference. Appearance: Human girl, reference-design
+    age 12; approximately 4 ft 10 in, slight build. Medium brown skin, round cheeks, amber-brown eyes.
+    Thick dark brown curls in two practical braids. Clothing and posed props: Moss-green wool dress over
+    leggings, sturdy ankle boots; small satchel with oversized wooden fastening. Match the established
+    face, build, colors and costume in artwork/character-references/mira-thorne.png if supplied as a reference
+    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop,
+    realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
+    spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human girl, reference-design age 12; approximately 4 ft 10 in, slight build. Medium brown
+            skin, round cheeks, amber-brown eyes. Thick dark brown curls in two practical braids.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/mira-thorne.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 58
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: amber-brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: approximately 4 ft 10 in, slight build
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: Medium brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Moss-green wool dress over leggings, sturdy ankle boots; small satchel with oversized
+            wooden fastening.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/mira-thorne.md
+          scope: design-reference
+          visibility: player_known
 ```

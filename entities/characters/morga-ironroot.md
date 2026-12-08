@@ -15,7 +15,7 @@ Permanent Crossroads member. C3. Mace; +1 existing mace damage on current equipm
 
 ```yaml
 character_sheet:
-  age: null
+  age: 35
   level: 3
   hp: null
   hp_max: 68
@@ -23,31 +23,40 @@ character_sheet:
   mp_max: 32
   defense: null
   equipped_defense: 31
-  str: null
-  dex: null
-  con: null
-  int: null
-  wis: null
-  cha: null
+  str: 19
+  dex: 9
+  con: 20
+  int: 10
+  wis: 13
+  cha: 12
   unspent_attributes: null
   id: morga-ironroot
   name: Morga Ironroot
   aliases: []
-  ancestry: null
-  sex: null
-  role: null
+  ancestry: Orc
+  sex: female
+  role: Heavy defender
   rank: C
-  skills: []
-  abilities: []
-  equipment: []
+  skills:
+  - Shield Combat 4/5
+  - Armor 4/5
+  - Formation 4/5
+  abilities:
+  - 'Guardian Stand: 10 MP. Absorbs 15 damage over 20 seconds.'
+  - 'Shield Intercept: 8 MP'
+  equipment:
+  - Tower shield
+  - Upgraded chainmail
+  - Mace
   mount: null
   personal_cash: null
   relationships: {}
-  assessment: Day 117 rank and maximum pools preserved. See living profile for supplied identity, appearance
-    and technique references pending original evidence.
+  assessment: Adopted Day 117 played references. Current HP/MP, natural DEF and undocumented base damage
+    remain unknown.
   recorded_context: Permanent Crossroads member. C3. Mace; +1 existing mace damage on current equipment.
   source_refs:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     appearance: Use established details only; specific features unassessed.
     wardrobe_and_props: Unassessed.
@@ -62,23 +71,30 @@ character_sheet:
       identity:
         species:
           value: Orc
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         sex:
           value: female
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         reference_age:
           value: 35
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
+          scope: reference
+          visibility: player_known
+        profession:
+          value: Heavy defender
+          evidence: established-played
+          source_refs:
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       appearance:
@@ -86,18 +102,20 @@ character_sheet:
           value:
             value: 75
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         weight:
           value:
             value: 287
             unit: lb
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         bust:
@@ -122,45 +140,50 @@ character_sheet:
           value:
             value: 46
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hips:
           value:
             value: 50
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         shoulders:
           value:
             value: 24
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         inseam:
           value:
             value: 35
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hand:
           value:
             value: 9.1
             unit: in
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         bra_size:
@@ -174,87 +197,99 @@ character_sheet:
           visibility: player_known
         build:
           value: Broad, heavyset, rectangular
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         skin:
           value: Olive
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         hair:
           value: Black braid
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         tusks:
           value: Lower tusks
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         eyes:
           value: Dark hazel
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         voice:
           value: Deep contralto
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       combat:
         str:
           value: 19
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         dex:
           value: 9
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         con:
           value: 20
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         int:
           value: 10
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         wis:
           value: 13
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         cha:
           value: 12
-          evidence: session-reference
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       skills:
@@ -263,9 +298,9 @@ character_sheet:
             Shield Combat: 4
             Armor: 4
             Formation: 4
-          evidence: session-reference
+          evidence: established-played
           source_refs:
-          - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
       magic:
@@ -275,17 +310,18 @@ character_sheet:
             name: Guardian Stand
             resource: personal-mp
             activation_cost: 10
-            effect: absorbs15 damage over20sec
-            certification: unverified
+            effect: Absorbs 15 damage over 20 seconds.
+            certification: played
           - id: shield-intercept
             name: Shield Intercept
             resource: personal-mp
             activation_cost: 8
             effect: null
-            certification: unverified
-          evidence: session-reference
+            certification: played
+          evidence: established-played
           source_refs:
           - changes/chronicles/vellorin-living-character-system.md
+          - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
 ```

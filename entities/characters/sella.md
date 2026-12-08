@@ -79,13 +79,14 @@ character_sheet:
   source_refs:
   - entities/characters/sella.md
   - changes/chronicles/character-reference-design-approval.md
+  - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
     classification: Prospective character design; use recorded facts wherever they exist
     apparent_age_for_art: '32'
     presentation_for_art: feminine-presenting
     visual_ancestry_or_form: humanoid
-    appearance: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown skin, heart-shaped face, dark brown
-      eyes. Black hair in tidy braided crown.
+    appearance: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown skin, heart-shaped face, dark
+      brown eyes. Black hair in tidy braided crown.
     wardrobe_and_props: Muted plum dress, cream sleeves, practical waist pouch; ink-stained fingertips.
     character_motivation: Wants her cooperation accurately represented.
     practice_and_professional_skills:
@@ -106,11 +107,74 @@ character_sheet:
       mp_max: 0
     portrait_reference: artwork/character-references/sella.png
   image_generator_prompt: 'Full-body medieval high fantasy character portrait of Sella, feminine-presenting,
-    humanoid. Age presentation: 32. Appearance: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown skin,
-    heart-shaped face, dark brown eyes. Black hair in tidy braided crown. Clothing and posed props: Muted plum
-    dress, cream sleeves, practical waist pouch; ink-stained fingertips. Match the established face, build,
-    colors and costume in artwork/character-references/sella.png if supplied as a reference image. Three-quarter
-    stance, unobstructed face and hands, even natural light, muted neutral backdrop, realistic fabric and material
-    texture. Props are illustrative. No lettering, extra people, active spell effects, hidden symbols, or scene-specific
-    location clues.'
+    humanoid. Age presentation: 32. Appearance: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown
+    skin, heart-shaped face, dark brown eyes. Black hair in tidy braided crown. Clothing and posed props:
+    Muted plum dress, cream sleeves, practical waist pouch; ink-stained fingertips. Match the established
+    face, build, colors and costume in artwork/character-references/sella.png if supplied as a reference
+    image. Three-quarter stance, unobstructed face and hands, even natural light, muted neutral backdrop,
+    realistic fabric and material texture. Props are illustrative. No lettering, extra people, active
+    spell effects, hidden symbols, or scene-specific location clues.'
+  living_profile:
+    schema_version: 1
+    kind: humanoid
+    sections:
+      appearance:
+        distinctive_features:
+          value: Human female, 31; 5 ft 5 in, 140 lb. Average build, brown skin, heart-shaped face, dark
+            brown eyes. Black hair in tidy braided crown.
+          evidence: player-approved-design
+          source_refs: &id001
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/sella.md
+          scope: design-reference
+          visibility: player_known
+        height:
+          value:
+            value: 65
+            unit: in
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        weight:
+          value:
+            value: 140
+            unit: lb
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        eyes:
+          value: dark brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        hair:
+          value: Black hair in tidy braided crown
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        build:
+          value: Average build, brown skin, heart-shaped face, dark brown eyes
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+        skin:
+          value: brown skin
+          evidence: player-approved-design
+          source_refs: *id001
+          scope: design-reference
+          visibility: player_known
+      equipment:
+        clothing:
+          value: Muted plum dress, cream sleeves, practical waist pouch; ink-stained fingertips.
+          evidence: player-approved-design
+          source_refs:
+          - changes/chronicles/character-reference-design-approval.md
+          - entities/characters/sella.md
+          scope: design-reference
+          visibility: player_known
 ```

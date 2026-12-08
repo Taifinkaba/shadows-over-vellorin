@@ -453,7 +453,9 @@ Historical verification entries above retain their original scope. Additional op
 
 ## Character recovery and design
 
-- Recover original progression evidence for Veyla’s companions: Garrun dungeon exploration, Fenn mechanisms, Iselle mana efficiency and Elira dungeon exploration. Latest corroborated ratings remain authoritative.
-- Verify supplied Rhovan, Morga and Sylvara identity, numeric attributes, mastery and tariffs against original scenes. Retain corroborated ranks, maximum pools and equipped DEF. Base weapon damage and natural DEF gaps remain open.
+- Phase II adopts the four supplied Hollow Iron Mines mastery gains. Prior ratings remain historical.
+- Phase II adopts Rhovan, Morga and Sylvara’s supplied played identity, attributes, skills and tariffs. Base weapon damage and natural DEF gaps remain open.
 - Confirm adult garment sizing conventions before comparison. Reported Veyla, Elira and Iselle portrait candidates require actual bytes and approval.
 - Use the [per-owner audit](/state/characters/completeness.json) to distinguish possible source recovery, unavailable detail, and pending character designs.
+
+- Edrin Mossvale and Edrin Mosswell: identity reconciliation remains open. Temporary and encounter-only reported DEF remains unclassified; current pools and custody are unverified.
