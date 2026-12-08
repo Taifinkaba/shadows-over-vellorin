@@ -337,3 +337,7 @@ Applied explicit final player checkpoint and later scene corrections; preserved 
 ## Dragon registry maintenance — no campaign time advanced
 
 Expanded 28 individual creature records with prospective adult person-form designs, varied peoples and physiques, biological statistics, six spell tiers per dragon, historical evidence qualifications and common rules. Added research entities Vaelkorath, Aelithyra and Seyrath, index entries, directory and artwork prompts. Existing roster, certified lineage fields, checkpoint and historic records unchanged. Design mechanics are not observed abilities. Historical donation totals are not current stock.
+
+## VLCS Phase VII artwork adoption and permanent maintenance
+
+Reviewed the complete Phase VI candidate set, adopted supported portraits, corrected Veyla’s armor, verified Bruno’s working-ox portrait, and retained identity and form restrictions. See the [adoption chronicle](chronicles/vlcs-artwork-adoption.md) and [character maintenance](../docs/character-maintenance.md). Campaign checkpoint remains ended at Year 862, Day 117, 21:00, Hollow Exchange, Caelthorne.
