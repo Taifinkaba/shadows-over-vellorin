@@ -4923,6 +4923,30 @@
         "entities/creatures/dragon-humanoid-forms.md",
         "entities/creatures/vharos.md"
       ]
+    },
+    "vaelkorath": {
+      "disposition": "qualified-or-proposed",
+      "reason": "The individual research record supplies a prospective design and an unverified historical identity or lead. No public person-form illustration is cleared.",
+      "source_refs": [
+        "entities/creatures/dragon-humanoid-forms.md",
+        "entities/creatures/vaelkorath.md"
+      ]
+    },
+    "aelithyra": {
+      "disposition": "qualified-or-proposed",
+      "reason": "The individual research record supplies a prospective design and an unverified historical identity or lead. No public person-form illustration is cleared.",
+      "source_refs": [
+        "entities/creatures/dragon-humanoid-forms.md",
+        "entities/creatures/aelithyra.md"
+      ]
+    },
+    "seyrath": {
+      "disposition": "qualified-or-proposed",
+      "reason": "The individual research record supplies a prospective design and an unverified historical identity or lead. No public person-form illustration is cleared.",
+      "source_refs": [
+        "entities/creatures/dragon-humanoid-forms.md",
+        "entities/creatures/seyrath.md"
+      ]
     }
   },
   "preserved_approved_artwork": [
