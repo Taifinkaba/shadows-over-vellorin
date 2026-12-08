@@ -133,7 +133,9 @@ def validate_vlcs(root, records, *, verify_artwork=True):
         for ref in design["source_refs"]:
             repository_file(root,ref,"design proposal evidence")
     audit = read_json(base / "completeness.json")
-    require(Counter(row["id"] for row in audit["owners"]) == Counter(owner_ids), "per-owner audit coverage is stale")
+    public_owners = {ident for ident in owner_ids if records[ident]["visibility"] != "gm-secret"}
+    require(Counter(row["id"] for row in audit["owners"]) == Counter(public_owners),
+            "per-owner public audit coverage is stale or includes restricted identities")
 
 
 def main():

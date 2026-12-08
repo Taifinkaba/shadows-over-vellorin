@@ -53,7 +53,7 @@ def history_matches(root, entities):
 
 def audit(root):
     root = Path(root)
-    entries = [row for row in read_json(root / "index.json")["entries"] if row["type"] in {"characters", "creatures"}]
+    entries = [row for row in read_json(root / "index.json")["entries"] if row["type"] in {"characters", "creatures"} and row["visibility"] != "gm-secret"]
     policy = read_json(root / STORE / "access.json")
     artwork = art_manifest(root)["records"]
     social = active_social(root)
@@ -68,9 +68,6 @@ def audit(root):
     rows = []
     for e in entries:
         ident, ref = e["id"], e["path"]
-        if e["visibility"] == "gm-secret":
-            rows.append(dict(id=ident, type=e["type"], status="restricted", restricted_fields=["all"]))
-            continue
         s = read_sheet(root / ref)
         kind = profile_kind(s, e, policy)
         sections = s.get("living_profile", {}).get("sections", {})
