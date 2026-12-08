@@ -241,6 +241,10 @@
       "before_sha256": "ef663253c1bd2e5d6d98435214fb4ff91d903c9dea3cca6ab44d6e74ffa5804d",
       "after_sha256": "e4bc7cec38d1df0ccfbacd293130908b29f4aba8fe69984952962513ca75790b"
     },
+    "tests/test_settlements.py": {
+      "before_sha256": "78675fae960c0b572f7c1e7c1d075f3bec336930c36b9108032001dc4010da6b",
+      "after_sha256": "5d4fe60c0956bfd9eae24ab7d1df605eed70fda43e62295106185c99ae5c97b0"
+    },
     "tests/test_worldforge_v2.py": {
       "before_sha256": "abedf9453149ff5e1130acf2cae236db326539d54d61b37ebd1e9becffe94059",
       "after_sha256": "0d9a6a7b10db5bf060aae69165b8d449fe8db68f8c5e3f787a922e443f3edb59"

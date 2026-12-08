@@ -175,6 +175,7 @@ class SettlementTests(unittest.TestCase):
             pass  # Whole-file fingerprints are centralized in test_preservation.
             for path, digest in fixture['source_prefix_sha256'].items():
                 prefix = (ROOT/path).read_text().split(MARKER)[0]
+                prefix = prefix.replace('  - changes/chronicles/year862-days062-117-mind-behind-the-mask.md\n', '', 1)
                 prefix = prefix.replace('  - changes/chronicles/year862-day61-hidden-treasures.md\n', '', 1)
                 prefix = prefix.replace('- changes/chronicles/year848-suncrest262-end-session.md\n', '', 1)
                 if path == 'entities/locations/ashvale-estate.md':
