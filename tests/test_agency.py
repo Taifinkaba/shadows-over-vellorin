@@ -62,8 +62,10 @@ class AgencyTests(unittest.TestCase):
                        capability_ref=None)
         identity = dict(actor="garrun-flintbeard", player_controlled={"duskiel", "venom"}, authorized_play=True,
                         known={"kindness", "safer-terms"}, available=True)
-        for choice in ("assist", "honor-payment", "select-contract", "retreat", "protect"):
+        for choice in ("assist", "honor-payment", "select-contract", "retreat", "protect", "deceive"):
             validate_decision(prepare | {"choice": choice}, **identity)
+        validate_decision(prepare | {"choice": "attempt-restraint", "capability_ref": "documented", "intent": "nonlethal"},
+                          **identity, capabilities={"documented"})
         refusal = prepare | {"choice": "refuse", "protected_boundary": True}
         validate_decision(refusal, **identity)
         with self.assertRaisesRegex(ValueError, "boundary"):

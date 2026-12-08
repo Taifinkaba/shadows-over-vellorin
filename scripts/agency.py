@@ -27,7 +27,7 @@ TRANSITIONS = {
     "suspended": {"active", "failed", "abandoned"}, "unverified": set(),
     "completed": set(), "failed": set(), "abandoned": set(),
 }
-DECISIONS = {"cooperate", "refuse", "negotiate", "withdraw", "retreat", "surrender", "protect",
+DECISIONS = {"cooperate", "deceive", "refuse", "negotiate", "withdraw", "retreat", "surrender", "protect",
              "assist", "select-contract", "honor-payment", "fight", "defend", "request-assistance",
              "attempt-restraint", "continue", "abandon"}
 COMBAT_INTENT = {"fight", "defend", "attempt-restraint"}
@@ -144,13 +144,17 @@ def validate_decision(decision, *, actor, player_controlled, authorized_play=Fal
                       known=(), capabilities=(), previous=None):
     """Validate an independent choice and its inputs, leaving resolution to existing rules."""
     fields = {"request_id", "choice", "reason_refs", "outcome", "protected_boundary", "capability_ref"}
-    require(decision.keys() == fields and type(decision["protected_boundary"]) is bool,
+    require(fields <= decision.keys() <= fields | {"intent"} and type(decision["protected_boundary"]) is bool,
             "decision has unsupported fields")
     require(authorized_play and actor not in set(player_controlled), "decision lacks independent gameplay authority")
     require(available, "actor is unavailable")
     require(decision["choice"] in DECISIONS and decision["reason_refs"], "decision requires a supported action and reason")
     require(set(decision["reason_refs"]) <= set(known), "actor cannot use undisclosed knowledge")
     require(decision["outcome"] is None, "agency cannot guarantee or alter a resolved outcome")
+    intent = decision.get("intent")
+    require(intent is None or (decision["choice"] in COMBAT_INTENT and intent in {"lethal", "nonlethal"}
+                               and (decision["choice"] != "attempt-restraint" or intent == "nonlethal")),
+            "invalid combat intent")
     if decision["choice"] in COMBAT_INTENT:
         require(decision["capability_ref"] in capabilities, "combat intent needs an existing capability")
     if decision["protected_boundary"]:
