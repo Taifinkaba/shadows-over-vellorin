@@ -107,7 +107,9 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertEqual(metrics["after"], completion["before"])
         adoption = read_json(ROOT / STORE / "phase-iv-metrics.json")
         self.assertEqual(completion["after"], adoption["before"])
-        self.assertEqual(adoption["after"], audit_data["summary"])
+        population = read_json(ROOT / STORE / "phase-v-metrics.json")
+        self.assertEqual(adoption["after"], population["before"])
+        self.assertEqual(population["after"], audit_data["summary"])
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         civilians = {row["id"]: row for row in audit_data["owners"]}
         self.assertIn("current combat assessment not required", civilians["harlan-wheatmere"]["not_applicable"])

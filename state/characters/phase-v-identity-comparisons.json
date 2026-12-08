@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "comparisons": {
+    "varric-dellen": {
+      "candidate": "Varrick Hollowmere",
+      "disposition": "unresolved",
+      "comparison": "Dellen is a broker who cooperated following off-register payments. No authenticated source explicitly equates that appearance with the Hollowmere name.",
+      "source_refs": [
+        "entities/characters/varric-dellen.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    },
+    "varric-dorne": {
+      "candidate": "Varrick Hollowmere",
+      "disposition": "unresolved",
+      "comparison": "Dorne’s documented freight activity is a separate owner. No independently authenticated alias, handover or firsthand identification links it to Hollowmere.",
+      "source_refs": [
+        "entities/characters/varric-dorne.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    },
+    "edrin-mosswell": {
+      "candidate": "Edrin Mossvale",
+      "disposition": "unresolved",
+      "comparison": "Mosswell has a Meridian Rest introduction. The proposed Mossvale description lacks a reliable source connecting it to that encounter.",
+      "source_refs": [
+        "entities/characters/edrin-mosswell.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    },
+    "nyssara-duskveil": {
+      "candidate": "Nyssara Duskveil",
+      "disposition": "unresolved",
+      "comparison": "The same name appears in separate contexts. Shared spelling and appearance alone do not confirm chronology or identity.",
+      "source_refs": [
+        "entities/characters/nyssara-duskveil.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    },
+    "lady-vespara": {
+      "candidate": "Vespera Amberveil",
+      "disposition": "keep-separate",
+      "comparison": "The masked Lady Vespara and historical Alderwick contact have distinct evidence owners. The Alderwick portrait is not a likeness of the masked person.",
+      "source_refs": [
+        "entities/characters/lady-vespara.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    },
+    "harlan-wheatmere": {
+      "candidate": "Harlan Wicks",
+      "disposition": "keep-separate",
+      "comparison": "The growers’ representative and the Briarstone miller appear in distinct capacities. Shared first name supplies no evidence of identity.",
+      "source_refs": [
+        "entities/characters/harlan-wheatmere.md",
+        "state/identity-reviews.json",
+        "changes/chronicles/vlcs-population-completion.md"
+      ]
+    }
+  }
+}

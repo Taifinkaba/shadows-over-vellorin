@@ -54,10 +54,10 @@ SECTION_FIELDS = {
                         "owner", "custodian", "companions"},
 }
 MODES = {
-    "compact": ("identity", "appearance", "social", "combat"),
+    "compact": ("identity", "identity_reference", "appearance", "social", "combat"),
     "full": ("identity", "identity_reference", "appearance", "visual_attire", "social", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment", "economics",
              "relationships", "history", "species_details", "historical_skills", "artwork"),
-    "appearance": ("identity", "appearance", "appearance_reference", "visual_attire", "species_details"),
+    "appearance": ("identity", "identity_reference", "appearance", "appearance_reference", "visual_attire", "species_details"),
     "artwork": ("identity", "appearance", "artwork", "species_details"),
     "combat": ("identity", "combat", "combat_assessment", "historical_combat", "skills", "magic", "equipment"),
     "social": ("identity", "social", "relationships"),
@@ -160,6 +160,11 @@ def reference_sheet(sheet, form, adopted):
     }}
 
 
+def population_sheet(ident, sheet, forms, adopted, population):
+    reference = reference_sheet(sheet, forms.get(ident, {}), adopted.get(ident))
+    return reference_sheet(reference, {}, population.get(ident))
+
+
 def directory(root):
     """Build public data with reviewed IDs and an explicit section projection."""
     root = Path(root)
@@ -169,6 +174,7 @@ def directory(root):
     forms = read_json(root / STORE / "forms.json")["profiles"]
     social = active_social(root)
     adoption = supplemental_registry(root, "phase-iv-references.json", "profiles")
+    population = supplemental_registry(root, "phase-v-references.json", "profiles")
     groups = policy["views"]
     result = []
     for ident, review in policy["people"].items():
@@ -176,23 +182,25 @@ def directory(root):
         if e["visibility"] == "gm-secret":
             continue
         s = read_sheet(root / e["path"])
-        evidence_sheet = reference_sheet(s, forms.get(ident, {}), adoption.get(ident))
+        evidence_sheet = population_sheet(ident, s, forms, adoption, population)
         kind = profile_kind(evidence_sheet, e, policy)
         portrait = [
             {key: art[key] for key in ("id", "type", "form", "era", "approval", "notes")}
             for art in artwork if art["entity_id"] == ident and art["file"] and art["public"]
         ]
+        identity_evidence = known_claims(evidence_sheet, "identity")
+        identity_values = {key: claim["value"] for key, claim in identity_evidence.items()}
         labels = dict(name=review.get("display_name", s.get("name", e["title"])),
-                      aliases=review.get("aliases", []), species=review.get("species") or s.get("ancestry"),
-                      sex=s.get("sex"), age=s.get("age"), profession=review.get("profession"),
+                      aliases=review.get("aliases", []), species=review.get("species") or s.get("ancestry") or identity_values.get("species"),
+                      sex=s.get("sex") or identity_values.get("sex"), age=s.get("age") or identity_values.get("reference_age"),
+                      profession=review.get("profession") or identity_values.get("profession"),
                       factions=[name for name, members in groups.items() if ident in members],
                       locations=review.get("locations", []), region=review.get("region"), living_status=review.get("living_status"),
                       relationship_categories=review.get("relationship_categories", []))
         combat = {key: owned_value(s.get(key), e["path"], "last verified sheet reading") for key in BASE_COMBAT} if review.get("combat") else {}
         appearance = known_claims(evidence_sheet, "appearance")
         historical_combat = historical_readings(evidence_sheet, "combat")
-        identity_evidence = known_claims(s, "identity")
-        reviewed_identity = {k: identity_evidence[k] for k in ("reference_age", "pronouns")
+        reviewed_identity = {k: identity_evidence[k] for k in ("reference_age", "pronouns", "species", "profession")
                              if k in identity_evidence}
         rank = s.get("rank") if combat else None
         rank_reference = historical_combat.get("rank", {}).get("value")
@@ -203,10 +211,15 @@ def directory(root):
                                                "communication_style", "conflict_style", "humor_style", "favorite_foods",
                                                "habits", "strengths", "weaknesses")
                          if review.get("social") and profile.get("visibility") == "player_known" and profile.get(key)}
-        if public_social and kind not in {"dragon", "wyvern"} and profile.get("portrayal_reference"):
+        if (review.get("social") and profile.get("visibility") == "player_known"
+                and kind not in {"dragon", "wyvern"} and profile.get("portrayal_reference")):
             public_social["portrayal_reference"] = profile["portrayal_reference"]
+        sources = [e["path"]]
+        if ident in population:
+            published_sections = [known_claims(evidence_sheet, section) for section in ("identity", "appearance", "skills", "species_details")]
+            sources.extend(ref for fields in published_sections for claim in fields.values() for ref in claim["source_refs"])
         record = dict(id=ident, kind=kind, **labels, rank=rank or rank_reference,
-                      level=(s.get("level") if combat else None) or historical_combat.get("level", {}).get("value"), artwork=portrait, source_refs=[e["path"]],
+                      level=(s.get("level") if combat else None) or historical_combat.get("level", {}).get("value"), artwork=portrait, source_refs=list(dict.fromkeys(sources)),
                       verification=("historical-assessment" if historical_combat else "source-supported" if combat or appearance else "limited-reference"),
                       completeness="detailed" if appearance and combat else "partial",
                       sections={"identity_reference": reviewed_identity, "appearance": appearance, "social": public_social, "combat": combat,
@@ -288,16 +301,22 @@ def local_context(root, ident, mode="full"):
     selected = set(MODES[mode])
     if "identity" in selected:
         result["identity"] = {key: sheet.get(key) for key in ("name","aliases","ancestry","sex","age","role")}
-    adopted = supplemental_registry(root, "phase-iv-references.json", "profiles").get(ident)
-    reference = reference_sheet(sheet, forms.get(ident, {}), adopted)
+    adopted = supplemental_registry(root, "phase-iv-references.json", "profiles")
+    population = supplemental_registry(root, "phase-v-references.json", "profiles")
+    reference = population_sheet(ident, sheet, forms, adopted, population)
     profile = reference.get("living_profile", {}).get("sections", {})
     if "combat_assessment" in selected and "prospective_assessment" in profile.get("combat", {}):
         result["combat_assessment"] = profile["combat"]["prospective_assessment"]
-    if adopted:
-        result["source_refs"] = list(dict.fromkeys(result["source_refs"] + [
-            claim_ref for fields in adopted["sections"].values()
-            for claim in fields.values() for claim_ref in claim["source_refs"]
-        ]))
+    for supplemental in (adopted.get(ident), population.get(ident)):
+        if supplemental:
+            result["source_refs"] = list(dict.fromkeys(result["source_refs"] + [
+                claim_ref for fields in supplemental["sections"].values()
+                for claim in fields.values() for claim_ref in claim["source_refs"]
+            ]))
+    if "identity" in selected and "identity" in profile:
+        for key, field in (("ancestry", "species"), ("sex", "sex"), ("age", "reference_age"), ("role", "profession")):
+            if result["identity"][key] is None and field in profile["identity"]:
+                result["identity"][key] = profile["identity"][field]["value"]
     if "historical_combat" in selected:
         historical = profile.get("combat", {})
         result["historical_combat"] = {key: claim for key, claim in historical.items()
@@ -336,10 +355,13 @@ def local_context(root, ident, mode="full"):
         result["artwork"] = [art for art in art_manifest(root)["records"] if art["entity_id"] == ident]
         prompts = root / STORE / "phase-ii-prompts.json"
         drafts = read_json(prompts)["prompts"] if prompts.is_file() else {}
-        production = supplemental_registry(root, "phase-iv-artwork.json", "items").get(ident)
+        production = supplemental_registry(root, "phase-v-artwork.json", "items").get(ident)
+        if production is None:
+            production = supplemental_registry(root, "phase-iv-artwork.json", "items").get(ident)
         result["image_prompt"] = production["prompt"] if production else drafts.get(ident) or sheet.get("image_generator_prompt")
     if "magic" in selected:
         techniques = supplemental_registry(root, "phase-iv-techniques.json", "techniques")
+        techniques.update(supplemental_registry(root, "phase-v-techniques.json", "techniques"))
         reviewed = [row for row in techniques.values() if row["owner"] == ident]
         if reviewed:
             result["technique_definition_review"] = reviewed
@@ -348,6 +370,9 @@ def local_context(root, ident, mode="full"):
         decisions = supplemental_registry(root, "phase-iv-decisions.json", "owners")
         if ident in decisions:
             result["adoption_decision"] = decisions[ident]
+        review = supplemental_registry(root, "phase-v-decisions.json", "owners")
+        if ident in review:
+            result["resolved_decisions"] = review[ident]
     return result
 
 

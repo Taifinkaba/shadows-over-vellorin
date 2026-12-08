@@ -1,0 +1,1535 @@
+{
+  "schema_version": 1,
+  "owners": {
+    "garrick-vale": {
+      "source_refs": [
+        "entities/characters/garrick-vale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "hp_max",
+        "mp_max"
+      ],
+      "baseline_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "nyx-thorne": {
+      "source_refs": [
+        "entities/characters/nyx-thorne.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "hp_max",
+        "mp_max"
+      ],
+      "baseline_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "lyra-moonvale": {
+      "source_refs": [
+        "entities/characters/lyra-moonvale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "aric-ashvale": {
+      "source_refs": [
+        "entities/characters/aric-ashvale.md"
+      ],
+      "prospective_assessment_fields": [
+        "attributes",
+        "basis",
+        "equipment_scope",
+        "hp_max_design",
+        "mp_max_design",
+        "natural_defense_design",
+        "rank_reference",
+        "weapon_reference"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "lyanna-ashvale": {
+      "source_refs": [
+        "entities/characters/lyanna-ashvale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "hp_max",
+        "mp_max"
+      ],
+      "baseline_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "elias-renn": {
+      "source_refs": [
+        "entities/characters/elias-renn.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "kaela": {
+      "source_refs": [
+        "entities/characters/kaela.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "gorren": {
+      "source_refs": [
+        "entities/characters/gorren.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense",
+        "hp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense",
+        "hp"
+      ],
+      "current_verified_complete": false
+    },
+    "nessa": {
+      "source_refs": [
+        "entities/characters/nessa.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "talia-fen": {
+      "source_refs": [
+        "entities/characters/talia-fen.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense"
+      ],
+      "current_verified_complete": false
+    },
+    "rowan-hale": {
+      "source_refs": [
+        "entities/characters/rowan-hale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "equipped_defense"
+      ],
+      "remaining_unsupported_current_fields": [
+        "equipped_defense"
+      ],
+      "current_verified_complete": false
+    },
+    "maeryn-sol": {
+      "source_refs": [
+        "entities/characters/maeryn-sol.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "elyrian-voss": {
+      "source_refs": [
+        "entities/characters/elyrian-voss.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "gareth-vaelwright": {
+      "source_refs": [
+        "entities/characters/gareth-vaelwright.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "marielle-fenwick": {
+      "source_refs": [
+        "entities/characters/marielle-fenwick.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "alden-brook": {
+      "source_refs": [
+        "entities/characters/alden-brook.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "iris-stone": {
+      "source_refs": [
+        "entities/characters/iris-stone.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "fenrick-ashwood": {
+      "source_refs": [
+        "entities/characters/fenrick-ashwood.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "astraea": {
+      "source_refs": [
+        "entities/creatures/astraea.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "equipped_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "glaciera": {
+      "source_refs": [
+        "entities/creatures/glaciera.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "equipped_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "serathiel-vaenor": {
+      "source_refs": [
+        "entities/characters/serathiel-vaenor.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "aelith-vaenor": {
+      "source_refs": [
+        "entities/characters/aelith-vaenor.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "rank",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "tessa": {
+      "source_refs": [
+        "entities/characters/tessa.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "rhea-ironvale": {
+      "source_refs": [
+        "entities/characters/rhea-ironvale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "brom-granitehide": {
+      "source_refs": [
+        "entities/characters/brom-granitehide.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "kaelen-swiftbranch": {
+      "source_refs": [
+        "entities/characters/kaelen-swiftbranch.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "nerissa-emberveil": {
+      "source_refs": [
+        "entities/characters/nerissa-emberveil.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "amara-softstep": {
+      "source_refs": [
+        "entities/characters/amara-softstep.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp_max",
+        "mp_max"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "nolan-bellwick": {
+      "source_refs": [
+        "entities/characters/nolan-bellwick.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "mirelle-tidebrook": {
+      "source_refs": [
+        "entities/characters/mirelle-tidebrook.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "haldren-keelwright": {
+      "source_refs": [
+        "entities/characters/haldren-keelwright.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "lysandra-reedfin": {
+      "source_refs": [
+        "entities/characters/lysandra-reedfin.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "corvin-ashfeather": {
+      "source_refs": [
+        "entities/characters/corvin-ashfeather.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "level",
+        "mp",
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "hester-valegrain": {
+      "source_refs": [
+        "entities/characters/hester-valegrain.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "bressa-millstone": {
+      "source_refs": [
+        "entities/characters/bressa-millstone.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "current_verified_complete": false
+    },
+    "tinkara-brasswick": {
+      "source_refs": [
+        "entities/characters/tinkara-brasswick.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "current_verified_complete": false
+    },
+    "mireya-willowmist": {
+      "source_refs": [
+        "entities/characters/mireya-willowmist.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "current_verified_complete": false
+    },
+    "sylwen-honeyroot": {
+      "source_refs": [
+        "entities/characters/sylwen-honeyroot.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "level",
+        "mp",
+        "mp_max",
+        "rank"
+      ],
+      "current_verified_complete": false
+    },
+    "darric-voss": {
+      "source_refs": [
+        "entities/characters/darric-voss.md"
+      ],
+      "prospective_assessment_fields": [
+        "attributes",
+        "basis",
+        "equipment_scope",
+        "hp_max_design",
+        "mp_max_design",
+        "natural_defense_design",
+        "rank_reference",
+        "weapon_reference"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "brugan-stonejaw": {
+      "source_refs": [
+        "entities/characters/brugan-stonejaw.md"
+      ],
+      "prospective_assessment_fields": [
+        "attributes",
+        "basis",
+        "equipment_scope",
+        "hp_max_design",
+        "mp_max_design",
+        "natural_defense_design",
+        "rank_reference"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "selka-veyne": {
+      "source_refs": [
+        "entities/characters/selka-veyne.md"
+      ],
+      "prospective_assessment_fields": [
+        "attributes",
+        "basis",
+        "equipment_scope",
+        "hp_max_design",
+        "mp_max_design",
+        "natural_defense_design",
+        "rank_reference"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "neris-blackthread": {
+      "source_refs": [
+        "entities/characters/neris-blackthread.md"
+      ],
+      "prospective_assessment_fields": [
+        "attributes",
+        "basis",
+        "equipment_scope",
+        "hp_max_design",
+        "mp_max_design",
+        "natural_defense_design",
+        "rank_reference"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "remaining_unsupported_current_fields": [
+        "cha",
+        "con",
+        "defense",
+        "dex",
+        "equipped_defense",
+        "hp",
+        "hp_max",
+        "int",
+        "level",
+        "mp",
+        "mp_max",
+        "str",
+        "wis"
+      ],
+      "current_verified_complete": false
+    },
+    "hollowfang-stalker": {
+      "source_refs": [
+        "entities/creatures/hollowfang-stalker.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "hollowfang-broodguard": {
+      "source_refs": [
+        "entities/creatures/hollowfang-broodguard.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "deepstone-burrower": {
+      "source_refs": [
+        "entities/creatures/deepstone-burrower.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "ironclaw-crustacean": {
+      "source_refs": [
+        "entities/creatures/ironclaw-crustacean.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense",
+        "weapon_damage"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "canal-pincer": {
+      "source_refs": [
+        "entities/creatures/canal-pincer.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense",
+        "weapon_damage"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "greater-millborer": {
+      "source_refs": [
+        "entities/creatures/greater-millborer.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense",
+        "weapon_damage"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "lesser-millborer": {
+      "source_refs": [
+        "entities/creatures/lesser-millborer.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense",
+        "weapon_damage"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "brambleback-forager": {
+      "source_refs": [
+        "entities/creatures/brambleback-forager.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "hp",
+        "rank",
+        "reported_defense",
+        "weapon_damage"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "rhovan-ashfang": {
+      "source_refs": [
+        "entities/characters/rhovan-ashfang.md"
+      ],
+      "prospective_assessment_fields": [
+        "equipment_scope",
+        "equipment_total",
+        "equipped_defense",
+        "natural_defense",
+        "weapon"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "morga-ironroot": {
+      "source_refs": [
+        "entities/characters/morga-ironroot.md"
+      ],
+      "prospective_assessment_fields": [
+        "equipment_scope",
+        "equipment_total",
+        "equipped_defense",
+        "natural_defense",
+        "weapon"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "sylvara-emberveil": {
+      "source_refs": [
+        "entities/characters/sylvara-emberveil.md"
+      ],
+      "prospective_assessment_fields": [
+        "equipment_scope",
+        "equipment_total",
+        "equipped_defense",
+        "natural_defense"
+      ],
+      "historical_fields": [],
+      "baseline_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "remaining_unsupported_current_fields": [
+        "defense",
+        "hp",
+        "mp"
+      ],
+      "current_verified_complete": false
+    },
+    "tazari-moonstep": {
+      "source_refs": [
+        "entities/characters/tazari-moonstep.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "odran-mossback": {
+      "source_refs": [
+        "entities/characters/odran-mossback.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "darron-bale": {
+      "source_refs": [
+        "entities/characters/darron-bale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp",
+        "int",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "kivik-reedfoot": {
+      "source_refs": [
+        "entities/characters/kivik-reedfoot.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp",
+        "int",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "lethra-vale": {
+      "source_refs": [
+        "entities/characters/lethra-vale.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp",
+        "int",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "brannik-stonefield": {
+      "source_refs": [
+        "entities/characters/brannik-stonefield.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp",
+        "int",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "orren-blackreed": {
+      "source_refs": [
+        "entities/characters/orren-blackreed.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp",
+        "int",
+        "level",
+        "mp",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "kaedric-voss": {
+      "source_refs": [
+        "entities/characters/kaedric-voss.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "nyssara-duskveil": {
+      "source_refs": [
+        "entities/characters/nyssara-duskveil.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "grask-ironjaw": {
+      "source_refs": [
+        "entities/characters/grask-ironjaw.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "pip-brassfinger": {
+      "source_refs": [
+        "entities/characters/pip-brassfinger.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "sarethi-vex": {
+      "source_refs": [
+        "entities/characters/sarethi-vex.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "cha",
+        "con",
+        "dex",
+        "hp_max",
+        "int",
+        "level",
+        "mp_max",
+        "rank",
+        "reported_defense",
+        "str",
+        "wis"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    },
+    "lady-vespara": {
+      "source_refs": [
+        "entities/characters/lady-vespara.md"
+      ],
+      "prospective_assessment_fields": [],
+      "historical_fields": [
+        "rank"
+      ],
+      "baseline_unsupported_current_fields": [],
+      "remaining_unsupported_current_fields": [],
+      "current_verified_complete": false
+    }
+  },
+  "assessment_rule": "Current pools, official rank, equipped items and progress stay with their owners. Design maxima and historical readings are separate."
+}

@@ -144,6 +144,12 @@ def validate_vlcs(root, records, *, verify_artwork=True):
         else:
             from character_adoption import validate_adoption
         validate_adoption(root, records, schema, validate_profile)
+    if (base / "phase-v-coverage.json").is_file():
+        if __package__:
+            from .character_population import validate_population
+        else:
+            from character_population import validate_population
+        validate_population(root, deep=verify_artwork)
     phase_review = base / "phase-ii-design-review.json"
     if phase_review.is_file():
         review = read_json(phase_review)

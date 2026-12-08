@@ -1,3 +1,7 @@
+# VLCS Phase V population completion
+
+Reviews all indexed owners and adopts compatible remaining references. Preserves evidence-bound exemptions, historical and current combat distinctions, and private placeholders. [Population completion chronicle](/changes/chronicles/vlcs-population-completion.md).
+
 # VLCS Phase IV canon adoption
 
 Adopts compatible physical, NPC portrayal, professional and combat reference designs. Reviews proposed techniques, artwork and the remaining indexed population. [Adoption chronicle](/changes/chronicles/vlcs-canon-adoption.md).
