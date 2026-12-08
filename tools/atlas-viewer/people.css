@@ -30,3 +30,28 @@ meter{width:100%;accent-color:var(--accent)}
 canvas{width:100%;height:auto;border:1px solid var(--line);background:var(--paper)}
 :focus-visible{outline:2px solid #a34c3a;outline-offset:2px}
 @media(max-width:740px){main{grid-template-columns:1fr;margin:.75rem auto;padding:0 .65rem;gap:.75rem}#people-results{max-height:14rem}dl{grid-template-columns:minmax(5.5rem,1fr) minmax(0,1.6fr)}.navigation,article{padding:.9rem}}
+
+.gallery-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+}
+.gallery-controls label { display: grid; gap: .25rem; }
+.review-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  gap: 1rem;
+  padding: 0 clamp(1rem, 4vw, 3rem) 2rem;
+}
+.review-card { border: 1px solid #ad9c83; padding: .8rem; }
+.review-card h2 { margin: 0; }
+.review-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: #2a241e;
+}
+.review-card p { font-size: .95rem; }

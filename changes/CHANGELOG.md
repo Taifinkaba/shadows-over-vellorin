@@ -1,3 +1,7 @@
+# VLCS Phase VI character artwork
+
+Adds individually reviewed fantasy illustration candidates and a consolidated review gallery. [Artwork production chronicle](/changes/chronicles/vlcs-character-artwork.md).
+
 # VLCS Phase V population completion
 
 Reviews all indexed owners and adopts compatible remaining references. Preserves evidence-bound exemptions, historical and current combat distinctions, and private placeholders. [Population completion chronicle](/changes/chronicles/vlcs-population-completion.md).
