@@ -69,6 +69,14 @@ def validate_naming(root, *, deep=True):
         require(item["expected_status"] == original["status"] and item["classification"] == category
                 and item["authority_sha256"] == digest and set(original["entity_ids"]) <= indexed.keys(),
                 "VNIR: collision disposition or identity authority differs")
+    for row in review["same_name_exceptions"].values():
+        owners = row["entity_ids"]
+        require(len(owners) == 2 and len(set(owners)) == 2 and set(owners) <= indexed.keys()
+                and row["source_refs"] == [indexed[ident]["path"] for ident in owners]
+                and row["classification"] == "confirmed-distinct" and row["reason"],
+                "VNIR: named exception must cite each distinct owner")
+        for ref in row["source_refs"]:
+            repository_file(root, ref, "same-name exception evidence")
     for row in review["kinship"].values():
         require(row["classification"] in KINSHIP and row["note"], "VNIR: invalid kinship review")
         repository_file(root, row["source_ref"], "kinship evidence")

@@ -93,6 +93,7 @@ class NamingTests(unittest.TestCase):
         self.assertIn("borren-thornroot", self.by_id["veyla-thornroot"]["confirmed_family_refs"])
         self.assertNotIn("elyrian-voss", self.by_id["darric-voss"]["confirmed_family_refs"])
         exceptions = reviewed_exceptions(ROOT, self.public)
+        self.assertTrue(any(e["entity_ids"] == ["bramble", "bramble-crossroads"] for e in exceptions))
         hits = [{"entity_id": "elira-dawnfield", "severity": "warning"},
                 {"entity_id": "example", "severity": "warning"}]
         apply_exceptions(hits, exceptions, "elira-dawnpetal")

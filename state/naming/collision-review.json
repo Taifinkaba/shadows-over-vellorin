@@ -78,5 +78,31 @@
       "note": "confirmed household relationships only where supported by the published family references",
       "source_ref": "state/characters/access.json"
     }
+  },
+  "same_name_exceptions": {
+    "bramble": {
+      "entity_ids": [
+        "bramble",
+        "bramble-crossroads"
+      ],
+      "classification": "confirmed-distinct",
+      "source_refs": [
+        "entities/creatures/bramble.md",
+        "entities/creatures/bramble-crossroads.md"
+      ],
+      "reason": "Existing creature authorities record different individuals and custody."
+    },
+    "flint": {
+      "entity_ids": [
+        "flint",
+        "flint-crossroads"
+      ],
+      "classification": "confirmed-distinct",
+      "source_refs": [
+        "entities/creatures/flint.md",
+        "entities/creatures/flint-crossroads.md"
+      ],
+      "reason": "Existing creature authorities record different individuals and custody."
+    }
   }
 }

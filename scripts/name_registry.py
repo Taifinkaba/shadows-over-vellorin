@@ -290,10 +290,12 @@ def reviewed_exceptions(root, public_rows):
     ids = {r["entity_id"] for r in public_rows}
     review = read_json(Path(root) / STORE / "collision-review.json")
     originals = read_json(Path(root) / review["authority"])["reviews"]
-    return [{"case_id": key, "entity_ids": sorted(legacy["entity_ids"]), "classification": "confirmed-distinct"}
-            for key, row in review["cases"].items()
-            if (legacy := originals[row["authority_position"]])["status"] == "distinct-records"
-            and len(set(legacy["entity_ids"])) > 1 and set(legacy["entity_ids"]) <= ids]
+    cases = {key: originals[row["authority_position"]] for key, row in review["cases"].items()
+             if row["expected_status"] == "distinct-records"}
+    cases.update(review["same_name_exceptions"])
+    return [{"case_id": key, "entity_ids": sorted(case["entity_ids"]), "classification": "confirmed-distinct"}
+            for key, case in cases.items()
+            if len(set(case["entity_ids"])) > 1 and set(case["entity_ids"]) <= ids]
 
 
 def audit_summary(root, reviewed_base):

@@ -198,6 +198,22 @@
           "harlan-wicks"
         ],
         "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "bramble",
+        "entity_ids": [
+          "bramble",
+          "bramble-crossroads"
+        ],
+        "classification": "confirmed-distinct"
+      },
+      {
+        "case_id": "flint",
+        "entity_ids": [
+          "flint",
+          "flint-crossroads"
+        ],
+        "classification": "confirmed-distinct"
       }
     ]
   },
