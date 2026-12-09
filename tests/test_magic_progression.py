@@ -1,9 +1,13 @@
 from dataclasses import replace
+from hashlib import sha256
 from pathlib import Path
+from shutil import copyfile
+from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.campaign_context import build_context
-from scripts.magic_progression import Assessment, Track, Training, stage_advancement, training_times, validate_progression
+from scripts.magic_progression import (Assessment, Track, Training, reconcile_advancement,
+                                       stage_advancement, training_times, validate_progression)
 from scripts.validate import ValidationError, read_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -88,3 +92,31 @@ class ProgressionTests(unittest.TestCase):
         state = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual(state["theron"]["level"], 16)
         self.assertIn("Level 13 and 16 rewards remain unresolved", str(state["context"]))
+
+
+    def test_reconcile_matches_owner_and_rejects_stale_track(self):
+        receipt = self.stage()
+        base = read_json(ROOT / "state/events/registry.json")["events"][0]
+        path = "entities/characters/theron-ashvale.md"
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            for ref in ("index.json", "state/checkpoint.json", "state/events/schema.json",
+                        "state/relationships/registry.json", "state/characters/access.json"):
+                (root / ref).parent.mkdir(exist_ok=True, parents=True)
+                copyfile(ROOT / ref, root / ref)
+            (root / path).parent.mkdir(parents=True)
+            opening, closing = b"original evidence", b"simulated approved result"
+            (root / path).write_bytes(closing)
+            (root / "trial").write_text("fixture")
+            event = base | dict(event_id=receipt.event_id, event_type="magical-training", originating_system="magic",
+                affected_entity_ids=["theron-ashvale"], chronological_sequence=1, session_id="fixture",
+                source_refs=["trial"], visibility="gm-restricted", reconciliation_status="staged",
+                state_changes=[{"owner_path": path, "domain": "magic", "claim_id": "advancement-assessment",
+                                "before_sha256": sha256(opening).hexdigest(), "after_sha256": sha256(closing).hexdigest()}])
+            previous = {"schema_version": 1, "events": []}
+            ledger = {"schema_version": 1, "events": [event]}
+            old = lambda ref: opening if ref == path else (root / ref).read_bytes()
+            self.assertEqual(reconcile_advancement(root, self.track, receipt, ledger,
+                                                  previous=previous, old_file=old), receipt.after)
+            with self.assertRaisesRegex(ValidationError, "stale"):
+                reconcile_advancement(root, receipt.after, receipt, ledger, previous=previous, old_file=old)
