@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "units": {
+    "weight": "kg",
+    "volume": "cubic metres"
+  },
+  "comparisons": [
+    {
+      "profile": "civilian",
+      "load_kg": 12,
+      "load_volume": 0.5,
+      "test_limit_kg": 15,
+      "test_limit_volume": 1,
+      "fits_weight": true,
+      "fits_volume": true
+    },
+    {
+      "profile": "adventurer",
+      "load_kg": 28,
+      "load_volume": 1,
+      "test_limit_kg": 30,
+      "test_limit_volume": 1,
+      "fits_weight": true,
+      "fits_volume": true
+    },
+    {
+      "profile": "pack animal",
+      "load_kg": 45,
+      "load_volume": 3,
+      "test_limit_kg": 75,
+      "test_limit_volume": 2,
+      "fits_weight": true,
+      "fits_volume": false
+    },
+    {
+      "profile": "riding mount",
+      "load_kg": 104,
+      "load_volume": 2,
+      "test_limit_kg": 100,
+      "test_limit_volume": 4,
+      "fits_weight": false,
+      "fits_volume": true
+    },
+    {
+      "profile": "working ox",
+      "load_kg": 500,
+      "load_volume": 8,
+      "test_limit_kg": 650,
+      "test_limit_volume": 10,
+      "fits_weight": true,
+      "fits_volume": true
+    },
+    {
+      "profile": "ordinary cart",
+      "load_kg": 350,
+      "load_volume": 20,
+      "test_limit_kg": 450,
+      "test_limit_volume": 12,
+      "fits_weight": true,
+      "fits_volume": false
+    },
+    {
+      "profile": "cargo wagon",
+      "load_kg": 1200,
+      "load_volume": 35,
+      "test_limit_kg": 1500,
+      "test_limit_volume": 40,
+      "fits_weight": true,
+      "fits_volume": true
+    },
+    {
+      "profile": "magical wagon",
+      "load_kg": null,
+      "load_volume": 35,
+      "test_limit_kg": null,
+      "test_limit_volume": null,
+      "fits_weight": null,
+      "fits_volume": null
+    },
+    {
+      "profile": "warehouse",
+      "load_kg": 6000,
+      "load_volume": 200,
+      "test_limit_kg": 10000,
+      "test_limit_volume": 190,
+      "fits_weight": true,
+      "fits_volume": false
+    },
+    {
+      "profile": "magical storage",
+      "load_kg": null,
+      "load_volume": 40,
+      "test_limit_kg": null,
+      "test_limit_volume": null,
+      "fits_weight": null,
+      "fits_volume": null
+    },
+    {
+      "profile": "commercial shipment",
+      "load_kg": 18000,
+      "load_volume": 75,
+      "test_limit_kg": 14000,
+      "test_limit_volume": 100,
+      "fits_weight": false,
+      "fits_volume": true
+    }
+  ]
+}

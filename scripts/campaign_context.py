@@ -44,7 +44,7 @@ def permits_ability(policy, action):
 
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
-                  economy_accounts=(), market=None):
+                  economy_accounts=(), market=None, inventory_panels=()):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -54,6 +54,12 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "inventory" in topics:
+        if __package__:
+            from .inventory_context import build_inventory_context
+        else:
+            from inventory_context import build_inventory_context
+        return {"scene": scene, **build_inventory_context(root, actor, observer=observer, panels=inventory_panels)}
     if "economy" in topics:
         if __package__:
             from .economy_context import build_economy_context

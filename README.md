@@ -100,3 +100,6 @@ event reconciliation, injury and mortality, and player-facing combat context.
 
 The [Living Economy System](docs/economy-system.md) links financial owners,
 regional market evidence, and the shared-event payment procedure.
+
+The [Living Inventory and Logistics System](docs/inventory-system.md) routes
+item, storage, custody and transport evidence for gameplay and reconciliation.

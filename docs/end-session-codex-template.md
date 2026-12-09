@@ -145,3 +145,10 @@ balances to actual paid transactions, preserve separate accounts, and record
 unpaid and restricted amounts. Reconcile significant payments with the
 ordered shared events and authoritative owners. Retain unitemized balances
 as disclosures and keep private receipts outside the public checkout.
+
+## Inventory receipts
+
+Reconcile inventory, title, condition, resource and cargo changes with their
+authoritative owners and linked transactions. Preserve unknown quantities
+and avoid replaying historical acquisition, consumption or salvage. Use
+the [inventory procedure](inventory-system.md) and the shared event workflow.
