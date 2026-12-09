@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "as_of_source": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+  "references": [
+    {
+      "reference_id": "last-encore",
+      "authority_id": "last-encore",
+      "source_ref": "entities/items/last-encore.md",
+      "source_quote": "reduced to 97/100",
+      "panel": "equipped-gear",
+      "status": "last-reported",
+      "qualification": "Day 117 integrity 97/100. Duskiel equipment only. Verify actual presence and activation.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "whisperfang",
+      "authority_id": "whisperfang-i",
+      "source_ref": "entities/items/whisperfang-i.md",
+      "source_quote": null,
+      "panel": "equipped-gear",
+      "status": "confirmed-reference",
+      "qualification": "Certified equipment manifestation remains conditional.",
+      "player_personas": [
+        "venom"
+      ]
+    },
+    {
+      "reference_id": "venom-equipment",
+      "authority_id": "venom-persona",
+      "source_ref": "entities/mechanics/venom-persona.md",
+      "source_quote": "Never carries Last Encore.",
+      "panel": "equipped-gear",
+      "status": "confirmed-reference",
+      "qualification": "Use the approved enchanted armor and weapon loadout. Last Encore is excluded.",
+      "player_personas": [
+        "venom"
+      ]
+    },
+    {
+      "reference_id": "venom-bag",
+      "authority_id": "venom-persona",
+      "source_ref": "entities/mechanics/venom-persona.md",
+      "source_quote": "- Extradimensional bag.",
+      "panel": "magical-storage",
+      "status": "confirmed-reference",
+      "qualification": "Extradimensional bag permitted. Confirm exact identity, contents and reachable scope before use.",
+      "player_personas": [
+        "venom"
+      ]
+    },
+    {
+      "reference_id": "infinite-vault",
+      "authority_id": "sovereign-infinite-vault-i",
+      "source_ref": "entities/items/sovereign-infinite-vault-i.md",
+      "source_quote": "Capacity is 1,000,000 cubic feet or 5,000 tons.",
+      "panel": "magical-storage",
+      "status": "last-reported",
+      "qualification": "Vault V capacity up to 1,000,000 cubic feet or 5,000 tons. Reservoir last full at 40,000 MP in Year 860. Current occupancy and availability unknown.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "chandler-storage",
+      "authority_id": "chandlers-house",
+      "source_ref": "entities/locations/chandlers-house.md",
+      "source_quote": "150 sq ft physical cellar partition",
+      "panel": "property-storage",
+      "status": "confirmed-reference",
+      "qualification": "150 sq ft ordinary partition and approximately 300 sq ft laboratory. Covered yard storage, fixtures and ward status are individually sourced.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "residential-anchor",
+      "authority_id": "duskiel-research-collection",
+      "source_ref": "entities/items/duskiel-research-collection.md",
+      "source_quote": "120MP activation60s200lb nonliving tested transfer",
+      "panel": "magical-storage",
+      "status": "confirmed-reference",
+      "qualification": "Residential Shadow Realm Anchor I tested at 200 lb nonliving, 120 MP for 60 seconds. Existing receiving compartment. No new warehouse.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "south-gate-freight-storehouse",
+      "authority_id": "south-gate-freight-storehouse",
+      "source_ref": "entities/locations/south-gate-freight-storehouse.md",
+      "source_quote": null,
+      "panel": "property-storage",
+      "status": "proposal",
+      "qualification": "Offer only. Finalized title, occupied capacity and operating agreements unknown.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "research-books",
+      "authority_id": "duskiel-research-collection",
+      "source_ref": "entities/items/duskiel-research-collection.md",
+      "source_quote": "Registered collection 60",
+      "panel": "books-and-research",
+      "status": "last-reported",
+      "qualification": "Registered research collection 60. Per-title mastery, loans and unread status remain evidence-bound.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "ordinary-books",
+      "authority_id": "duskiel-research-collection",
+      "source_ref": "entities/items/duskiel-research-collection.md",
+      "source_quote": "Ordinary recovered books 16",
+      "panel": "books-and-research",
+      "status": "last-reported",
+      "qualification": "16 ordinary recovered books are separate from the research collection.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "botanical-specimens",
+      "authority_id": "traveling-botanical-collection",
+      "source_ref": "entities/mechanics/traveling-botanical-collection.md",
+      "source_quote": "Latest specimen count 35",
+      "panel": "botanical-specimens",
+      "status": "last-reported",
+      "qualification": "35 last-reported specimens. Identification, storage, viable state and remedy certification require original records.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "crossroads-wagon",
+      "authority_id": "crossroads-expedition-wagon",
+      "source_ref": "entities/items/crossroads-expedition-wagon.md",
+      "source_quote": "1,500 kg payload",
+      "panel": "party-supplies",
+      "status": "confirmed-reference",
+      "qualification": "Company property. Rated payload 1,500 kg. Verify actual cargo and access.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "bruno",
+      "authority_id": "bruno-thornroot",
+      "source_ref": "entities/creatures/bruno-thornroot.md",
+      "source_quote": "Thornroot household owns him.",
+      "panel": "mount-equipment",
+      "status": "confirmed-reference",
+      "qualification": "Trained working ox owned by Thornroot household. Body weight is not a pull rating.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "barrow",
+      "authority_id": "barrow",
+      "source_ref": "entities/creatures/barrow.md",
+      "source_quote": "No dedicated assignment",
+      "panel": "mount-equipment",
+      "status": "confirmed-reference",
+      "qualification": "Personal riding horse. Do not overburden with a 400 lb rider. Draft assignment and exact load unverified.",
+      "player_personas": [
+        "duskiel"
+      ]
+    },
+    {
+      "reference_id": "recovered-stock",
+      "authority_id": "year862-salvage-stock",
+      "source_ref": "entities/items/year862-salvage-stock.md",
+      "source_quote": null,
+      "panel": "salvaged-materials",
+      "status": "historical",
+      "qualification": "Batch histories overlap subsequent processing, transfers and sales. Current SKU totals not reconstructed.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "aftermath",
+      "authority_id": "operation-the-aftermath",
+      "source_ref": "entities/quests/operation-the-aftermath.md",
+      "source_quote": null,
+      "panel": "salvaged-materials",
+      "status": "confirmed-reference",
+      "qualification": "Use authorized sites and documented recovery and disposition. No new logistics deployment.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "merchant-stock",
+      "authority_id": "settlement-services",
+      "source_ref": "entities/mechanics/settlement-services.md",
+      "source_quote": null,
+      "panel": "business-inventories",
+      "status": "unverified",
+      "qualification": "Catalog references alone establish no quantity, shop inventory or sale.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "salvage-cart-i",
+      "authority_id": "salvage-cart-i",
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "450 kg rated payload.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "salvage-freight-wagon-i",
+      "authority_id": "salvage-freight-wagon-i",
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "1,350 kg, rented until Day 118.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "salvage-covered-wagon-ii",
+      "authority_id": "salvage-covered-wagon-ii",
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "950 kg rated payload.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "freight-wagon-ii-day117",
+      "authority_id": "freight-wagon-ii-day117",
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "1,350 kg rated. Returned Day 111.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "freight-cart-ii-day117",
+      "authority_id": "freight-cart-ii-day117",
+      "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "550 kg rated. Returned undamaged.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "sovereign-expedition-wagon",
+      "authority_id": "sovereign-expedition-wagon",
+      "source_ref": "entities/items/sovereign-expedition-wagon.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "Separate from Vanguard and Ashvale. Historical resource readings do not establish current cargo or available MP.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "ashvale-wagon",
+      "authority_id": "ashvale-wagon",
+      "source_ref": "entities/items/ashvale-wagon.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "Preserve its independent circuit and recorded equipment states.",
+      "player_personas": []
+    },
+    {
+      "reference_id": "vanguard-wagon",
+      "authority_id": "vanguard-wagon",
+      "source_ref": "entities/items/vanguard-wagon.md",
+      "source_quote": null,
+      "panel": "wagon-cargo",
+      "status": "confirmed-reference",
+      "qualification": "Separate project. Retrieve construction and certification status before access.",
+      "player_personas": []
+    }
+  ],
+  "integrations": [
+    "state/checkpoint.json",
+    "state/theron-capabilities.json",
+    "docs/shared-event-ledger.md",
+    "docs/npc-agency.md",
+    "docs/combat-system.md",
+    "docs/economy-system.md",
+    "state/cultures/wardrobe.json",
+    "entities/mechanics/shadow-legion.md",
+    "entities/mechanics/shady-salvage.md",
+    "entities/factions/crossroads-company.md",
+    "entities/factions/sovereign-botanical-division.md",
+    "entities/mechanics/seven-bells-inventory.md"
+  ]
+}

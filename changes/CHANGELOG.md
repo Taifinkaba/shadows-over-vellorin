@@ -368,3 +368,9 @@ Added the Living Agency System, sourced NPC references, independent activity val
 Added scoped financial account and market references, authorized payment
 staging, economic reporting and persona-filtered context. Preserved all
 existing finance owners and the ended Day 117 checkpoint.
+
+## Living World Expansion 07
+
+Added inventory evidence routes, custody and logistics staging, manifest and
+preservation reviews, private projections and synthetic balancing. Existing
+owners, ledgers and the ended campaign checkpoint remain unchanged.

@@ -40,3 +40,11 @@ Keep private receipts and persona-specific access outside public context.
 Resolve independent business activity through VLAS and reconcile significant
 payments once at END SESSION. Keep unpaid obligations and valuations outside
 cash and preserve historical gaps without inserting balancing transactions.
+
+### Living inventory and logistics
+
+Use the [living inventory system](docs/inventory-system.md) to verify
+ownership, custody, quantity, actual access and condition before narration.
+Record completed changes once at END SESSION alongside affected owners.
+Preserve magical storage, private loadouts, independent possessions and
+unknown measurements. Apply only sourced rates, restrictions and outcomes.
