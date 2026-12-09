@@ -11,6 +11,8 @@ else:
     from validate import read_json, repository_file
 
 REFERENCES = "state/economy/references.json"
+FINANCE = "state/finance-ledger.json"
+MINIMUM_FINANCE_SCHEMA = 17
 
 
 def reference_value(root, reference):
@@ -28,7 +30,8 @@ def reference_value(root, reference):
 def build_economy_context(root, persona, *, observer=None, account_ids=(), market_id=None):
     root = Path(root)
     data = read_json(root / REFERENCES)
-    granted = set(account_ids) if observer == "player" else set()
+    granted = (set(account_ids) if observer == "player"
+               and read_json(root / FINANCE)["schema_version"] >= MINIMUM_FINANCE_SCHEMA else set())
     accounts = []
     for row in data["accounts"]:
         if row["account_id"] not in granted or persona not in row["access_permissions"]:
@@ -57,8 +60,13 @@ def validate_references(root):
     for section, key in (("accounts", "account_id"), ("market_routes", "market_id"), ("price_observations", "price_id")):
         ids = [row[key] for row in data[section]]
         check(len(ids) == len(set(ids)), "duplicate reference")
+    contemporary = read_json(root / FINANCE)["schema_version"] >= MINIMUM_FINANCE_SCHEMA
     for row in data["accounts"]:
         check(row["owner_id"] == "duskiel" or row["owner_id"] in index, "unknown account owner")
+        for ref in row["source_refs"]:
+            repository_file(root, ref, "account evidence")
+        if not contemporary:
+            continue
         balance = reference_value(root, row["authoritative_balance_ref"])
         check(balance is None or type(balance) is int and balance >= 0, "invalid referenced balance")
         check(not row["access_verified"] or row["access_permissions"] and balance is not None, "unverified account access")
@@ -66,8 +74,6 @@ def validate_references(root):
         check(balance is not None or restricted is available is None, "availability needs a verified balance")
         check(all(n is None or n <= balance for n in (restricted, available)), "availability exceeds balance")
         check(restricted is None or available is None or restricted + available == balance, "restrictions do not reconcile")
-        for ref in row["source_refs"]:
-            repository_file(root, ref, "account evidence")
     for row in data["market_routes"]:
         check(index.get(row["location_id"], {}).get("type") == "locations", "unknown market location")
         for ref in row["source_refs"]:
