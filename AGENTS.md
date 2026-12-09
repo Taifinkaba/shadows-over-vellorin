@@ -56,3 +56,8 @@ Verify spell knowledge, mastery, certification, scene access and costs
 independently before narrating effects. Preserve each mana pool and persona
 restriction. Apply eligible base discounts once and retain quoted effective
 prices. Research, study, taxonomy and proposals grant no practical ability.
+
+Use the [spell and ability registry](docs/spell-registry.md) to distinguish
+source definitions, proposal evidence, individual capability and actual
+scene availability. Preserve quoted tariffs, original owner scopes and
+the permanent mortality rules when auditing prospective abilities.

@@ -1,0 +1,922 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "definition": {
+      "type": "object",
+      "properties": {
+        "spell_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "canonical_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ability_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary_discipline_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resource_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tier": {
+          "enum": [
+            null,
+            "basic",
+            "intermediate",
+            "advanced",
+            "signature",
+            "ultimate",
+            "supreme"
+          ]
+        },
+        "tariff_kind": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "adoption_status": {
+          "enum": [
+            "established",
+            "historical",
+            "superseded",
+            "observed",
+            "approved",
+            "approved-uncertified",
+            "proposed",
+            "proposed-revision",
+            "experimental",
+            "prototype",
+            "theoretical",
+            "deferred",
+            "rejected",
+            "unresolved"
+          ]
+        },
+        "visibility": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "spell_id",
+        "canonical_name",
+        "ability_type",
+        "primary_discipline_id",
+        "source_ref",
+        "source_locator",
+        "resource_scope",
+        "tier",
+        "tariff_kind",
+        "adoption_status",
+        "visibility"
+      ]
+    },
+    "canonical": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "definitions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/definition"
+          }
+        },
+        "acquisition_routes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "as_of": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "stage": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "source_ref",
+              "as_of",
+              "stage"
+            ]
+          }
+        },
+        "technique_links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "technique_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "definition_status": {
+                "type": "string",
+                "minLength": 1
+              },
+              "functional_certification": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "technique_id",
+              "source_ref",
+              "definition_status",
+              "functional_certification"
+            ]
+          }
+        },
+        "components": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "definitions",
+        "acquisition_routes",
+        "technique_links",
+        "components"
+      ]
+    },
+    "book": {
+      "type": "object",
+      "properties": {
+        "sourcebook_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_discipline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "discipline_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_section": {
+          "type": "integer",
+          "minimum": 14,
+          "maximum": 19
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "legal_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "book_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adoption_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "candidate_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "sourcebook_id",
+        "title",
+        "original_discipline",
+        "discipline_id",
+        "group",
+        "source_ref",
+        "source_section",
+        "author",
+        "edition",
+        "language",
+        "legal_label",
+        "book_type",
+        "adoption_status",
+        "candidate_refs"
+      ]
+    },
+    "candidate": {
+      "type": "object",
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "discipline_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "group": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourcebook_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original": {
+          "type": "object",
+          "properties": {
+            "tier": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "base_mp": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "casting_or_construction_time": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "cooldown": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "mastery": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "constraints": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "effect": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "prerequisites": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "failure_risks": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "legal_scope": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "tier",
+            "base_mp",
+            "casting_or_construction_time",
+            "cooldown",
+            "mastery",
+            "constraints",
+            "effect",
+            "prerequisites",
+            "failure_risks",
+            "legal_scope"
+          ]
+        },
+        "classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "overlap_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "disposition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adoption_status": {
+          "enum": [
+            "proposed",
+            "rejected"
+          ]
+        },
+        "certification_status": {
+          "const": "uncertified"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "name",
+        "discipline_id",
+        "group",
+        "sourcebook_id",
+        "original",
+        "classification",
+        "overlap_refs",
+        "disposition",
+        "review_note",
+        "adoption_status",
+        "certification_status"
+      ]
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_source_filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_status": {
+          "const": "names-and-titles-only"
+        },
+        "books": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/book"
+          }
+        },
+        "candidates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidate"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "source_ref",
+        "original_source_filename",
+        "source_status",
+        "books",
+        "candidates"
+      ]
+    },
+    "spell-detail": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cost_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "independent_pool_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "casting_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "action_cadence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cooldown": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "range": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "area_of_effect": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "concentration_requirements": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alternate_names": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "secondary_discipline_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "intended_effects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "approved_effects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "damage_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "applicable_target_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "eligible_discounts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mastery_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_spell_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "discipline_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "certification_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "species_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "transformation_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "equipment_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "material_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "environmental_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "failure_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "known_counters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "compatibility_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "legal_scope_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "spellbook_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "research_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "spell_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "base_mp_cost": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "effective_mp_cost": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "activation_cost": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "sustained_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "description",
+        "cost_authority",
+        "independent_pool_ref",
+        "casting_time",
+        "action_cadence",
+        "cooldown",
+        "range",
+        "area_of_effect",
+        "duration",
+        "concentration_requirements",
+        "verification_status",
+        "alternate_names",
+        "secondary_discipline_ids",
+        "intended_effects",
+        "approved_effects",
+        "damage_types",
+        "applicable_target_types",
+        "eligible_discounts",
+        "mastery_requirements",
+        "prerequisite_spell_refs",
+        "discipline_requirements",
+        "certification_requirements",
+        "species_requirements",
+        "transformation_requirements",
+        "equipment_requirements",
+        "material_requirements",
+        "environmental_requirements",
+        "failure_conditions",
+        "known_counters",
+        "compatibility_refs",
+        "legal_scope_refs",
+        "spellbook_refs",
+        "research_refs",
+        "source_refs",
+        "spell_id",
+        "base_mp_cost",
+        "effective_mp_cost",
+        "activation_cost",
+        "sustained_cost"
+      ]
+    },
+    "individual-capability": {
+      "type": "object",
+      "properties": {
+        "character_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "spell_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "knowledge_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "theoretical_understanding": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "learned_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proficiency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mastery": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "training_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "certification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "acquisition_event_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "available_variants": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "personal_cost_overrides": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "character_id",
+        "spell_id",
+        "knowledge_status",
+        "theoretical_understanding",
+        "learned_status",
+        "proficiency",
+        "mastery",
+        "training_status",
+        "certification_status",
+        "acquisition_event_ref",
+        "available_variants",
+        "prerequisite_refs",
+        "source_refs",
+        "restrictions",
+        "personal_cost_overrides"
+      ]
+    }
+  }
+}

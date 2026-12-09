@@ -106,3 +106,6 @@ item, storage, custody and transport evidence for gameplay and reconciliation.
 
 The [Living Magic System](docs/magic-system.md) routes discipline, spell,
 certification and research questions to the existing magical authorities.
+
+The [spell and ability registry](docs/spell-registry.md) links individual
+magical definitions, proposal sources and actor-specific availability.
