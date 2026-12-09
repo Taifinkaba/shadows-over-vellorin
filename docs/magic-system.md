@@ -29,7 +29,7 @@ Forms I–VI are prospective education references. Foundation, Practitioner, Spe
 
 The current VLCS Phase IV and V records cover **206** entries. **117** are approved definitions with uncertified function, **23** route to existing authority, and **66** are deferred. Rejected experiments and previously rejected proposals stay with their sources. These audit counts record review dispositions and do not change what any character can do.
 
-The [8B intake record](../state/magic/proposal-intake.json) distinguishes the stated 247-candidate target from the missing individual proposals. Recover original IDs, sources, owners and scope before reviewing duplicates, alternate names, conflicts, prerequisites and costs. No replacement catalog was created.
+The [8B intake record](../state/magic/proposal-intake.json) distinguishes the stated 247-candidate target from the missing original mechanical definitions. The 8B handoff lists the names and sourcebooks. Recover original IDs, sources, owners and scope before reviewing duplicates, alternate names, conflicts, prerequisites and costs. No replacement catalog was created.
 
 ## Retrieval and reconciliation
 

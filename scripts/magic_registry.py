@@ -106,5 +106,7 @@ def validate_magic(root):
         repository_file(root, link["source_ref"], "magical relationship evidence")
     require(technique_audit(root, authority["technique_sources"]), "missing technique evidence")
     intake = read_json(directory / "proposal-intake.json")
-    require(intake["claimed_candidate_count"] == 247 and not intake["recovered_individual_candidates"],
+    require(intake["claimed_candidate_count"] == 247 and
+            (not intake["recovered_individual_candidates"] or intake["source_status"] == "names-and-titles-only"
+             and len(set(intake["recovered_individual_candidates"])) == len(intake["recovered_individual_candidates"]) == 247),
             "spell intake changed without a reviewed source")

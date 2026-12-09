@@ -1,0 +1,3836 @@
+{
+  "schema_version": 1,
+  "definitions": [
+    {
+      "spell_id": "air-sense",
+      "canonical_name": "Air Sense",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "gust",
+      "canonical_name": "Gust",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-manipulation",
+      "canonical_name": "Air Manipulation",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-blade",
+      "canonical_name": "Wind Blade",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "featherfall",
+      "canonical_name": "Featherfall",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-cushion",
+      "canonical_name": "Air Cushion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-shield",
+      "canonical_name": "Air Shield",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "fresh-air",
+      "canonical_name": "Fresh Air",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-step",
+      "canonical_name": "Wind Step",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "basic",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-barrage",
+      "canonical_name": "Wind Barrage",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-pressure-control",
+      "canonical_name": "Air Pressure Control",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "cyclone",
+      "canonical_name": "Cyclone",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "vacuum-blade",
+      "canonical_name": "Vacuum Blade",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-barrier",
+      "canonical_name": "Wind Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-compression",
+      "canonical_name": "Air Compression",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-bind",
+      "canonical_name": "Wind Bind",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "air-walk",
+      "canonical_name": "Air Walk",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "levitation",
+      "canonical_name": "Levitation",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-flight",
+      "canonical_name": "Wind Flight",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "wind-veil",
+      "canonical_name": "Wind Veil",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "intermediate",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "greater-cyclone",
+      "canonical_name": "Greater Cyclone",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "tempest-barrage",
+      "canonical_name": "Tempest Barrage",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "atmospheric-dominion",
+      "canonical_name": "Atmospheric Dominion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "vacuum-sphere",
+      "canonical_name": "Vacuum Sphere",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-wind-barrier",
+      "canonical_name": "Sovereign Wind Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "atmospheric-restoration",
+      "canonical_name": "Atmospheric Restoration",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "supersonic-windblade",
+      "canonical_name": "Supersonic Windblade",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sky-sovereign-flight",
+      "canonical_name": "Sky Sovereign Flight",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "aerial-dominion-field",
+      "canonical_name": "Aerial Dominion Field",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "tempest-armor",
+      "canonical_name": "Tempest Armor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "grand-tempest",
+      "canonical_name": "Grand Tempest",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "aeromancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "air-magic-spells",
+      "resource_scope": "personal",
+      "tier": "advanced",
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "frost-lance",
+      "canonical_name": "Frost Lance",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "cryomancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "frost-veil",
+      "canonical_name": "Frost Veil",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "cryomancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "glacial-step",
+      "canonical_name": "Glacial Step",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "cryomancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "rime-snare",
+      "canonical_name": "Rime Snare",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "cryomancy",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "rune-barrier",
+      "canonical_name": "Rune Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "runecrafting",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "runic-edge",
+      "canonical_name": "Runic Edge",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "runecrafting",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "ward-sense",
+      "canonical_name": "Ward Sense",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "runecrafting",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "arcane-disruption",
+      "canonical_name": "Arcane Disruption",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "runecrafting",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "greater-rune-barrier",
+      "canonical_name": "Greater Rune Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "runecrafting",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "minor-restoration",
+      "canonical_name": "Minor Restoration",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "deep-restoration",
+      "canonical_name": "Deep Restoration",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "regenerative-weave",
+      "canonical_name": "Regenerative Weave",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "master-restoration-weave",
+      "canonical_name": "Master Restoration Weave",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "spatial-step",
+      "canonical_name": "Spatial Step",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "spatial-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "extended-spatial-transfer",
+      "canonical_name": "Extended Spatial Transfer",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "spatial-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mental-probe",
+      "canonical_name": "Mental Probe",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mental-link",
+      "canonical_name": "Mental Link",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "controlled-memory-resonance",
+      "canonical_name": "Controlled Memory Resonance",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mirror-mind",
+      "canonical_name": "Mirror Mind",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "communication-spoof",
+      "canonical_name": "Communication Spoof",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "veiled-memory-trace",
+      "canonical_name": "Veiled Memory Trace",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "perceptual-interception",
+      "canonical_name": "Perceptual Interception",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "oath-sight",
+      "canonical_name": "Oath Sight",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "vital-resonance",
+      "canonical_name": "Vital Resonance",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "soul-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "dreamfall-mastered",
+      "canonical_name": "Dreamfall Mastered",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "dream-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "umbral-bolt",
+      "canonical_name": "Umbral Bolt",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "shadow-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "umbral-murmur",
+      "canonical_name": "Umbral Murmur",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "shadow-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "shadow-mantle",
+      "canonical_name": "Shadow Mantle",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "shadow-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "phantom-procession",
+      "canonical_name": "Phantom Procession",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "shadow-magic",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "ordinary",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "guardian-sense",
+      "canonical_name": "Guardian Sense",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "structural-anchor",
+      "canonical_name": "Structural Anchor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "preservation-ward",
+      "canonical_name": "Preservation Ward",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "guardian-barrier",
+      "canonical_name": "Guardian Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "guardian-interposition-spell",
+      "canonical_name": "Guardian Interposition Spell",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "spatial-foundation",
+      "canonical_name": "Spatial Foundation",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-preservation-field",
+      "canonical_name": "Sovereign Preservation Field",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "eternal-bastion",
+      "canonical_name": "Eternal Bastion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Guardian Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mirror-sense",
+      "canonical_name": "Mirror Sense",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "minor-redirection",
+      "canonical_name": "Minor Redirection",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "reflective-ward",
+      "canonical_name": "Reflective Ward",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "force-division",
+      "canonical_name": "Force Division",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mirror-counter",
+      "canonical_name": "Mirror Counter",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "silent-mirror",
+      "canonical_name": "Silent Mirror",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "spatial-reflection",
+      "canonical_name": "Spatial Reflection",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-mirror-dominion",
+      "canonical_name": "Sovereign Mirror Dominion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "reflection-magic",
+      "source_ref": "entities/mechanics/guardian-reflection-magic.md",
+      "source_locator": "ancient-spell-registry:Reflection Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "quoted-effective",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-sense",
+      "canonical_name": "Gravity Sense",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-weight-reduction",
+      "canonical_name": "Weight Reduction",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-weight-increase",
+      "canonical_name": "Weight Increase",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-anchor",
+      "canonical_name": "Gravity Anchor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravitational-push-pull",
+      "canonical_name": "Gravitational Push/Pull",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-bind",
+      "canonical_name": "Gravity Bind",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-field",
+      "canonical_name": "Gravity Field",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-shield",
+      "canonical_name": "Gravity Shield",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-directional-gravity",
+      "canonical_name": "Directional Gravity",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravitational-compression",
+      "canonical_name": "Gravitational Compression",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-flight-assist",
+      "canonical_name": "Gravity Flight Assist",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravity-inversion",
+      "canonical_name": "Gravity Inversion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-celestial-gravity-armor",
+      "canonical_name": "Celestial Gravity Armor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-sovereign-gravity-field",
+      "canonical_name": "Sovereign Gravity Field",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-mass-dominion",
+      "canonical_name": "Mass Dominion",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravitational-collapse",
+      "canonical_name": "Gravitational Collapse",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "personal-gravitational-singularity",
+      "canonical_name": "Gravitational Singularity",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "gravity-magic",
+      "source_ref": "entities/mechanics/personal-air-gravity-magic.md",
+      "source_locator": "personal-tariffs:Gravity Magic",
+      "resource_scope": "personal",
+      "tier": null,
+      "tariff_kind": "activation-or-owner-specific",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-frost-lance",
+      "canonical_name": "Frost Lance",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-rune-barrier",
+      "canonical_name": "Rune Barrier",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-minor-restoration",
+      "canonical_name": "Minor Restoration",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-deep-mend",
+      "canonical_name": "Deep Mend",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-frost-bastion",
+      "canonical_name": "Frost Bastion",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-kinetic-aegis",
+      "canonical_name": "Kinetic Aegis",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-greater-healing",
+      "canonical_name": "Greater Healing",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-greater-rune-barrier",
+      "canonical_name": "Greater Rune Barrier",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-arcane-severance",
+      "canonical_name": "Arcane Severance",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-regenerative-weave",
+      "canonical_name": "Regenerative Weave",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-deep-restoration",
+      "canonical_name": "Deep Restoration",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-winterglass-aegis",
+      "canonical_name": "Winterglass Aegis",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-master-restoration-weave",
+      "canonical_name": "Master Restoration Weave",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "caelrix-staff-blackscales-final-intercession",
+      "canonical_name": "Blackscale's Final Intercession",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Caelrix",
+      "resource_scope": "staff:caelrix",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravity-sense",
+      "canonical_name": "Gravity Sense",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravitational-push-pull",
+      "canonical_name": "Gravitational Push/Pull",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravity-bind",
+      "canonical_name": "Gravity Bind",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravity-shield",
+      "canonical_name": "Gravity Shield",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-void-isolation",
+      "canonical_name": "Void Isolation",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravitational-compression",
+      "canonical_name": "Gravitational Compression",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-void-disruption",
+      "canonical_name": "Void Disruption",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-gravity-inversion",
+      "canonical_name": "Gravity Inversion",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-sovereign-gravity-field",
+      "canonical_name": "Sovereign Gravity Field",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-abyssal-lance",
+      "canonical_name": "Abyssal Lance",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "nyxara-staff-singularity",
+      "canonical_name": "Singularity",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-staff-spell-registry.md",
+      "source_locator": "staff-tariffs:Nyxara",
+      "resource_scope": "staff:nyxara",
+      "tier": null,
+      "tariff_kind": "independent-pool",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-shatter-lance",
+      "canonical_name": "Shatter Lance",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-winter-dominion",
+      "canonical_name": "Winter Dominion",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-runic-parry",
+      "canonical_name": "Runic Parry",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-glacial-bulwark",
+      "canonical_name": "Glacial Bulwark",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-rimebrand",
+      "canonical_name": "Rimebrand",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-boreal-crescent",
+      "canonical_name": "Boreal Crescent",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-white-citadel",
+      "canonical_name": "White Citadel",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-glacial-sovereignty",
+      "canonical_name": "Glacial Sovereignty",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-blackscales-winterfang",
+      "canonical_name": "Blackscale's Winterfang",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-sovereign-frost-arsenal",
+      "canonical_name": "Sovereign Frost Arsenal",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-severance-field",
+      "canonical_name": "Severance Field",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "legacy-staff-sovereign-glacial-dominion",
+      "canonical_name": "Sovereign Glacial Dominion",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "source_locator": "advanced-spells",
+      "resource_scope": "historical-staff",
+      "tier": null,
+      "tariff_kind": "historical-reference",
+      "adoption_status": "historical",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-stillness",
+      "canonical_name": "Sovereign Stillness",
+      "ability_type": "combination",
+      "primary_discipline_id": "astral-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Mastered Astral disciplines",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "astral-step",
+      "canonical_name": "Astral Step",
+      "ability_type": "combination",
+      "primary_discipline_id": "astral-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Mastered Astral disciplines",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "immutable-horizon",
+      "canonical_name": "Immutable Horizon",
+      "ability_type": "combination",
+      "primary_discipline_id": "astral-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Mastered Astral disciplines",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "astral-reflection",
+      "canonical_name": "Astral Reflection",
+      "ability_type": "combination",
+      "primary_discipline_id": "astral-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Mastered Astral disciplines",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "starlight-bolt",
+      "canonical_name": "Starlight Bolt",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-barrier",
+      "canonical_name": "Celestial Barrier",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "stellar-aegis",
+      "canonical_name": "Stellar Aegis",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-sanctuary",
+      "canonical_name": "Celestial Sanctuary",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-pulse",
+      "canonical_name": "Celestial Pulse",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "stellar-lance",
+      "canonical_name": "Stellar Lance",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "cosmic-grasp",
+      "canonical_name": "Cosmic Grasp",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "astral-beacon",
+      "canonical_name": "Astral Beacon",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-return-anchor",
+      "canonical_name": "Sovereign Return Anchor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-veil",
+      "canonical_name": "Celestial Veil",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Celestial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "genesis-formation",
+      "canonical_name": "Genesis Formation",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "stellar-restoration",
+      "canonical_name": "Stellar Restoration",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "harmonic-purification",
+      "canonical_name": "Harmonic Purification",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "soul-sanctuary",
+      "canonical_name": "Soul Sanctuary",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "primordial-ward",
+      "canonical_name": "Primordial Ward",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-genesis",
+      "canonical_name": "Celestial Genesis",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "harmonic-binding",
+      "canonical_name": "Harmonic Binding",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "existential-anchor",
+      "canonical_name": "Existential Anchor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "primordial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Primordial spells",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "heavens-absolute-stillness",
+      "canonical_name": "Heaven's Absolute Stillness",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Ultimate Arts",
+      "resource_scope": "owner-reference",
+      "tier": "ultimate",
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "equilibrium-of-the-stars",
+      "canonical_name": "Equilibrium of the Stars",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Ultimate Arts",
+      "resource_scope": "owner-reference",
+      "tier": "ultimate",
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-dragons-requiem",
+      "canonical_name": "Celestial Dragon's Requiem",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Ultimate Arts",
+      "resource_scope": "owner-reference",
+      "tier": "ultimate",
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "infinite-astral-blades",
+      "canonical_name": "Infinite Astral Blades",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Ultimate Arts",
+      "resource_scope": "owner-reference",
+      "tier": "ultimate",
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-starfall",
+      "canonical_name": "Sovereign Starfall",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Ultimate Arts",
+      "resource_scope": "owner-reference",
+      "tier": "ultimate",
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "primordial-law-anchor",
+      "canonical_name": "Primordial Law Anchor",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "anti-unmaking-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Anti-Unmaking",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "existential-restoration",
+      "canonical_name": "Existential Restoration",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "anti-unmaking-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Anti-Unmaking",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-nullification-ward",
+      "canonical_name": "Sovereign Nullification Ward",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "anti-unmaking-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Anti-Unmaking",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "external-resonance-analysis",
+      "canonical_name": "External Resonance Analysis",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "anti-unmaking-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Anti-Unmaking",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": "quoted-owner",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-universe",
+      "canonical_name": "Sovereign Universe",
+      "ability_type": "sustained",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Supreme Arts",
+      "resource_scope": "owner-reference",
+      "tier": "supreme",
+      "tariff_kind": "owner-channel-tariff",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "the-eternal-sovereign-universe",
+      "canonical_name": "The Eternal Sovereign Universe",
+      "ability_type": "sustained",
+      "primary_discipline_id": "celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "source_locator": "Supreme Arts",
+      "resource_scope": "owner-reference",
+      "tier": "supreme",
+      "tariff_kind": "owner-channel-tariff",
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-threefold-ambush",
+      "canonical_name": "Sovereign Threefold Ambush",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Sovereign Threefold Ambush",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "frostfire-constellation",
+      "canonical_name": "Frostfire Constellation",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Frostfire Constellation",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "the-war-of-a-thousand-runes",
+      "canonical_name": "The War of a Thousand Runes",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "War of a Thousand Runes",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-eclipse",
+      "canonical_name": "Sovereign Eclipse",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Sovereign Eclipse",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "blackscales-vanishing-abyss",
+      "canonical_name": "Blackscale's Vanishing Abyss",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Blackscale's Vanishing Abyss",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-skyblade",
+      "canonical_name": "Sovereign Skyblade",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Sovereign Skyblade",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "phantom-tempest",
+      "canonical_name": "Phantom Tempest",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Phantom Tempest",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "celestial-wind-dominion",
+      "canonical_name": "Celestial Wind Dominion",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Celestial Wind Dominion",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "chronal-skybreaker",
+      "canonical_name": "Chronal Skybreaker",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Chronal Skybreaker",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "abyssal-windblade",
+      "canonical_name": "Abyssal Windblade",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Abyssal Windblade",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "blackscales-event-horizon",
+      "canonical_name": "Blackscale's Event Horizon",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-combat-combinations.md",
+      "source_locator": "Blackscale's Event Horizon",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "chronos-eye",
+      "canonical_name": "Chronos Eye",
+      "ability_type": "reactive",
+      "primary_discipline_id": "temporal-magic",
+      "source_ref": "entities/mechanics/chronos-eye.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "fourfold-combat-network",
+      "canonical_name": "Fourfold Combat Network",
+      "ability_type": "combination",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/fourfold-combat-network.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "guardian-interposition",
+      "canonical_name": "Guardian Interposition",
+      "ability_type": "automatic-defense",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "raze",
+      "canonical_name": "Raze",
+      "ability_type": "independent-mind",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/eternal-mind.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "aegis",
+      "canonical_name": "Aegis",
+      "ability_type": "independent-mind",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/eternal-mind.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "independent-dual-mind",
+      "canonical_name": "Independent Dual-Mind",
+      "ability_type": "passive",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "dual-casting",
+      "canonical_name": "Dual-casting",
+      "ability_type": "technique",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "spirit-mana-assimilation",
+      "canonical_name": "Spirit Mana Assimilation",
+      "ability_type": "passive",
+      "primary_discipline_id": "spirit-magic",
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "mana-siphoning",
+      "canonical_name": "Mana Siphoning",
+      "ability_type": "technique",
+      "primary_discipline_id": "mana-manipulation",
+      "source_ref": "entities/mechanics/theron-abilities.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "life-steal-and-assimilation",
+      "canonical_name": "Life Steal and Assimilation",
+      "ability_type": "passive",
+      "primary_discipline_id": "mana-manipulation",
+      "source_ref": "entities/mechanics/theron-abilities.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-harvest",
+      "canonical_name": "Sovereign Harvest",
+      "ability_type": "passive",
+      "primary_discipline_id": "vital-magic",
+      "source_ref": "entities/mechanics/theron-abilities.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "empty-presence",
+      "canonical_name": "Empty Presence",
+      "ability_type": "passive",
+      "primary_discipline_id": "concealment-magic",
+      "source_ref": "entities/mechanics/venom-persona.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "eternal-mind",
+      "canonical_name": "Eternal Mind",
+      "ability_type": "passive",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/eternal-mind.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "sovereign-thought-acceleration",
+      "canonical_name": "Sovereign Thought Acceleration",
+      "ability_type": "technique",
+      "primary_discipline_id": "mental-magic",
+      "source_ref": "entities/mechanics/sovereign-thought-acceleration.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "internal-mana-armor",
+      "canonical_name": "Internal Mana Armor",
+      "ability_type": "sustained",
+      "primary_discipline_id": "guardian-magic",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "innate-physical-and-tested-magic-resistance",
+      "canonical_name": "Innate Physical and Tested Magic Resistance",
+      "ability_type": "passive",
+      "primary_discipline_id": null,
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "source_locator": "resistance",
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "shadow-extraction",
+      "canonical_name": "Shadow Extraction",
+      "ability_type": "technique",
+      "primary_discipline_id": "shadow-extraction",
+      "source_ref": "entities/mechanics/shadow-legion.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "false-dragon-transformation",
+      "canonical_name": "False Dragon Transformation",
+      "ability_type": "transformation",
+      "primary_discipline_id": "false-dragon-transformation",
+      "source_ref": "entities/mechanics/false-dragon-transformation.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "resonant-veil-i",
+      "canonical_name": "Resonant Veil I",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": "concealment-magic",
+      "source_ref": "entities/mechanics/venom-persona.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "whisperfang-i",
+      "canonical_name": "Whisperfang I",
+      "ability_type": "equipment-ability",
+      "primary_discipline_id": "enchantment",
+      "source_ref": "entities/items/whisperfang-i.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "established",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "vital-continuity",
+      "canonical_name": "Vital Continuity",
+      "ability_type": "research-prototype",
+      "primary_discipline_id": "vital-magic",
+      "source_ref": "entities/mechanics/vital-continuity.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "experimental",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "deep-mend",
+      "canonical_name": "Deep Mend",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "unresolved",
+      "visibility": "gm-reference"
+    },
+    {
+      "spell_id": "greater-healing",
+      "canonical_name": "Greater Healing",
+      "ability_type": "active-spell",
+      "primary_discipline_id": "restoration-magic",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md",
+      "source_locator": null,
+      "resource_scope": "owner-reference",
+      "tier": null,
+      "tariff_kind": null,
+      "adoption_status": "unresolved",
+      "visibility": "gm-reference"
+    }
+  ],
+  "technique_links": [
+    {
+      "technique_id": "sylvara-emberveil--cinder-trace",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "sylvara-emberveil--heat-sink-seal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--frostbrand-spear",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--steelhide-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--cold-star-prison",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--silver-bastion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--winter-s-last-sanctuary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeltharion--sovereign-frost-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "aurelith--moonbeam-lance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aurelith--silver-reprieve",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aurelith--lunar-binding",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aurelith--silverwake-restoration",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aurelith--moonlit-sanctuary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aurelith--silver-mirror-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "tharosyn--driving-palm",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "tharosyn--counterstep-array",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "tharosyn--momentum-breaker",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "tharosyn--hundred-forms",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "tharosyn--perfect-counterflow",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "tharosyn--sovereign-battle-instinct",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "rhavoryx--pebble-lance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "rhavoryx--cliff-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "rhavoryx--stonebreak-wave",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "rhavoryx--harbor-bastion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "rhavoryx--mountain-rescue",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "rhavoryx--mountainheart-fortress",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "sylmerath--root-thread",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "sylmerath--herbal-renewal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "sylmerath--vine-citadel",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "sylmerath--forest-communion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "sylmerath--living-refuge",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "sylmerath--ancient-forest-communion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "veyrathion--shield-shard",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "veyrathion--guardian-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "veyrathion--winter-rampart",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "veyrathion--guardian-intercession",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "veyrathion--citadel-of-winter",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "veyrathion--guardian-winter-sanctuary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "iskalyth--mirror-shard",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "iskalyth--split-current",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "iskalyth--mirror-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "iskalyth--winterglass-reversal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "iskalyth--thousand-mirror-paths",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "iskalyth--winterglass-reflection",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "ignivar--cinder-dart",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ignivar--heat-mantle",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ignivar--furnace-wave",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ignivar--flame-crucible",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ignivar--solar-furnace",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ignivar--primordial-inferno",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "somnerys--drowsing-thread",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "somnerys--dream-screen",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "somnerys--lucid-labyrinth",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "somnerys--shared-dream",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "somnerys--waking-dream-court",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "somnerys--sovereign-dreamscape",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "eryndra--mend-thread",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "eryndra--restorative-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "eryndra--deep-renewal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "eryndra--sanctuary-current",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "eryndra--merciful-reconstitution",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "eryndra--sanctuary-renewal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "nerathys--current-dart",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nerathys--pressure-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nerathys--tidal-grasp",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nerathys--deepwater-vortex",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nerathys--ocean-refuge",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nerathys--abyssal-ocean-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "caerunth--ward-spark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "caerunth--shelter-dome",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "caerunth--windbreak-wall",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "caerunth--aegis-corridor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "caerunth--refuge-of-many",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "caerunth--sovereign-bastion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "thundrakar--spark-lance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "thundrakar--static-step",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "thundrakar--thunder-lattice",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "thundrakar--storm-circuit",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "thundrakar--heaven-s-descent",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "thundrakar--heaven-thunder-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "terragorn--stone-shard",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "terragorn--rooted-stance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "terragorn--faultline-guard",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "terragorn--continental-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "terragorn--living-mountain",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "terragorn--continental-foundation",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "vaeloria--star-glint",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeloria--skyward-lift",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeloria--radiant-gale",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeloria--celestial-orbit",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeloria--starfall-canopy",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaeloria--celestial-crown",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "nocthyr--shadow-thread",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nocthyr--silent-passage",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nocthyr--umbral-bind",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nocthyr--nightfall-domain",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nocthyr--unseen-pursuit",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nocthyr--sovereign-umbral-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "aevythera--interval-mark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aevythera--preservation-seal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aevythera--local-tempo-shift",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aevythera--chronal-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aevythera--still-hour-refuge",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aevythera--eternal-hour",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "vaelastrion--star-needle",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelastrion--spatial-marker",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelastrion--orbit-field",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelastrion--firmament-passage",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelastrion--astral-corridor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelastrion--infinite-firmament",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "elarathys--life-spark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elarathys--vital-shield",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elarathys--growth-weave",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elarathys--living-canopy",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elarathys--renewal-grove",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elarathys--eternal-spring",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "nihilvar--void-pin",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nihilvar--isolation-shell",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nihilvar--null-current",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nihilvar--boundary-severance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nihilvar--silent-expanse",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "nihilvar--absolute-boundary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "arcanthys--rune-dart",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "arcanthys--counterseal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "arcanthys--spell-matrix",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "arcanthys--arcane-lattice",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "arcanthys--grand-formula",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "arcanthys--primordial-arcanum",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "elyndraveth--echo-thread",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elyndraveth--soul-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elyndraveth--identity-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elyndraveth--spirit-chorus",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elyndraveth--memory-sanctuary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "elyndraveth--eternal-echo",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "existing-authority",
+      "functional_certification": "see-existing-owner"
+    },
+    {
+      "technique_id": "ilyssara--seed-spark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--garden-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--root-renewal",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--everlasting-grove",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--seedkeeper-refuge",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--garden-of-continuity",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--oath-mark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--balance-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--covenant-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--harmony-field",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--witness-sanctuary",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--third-covenant-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--iron-breath",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--endurance-stance",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--mountain-fist",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--unbroken-march",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--trial-of-fortitude",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--endless-bastion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--foundation-mark",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--stoneheart-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--root-stabilization",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--worldroot-bastion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--unbroken-foundations",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--primordial-guardian-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--first-mirror",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--split-stream",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--reflection-anchor",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--thousandfold-mirror",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--equilibrium-current",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--primordial-reflection-dominion",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--quartz-dart",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--facet-ward",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--crystal-lattice",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--glasslands-prism",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--resonant-cathedral",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--crystal-horizon",
+      "source_ref": "state/characters/phase-iv-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--seed-spark",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--garden-ward",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--root-renewal",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--everlasting-grove",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--seedkeeper-refuge",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "ilyssara--garden-of-continuity",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "approved-design",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--oath-mark",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--balance-ward",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--covenant-anchor",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--harmony-field",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--witness-sanctuary",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aethren--third-covenant-dominion",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--iron-breath",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--endurance-stance",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--mountain-fist",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--unbroken-march",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--trial-of-fortitude",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vharos--endless-bastion",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--foundation-mark",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--stoneheart-ward",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--root-stabilization",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--worldroot-bastion",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--unbroken-foundations",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "vaelkorath--primordial-guardian-dominion",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--first-mirror",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--split-stream",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--reflection-anchor",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--thousandfold-mirror",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--equilibrium-current",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "aelithyra--primordial-reflection-dominion",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--quartz-dart",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--facet-ward",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--crystal-lattice",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--glasslands-prism",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--resonant-cathedral",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    },
+    {
+      "technique_id": "seyrath--crystal-horizon",
+      "source_ref": "state/characters/phase-v-techniques.json",
+      "definition_status": "deferred-definition",
+      "functional_certification": "uncertified"
+    }
+  ],
+  "acquisition_routes": [
+    {
+      "scope": "learned-31-aeromancy-spells",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "as_of": "Year 859 Day 74",
+      "stage": "learned"
+    },
+    {
+      "scope": "earlier staff training",
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "as_of": "Year 857 Day 173",
+      "stage": "mixed-owner-evidence"
+    },
+    {
+      "scope": "Duskiel research collection",
+      "source_ref": "entities/items/duskiel-research-collection.md",
+      "as_of": null,
+      "stage": "physical-acquisition-and-study"
+    },
+    {
+      "scope": "theory and certified spatial trials",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "as_of": null,
+      "stage": "mixed-owner-evidence"
+    }
+  ],
+  "components": {
+    "sovereign-threefold-ambush": [
+      "spatial-step",
+      "umbral-bolt"
+    ]
+  }
+}

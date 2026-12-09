@@ -90,4 +90,6 @@ class MagicTaxonomyTests(unittest.TestCase):
         vital = build_magic_context(ROOT, "venom", observer="gm", discipline="vital-magic")["discipline_references"][0]
         self.assertEqual((vital["current_status"], vital["spell_refs"]), ("experimental", []))
         intake = read_json(ROOT / "state/magic/proposal-intake.json")
-        self.assertEqual((intake["claimed_candidate_count"], intake["recovered_individual_candidates"]), (247, []))
+        self.assertEqual(intake["claimed_candidate_count"], 247)
+        self.assertEqual(intake["source_status"], "names-and-titles-only")
+        self.assertEqual(len(intake["recovered_individual_candidates"]), 247)

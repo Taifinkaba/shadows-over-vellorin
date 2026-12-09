@@ -380,3 +380,9 @@ owners, ledgers and the ended campaign checkpoint remain unchanged.
 Added the 57-entry magical taxonomy, authority routing, restricted context
 and 8B intake record. Campaign checkpoint, capabilities and resources retain
 their existing owners and values.
+
+## Living World Expansion 08B
+
+Added source-linked spell, ability and technique references. Indexed the 247
+names and 57 sourcebook titles available in the handoff. Preserved original
+authority, independent tariffs and the ended campaign checkpoint.
