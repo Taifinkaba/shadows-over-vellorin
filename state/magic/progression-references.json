@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "tracks": [
+    {
+      "track_id": "mental-magic",
+      "owner_id": "theron-ashvale",
+      "label": "Mental Magic",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "advanced-runecrafting",
+      "owner_id": "theron-ashvale",
+      "label": "Advanced Runecrafting",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "independent-dual-mind",
+      "owner_id": "theron-ashvale",
+      "label": "Independent Dual-Mind",
+      "denominator": 3,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "specialized-mastery"
+    },
+    {
+      "track_id": "spirit-mana-assimilation",
+      "owner_id": "theron-ashvale",
+      "label": "Spirit Mana Assimilation",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "mana-efficiency",
+      "owner_id": "theron-ashvale",
+      "label": "Mana Efficiency",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "guardian-interposition",
+      "owner_id": "theron-ashvale",
+      "label": "Guardian Interposition",
+      "denominator": 3,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "specialized-mastery"
+    },
+    {
+      "track_id": "dual-casting",
+      "owner_id": "theron-ashvale",
+      "label": "Dual-casting",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "sacred-healing-theory",
+      "owner_id": "theron-ashvale",
+      "label": "Sacred Healing Theory",
+      "denominator": 3,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "specialized-mastery"
+    },
+    {
+      "track_id": "mana-siphoning",
+      "owner_id": "theron-ashvale",
+      "label": "Mana Siphoning",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "maternal-healing-mastery",
+      "owner_id": "theron-ashvale",
+      "label": "Maternal Healing Mastery",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "basic-aeromancy",
+      "owner_id": "theron-ashvale",
+      "label": "Basic Aeromancy",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "intermediate-aeromancy",
+      "owner_id": "theron-ashvale",
+      "label": "Intermediate Aeromancy",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "advanced-aeromancy",
+      "owner_id": "theron-ashvale",
+      "label": "Advanced Aeromancy",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "aerial-combat",
+      "owner_id": "theron-ashvale",
+      "label": "Aerial Combat",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "cross-discipline-air-integration",
+      "owner_id": "theron-ashvale",
+      "label": "Cross-Discipline Air Integration",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "magical-flight",
+      "owner_id": "theron-ashvale",
+      "label": "Magical Flight",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/theron-spells.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "sovereign-thought-acceleration",
+      "owner_id": "theron-ashvale",
+      "label": "Sovereign Thought Acceleration",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/sovereign-thought-acceleration.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "celestial-runecrafting",
+      "owner_id": "theron-ashvale",
+      "label": "Celestial Runecrafting",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "primordial-harmonic-magic",
+      "owner_id": "theron-ashvale",
+      "label": "Primordial Harmonic Magic",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "distributed-consciousness",
+      "owner_id": "theron-ashvale",
+      "label": "Distributed Consciousness",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "dimension": "discipline-or-skill-reference"
+    },
+    {
+      "track_id": "gravitational-engineering",
+      "owner_id": "theron-ashvale",
+      "label": "Gravitational Engineering",
+      "denominator": 5,
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "dimension": "discipline-or-skill-reference"
+    }
+  ],
+  "certifications": [
+    {
+      "subject": "sovereign-thought-acceleration",
+      "scope": "6\u00d7 subjective cognition, 40 personal MP per activation, ten-minute recovery. Apply existing duration constraints.",
+      "source_ref": "entities/mechanics/sovereign-thought-acceleration.md"
+    },
+    {
+      "subject": "chronos-eye",
+      "scope": "Independent owner rules and triggers; do not apply Thought Acceleration's MP or recovery.",
+      "source_ref": "entities/mechanics/chronos-eye.md"
+    },
+    {
+      "subject": "fourfold-combat-network",
+      "scope": "Preserve established coordination, individual channels and triggering conditions.",
+      "source_ref": "entities/mechanics/fourfold-combat-network.md"
+    },
+    {
+      "subject": "whisperfang-i",
+      "scope": "Equipment manifestation under existing finite activation, output and integrity limits.",
+      "source_ref": "entities/items/whisperfang-i.md"
+    },
+    {
+      "subject": "spatial-research",
+      "scope": "Source-specific tested configurations and separate unverified applications.",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    },
+    {
+      "subject": "vital-continuity",
+      "scope": "Experimental; no resurrection, automatic age reversal or immortality.",
+      "source_ref": "entities/mechanics/vital-continuity.md"
+    }
+  ],
+  "integrations": [
+    "state/checkpoint.json",
+    "state/theron-capabilities.json",
+    "state/magic/spell-registry.json",
+    "state/magic/proposal-intake.json",
+    "state/characters/phase-iv-techniques.json",
+    "state/characters/phase-v-techniques.json",
+    "entities/mechanics/sovereign-combat-combinations.md",
+    "entities/mechanics/eternal-mind.md",
+    "entities/mechanics/way-of-the-dragon.md",
+    "entities/mechanics/false-dragon-transformation.md",
+    "entities/characters/caelrix.md",
+    "docs/combat-system.md",
+    "docs/economy-system.md",
+    "docs/inventory-system.md",
+    "docs/npc-agency.md",
+    "docs/shared-event-ledger.md"
+  ],
+  "lifecycle": [
+    "undiscovered",
+    "discovered",
+    "recognized",
+    "theory-available",
+    "studying",
+    "theory-understood",
+    "practical-training",
+    "controlled-trial",
+    "partially-functional",
+    "learned",
+    "certified",
+    "proficient",
+    "mastered",
+    "restricted",
+    "temporarily-unavailable"
+  ],
+  "certification_states": [
+    "theoretical",
+    "approved-design",
+    "prototype",
+    "controlled-success",
+    "repeatable",
+    "restricted-functional",
+    "full-within-scope",
+    "suspended",
+    "superseded",
+    "failed",
+    "unresolved"
+  ],
+  "authority_types": [
+    "personal-trial",
+    "mentor",
+    "institution",
+    "research",
+    "engineering",
+    "species",
+    "professional",
+    "government",
+    "guild"
+  ],
+  "pending_rewards": [
+    13,
+    16
+  ]
+}

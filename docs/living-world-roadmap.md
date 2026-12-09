@@ -12,8 +12,8 @@ Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritati
 | 06 | II · VLEcS, [Living Economy System](economy-system.md) | Merged in #80 | 01, 04 | Integer CP, transfers, account separation and cash-flow checks | Regional accounting granularity |
 | 07 | II · VLILS, [Living Inventory and Logistics System](inventory-system.md) | Merged in #81 | 01, 06 | Custody, duplicate transfers and capacity | Treatment of unknown quantities and bulk stock |
 | 08A | II · VLMS, [Magical Taxonomy and Authority](magic-system.md) | Merged in #82 | 01, 05, 07 | Sources, discipline boundaries and protected context | Approve scoped classifications |
-| 08B | II · VLMS, [Spell and Ability Registry](spell-registry.md) | Implemented on review branch | 08A | Sourced spells, overlap, costs and proven scope | Recover original per-candidate mechanics |
-| 08C | II · VLMS, Progression, Mastery and Certification | Planned | 08B | Separate progression, mastery and practical approval | Define advancement evidence |
+| 08B | II · VLMS, [Spell and Ability Registry](spell-registry.md) | Merged in #83 | 08A | Sourced spells, overlap, costs and proven scope | Recover original per-candidate mechanics |
+| 08C | II · VLMS, [Progression, Mastery and Certification](magic-progression.md) | Implemented on review branch | 08B | Separate progression, mastery and practical approval | Define advancement evidence |
 | 08D | II · VLMS, Education and Spellbooks | Planned | 08C | Educational access, texts, tutoring and institutions | Review forms and qualifications |
 | 08E | II · VLMS, Research, Enchantments and Engineering | Planned | 08C–08D | Prototypes, creation and independent equipment pools | Scope certification and costs |
 | 08F | II · VLMS, Advanced Magic, Dragon Magic and Integration | Planned | 08A–08E | Draconic progression, spiritual effects and system integration | Review advanced evidence and limits |

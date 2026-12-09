@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/magic-progression.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "2f36fcd3d3a80a7d4b339f941b1350b01dad8c76a3f343b6be821fbd539909a0",
+      "after_sha256": "176101d5eae7fc8b0da8322d4b6ef4c06d44678ed92397f065ba0d3977480af9"
+    },
+    "README.md": {
+      "before_sha256": "a581021682f3db547b3e47a6192e15fa55d16080690fd9c746d93a202d8927a5",
+      "after_sha256": "ede393b9dbec4c77219354cf32bd3d9ab233a99b1d28090be6a4aa6447b47086"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "e3401b491915814ec74d95557a8313f4d5782449b724fe9698d857644082165a",
+      "after_sha256": "1a3d3434ca3468e19bfc0831bca2cfc4b3d148ba2542bd70ba62fe0834dfa95c"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "6fa55bf5e64a137c62803de58510dc347cd380e3c1f98e69d66f658e392cf047",
+      "after_sha256": "77d29387f9e98a05c04930d373caf172f2929b99e66d490438e7616f443efbd4"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "c8d02b787e7823e1784da3aec9171d65a3ba062770d4daaaf894925e65e16d06",
+      "after_sha256": "715e03624de0b08cb610338dffed665a693bdd714a785efa62c2c9212cb1b506"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "fce01310c28c2e5d1e4a6816e71ebdf9dd1b6f8acf85142f15624129606a0c57",
+      "after_sha256": "8e9c6bfe200759e32fceb9f16a36183f6739653603e4f413d1439b784de22dc1"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "7e50a895e7298e762908b62aceee6b93834e72f47570d957274347ec84590ba3",
+      "after_sha256": "e1c10420216f47554243d9d3be92ddf35ecda92cc617606b4f7300861aa79176"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "6f8ec12c8535f73ec8def3667f8ccb5803aa4a1dd4478528b8961da9f2fb7609",
+      "after_sha256": "2e212cf834a8a7f3d4090b07477dcf586fdd8778bcf3902a3768b8c8de559e98"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "8d5b4ad52f41f02c7d9dba2807f372384d999a0d6319531c0b137d32ce6bd7dc",
+      "after_sha256": "bf2db3b58aae7f2255de891236e4683561c336b3815a711bf3e78219ea9cb033"
+    }
+  }
+}

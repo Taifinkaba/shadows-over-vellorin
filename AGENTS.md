@@ -61,3 +61,8 @@ Use the [spell and ability registry](docs/spell-registry.md) to distinguish
 source definitions, proposal evidence, individual capability and actual
 scene availability. Preserve quoted tariffs, original owner scopes and
 the permanent mortality rules when auditing prospective abilities.
+
+Use the [magical progression rules](docs/magic-progression.md) to verify
+actual training, access, elapsed time and demonstrated scope. Keep theory,
+physical practice, mastery, certification and character progression separate.
+Reconcile each evidenced advancement once through its owner and shared event.

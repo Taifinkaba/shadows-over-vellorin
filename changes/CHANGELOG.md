@@ -386,3 +386,8 @@ their existing owners and values.
 Added source-linked spell, ability and technique references. Indexed the 247
 names and 57 sourcebook titles available in the handoff. Preserved original
 authority, independent tariffs and the ended campaign checkpoint.
+
+## Living World Expansion 08C
+
+Added progression and certification references, evidence-gated advancement
+receipts, reviewer context and synthetic training comparisons.

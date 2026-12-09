@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "unit": "minutes",
+  "examples": [
+    {"profile":"ordinary beginner","external":10,"physical":5,"subjective":10,"focus":"foundational control"},
+    {"profile":"independent learner","external":30,"physical":10,"subjective":30,"focus":"theory and corrective practice"},
+    {"profile":"academy student","external":30,"physical":20,"subjective":30,"focus":"supervised exercise"},
+    {"profile":"apprentice","external":45,"physical":30,"subjective":45,"focus":"tool-assisted practice"},
+    {"profile":"experienced practitioner","external":20,"physical":15,"subjective":20,"focus":"refinement"},
+    {"profile":"specialist mage","external":20,"physical":10,"subjective":20,"focus":"specific assessment"},
+    {"profile":"multidiscipline practitioner","external":20,"physical":10,"subjective":20,"focus":"component coordination"},
+    {"profile":"research mage","external":30,"physical":0,"subjective":30,"focus":"analysis only"},
+    {"profile":"Dragon Slayer","external":20,"physical":15,"subjective":20,"focus":"affinity and controlled practice"},
+    {"profile":"verified accelerated simulation","external":5,"physical":0,"subjective":30,"focus":"thought-only comparison if the source permits those conditions"}
+  ]
+}
