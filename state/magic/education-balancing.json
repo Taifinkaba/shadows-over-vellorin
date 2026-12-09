@@ -1,0 +1,16 @@
+{
+  "schema_version":1,
+  "active_campaign_rules":false,
+  "currency":"cp",
+  "examples":[
+    {"pathway":"ordinary civilian","direct":100,"materials":50,"travel":20,"support":0,"learner_net":170},
+    {"pathway":"low-income beginner","direct":100,"materials":70,"travel":30,"support":120,"learner_net":80},
+    {"pathway":"independent learner","direct":0,"materials":130,"travel":25,"support":0,"learner_net":155},
+    {"pathway":"apprentice","direct":15,"materials":85,"travel":0,"support":70,"learner_net":30},
+    {"pathway":"Guild trainee","direct":120,"materials":110,"travel":25,"support":60,"learner_net":195},
+    {"pathway":"academy student","direct":500,"materials":140,"travel":60,"support":200,"learner_net":500},
+    {"pathway":"professional specialist","direct":600,"materials":230,"travel":90,"support":120,"learner_net":800},
+    {"pathway":"research student","direct":250,"materials":600,"travel":70,"support":550,"learner_net":370},
+    {"pathway":"Dragon Slayer student","direct":0,"materials":300,"travel":180,"support":150,"learner_net":330}
+  ]
+}

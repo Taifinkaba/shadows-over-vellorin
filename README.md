@@ -112,3 +112,6 @@ magical definitions, proposal sources and actor-specific availability.
 
 [Magical progression and certification](docs/magic-progression.md) covers
 evidence, specialized mastery tracks and review of future advances.
+
+[Magical education and spellbooks](docs/magic-education.md) covers scoped
+instruction, reading access, qualifications and educational records.

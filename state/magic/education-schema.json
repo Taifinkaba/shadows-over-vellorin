@@ -1,0 +1,1380 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "institutions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "institution_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "institution_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authority_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "current_admission": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "current_tuition_cp": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "institution_id",
+          "name",
+          "institution_type",
+          "authority_id",
+          "source_ref",
+          "source_quote",
+          "record_status",
+          "current_admission",
+          "current_tuition_cp"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "books": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "book_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authority_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "collection": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "available_copy": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "language": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "certified_teaching_scope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "current_price_cp": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        },
+        "required": [
+          "book_id",
+          "title",
+          "authority_id",
+          "source_ref",
+          "source_quote",
+          "collection",
+          "record_status",
+          "available_copy",
+          "author",
+          "language",
+          "certified_teaching_scope",
+          "current_price_cp"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "integration_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "pathways": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "enrollment_states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "role_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "subject_id",
+          "institution_id",
+          "role",
+          "verification",
+          "source_ref"
+        ],
+        "properties": {
+          "subject_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "institution_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "institutions",
+    "books",
+    "integration_refs",
+    "pathways",
+    "enrollment_states",
+    "assessments",
+    "requirements",
+    "role_evidence"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "institution": {
+      "type": "object",
+      "properties": {
+        "institution_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institution_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operating_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "founding_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "governing_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regional_jurisdiction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "enrollment_capacity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "owner_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "leadership_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "instructor_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "staff_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "student_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "available_disciplines": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "educational_forms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "curriculum_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "admission_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "facilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "library_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "tuition_structure": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "scholarship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "financial_account_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "accreditation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "qualification_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "institutional_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "institution_id",
+        "canonical_name",
+        "institution_type",
+        "operating_status",
+        "founding_date",
+        "location_id",
+        "governing_authority",
+        "regional_jurisdiction",
+        "enrollment_capacity",
+        "owner_ids",
+        "leadership_refs",
+        "instructor_refs",
+        "staff_refs",
+        "student_refs",
+        "available_disciplines",
+        "educational_forms",
+        "curriculum_refs",
+        "admission_requirements",
+        "facilities",
+        "library_refs",
+        "tuition_structure",
+        "scholarship_refs",
+        "financial_account_refs",
+        "accreditation_refs",
+        "qualification_refs",
+        "institutional_restrictions",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "curriculum": {
+      "type": "object",
+      "properties": {
+        "curriculum_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institution_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "program_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "educational_form": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discipline_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "theoretical_topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "practical_topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "spell_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "instructor_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "required_materials": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "curriculum_id",
+        "institution_id",
+        "program_name",
+        "educational_form",
+        "duration_status",
+        "discipline_refs",
+        "theoretical_topics",
+        "practical_topics",
+        "spell_refs",
+        "prerequisite_refs",
+        "instructor_refs",
+        "required_materials",
+        "assessment_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "student": {
+      "type": "object",
+      "properties": {
+        "student_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institution_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "enrollment_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "program_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "enrollment_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "educational_form": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "studied_disciplines": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "completed_courses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "practical_training_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "payment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "scholarship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "student_id",
+        "character_id",
+        "institution_id",
+        "enrollment_status",
+        "program_ref",
+        "enrollment_date",
+        "educational_form",
+        "studied_disciplines",
+        "completed_courses",
+        "practical_training_refs",
+        "assessment_refs",
+        "payment_refs",
+        "scholarship_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "instructor": {
+      "type": "object",
+      "properties": {
+        "instructor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified_mastery": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "teaching_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "availability": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instructional_experience": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "institution_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "disciplines_taught": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "practical_certification_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "academic_qualification_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "professional_qualification_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "instructor_id",
+        "character_id",
+        "verified_mastery",
+        "teaching_scope",
+        "availability",
+        "instructional_experience",
+        "institution_refs",
+        "disciplines_taught",
+        "practical_certification_refs",
+        "academic_qualification_refs",
+        "professional_qualification_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "apprenticeship": {
+      "type": "object",
+      "properties": {
+        "agreement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mentor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "apprentice_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "practice_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "competency_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "access_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "obligations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "compensation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "agreement_id",
+        "mentor_id",
+        "apprentice_id",
+        "status",
+        "practice_location",
+        "duration_status",
+        "competency_refs",
+        "access_refs",
+        "obligations",
+        "compensation_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "license": {
+      "type": "object",
+      "properties": {
+        "license_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "holder_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuing_authority": {
+          "type": "string",
+          "minLength": 1
+        },
+        "jurisdiction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licensed_activity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issue_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expiration_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discipline_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_qualifications": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "functional_certification_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "renewal_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "license_id",
+        "holder_id",
+        "issuing_authority",
+        "jurisdiction",
+        "licensed_activity",
+        "status",
+        "issue_date",
+        "expiration_date",
+        "discipline_refs",
+        "prerequisite_qualifications",
+        "functional_certification_refs",
+        "renewal_requirements",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "qualification": {
+      "type": "object",
+      "properties": {
+        "qualification_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "qualification_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issue_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "program_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recognition_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "qualification_id",
+        "subject_id",
+        "issuer",
+        "qualification_type",
+        "status",
+        "issue_date",
+        "program_ref",
+        "recognition_refs",
+        "assessment_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "scholarship": {
+      "type": "object",
+      "properties": {
+        "scholarship_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "award_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "payment_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sponsoring_actor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sponsoring_institution": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "beneficiary_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "educational_program_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum_supported_amount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "awarded_amount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "eligible_expenses": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "eligibility_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "scholarship_id",
+        "award_type",
+        "payment_status",
+        "sponsoring_actor",
+        "sponsoring_institution",
+        "beneficiary_id",
+        "educational_program_ref",
+        "maximum_supported_amount",
+        "awarded_amount",
+        "eligible_expenses",
+        "eligibility_conditions",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "book-definition": {
+      "type": "object",
+      "properties": {
+        "book_definition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "book_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publisher": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "original_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instructional_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "authenticity_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alternate_titles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "available_translations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "discipline_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "spell_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "legal_scope_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "book_definition_id",
+        "canonical_title",
+        "book_type",
+        "author",
+        "publisher",
+        "edition",
+        "publication_period",
+        "original_language",
+        "instructional_scope",
+        "authenticity_status",
+        "alternate_titles",
+        "available_translations",
+        "discipline_refs",
+        "spell_refs",
+        "legal_scope_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "book-instance": {
+      "type": "object",
+      "properties": {
+        "book_instance_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "book_definition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custodian_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "physical_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "container_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "acquisition_event_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "current_condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "acquisition_price": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "loan_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "access_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "authenticity_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "book_instance_id",
+        "book_definition_id",
+        "owner_id",
+        "custodian_id",
+        "physical_location",
+        "container_id",
+        "acquisition_event_ref",
+        "current_condition",
+        "acquisition_price",
+        "loan_refs",
+        "access_refs",
+        "authenticity_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

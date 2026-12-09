@@ -391,3 +391,8 @@ authority, independent tariffs and the ended campaign checkpoint.
 
 Added progression and certification references, evidence-gated advancement
 receipts, reviewer context and synthetic training comparisons.
+
+## Living World Expansion 08D
+
+Added educational owner references, spellbook routes, future education
+receipts, scoped context and synthetic educational cost comparisons.

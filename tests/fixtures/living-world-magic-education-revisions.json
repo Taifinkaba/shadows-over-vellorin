@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/magic-education.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "176101d5eae7fc8b0da8322d4b6ef4c06d44678ed92397f065ba0d3977480af9",
+      "after_sha256": "a260819ef97d9c28a665dbfd4e2c1da0110d2d0dbbd40f0ca6b1ba1dccde200f"
+    },
+    "README.md": {
+      "before_sha256": "ede393b9dbec4c77219354cf32bd3d9ab233a99b1d28090be6a4aa6447b47086",
+      "after_sha256": "e6e7e75069b00081cc0b5465bfa58400f215b5751ac6ea72b693eca3bb133cd2"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "1a3d3434ca3468e19bfc0831bca2cfc4b3d148ba2542bd70ba62fe0834dfa95c",
+      "after_sha256": "4976b28592e861d5d0278880cd85f8986c5b4353aca9a78d9eb69fc63c0f9ce8"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "77d29387f9e98a05c04930d373caf172f2929b99e66d490438e7616f443efbd4",
+      "after_sha256": "7ea596883de7bf944f7c1758c5f9f52b08920d08ecaf37da881a71da8e406f53"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "715e03624de0b08cb610338dffed665a693bdd714a785efa62c2c9212cb1b506",
+      "after_sha256": "103bcbd0198064568b67cd6a5eda23f97663b57a4af3d4de867c3a67a513c87f"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "8e9c6bfe200759e32fceb9f16a36183f6739653603e4f413d1439b784de22dc1",
+      "after_sha256": "76f6facba87dae5dd30c9908229773f8d90eff51fa38f0be5afac40138840e69"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "e1c10420216f47554243d9d3be92ddf35ecda92cc617606b4f7300861aa79176",
+      "after_sha256": "fda9898f19dce1f7e11d0b5fc4950a881be96baac138ae1e9e4d4ceb3165da3b"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "2e212cf834a8a7f3d4090b07477dcf586fdd8778bcf3902a3768b8c8de559e98",
+      "after_sha256": "58a291baa36b7efd46a35679407523ceef683b1f1df6e3e14241c21b45682f4c"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "bf2db3b58aae7f2255de891236e4683561c336b3815a711bf3e78219ea9cb033",
+      "after_sha256": "025b5c52bdbea8416d2d88332ca21cc1bd4112ca661193f54c6d6ba235a129d5"
+    }
+  }
+}
