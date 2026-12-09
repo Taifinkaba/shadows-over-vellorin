@@ -1,6 +1,7 @@
 """Sourced handling reviews and atomic links to canonical owner files."""
 from dataclasses import dataclass
 from hashlib import sha256
+import json
 
 if __package__:
     from .agency import tick
@@ -81,6 +82,10 @@ def reconcile_inventory(root, inventory, receipt, candidate, *, previous, old_fi
     if receipt.financial_ids:
         require(all(any(c["domain"] == "finance" and c["owner_path"] == ref["path"] for c in changes)
                     for ref in event["financial_transaction_refs"]), "missing matching finance owner changes")
+    for ref in event["financial_transaction_refs"]:
+        previous_finance = json.loads(old_file(ref["path"]))
+        require(all(row.get("id") != ref["id"] for group in previous_finance.values() if isinstance(group, list)
+                    for row in group if isinstance(row, dict)), "payment previously applied")
     refs = event["inventory_transaction_refs"]
     require([ref["id"] for ref in refs].count(receipt.inventory_id) == 1, "inventory owner receipt missing")
     for ref in refs:

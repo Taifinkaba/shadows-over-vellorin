@@ -65,6 +65,7 @@ class Receipt:
     timestamp: tuple
     evidence: tuple
     financial_ids: tuple
+    recovery_claims: tuple
     changes: tuple
     before: tuple
     after: tuple
@@ -116,8 +117,9 @@ def contents_load(items, containers, container_id):
         for item in items.values():
             if item.container != parent:
                 continue
-            mass = item.quantity * item.weight_each if item.quantity is not None and item.weight_each is not None else None
-            space = item.quantity * item.volume_each if item.quantity is not None and item.volume_each is not None else None
+            quantity = item.quantity if item.quantity_precision == "exact" else None
+            mass = quantity * item.weight_each if quantity is not None and item.weight_each is not None else None
+            space = quantity * item.volume_each if quantity is not None and item.volume_each is not None else None
             if item.item_id in specs:
                 nested, _ = measure(item.item_id, (*chain, parent))
                 if specs[item.item_id].contents_count_toward_parent is True:
@@ -146,6 +148,7 @@ def stage(inventory, *, inventory_id, event_id, sequence, at, changes, evidence,
     container_specs = {row.container_id: row for row in inventory.containers}
     require(len(container_specs) == len(inventory.containers), "duplicate container")
     arrivals = set()
+    recovery_claims = []
     for change in changes:
         item_id, kind, new = change.item_id, change.kind, change.result
         old = before.get(item_id)
@@ -161,7 +164,11 @@ def stage(inventory, *, inventory_id, event_id, sequence, at, changes, evidence,
         if kind in WORK:
             require(context.get("verified_work"), "requires verified inputs, tools, work and elapsed time")
         if kind in {"recover", "recover-custody"}:
-            require(item_id in context.get("verified_recovery", ()), "recovery requires resolved provenance")
+            claim = context.get("verified_recovery", {}).get(item_id)
+            require(isinstance(claim, str) and claim, "recovery requires a resolved provenance claim")
+            require(claim not in recovery_claims and all(claim not in r.recovery_claims for r in inventory.receipts),
+                    "recovery claim already recorded")
+            recovery_claims.append(claim)
         if kind in CONDITION:
             require(item_id in context.get("verified_condition", ()), "condition change requires actual evidence")
         if new is not None and new.location is not None and (old is None or new.location != old.location):
@@ -253,7 +260,8 @@ def stage(inventory, *, inventory_id, event_id, sequence, at, changes, evidence,
             if container_id in ancestor_arrivals and (use is None or limit is None):
                 require(container_id in context.get("verified_fit", ()), "unresolved fit needs scene evidence")
     return Receipt(inventory_id, event_id, sequence, (at["year"], at["day"], at["time"]),
-                   tuple(evidence), tuple(financial_ids), changes, inventory.items, tuple(after.values()))
+                   tuple(evidence), tuple(financial_ids), tuple(recovery_claims), changes,
+                   inventory.items, tuple(after.values()))
 
 
 def apply(inventory, receipt):

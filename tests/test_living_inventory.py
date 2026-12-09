@@ -100,7 +100,15 @@ class InventoryTests(unittest.TestCase):
         changes = (Change("process-input", "wood", replace(self.item, quantity=4)), Change("produce", "fodder", output))
         with self.assertRaises(ValidationError):
             self.staged(*changes)
-        self.assertEqual(len(self.staged(*changes, context=self.context | {"verified_work": True, "verified_acquisitions": {"fodder"}}).after), 3)
+        work = self.context | {"verified_work": True, "verified_acquisitions": {"fodder"}}
+        self.assertEqual(len(self.staged(*changes, context=work).after), 3)
+        recovered = self.staged(Change("recover", "fodder", output),
+                               context=work | {"verified_recovery": {"fodder": "verified-site-lot"}})
+        self.inventory = apply(self.inventory, recovered)
+        with self.assertRaisesRegex(ValidationError, "recovery claim already recorded"):
+            self.staged(Change("recover", "stack", replace(output, item_id="stack")),
+                        event_id="other-event", inventory_id="other-receipt", sequence=2,
+                        context=work | {"verified_recovery": {"stack": "verified-site-lot"}})
 
     def test_damage_and_equipping_are_separate(self):
         damage = Change("damage", "instrument", replace(self.unique, integrity=96))
