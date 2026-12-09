@@ -848,6 +848,11 @@ def validate(root):
     else:
         from inventory_context import validate_inventory
     validate_inventory(root)
+    if __package__:
+        from .magic_registry import validate_magic
+    else:
+        from magic_registry import validate_magic
+    validate_magic(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

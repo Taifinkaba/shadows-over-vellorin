@@ -48,3 +48,11 @@ ownership, custody, quantity, actual access and condition before narration.
 Record completed changes once at END SESSION alongside affected owners.
 Preserve magical storage, private loadouts, independent possessions and
 unknown measurements. Apply only sourced rates, restrictions and outcomes.
+
+### Living magic
+
+Use the [living magic system](docs/magic-system.md) to find original owners.
+Verify spell knowledge, mastery, certification, scene access and costs
+independently before narrating effects. Preserve each mana pool and persona
+restriction. Apply eligible base discounts once and retain quoted effective
+prices. Research, study, taxonomy and proposals grant no practical ability.

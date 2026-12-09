@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "disciplines"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "disciplines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "discipline_id",
+          "canonical_name",
+          "alternate_names",
+          "candidate_group",
+          "classification",
+          "current_status",
+          "parent_discipline_refs",
+          "related_discipline_refs",
+          "prerequisite_discipline_refs",
+          "associated_elements",
+          "primary_applications",
+          "secondary_applications",
+          "theoretical_foundations",
+          "associated_species",
+          "known_practitioners",
+          "institutional_refs",
+          "spell_refs",
+          "ability_refs",
+          "research_refs",
+          "equipment_refs",
+          "certification_refs",
+          "historical_refs",
+          "restrictions",
+          "source_refs",
+          "source_quote",
+          "verification_status",
+          "visibility"
+        ],
+        "properties": {
+          "discipline_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "canonical_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternate_names": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "candidate_group": {
+            "enum": [
+              "core",
+              "elemental",
+              "advanced",
+              "specialized",
+              "draconic",
+              "engineering"
+            ]
+          },
+          "classification": {
+            "enum": [
+              "application",
+              "discipline",
+              "engineering",
+              "hybrid",
+              "research-field",
+              "school",
+              "specialization",
+              "species-branch",
+              "subdiscipline",
+              "transformation"
+            ]
+          },
+          "current_status": {
+            "enum": [
+              "established",
+              "experimental",
+              "unresolved",
+              "prospective",
+              "historical",
+              "superseded",
+              "rejected"
+            ]
+          },
+          "parent_discipline_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "related_discipline_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "prerequisite_discipline_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "associated_elements": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "primary_applications": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "secondary_applications": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "theoretical_foundations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "associated_species": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "known_practitioners": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "institutional_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "spell_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "ability_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "research_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "equipment_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "certification_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "historical_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "restrictions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "source_quote": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "verification_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "gm-reference"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

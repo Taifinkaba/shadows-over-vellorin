@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "claimed_candidate_count": 247,
+  "recovered_individual_candidates": [],
+  "source_status": "missing-individual-proposals",
+  "searched_scopes": [
+    "tracked lore and documentation",
+    "archived modules and handoffs",
+    "supplied conversation attachments"
+  ],
+  "intake_states": [
+    "established",
+    "proposed",
+    "duplicate-concept",
+    "alternate-name",
+    "incompatible",
+    "owner-specific",
+    "uncertified",
+    "numbers-unresolved"
+  ],
+  "required_evidence": [
+    "original candidate identifier or name",
+    "source locator",
+    "owner and scope",
+    "matching existing references",
+    "separate adoption and certification decisions"
+  ]
+}

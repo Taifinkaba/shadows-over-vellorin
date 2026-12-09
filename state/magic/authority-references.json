@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "precedence_ref": "governance/precedence.md",
+  "authority_states": [
+    "current-rule",
+    "certified",
+    "learned",
+    "approved-mastery",
+    "established-discipline",
+    "observed",
+    "historical",
+    "superseded",
+    "approved-prospective",
+    "uncertified",
+    "experimental",
+    "theoretical",
+    "unresolved",
+    "rejected"
+  ],
+  "ability_types": [
+    "active-spell",
+    "passive",
+    "sustained",
+    "reactive",
+    "automatic-defense",
+    "ritual",
+    "transformation",
+    "technique",
+    "enchantment",
+    "equipment",
+    "spirit",
+    "innate",
+    "combination",
+    "engineering",
+    "prototype",
+    "theory"
+  ],
+  "effect_types": [
+    "damage",
+    "protection",
+    "healing",
+    "stabilization",
+    "movement",
+    "transportation",
+    "detection",
+    "concealment",
+    "communication",
+    "illusion",
+    "mental-interaction",
+    "memory",
+    "dreams",
+    "environment",
+    "summoning",
+    "spirit-interaction",
+    "enhancement",
+    "suppression",
+    "resources",
+    "material-transformation",
+    "preservation",
+    "research",
+    "construction",
+    "spatial",
+    "temporal"
+  ],
+  "prerequisite_kinds": [
+    "discipline",
+    "mastery",
+    "spell-knowledge",
+    "certification",
+    "species",
+    "transformation",
+    "equipment",
+    "materials",
+    "location",
+    "preparation",
+    "bond",
+    "research",
+    "mana",
+    "environment"
+  ],
+  "compatibility": [
+    "compatible",
+    "complementary",
+    "independent",
+    "conditional",
+    "interfering",
+    "incompatible",
+    "unverified"
+  ],
+  "research_states": [
+    "theory",
+    "proposal",
+    "active",
+    "incomplete",
+    "failed",
+    "controlled-success",
+    "prototype",
+    "approved-design",
+    "certified",
+    "repeatable-production",
+    "established-practice"
+  ],
+  "legal_status": [
+    "publicly-permitted",
+    "professionally-regulated",
+    "institutionally-restricted",
+    "regionally-restricted",
+    "dangerous-experimental",
+    "confidential",
+    "restricted-commercial",
+    "unknown"
+  ],
+  "relationship_kinds": [
+    "parent",
+    "subdiscipline",
+    "prerequisite",
+    "specialization",
+    "hybrid",
+    "complementary",
+    "opposing",
+    "shared-application",
+    "engineering-application",
+    "research-dependency",
+    "species-branch",
+    "historical-predecessor",
+    "superseded-classification"
+  ],
+  "source_routes": {
+    "current": [
+      "state/checkpoint.json",
+      "state/theron-capabilities.json",
+      "entities/mechanics/theron-capability-registry.md",
+      "entities/mechanics/theron-spells.md",
+      "entities/mechanics/theron-skills.md",
+      "entities/mechanics/theron-abilities.md",
+      "entities/mechanics/magic-and-combat-integration.md",
+      "entities/characters/theron-ashvale.md",
+      "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    ],
+    "advanced": [
+      "entities/mechanics/astral-and-celestial-magic.md",
+      "entities/mechanics/sovereign-staff-spell-registry.md",
+      "entities/mechanics/sovereign-combat-combinations.md",
+      "entities/mechanics/chronos-eye.md",
+      "entities/mechanics/fourfold-combat-network.md",
+      "entities/mechanics/draconic-lineage-codex.md",
+      "entities/mechanics/false-dragon-transformation.md",
+      "entities/mechanics/way-of-the-dragon.md"
+    ],
+    "research": [
+      "entities/mechanics/sovereign-godforge.md",
+      "entities/mechanics/eternal-mind.md",
+      "entities/mechanics/vital-continuity.md",
+      "entities/characters/caelrix.md",
+      "entities/factions/sovereign-research-consortium.md",
+      "entities/factions/sovereign-botanical-division.md",
+      "state/characters/phase-iv-decisions.json"
+    ],
+    "institutions": [
+      "entities/factions/dragon-slayer-academy.md",
+      "entities/factions/sovereign-fellowship.md",
+      "entities/items/duskiel-research-collection.md",
+      "entities/mechanics/guild-network.md",
+      "entities/mechanics/justice-authorities.md"
+    ],
+    "integrations": [
+      "docs/combat-system.md",
+      "docs/economy-system.md",
+      "docs/inventory-system.md",
+      "docs/npc-agency.md",
+      "docs/shared-event-ledger.md",
+      "state/naming/publication.json",
+      "entities/mechanics/venom-persona.md",
+      "entities/items/sovereign-infinite-vault-i.md",
+      "entities/mechanics/shadow-legion.md"
+    ]
+  },
+  "terminology": [
+    {
+      "concept": "Runecrafting",
+      "relationship": "alternate-name",
+      "label": "Runecraft",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md"
+    },
+    {
+      "concept": "Celestial Creation",
+      "relationship": "related-unverified",
+      "label": "Creation Magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "concept": "Astral Lightning Magic",
+      "relationship": "reference-label",
+      "label": "Astral Lightning",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "concept": "Dragon Slayer Magic",
+      "relationship": "distinct",
+      "label": "Anti-Dragon Magic",
+      "source_ref": "entities/mechanics/way-of-the-dragon.md"
+    },
+    {
+      "concept": "Restoration Magic",
+      "relationship": "unverified-spell",
+      "label": "Deep Mend / Greater Healing",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md"
+    },
+    {
+      "concept": "Ordinary personal mana efficiency",
+      "relationship": "superseded",
+      "label": "30% and archived rounding rule",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md"
+    }
+  ],
+  "technique_sources": [
+    "state/characters/phase-iv-techniques.json",
+    "state/characters/phase-v-techniques.json"
+  ],
+  "historical_pool_refs": [
+    {
+      "item": "sovereign-infinite-vault-i",
+      "source_ref": "entities/items/sovereign-infinite-vault-i.md",
+      "as_of": "Year 860 Day 365",
+      "status": "historical-last-reported"
+    }
+  ],
+  "tiers": [
+    "Basic",
+    "Intermediate",
+    "Advanced",
+    "Signature",
+    "Ultimate",
+    "Supreme"
+  ],
+  "tier_status": "reference-framework; preserve existing individual classifications",
+  "forms": [
+    {
+      "form": "Form I",
+      "title": "Foundation",
+      "candidate_tiers": [
+        "Basic"
+      ]
+    },
+    {
+      "form": "Form II",
+      "title": "Practitioner",
+      "candidate_tiers": [
+        "Basic",
+        "Intermediate"
+      ]
+    },
+    {
+      "form": "Form III",
+      "title": "Specialization",
+      "candidate_tiers": [
+        "Intermediate",
+        "Advanced"
+      ]
+    },
+    {
+      "form": "Form IV",
+      "title": "Expert",
+      "candidate_tiers": [
+        "Advanced",
+        "Signature"
+      ]
+    },
+    {
+      "form": "Form V",
+      "title": "Master",
+      "candidate_tiers": [
+        "Signature",
+        "Ultimate"
+      ]
+    },
+    {
+      "form": "Form VI",
+      "title": "Grandmaster",
+      "candidate_tiers": [
+        "Ultimate",
+        "Supreme"
+      ]
+    }
+  ],
+  "forms_status": "prospective; no qualification or spell access",
+  "progression_tracks": [
+    "character-level",
+    "adventurer-rank",
+    "discipline-mastery",
+    "spell-mastery",
+    "spell-tier",
+    "educational-form",
+    "academic-qualification",
+    "professional-license",
+    "functional-certification",
+    "research-progress",
+    "species-progression",
+    "dragon-slayer-level",
+    "transformation-level"
+  ],
+  "relationship_references": [
+    {
+      "from": "celestial-runecrafting",
+      "to": "runecrafting",
+      "kind": "hybrid",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "qualification": "Classification; no independent mastery gate inferred."
+    },
+    {
+      "from": "celestial-runecrafting",
+      "to": "celestial-magic",
+      "kind": "hybrid",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "qualification": "Classification; no independent mastery gate inferred."
+    },
+    {
+      "from": "anti-dragon-magic",
+      "to": "true-dragon-magic",
+      "kind": "opposing",
+      "source_ref": "entities/mechanics/anti-dragon-magical-research.md",
+      "qualification": "Recorded research scope only; no universal immunity or damage modifier."
+    },
+    {
+      "from": "barrier-magic",
+      "to": "runecrafting",
+      "kind": "shared-application",
+      "source_ref": "entities/mechanics/magic-and-combat-integration.md",
+      "qualification": "Verified rune barriers have their own conditions."
+    },
+    {
+      "from": "gravitational-engineering",
+      "to": "gravity-magic",
+      "kind": "engineering-application",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "qualification": "Engineering track; no new spell."
+    },
+    {
+      "from": "celestial-consciousness-preservation",
+      "to": "distributed-consciousness",
+      "kind": "research-dependency",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "qualification": "Related research fields; practical prerequisite remains unverified."
+    },
+    {
+      "from": "true-dragon-magic",
+      "to": "dragon-slayer-magic",
+      "kind": "complementary",
+      "source_ref": "entities/mechanics/way-of-the-dragon.md",
+      "qualification": "Distinct traditions with shared subject matter; no automatic teaching or equivalence."
+    }
+  ]
+}
