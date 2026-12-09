@@ -43,7 +43,8 @@ def permits_ability(policy, action):
 
 
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
-                  combat_encounter=None, combat_observation=None, observer=None):
+                  combat_encounter=None, combat_observation=None, observer=None,
+                  economy_accounts=(), market=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -53,6 +54,13 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "economy" in topics:
+        if __package__:
+            from .economy_context import build_economy_context
+        else:
+            from economy_context import build_economy_context
+        return {"scene": scene, **build_economy_context(root, actor, observer=observer, account_ids=economy_accounts,
+                                                        market_id=market)}
     data, index = read_capabilities(root)
     date = re.fullmatch(r"Year (\d+) Day (\d+)", checkpoint["date"])
     stamp = dict(year=int(date[1]), day=int(date[2]), time=checkpoint["time"]) if date else None

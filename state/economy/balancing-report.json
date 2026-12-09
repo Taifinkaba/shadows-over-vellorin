@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "currency": "cp",
+  "assumption": "Synthetic inputs. Compare unchanged receipts against a 10% rise in modeled direct costs.",
+  "scenarios": [
+    {
+      "profile": "household",
+      "promised_cp": null,
+      "advance_cp": 0,
+      "settled_cp": 300,
+      "actual_expenses_cp": 400,
+      "fees_cp": 0,
+      "base": {
+        "received": 300,
+        "unpaid": null,
+        "net_realized": -100
+      },
+      "higher_cost_case": {
+        "received": 300,
+        "unpaid": null,
+        "net_realized": -140
+      }
+    },
+    {
+      "profile": "merchant",
+      "promised_cp": 1600,
+      "advance_cp": 0,
+      "settled_cp": 1000,
+      "actual_expenses_cp": 650,
+      "fees_cp": 10,
+      "base": {
+        "received": 1000,
+        "unpaid": 600,
+        "net_realized": 340
+      },
+      "higher_cost_case": {
+        "received": 1000,
+        "unpaid": 600,
+        "net_realized": 275
+      }
+    },
+    {
+      "profile": "workshop",
+      "promised_cp": 2200,
+      "advance_cp": 0,
+      "settled_cp": 1800,
+      "actual_expenses_cp": 1200,
+      "fees_cp": 0,
+      "base": {
+        "received": 1800,
+        "unpaid": 400,
+        "net_realized": 600
+      },
+      "higher_cost_case": {
+        "received": 1800,
+        "unpaid": 400,
+        "net_realized": 480
+      }
+    },
+    {
+      "profile": "F/E adventurer",
+      "promised_cp": 900,
+      "advance_cp": 200,
+      "settled_cp": 700,
+      "actual_expenses_cp": 400,
+      "fees_cp": 90,
+      "base": {
+        "received": 900,
+        "unpaid": 0,
+        "net_realized": 410
+      },
+      "higher_cost_case": {
+        "received": 900,
+        "unpaid": 0,
+        "net_realized": 370
+      }
+    },
+    {
+      "profile": "party",
+      "promised_cp": 1800,
+      "advance_cp": 0,
+      "settled_cp": 1800,
+      "actual_expenses_cp": 450,
+      "fees_cp": 0,
+      "base": {
+        "received": 1800,
+        "unpaid": 0,
+        "net_realized": 1350
+      },
+      "higher_cost_case": {
+        "received": 1800,
+        "unpaid": 0,
+        "net_realized": 1305
+      }
+    },
+    {
+      "profile": "business",
+      "promised_cp": 2100,
+      "advance_cp": 0,
+      "settled_cp": 1700,
+      "actual_expenses_cp": 1800,
+      "fees_cp": 0,
+      "base": {
+        "received": 1700,
+        "unpaid": 400,
+        "net_realized": -100
+      },
+      "higher_cost_case": {
+        "received": 1700,
+        "unpaid": 400,
+        "net_realized": -280
+      }
+    },
+    {
+      "profile": "estate",
+      "promised_cp": 9000,
+      "advance_cp": 0,
+      "settled_cp": 6000,
+      "actual_expenses_cp": 5500,
+      "fees_cp": 0,
+      "base": {
+        "received": 6000,
+        "unpaid": 3000,
+        "net_realized": 500
+      },
+      "higher_cost_case": {
+        "received": 6000,
+        "unpaid": 3000,
+        "net_realized": -50
+      }
+    },
+    {
+      "profile": "research",
+      "promised_cp": 10000,
+      "advance_cp": 1000,
+      "settled_cp": 3000,
+      "actual_expenses_cp": 4700,
+      "fees_cp": 0,
+      "base": {
+        "received": 4000,
+        "unpaid": 6000,
+        "net_realized": -700
+      },
+      "higher_cost_case": {
+        "received": 4000,
+        "unpaid": 6000,
+        "net_realized": -1170
+      }
+    }
+  ]
+}

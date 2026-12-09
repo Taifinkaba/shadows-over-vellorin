@@ -97,3 +97,6 @@ The [Living Agency System](docs/npc-agency.md) provides read-only NPC context, a
 
 See the [Living Combat System](docs/combat-system.md) for combat authority,
 event reconciliation, injury and mortality, and player-facing combat context.
+
+The [Living Economy System](docs/economy-system.md) links financial owners,
+regional market evidence, and the shared-event payment procedure.

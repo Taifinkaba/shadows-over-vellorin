@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "accounts": [
+    {
+      "account_id": "ashvale-domestic",
+      "owner_id": "ashvale-estate",
+      "account_type": "estate",
+      "currency": "cp",
+      "authoritative_balance_ref": "state/finance-ledger.json#/controlled_cash/total_cp",
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": null,
+      "source_refs": [
+        "state/finance-ledger.json"
+      ],
+      "visibility": "restricted",
+      "verification_status": "last-reported"
+    },
+    {
+      "account_id": "earned-personal-purse",
+      "owner_id": "duskiel",
+      "account_type": "personal-carried",
+      "currency": "cp",
+      "authoritative_balance_ref": "state/finance-ledger.json#/wandering_accounts/earned-personal-purse/balance_cp",
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [
+        "duskiel"
+      ],
+      "access_verified": true,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": "Year 862 Day 117 21:00",
+      "source_refs": [
+        "state/finance-ledger.json"
+      ],
+      "visibility": "restricted",
+      "verification_status": "verified-close"
+    },
+    {
+      "account_id": "original-emergency-reserve",
+      "owner_id": "duskiel",
+      "account_type": "emergency-reserve",
+      "currency": "cp",
+      "authoritative_balance_ref": "state/finance-ledger.json#/wandering_accounts/original-emergency-reserve/balance_cp",
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [
+        "duskiel"
+      ],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": "Year 862 Day 117 21:00",
+      "source_refs": [
+        "state/finance-ledger.json"
+      ],
+      "visibility": "restricted",
+      "verification_status": "verified-close"
+    },
+    {
+      "account_id": "dsi-academy",
+      "owner_id": "dragon-slayer-academy",
+      "account_type": "academy",
+      "currency": "cp",
+      "authoritative_balance_ref": null,
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": null,
+      "source_refs": [
+        "entities/factions/dragon-slayer-academy.md"
+      ],
+      "visibility": "restricted",
+      "verification_status": "historical-only"
+    },
+    {
+      "account_id": "student-held-funds",
+      "owner_id": "dragon-slayer-academy",
+      "account_type": "custody-only",
+      "currency": "cp",
+      "authoritative_balance_ref": null,
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": null,
+      "source_refs": [
+        "entities/factions/dragon-slayer-academy.md"
+      ],
+      "visibility": "restricted",
+      "verification_status": "historical-only"
+    },
+    {
+      "account_id": "foreign-treasury",
+      "owner_id": "ashvale-estate",
+      "account_type": "estate",
+      "currency": "ac",
+      "authoritative_balance_ref": null,
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": null,
+      "source_refs": [
+        "entities/mechanics/party-finances.md"
+      ],
+      "visibility": "restricted",
+      "verification_status": "historical-only"
+    },
+    {
+      "account_id": "crossroads-shared-funds",
+      "owner_id": "crossroads-company",
+      "account_type": "party",
+      "currency": "cp",
+      "authoritative_balance_ref": null,
+      "custodian_id": null,
+      "storage_location_ref": null,
+      "access_permissions": [],
+      "access_verified": false,
+      "restricted_amount": null,
+      "available_amount": null,
+      "outstanding_obligation_refs": [],
+      "last_verified_timestamp": null,
+      "source_refs": [
+        "entities/factions/crossroads-company.md"
+      ],
+      "visibility": "restricted",
+      "verification_status": "unverified"
+    }
+  ],
+  "market_routes": [
+    {
+      "market_id": "caelthorne",
+      "location_id": "caelthorne",
+      "source_refs": [
+        "entities/locations/caelthorne.md",
+        "entities/locations/south-gate-market.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "valedorn",
+      "location_id": "valedorn",
+      "source_refs": [
+        "entities/locations/valedorn.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [
+        "cultivated land",
+        "timber",
+        "clay",
+        "building stone"
+      ],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "rivermere-league",
+      "location_id": "rivermere-league",
+      "source_refs": [
+        "entities/locations/rivermere-league.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [
+        "fish",
+        "reeds",
+        "farmland",
+        "navigable waterways"
+      ],
+      "transport_access_refs": [
+        "river transport"
+      ]
+    },
+    {
+      "market_id": "ironhollow-holds",
+      "location_id": "ironhollow-holds",
+      "source_refs": [
+        "entities/locations/ironhollow-holds.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [
+        "ore",
+        "stone",
+        "limited mountain timber"
+      ],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "elyndor",
+      "location_id": "elyndor",
+      "source_refs": [
+        "entities/locations/elyndor.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [
+        "timber",
+        "herbs",
+        "honey",
+        "woodland products"
+      ],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "frostmarch",
+      "location_id": "frostmarch",
+      "source_refs": [
+        "entities/locations/frostmarch.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [
+        "pasture",
+        "hardy woodland",
+        "hides",
+        "preserved foods"
+      ],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "northern-marches",
+      "location_id": "northern-marches",
+      "source_refs": [
+        "entities/locations/northern-marches.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "tiravel",
+      "location_id": "tiravel",
+      "source_refs": [
+        "entities/locations/tiravel.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "worldroot",
+      "location_id": "worldroot",
+      "source_refs": [
+        "entities/locations/worldroot.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [],
+      "transport_access_refs": []
+    },
+    {
+      "market_id": "aetherion",
+      "location_id": "aetherion",
+      "source_refs": [
+        "entities/locations/aetherion.md"
+      ],
+      "market_days": null,
+      "current_price_refs": [],
+      "price_availability": "unverified",
+      "resource_design_refs": [],
+      "transport_access_refs": []
+    }
+  ],
+  "price_observations": [
+    {
+      "price_id": "chandler-house-deed",
+      "kind": "historical-transaction",
+      "amount_cp": 8300,
+      "source_ref": "entities/locations/chandlers-house.md",
+      "source_quote": "paid83+2.5 fees",
+      "item_or_service_ref": "chandlers-house"
+    },
+    {
+      "price_id": "chandler-title-fees",
+      "kind": "historical-transaction",
+      "amount_cp": 250,
+      "source_ref": "entities/locations/chandlers-house.md",
+      "source_quote": "paid83+2.5 fees",
+      "item_or_service_ref": "chandlers-house"
+    },
+    {
+      "price_id": "briarford-wagon-offer",
+      "kind": "historical-offer",
+      "amount_cp": 13600,
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_quote": "D9 wagon offer136",
+      "item_or_service_ref": null
+    },
+    {
+      "price_id": "edran-courier-payment",
+      "kind": "historical-transaction",
+      "amount_cp": 200,
+      "source_ref": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_quote": "retired courier63 paid2GP",
+      "item_or_service_ref": null
+    }
+  ],
+  "authorities": {
+    "accounting": [
+      "state/finance-ledger.json",
+      "state/dsi-finance-ledger.json",
+      "entities/mechanics/party-finances.md",
+      "entities/mechanics/economy-accounting.md"
+    ],
+    "business-and-payroll": [
+      "entities/mechanics/business-financial-references.md",
+      "entities/rules/payroll-construction-and-trade.md",
+      "entities/factions/sovereign-fellowship.md",
+      "entities/factions/dragon-slayer-academy.md",
+      "entities/mechanics/sovereign-commercial-and-naval-register.md"
+    ],
+    "markets-and-stock": [
+      "entities/mechanics/settlement-services.md",
+      "entities/mechanics/service-price-references.md",
+      "state/cultures/registry.json"
+    ],
+    "property-and-contracts": [
+      "entities/locations/chandlers-house.md",
+      "entities/mechanics/property-financial-references.md",
+      "entities/factions/wayfarers-guild.md",
+      "entities/rules/guild-membership-and-contracts.md"
+    ],
+    "salvage-and-confidential-trade": [
+      "entities/mechanics/shady-salvage.md",
+      "entities/mechanics/shadow-legion.md",
+      "entities/mechanics/crowns-coins-crooked-kings.md"
+    ],
+    "integration": [
+      "state/events/registry.json",
+      "docs/npc-agency.md",
+      "docs/combat-system.md"
+    ]
+  },
+  "banking": {
+    "confirmed_institutions": [],
+    "source_refs": [
+      "entities/mechanics/settlement-services.md"
+    ],
+    "status": "No institution verified in the scoped routing audit"
+  },
+  "obligations": [
+    {
+      "kind": "annual-property-fee",
+      "source_ref": "entities/locations/chandlers-house.md",
+      "amount_cp": 180,
+      "due": "Year 863 Day 21",
+      "status": "scheduled-reference",
+      "source_quote": "annual1.8 next Y863 D21"
+    }
+  ]
+}

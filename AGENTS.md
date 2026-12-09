@@ -30,3 +30,13 @@ and companion choices through VLAS, including Garrun's independent command.
 Track untreated conditions using actual campaign time and verified rules.
 Require mechanical adjudication or established evidence for permanent death.
 Reconcile significant combat receipts through the shared event workflow.
+
+### Living economy
+
+Use the [living economy](docs/economy-system.md) to verify ownership, available
+funds, exact price, counterparty, and completed exchange before narration.
+Keep carried, reserved, estate, business, companion and other funds separate.
+Keep private receipts and persona-specific access outside public context.
+Resolve independent business activity through VLAS and reconcile significant
+payments once at END SESSION. Keep unpaid obligations and valuations outside
+cash and preserve historical gaps without inserting balancing transactions.
