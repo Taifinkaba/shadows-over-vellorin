@@ -66,3 +66,8 @@ Use the [magical progression rules](docs/magic-progression.md) to verify
 actual training, access, elapsed time and demonstrated scope. Keep theory,
 physical practice, mastery, certification and character progression separate.
 Reconcile each evidenced advancement once through its owner and shared event.
+
+Use the [magical education rules](docs/magic-education.md) to verify separate
+academic, practical, licensing and inventory evidence. Check reading
+permissions, existing instructors, actual availability and approved terms.
+Reconcile only actual educational outcomes through their original owners.

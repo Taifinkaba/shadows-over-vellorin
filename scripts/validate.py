@@ -863,6 +863,11 @@ def validate(root):
     else:
         from magic_progression import validate_progression
     validate_progression(root)
+    if __package__:
+        from .magic_education import validate_education
+    else:
+        from magic_education import validate_education
+    validate_education(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note
