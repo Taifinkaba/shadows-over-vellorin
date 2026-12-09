@@ -103,3 +103,6 @@ regional market evidence, and the shared-event payment procedure.
 
 The [Living Inventory and Logistics System](docs/inventory-system.md) routes
 item, storage, custody and transport evidence for gameplay and reconciliation.
+
+The [Living Magic System](docs/magic-system.md) routes discipline, spell,
+certification and research questions to the existing magical authorities.

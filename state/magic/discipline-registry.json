@@ -1,0 +1,2125 @@
+{
+  "schema_version": 1,
+  "disciplines": [
+    {
+      "discipline_id": "elemental-magic",
+      "canonical_name": "Elemental Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "restoration-magic",
+      "canonical_name": "Restoration Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [
+        "sovereign-fellowship"
+      ],
+      "spell_refs": [
+        "entities/mechanics/theron-spells.md"
+      ],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "runecrafting",
+      "canonical_name": "Runecrafting",
+      "alternate_names": [
+        "Runecraft"
+      ],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": "\"name\": \"Runecraft\"",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "mental-magic",
+      "canonical_name": "Mental Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [
+        "entities/mechanics/eternal-mind.md",
+        "entities/mechanics/fourfold-combat-network.md"
+      ],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "spatial-magic",
+      "canonical_name": "Spatial Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [
+        "entities/mechanics/sovereign-defense-and-spatial-research.md"
+      ],
+      "equipment_refs": [
+        "entities/items/sovereign-infinite-vault-i.md"
+      ],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "temporal-magic",
+      "canonical_name": "Temporal Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [
+        "entities/mechanics/chronos-eye.md"
+      ],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "spirit-magic",
+      "canonical_name": "Spirit Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "shadow-magic",
+      "canonical_name": "Shadow Magic",
+      "alternate_names": [],
+      "candidate_group": "core",
+      "classification": "school",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "pyromancy",
+      "canonical_name": "Pyromancy",
+      "alternate_names": [],
+      "candidate_group": "elemental",
+      "classification": "subdiscipline",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "elemental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [
+        "fire"
+      ],
+      "primary_applications": [
+        "Fire"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/characters/sylvara-emberveil.md"
+      ],
+      "source_quote": "Pyromancy",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "hydromancy",
+      "canonical_name": "Hydromancy",
+      "alternate_names": [],
+      "candidate_group": "elemental",
+      "classification": "subdiscipline",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "elemental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [
+        "water"
+      ],
+      "primary_applications": [
+        "Water"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/characters/iselle-moonbrook.md"
+      ],
+      "source_quote": "Hydromancy",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "cryomancy",
+      "canonical_name": "Cryomancy",
+      "alternate_names": [],
+      "candidate_group": "elemental",
+      "classification": "subdiscipline",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "elemental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [
+        "ice"
+      ],
+      "primary_applications": [
+        "Ice"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": "cryomancy specialization",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "aeromancy",
+      "canonical_name": "Aeromancy",
+      "alternate_names": [],
+      "candidate_group": "elemental",
+      "classification": "subdiscipline",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "elemental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [
+        "air"
+      ],
+      "primary_applications": [
+        "Air"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/theron-skills.md"
+      ],
+      "source_quote": "Aeromancy",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "geomancy",
+      "canonical_name": "Geomancy",
+      "alternate_names": [],
+      "candidate_group": "elemental",
+      "classification": "subdiscipline",
+      "current_status": "prospective",
+      "parent_discipline_refs": [
+        "elemental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [
+        "earth"
+      ],
+      "primary_applications": [
+        "Earth"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": "Fire, water, wind and earth are classification families",
+      "verification_status": "reviewed-reference",
+      "visibility": "public"
+    },
+    {
+      "discipline_id": "gravity-magic",
+      "canonical_name": "Gravity Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Gravitational control"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/personal-air-gravity-magic.md"
+      ],
+      "source_quote": "Gravity Magic",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "astral-magic",
+      "canonical_name": "Astral Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Astral techniques"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Mastered Astral disciplines",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-magic",
+      "canonical_name": "Celestial Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Celestial effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial spells",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "primordial-magic",
+      "canonical_name": "Primordial Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Primordial formations"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Primordial spells",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-creation",
+      "canonical_name": "Celestial Creation",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "hybrid",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic",
+        "primordial-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Material transformation"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "restrictions": [
+        "Creation Magic is a related historical label. Equivalence to every Celestial Creation mode is unverified."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Creation requires available compatible matter",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "primordial-harmonic-magic",
+      "canonical_name": "Primordial Harmonic Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "hybrid",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "primordial-magic",
+        "harmonic-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Harmonic effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [
+        "entities/items/echoes-of-the-fallen.md"
+      ],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Primordial Harmonic Magic",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-soul-magic",
+      "canonical_name": "Celestial Soul Magic",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "hybrid",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic",
+        "soul-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Soul protection"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Soul Magic",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-runecrafting",
+      "canonical_name": "Celestial Runecrafting",
+      "alternate_names": [],
+      "candidate_group": "advanced",
+      "classification": "hybrid",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic",
+        "runecrafting"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Celestial formations"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Runecrafting",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "guardian-magic",
+      "canonical_name": "Guardian Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Protection"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/guardian-reflection-magic.md"
+      ],
+      "source_quote": "Guardian Magic",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "reflection-magic",
+      "canonical_name": "Reflection Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Conditional reflection"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/guardian-reflection-magic.md"
+      ],
+      "source_quote": "Reflection Magic",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "barrier-magic",
+      "canonical_name": "Barrier Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "guardian-magic",
+        "runecrafting",
+        "elemental-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Protection"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [
+        "entities/items/last-encore.md"
+      ],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Barrier",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "anti-magic",
+      "canonical_name": "Anti-Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "unresolved",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "anti-unmaking-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Suppression"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Sovereign Nullification Ward",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "anti-dragon-magic",
+      "canonical_name": "Anti-Dragon Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "true-dragon-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Scope-specific opposition"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/anti-dragon-magical-research.md"
+      ],
+      "source_quote": "Anti-dragon magical research",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "anti-unmaking-magic",
+      "canonical_name": "Anti-Unmaking Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "primordial-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Opposition to tested interference"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Anti-Unmaking",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "botanical-magic",
+      "canonical_name": "Botanical Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "unresolved",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Botanical study and treatment"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [
+        "sovereign-botanical-division"
+      ],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Existing botanical research, treatments and individual techniques retain their source scopes."
+      ],
+      "source_refs": [
+        "entities/mechanics/traveling-botanical-collection.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "soul-magic",
+      "canonical_name": "Soul Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "spirit-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Soul interaction"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Soul Sanctuary",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "dimensional-magic",
+      "canonical_name": "Dimensional Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "spatial-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Dimensional access"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Dimensional Anchoring",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "inertial-magic",
+      "canonical_name": "Inertial Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "astral-magic"
+      ],
+      "related_discipline_refs": [
+        "gravity-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Inertial effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Inertial Dominion",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "astral-lightning-magic",
+      "canonical_name": "Astral Lightning Magic",
+      "alternate_names": [
+        "Astral Lightning"
+      ],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "astral-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Lightning"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Astral Lightning",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "harmonic-magic",
+      "canonical_name": "Harmonic Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Resonance and binding"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Harmonic Purification",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "illusion-magic",
+      "canonical_name": "Illusion Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "unresolved",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "mental-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Illusion"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "memory-magic",
+      "canonical_name": "Memory Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "mental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Memory interaction"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/theron-spells.md"
+      ],
+      "source_quote": "Mental Probe",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "dream-magic",
+      "canonical_name": "Dream Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "mental-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Dream effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": "Dreamfall",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "concealment-magic",
+      "canonical_name": "Concealment Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "shadow-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Concealment"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/magic-and-combat-integration.md"
+      ],
+      "source_quote": "concealment",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "vital-magic",
+      "canonical_name": "Vital Magic",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "research-field",
+      "current_status": "experimental",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "restoration-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Selected tissue effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [
+        "entities/mechanics/vital-continuity.md"
+      ],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/vital-continuity.md"
+      ],
+      "source_quote": "Prototype",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "mana-manipulation",
+      "canonical_name": "Mana Manipulation",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Resource manipulation"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/theron-abilities.md"
+      ],
+      "source_quote": "Mana Siphoning",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "shadow-extraction",
+      "canonical_name": "Shadow Extraction",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "specialization",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "shadow-magic"
+      ],
+      "related_discipline_refs": [
+        "spirit-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Shadow extraction"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/shadow-legion.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "magical-flight",
+      "canonical_name": "Magical Flight",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "application",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "elemental-magic",
+        "gravity-magic",
+        "celestial-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Movement"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/independent-magical-flight.md"
+      ],
+      "source_quote": "Flight",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "enchantment",
+      "canonical_name": "Enchantment",
+      "alternate_names": [],
+      "candidate_group": "specialized",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "runecrafting"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Equipment effects"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/sovereign-godforge.md"
+      ],
+      "source_quote": "enchantment",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "true-dragon-magic",
+      "canonical_name": "True Dragon Magic",
+      "alternate_names": [],
+      "candidate_group": "draconic",
+      "classification": "species-branch",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Individual dragon affinities"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [
+        "true-dragon"
+      ],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/draconic-lineage-codex.md"
+      ],
+      "source_quote": "True Dragons",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "dragon-slayer-magic",
+      "canonical_name": "Dragon Slayer Magic",
+      "alternate_names": [],
+      "candidate_group": "draconic",
+      "classification": "discipline",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "anti-dragon-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Separate Slayer progression"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [
+        "dragon-slayer-academy"
+      ],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/way-of-the-dragon.md"
+      ],
+      "source_quote": null,
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "draconic-transformation",
+      "canonical_name": "Draconic Transformation",
+      "alternate_names": [],
+      "candidate_group": "draconic",
+      "classification": "transformation",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Source-specific draconic forms"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/false-dragon-transformation.md"
+      ],
+      "source_quote": "False Dragon",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "false-dragon-transformation",
+      "canonical_name": "False Dragon Transformation",
+      "alternate_names": [],
+      "candidate_group": "draconic",
+      "classification": "transformation",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "draconic-transformation"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Verified form stages"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/false-dragon-transformation.md"
+      ],
+      "source_quote": "False Dragon: Ascendant",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "dragon-fusion",
+      "canonical_name": "Dragon Fusion",
+      "alternate_names": [],
+      "candidate_group": "draconic",
+      "classification": "transformation",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "draconic-transformation"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Source-specific fusion requirements"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "appropriate fusion transformation",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "runic-engineering",
+      "canonical_name": "Runic Engineering",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "runecrafting"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Runic equipment and formations"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [
+        "sovereign-research-consortium"
+      ],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/sovereign-godforge.md"
+      ],
+      "source_quote": "enchantment",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "gravitational-engineering",
+      "canonical_name": "Gravitational Engineering",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "gravity-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Gravity applications"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Gravitational Engineering",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "cosmic-boundary-engineering",
+      "canonical_name": "Cosmic Boundary Engineering",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "spatial-magic",
+        "celestial-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Boundary stabilization"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Cosmic Boundary Engineering",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-vessel-engineering",
+      "canonical_name": "Celestial Vessel Engineering",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Vessel design"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Vessel Engineering",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "astral-material-science",
+      "canonical_name": "Astral Material Science",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "research-field",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "astral-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Material study"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Astral Material Science",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-law-stabilization",
+      "canonical_name": "Celestial Law Stabilization",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Law stabilization"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Law Stabilization",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "primordial-energy-circulation",
+      "canonical_name": "Primordial Energy Circulation",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "primordial-magic"
+      ],
+      "related_discipline_refs": [],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Circulation"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Primordial Energy Circulation",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "self-sustaining-energy-formations",
+      "canonical_name": "Self-Sustaining Energy Formations",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "engineering",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "runecrafting",
+        "primordial-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Bounded formations"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Self-Sustaining Energy Formations",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "distributed-consciousness",
+      "canonical_name": "Distributed Consciousness",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "research-field",
+      "current_status": "established",
+      "parent_discipline_refs": [],
+      "related_discipline_refs": [
+        "celestial-soul-magic"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Consciousness architecture"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Distributed Consciousness",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    },
+    {
+      "discipline_id": "celestial-consciousness-preservation",
+      "canonical_name": "Celestial Consciousness Preservation",
+      "alternate_names": [],
+      "candidate_group": "engineering",
+      "classification": "research-field",
+      "current_status": "established",
+      "parent_discipline_refs": [
+        "celestial-magic"
+      ],
+      "related_discipline_refs": [
+        "distributed-consciousness"
+      ],
+      "prerequisite_discipline_refs": [],
+      "associated_elements": [],
+      "primary_applications": [
+        "Preservation research"
+      ],
+      "secondary_applications": [],
+      "theoretical_foundations": [],
+      "associated_species": [],
+      "known_practitioners": [],
+      "institutional_refs": [],
+      "spell_refs": [],
+      "ability_refs": [],
+      "research_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "equipment_refs": [],
+      "certification_refs": [],
+      "historical_refs": [],
+      "restrictions": [
+        "Activation and mastery stay with their existing sources."
+      ],
+      "source_refs": [
+        "entities/mechanics/astral-and-celestial-magic.md"
+      ],
+      "source_quote": "Celestial Consciousness Preservation",
+      "verification_status": "reviewed-reference",
+      "visibility": "gm-reference"
+    }
+  ]
+}

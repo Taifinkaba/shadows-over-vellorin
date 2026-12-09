@@ -44,7 +44,7 @@ def permits_ability(policy, action):
 
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
-                  economy_accounts=(), market=None, inventory_panels=()):
+                  economy_accounts=(), market=None, inventory_panels=(), magic_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -54,6 +54,12 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "magic-taxonomy" in topics:
+        if __package__:
+            from .magic_context import build_magic_context
+        else:
+            from magic_context import build_magic_context
+        return {"scene": scene, **build_magic_context(root, actor, observer=observer, **(magic_query or {}))}
     if "inventory" in topics:
         if __package__:
             from .inventory_context import build_inventory_context
@@ -114,8 +120,10 @@ def main():
     parser.add_argument("--topic", action="append", default=[])
     parser.add_argument("--entity", action="append", default=[])
     parser.add_argument("--participant", action="append", default=[])
+    parser.add_argument("--discipline", help="Filter the public magic taxonomy")
     args = parser.parse_args()
-    print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant), indent=2, ensure_ascii=False))
+    print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
+                                   magic_query={"discipline": args.discipline}), indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

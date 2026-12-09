@@ -374,3 +374,9 @@ existing finance owners and the ended Day 117 checkpoint.
 Added inventory evidence routes, custody and logistics staging, manifest and
 preservation reviews, private projections and synthetic balancing. Existing
 owners, ledgers and the ended campaign checkpoint remain unchanged.
+
+## Living World Expansion 08A
+
+Added the 57-entry magical taxonomy, authority routing, restricted context
+and 8B intake record. Campaign checkpoint, capabilities and resources retain
+their existing owners and values.

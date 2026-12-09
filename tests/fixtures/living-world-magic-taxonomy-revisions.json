@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/magic-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "56fe6bf0757a1ed2436b21d5e95eb8821949a2b0c3598523bdd36a9f1acdb44e",
+      "after_sha256": "9eb861ab006b99f912f8d99cd3f9dba503bf41bdd49b0a22ef5b0144b8e2278b"
+    },
+    "README.md": {
+      "before_sha256": "afef25a340f642ab828cc7f8a96586ec88cf9e7bd5da17bba4783a91524e8008",
+      "after_sha256": "174b3083581ee160abfc16c9d175b6dead3bb713de39d253eb20b5e6dc4bfd21"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "5ce80b3c6bc7d4fb39c38a969cd1528be05415d24f15cb4eb124fd00bb570056",
+      "after_sha256": "7c474989dceb7b25a416dce9e3b3cd3090559f4f980f8a92479e0988c7ec7305"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "ac487ef836740fcd56c6d155080afa5b8da39eac48e602693b9bc484a2a9657c",
+      "after_sha256": "de800752f0a0e1c456f518c70ecb8b2dc8019a55ebf2f5d6380219af75790719"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "062f41b6e0ff66d07697979bb5218ff3071e25b17e5caad1dc0ee8d5c7e957a7",
+      "after_sha256": "45684cc58ec3991921df3a9760a2f47bb49b2d3dd626836849dfbe006e0e41cd"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "e5626d844c4949ec688b02977f5b85eda42d33174f8855fdfe91697bb07a9d01",
+      "after_sha256": "e4724382e77d55f5931f30cfcb3326d4c3acd4fa9d1158480b50689d66b48b9b"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "34fe2ecc69bfe8180fb758edcc4fb14db54698a92b001c8a96da83397e343d83",
+      "after_sha256": "b519bbceb45232a2c54ba7aac0f939e88d822900c0c037415f7437104379b227"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "8786107a044c02b4ad7eb01860878217a53e5947bccb76f7e352dcb5e8253516",
+      "after_sha256": "abe0a7243de9c13be05abc839dd74dd1e12f43cf103d7f72be842e7f8b2517ae"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "94f0bdf7c52d3ab6953b01f8f39b6cfba2bbf2ef5a179989d1ca2509b2123db3",
+      "after_sha256": "0d05483495b8498da356b8a561c09c06b8fc4935eceb84c19721725d6d753967"
+    }
+  }
+}

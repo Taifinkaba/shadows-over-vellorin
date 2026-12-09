@@ -10,10 +10,15 @@ Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritati
 | 04 | I · VLAS, Living Agency System | Merged in #78 | 01–03 | Independent clock triggers, causality and player choice | Approval model for autonomous resolutions |
 | 05 | II · VLCoS, [Living Combat System](combat-system.md) | Merged in #79 | 01, 04, VLCS | Pools, outcomes, mortality and replay prevention | Supported combat modes and evidentiary limits |
 | 06 | II · VLEcS, [Living Economy System](economy-system.md) | Merged in #80 | 01, 04 | Integer CP, transfers, account separation and cash-flow checks | Regional accounting granularity |
-| 07 | II · VLILS, [Living Inventory and Logistics System](inventory-system.md) | Implemented on review branch | 01, 06 | Custody, duplicate transfers and capacity | Treatment of unknown quantities and bulk stock |
-| 08 | II · VLMS, Living Magic System | Planned | 01, 05, 07 | Mastery, certification, resources and effects | Certification workflow for new abilities |
+| 07 | II · VLILS, [Living Inventory and Logistics System](inventory-system.md) | Merged in #81 | 01, 06 | Custody, duplicate transfers and capacity | Treatment of unknown quantities and bulk stock |
+| 08A | II · VLMS, [Magical Taxonomy and Authority](magic-system.md) | Implemented on review branch | 01, 05, 07 | Sources, discipline boundaries and protected context | Approve scoped classifications |
+| 08B | II · VLMS, Spell and Ability Registry | Planned | 08A | Sourced spells, overlap, costs and proven scope | Recover original spell candidate material |
+| 08C | II · VLMS, Progression, Mastery and Certification | Planned | 08B | Separate progression, mastery and practical approval | Define advancement evidence |
+| 08D | II · VLMS, Education and Spellbooks | Planned | 08C | Educational access, texts, tutoring and institutions | Review forms and qualifications |
+| 08E | II · VLMS, Research, Enchantments and Engineering | Planned | 08C–08D | Prototypes, creation and independent equipment pools | Scope certification and costs |
+| 08F | II · VLMS, Advanced Magic, Dragon Magic and Integration | Planned | 08A–08E | Draconic progression, spiritual effects and system integration | Review advanced evidence and limits |
 | 09 | III · VLES, Living Ecology System | Planned | 03–04, 07 | Species authority, effects of time and information limits | Observation and population resolution |
-| 10 | III · VLMyS, Living Mythology System | Planned | 02–03, 08 | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
+| 10 | III · VLMyS, Living Mythology System | Planned | 02–03, 08F | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
 | 11 | III · VLReS, Living Religion System | Planned | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
 | 12 | III · VLFS, Living Faction System | Planned | 04, 06–07 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
 | 13 | III · VLUS, Living Underworld System | Planned | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
