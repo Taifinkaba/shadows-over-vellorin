@@ -835,6 +835,14 @@ def validate(root):
     else:
         from validate_combat import validate_combat
     validate_combat(root)
+    if __package__:
+        from .economy_context import validate_references
+    else:
+        from economy_context import validate_references
+    try:
+        validate_references(root)
+    except ValueError as exc:
+        raise ValidationError(str(exc)) from exc
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

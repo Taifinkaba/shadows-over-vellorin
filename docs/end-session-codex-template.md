@@ -137,3 +137,11 @@ stabilization and mortality with the [combat rules](combat-system.md) and
 ordered shared events. Compare before and after snapshots and reject duplicate
 effects. Record visibility, timing precision and applicable rule evidence.
 Keep unresolved history read-only and detailed receipts in the private store.
+
+## Financial receipts
+
+Use [living economy rules](economy-system.md) to match opening and closing
+balances to actual paid transactions, preserve separate accounts, and record
+unpaid and restricted amounts. Reconcile significant payments with the
+ordered shared events and authoritative owners. Retain unitemized balances
+as disclosures and keep private receipts outside the public checkout.
