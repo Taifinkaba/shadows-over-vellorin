@@ -1433,7 +1433,8 @@
         "Activation and mastery stay with their existing sources."
       ],
       "source_refs": [
-        "entities/mechanics/theron-abilities.md"
+        "entities/mechanics/theron-abilities.md",
+        "changes/chronicles/year857-day173-sovereign-confluence.md"
       ],
       "source_quote": "Mana Siphoning",
       "verification_status": "reviewed-reference",
