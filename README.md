@@ -109,3 +109,6 @@ certification and research questions to the existing magical authorities.
 
 The [spell and ability registry](docs/spell-registry.md) links individual
 magical definitions, proposal sources and actor-specific availability.
+
+[Magical progression and certification](docs/magic-progression.md) covers
+evidence, specialized mastery tracks and review of future advances.

@@ -1,0 +1,715 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "track_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "denominator": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "track_id",
+          "owner_id",
+          "label",
+          "denominator",
+          "source_ref",
+          "dimension"
+        ]
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "subject",
+          "scope",
+          "source_ref"
+        ]
+      }
+    },
+    "integrations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "lifecycle": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "certification_states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "authority_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "pending_rewards": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "tracks",
+    "certifications",
+    "integrations",
+    "lifecycle",
+    "certification_states",
+    "authority_types",
+    "pending_rewards"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "advancement": {
+      "type": "object",
+      "properties": {
+        "progression_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "progression_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibility": {
+          "type": "string",
+          "minLength": 1
+        },
+        "discipline_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "skill_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "spell_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "combination_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "theoretical_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "practical_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "certification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_advancement_event": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "current_level": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "maximum_level": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "previous_level": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "training_hours_where_verified": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "training_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "milestone_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "successful_application_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "failed_application_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "instructor_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "outstanding_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "progression_id",
+        "character_id",
+        "progression_type",
+        "verification_status",
+        "visibility",
+        "discipline_id",
+        "skill_id",
+        "spell_id",
+        "combination_id",
+        "theoretical_status",
+        "practical_status",
+        "certification_status",
+        "last_advancement_event",
+        "current_level",
+        "maximum_level",
+        "previous_level",
+        "training_hours_where_verified",
+        "training_evidence_refs",
+        "milestone_refs",
+        "prerequisite_refs",
+        "successful_application_refs",
+        "failed_application_refs",
+        "instructor_refs",
+        "assessment_refs",
+        "outstanding_requirements",
+        "source_refs"
+      ]
+    },
+    "training": {
+      "type": "object",
+      "properties": {
+        "training_activity_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "participant_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "training_objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "training_method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instructor_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discipline_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "skill_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "spell_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "training_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "end_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "elapsed_external_time": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "experienced_training_time": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "physical_practice_time": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "resource_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "mana_expenditure": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "equipment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "material_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "supervision_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "completed_exercises": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_results": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "observed_improvements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "failures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "interruptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "resulting_progression_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "training_activity_id",
+        "participant_id",
+        "training_objective",
+        "training_method",
+        "instructor_id",
+        "discipline_ref",
+        "skill_ref",
+        "spell_ref",
+        "training_location",
+        "start_time",
+        "end_time",
+        "elapsed_external_time",
+        "experienced_training_time",
+        "physical_practice_time",
+        "resource_requirements",
+        "mana_expenditure",
+        "equipment_refs",
+        "material_refs",
+        "supervision_requirements",
+        "completed_exercises",
+        "assessment_results",
+        "observed_improvements",
+        "failures",
+        "interruptions",
+        "resulting_progression_refs",
+        "source_refs"
+      ]
+    },
+    "certification": {
+      "type": "object",
+      "properties": {
+        "certification_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "certifying_authority": {
+          "type": "string",
+          "minLength": 1
+        },
+        "certification_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibility": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ability_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discipline_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "technique_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "research_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "equipment_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "demonstrated_effect": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tested_output": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tested_duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tested_resource_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tested_environment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "certification_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approved_operating_scope": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "required_equipment": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "applicable_limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "observed_failures": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "assessment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "certification_id",
+        "subject_id",
+        "subject_type",
+        "certifying_authority",
+        "certification_type",
+        "status",
+        "visibility",
+        "ability_id",
+        "discipline_id",
+        "technique_id",
+        "research_ref",
+        "equipment_ref",
+        "demonstrated_effect",
+        "tested_output",
+        "tested_duration",
+        "tested_resource_cost",
+        "tested_environment",
+        "certification_date",
+        "approved_operating_scope",
+        "required_equipment",
+        "applicable_limitations",
+        "observed_failures",
+        "assessment_refs",
+        "evidence_refs"
+      ]
+    }
+  }
+}
