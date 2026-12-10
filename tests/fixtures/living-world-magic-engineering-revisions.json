@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/magic-engineering.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "a260819ef97d9c28a665dbfd4e2c1da0110d2d0dbbd40f0ca6b1ba1dccde200f",
+      "after_sha256": "85b64b26ba0ebfcdc09a04034ccf98b61a226067eaf06dbda25d20436209dd0d"
+    },
+    "README.md": {
+      "before_sha256": "e6e7e75069b00081cc0b5465bfa58400f215b5751ac6ea72b693eca3bb133cd2",
+      "after_sha256": "bf8911d54622bc47b257a36a618e3e221e0c355a5c1765b693fc65c99df8e6b2"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "4976b28592e861d5d0278880cd85f8986c5b4353aca9a78d9eb69fc63c0f9ce8",
+      "after_sha256": "6da2b17f640749701c45d908a3dadda0a2ea74a78ffcfd0a2268500f6b802e6f"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "7ea596883de7bf944f7c1758c5f9f52b08920d08ecaf37da881a71da8e406f53",
+      "after_sha256": "69cf879ced8ac58dd66a5f2076086e183de154a295d1f57e46167045765c7828"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "103bcbd0198064568b67cd6a5eda23f97663b57a4af3d4de867c3a67a513c87f",
+      "after_sha256": "89f236dd9e80f048fe5ffd06396187344f196a9b89b0fbb7df2db4ad8b07bc4e"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "76f6facba87dae5dd30c9908229773f8d90eff51fa38f0be5afac40138840e69",
+      "after_sha256": "c7145b921a465e0ac0eb94f49f857b207c5b65db38700dbc9601e9f32853711c"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "fda9898f19dce1f7e11d0b5fc4950a881be96baac138ae1e9e4d4ceb3165da3b",
+      "after_sha256": "e683559677a51b405da116ed72797d0782c8a805992d3beac67efa7e4b699c3a"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "58a291baa36b7efd46a35679407523ceef683b1f1df6e3e14241c21b45682f4c",
+      "after_sha256": "fcc581f7820d6df7d7c86f8c0272bbf3055d84966a1b57a15e6f80bcd352871a"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "025b5c52bdbea8416d2d88332ca21cc1bd4112ca661193f54c6d6ba235a129d5",
+      "after_sha256": "2b0798d619ce640a8d82f00d669ddf49052481d60dc5cb8c37d036c82ea23aff"
+    }
+  }
+}

@@ -115,3 +115,6 @@ evidence, specialized mastery tracks and review of future advances.
 
 [Magical education and spellbooks](docs/magic-education.md) covers scoped
 instruction, reading access, qualifications and educational records.
+
+[Magical research and engineering](docs/magic-engineering.md) covers scoped
+experiments, artifacts, independent reservoirs and manufacturing evidence.
