@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "examples": [
+    {
+      "profile": "ordinary magical practitioner",
+      "fixture_pool_mp": 20,
+      "fixture_cost_mp": 8,
+      "fixture_remaining_mp": 12
+    },
+    {
+      "profile": "specialist mage",
+      "fixture_pool_mp": 40,
+      "fixture_cost_mp": 15,
+      "fixture_remaining_mp": 25
+    },
+    {
+      "profile": "multidiscipline mage",
+      "fixture_pool_mp": 60,
+      "fixture_cost_mp": 22,
+      "fixture_remaining_mp": 38
+    },
+    {
+      "profile": "advanced research mage",
+      "fixture_pool_mp": 100,
+      "fixture_cost_mp": 35,
+      "fixture_remaining_mp": 65
+    },
+    {
+      "profile": "experienced Dragon Slayer",
+      "fixture_pool_mp": 80,
+      "fixture_cost_mp": 30,
+      "fixture_remaining_mp": 50
+    },
+    {
+      "profile": "specialized Dragon Slayer",
+      "fixture_pool_mp": 90,
+      "fixture_cost_mp": 33,
+      "fixture_remaining_mp": 57
+    },
+    {
+      "profile": "True Dragon",
+      "fixture_pool_mp": 140,
+      "fixture_cost_mp": 42,
+      "fixture_remaining_mp": 98
+    },
+    {
+      "profile": "spirit-associated practitioner",
+      "fixture_pool_mp": 80,
+      "fixture_cost_mp": 25,
+      "fixture_remaining_mp": 55
+    },
+    {
+      "profile": "equipment-assisted practitioner",
+      "fixture_pool_mp": 100,
+      "fixture_cost_mp": 38,
+      "fixture_remaining_mp": 62
+    },
+    {
+      "profile": "exceptional practitioner",
+      "fixture_pool_mp": 220,
+      "fixture_cost_mp": 90,
+      "fixture_remaining_mp": 130
+    }
+  ]
+}

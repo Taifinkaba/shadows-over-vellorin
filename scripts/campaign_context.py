@@ -44,7 +44,8 @@ def permits_ability(policy, action):
 
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
-                  economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None):
+                  economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
+                  advanced_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -54,6 +55,12 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "advanced-magic" in topics:
+        if __package__:
+            from .advanced_magic import advanced_context
+        else:
+            from advanced_magic import advanced_context
+        return {"scene": scene, **advanced_context(root, actor, observer=observer, **(advanced_query or {}))}
     if "magic-engineering" in topics:
         if __package__:
             from .magic_engineering import engineering_context

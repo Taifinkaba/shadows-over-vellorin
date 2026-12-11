@@ -118,3 +118,6 @@ instruction, reading access, qualifications and educational records.
 
 [Magical research and engineering](docs/magic-engineering.md) covers scoped
 experiments, artifacts, independent reservoirs and manufacturing evidence.
+
+[Advanced magic and Dragon Magic](docs/advanced-magic.md) integrates the six
+Living Magic subphases, historical authority and scene availability checks.

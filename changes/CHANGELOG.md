@@ -401,3 +401,8 @@ receipts, scoped context and synthetic educational cost comparisons.
 
 Added engineering authority routes, candidate cross-references, staged
 research and fabrication receipts, and inactive energy balance fixtures.
+
+## Living World Expansion 08F
+
+Added advanced and draconic reference routes, scoped compatibility and
+independent tariff previews. Preserved original owners and campaign state.

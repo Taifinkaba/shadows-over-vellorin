@@ -1,0 +1,835 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "integration_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "candidate_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "combination_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "reference_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authority_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "reference_id",
+          "authority_id",
+          "category",
+          "status",
+          "scope",
+          "source_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "dragons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "dragon_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ability_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "humanoid_form_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affinity": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "dragon_id",
+          "source_ref",
+          "status",
+          "ability_scope",
+          "humanoid_form_scope",
+          "affinity"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "draconic_reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "candidate_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "discipline_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourcebook_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "adoption_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certification_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qualification": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "candidate_id",
+          "discipline_id",
+          "sourcebook_id",
+          "adoption_status",
+          "disposition",
+          "certification_status",
+          "qualification"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "compatibility": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "source_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "classification": {
+            "enum": [
+              "independent",
+              "simultaneous",
+              "conditional",
+              "separate-concentration",
+              "independent-cognition",
+              "separate-equipment",
+              "separate-pools",
+              "mutually-exclusive",
+              "interfering",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "abilities",
+          "source_ref",
+          "conditions",
+          "classification"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "integration_refs",
+    "candidate_ids",
+    "combination_ids",
+    "routes",
+    "dragons",
+    "draconic_reviews",
+    "compatibility"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "capability": {
+      "type": "object",
+      "properties": {
+        "capability_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibility": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discipline_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cooldown": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effect_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "cost_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "form_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "equipment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "resource_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "failure_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "capability_id",
+        "canonical_name",
+        "category",
+        "status",
+        "visibility",
+        "owner_id",
+        "discipline_id",
+        "timing",
+        "duration",
+        "cooldown",
+        "effect_refs",
+        "cost_refs",
+        "form_requirements",
+        "equipment_refs",
+        "resource_refs",
+        "prerequisite_refs",
+        "failure_refs",
+        "evidence_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "dragon-ability": {
+      "type": "object",
+      "properties": {
+        "dragon_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ability_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ability_category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "biological_or_magical": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "affinity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "activation_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sustained_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "range": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "area_of_effect": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "demonstrated_output": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "native_form_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "humanoid_form_compatibility": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "transformation_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "established_limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "known_counters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "dragon_id",
+        "ability_id",
+        "canonical_name",
+        "ability_category",
+        "biological_or_magical",
+        "status",
+        "affinity",
+        "activation_cost",
+        "sustained_cost",
+        "range",
+        "duration",
+        "area_of_effect",
+        "demonstrated_output",
+        "native_form_requirements",
+        "humanoid_form_compatibility",
+        "transformation_requirements",
+        "established_limitations",
+        "known_counters",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "transformation": {
+      "type": "object",
+      "properties": {
+        "transformation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "character_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "affinity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_authority": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "activation_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sustained_cost": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "recovery": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prerequisite_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "effect_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "equipment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "transformation_id",
+        "character_id",
+        "stage",
+        "status",
+        "affinity",
+        "source_authority",
+        "activation_cost",
+        "sustained_cost",
+        "duration",
+        "recovery",
+        "prerequisite_refs",
+        "effect_refs",
+        "limits",
+        "equipment_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "covenant": {
+      "type": "object",
+      "properties": {
+        "covenant_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "terms": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "voluntary_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "timing": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "participant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "obligation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "consent_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "covenant_id",
+        "status",
+        "location",
+        "terms",
+        "voluntary_scope",
+        "timing",
+        "participant_refs",
+        "obligation_refs",
+        "consent_refs",
+        "relationship_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "bond": {
+      "type": "object",
+      "properties": {
+        "bond_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bond_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "current_bond_level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "maximum_bond_level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "communication": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "resource_exchange": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "participant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "established_permissions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "shared_capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "independent_capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "voluntary_agreements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "relationship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "bond_id",
+        "bond_type",
+        "status",
+        "current_bond_level",
+        "maximum_bond_level",
+        "communication",
+        "resource_exchange",
+        "participant_refs",
+        "established_permissions",
+        "shared_capabilities",
+        "independent_capabilities",
+        "voluntary_agreements",
+        "relationship_refs",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
