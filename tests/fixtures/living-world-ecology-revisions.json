@@ -1,0 +1,45 @@
+{
+  "source_ref": "docs/ecology-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "6b5c3be04a47b0331481fcfcdfc8a860bd152b12e06d53d2febe4668c3b8eea6",
+      "after_sha256": "3e6d7addd5baedc009eb8bc213db61a4068fede1f9615341decbb7004cd7d08c"
+    },
+    "README.md": {
+      "before_sha256": "a28bcc6229616b72ba4245ee9970451bdecef7f320e0b66eb7a94a1a25669d79",
+      "after_sha256": "0fbaaa6f54a98a66f00f4c7b6b8a1d12f0c52aa214ef35d98aafdabbe39a3822"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "1ed2b6e634f6569461813da25bfbea7d3ca70a35f75cd2a44793a6001f723a53",
+      "after_sha256": "3ccc9b7bc8eff97ddd43bf31f8aa2be6cc3a96303cfcbc9d8d1f50313c34d3a8"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "5dcdafd10fc03aab05a3e206968026274a640f1c926b2f81edcfb185f1731518",
+      "after_sha256": "ec0ac95a90b6ab06523bf4fe62f0045874cfaf0ea1236eb202a942087abe9ae1"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "027db18ba15c80328074542622327aad4bbc0a146ce88a9b42e7fdf0a2a9ff2b",
+      "after_sha256": "4ab3aed2b993326057ceb79f94571563094e44b1bdb4a32c47865ee63526d823"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "d53c37cd303acdb30e941fdc79aacd1e830869dece19409f43ea14cea6902961",
+      "after_sha256": "312cbbf73ceb3e4c7bde1ddf67bb48e5306d663ffa7a27da98aad3c8e3aaefab"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "e9394227a1819b6ba940965d57197ebddceed0de3cb2dbbd77ad6266a253000a",
+      "after_sha256": "b554467f5f463fc43695d56af7ceac7d5307d57ac4062f2e272baae8a132e9d2"
+    },
+    "scripts/validate_maps.py": {
+      "before_sha256": "33ae5c4599a0647c56ead95937ecffc8c0aebefc0c096ea1f166cba8b5ad8e08",
+      "after_sha256": "19d45382e22b63298493556c73849889378f33abf493b71a0eb8123d0a071001"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "596fb5f7b11d56536a2b62fb20cc0c43a9b9f75d1fc207db15db53f9d9caa41c",
+      "after_sha256": "4ef8b5981e6b7d00a9f3f64620b1791f49cc1eedc72d9b1f132a2b241c0390d1"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "a028f3ab0b83bce51303c59391d396c13159644c67c6b1ec37a5d0d47dc2a8e1",
+      "after_sha256": "09463396bf7b15fb4c06efbc2e26732ea5008cbe5102c5288561d9398891afe3"
+    }
+  }
+}

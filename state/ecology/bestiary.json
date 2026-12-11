@@ -1,0 +1,2102 @@
+{
+  "schema_version": 1,
+  "species_authority": "entities/mechanics/species-and-lineage-registry.md",
+  "creatures": [
+    {
+      "creature_id": "abyssal-venom-serpent",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/abyssal-venom-serpent.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "aelithyra",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/aelithyra.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "aeloryn",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/aeloryn.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "aethren",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/aethren.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "aevythera",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/aevythera.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "alpha",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/alpha.md",
+      "species_ref": "wolf",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "arcanthys",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/arcanthys.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "ashen-sunbird",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/ashen-sunbird.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "asteroidback-colossus",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/asteroidback-colossus.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "astraea",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/astraea.md",
+      "species_ref": "astral-wyvern",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "astral-sailray",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/astral-sailray.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "aurelion",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/aurelion.md",
+      "species_ref": "golden-eagle",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "aurelith",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/aurelith.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "barrow",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/barrow.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "bracken",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/bracken.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "bramble",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/bramble.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "bramble-crossroads",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/bramble-crossroads.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "brambleback-forager",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/brambleback-forager.md",
+      "species_ref": "brambleback-forager",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "broken-spire-warden",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/broken-spire-warden.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "bruno-thornroot",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/bruno-thornroot.md",
+      "species_ref": "ox",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "caerunth",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/caerunth.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "canal-pincer",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/canal-pincer.md",
+      "species_ref": "canal-pincer",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "cinder",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/cinder.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "cinder-salvage-horse",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/cinder-salvage-horse.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "cinnamon-gentle-bloom",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/cinnamon-gentle-bloom.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "crystal-ravager",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/crystal-ravager.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "day117-recovered-bay-riding-gelding",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/day117-recovered-bay-riding-gelding.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": "Individual identity, title and current whereabouts require verification."
+    },
+    {
+      "creature_id": "day117-recovered-light-bay-mare",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/day117-recovered-light-bay-mare.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": "Individual identity, title and current whereabouts require verification."
+    },
+    {
+      "creature_id": "deepstone-burrower",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/deepstone-burrower.md",
+      "species_ref": "deepstone-burrower",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "dragon-humanoid-forms",
+      "record_kind": "reference-directory",
+      "source_ref": "entities/creatures/dragon-humanoid-forms.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "elarathys",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/elarathys.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "elyndraveth",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/elyndraveth.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "ember",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/ember.md",
+      "species_ref": "wolf",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "emerald-bastion",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/emerald-bastion.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "eryndra",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/eryndra.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "eternal-cinder",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/eternal-cinder.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "ferric-stonewarden",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/ferric-stonewarden.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "flint",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/flint.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "flint-crossroads",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/flint-crossroads.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "frost",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/frost.md",
+      "species_ref": "frost-hound",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "frostmoon",
+      "record_kind": "historical-alias",
+      "source_ref": "entities/creatures/frostmoon.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": "ember",
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "gilded-sentinel-alpha",
+      "record_kind": "construct",
+      "source_ref": "entities/creatures/gilded-sentinel-alpha.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "gilded-sentinel-beta",
+      "record_kind": "construct",
+      "source_ref": "entities/creatures/gilded-sentinel-beta.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "gilded-sentinel-gamma",
+      "record_kind": "construct",
+      "source_ref": "entities/creatures/gilded-sentinel-gamma.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "glaciera",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/glaciera.md",
+      "species_ref": "glacial-wyvern",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "greater-millborer",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/greater-millborer.md",
+      "species_ref": "greater-millborer",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "guardian-construct",
+      "record_kind": "construct",
+      "source_ref": "entities/creatures/guardian-construct.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hollowfang-broodguard",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/hollowfang-broodguard.md",
+      "species_ref": "hollowfang-broodguard",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hollowfang-stalker",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/hollowfang-stalker.md",
+      "species_ref": "hollowfang-stalker",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hounds-tomas",
+      "record_kind": "domestic-group",
+      "source_ref": "entities/creatures/hounds-tomas.md",
+      "species_ref": "hunting-hound",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv001",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv001.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv002",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv002.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv003",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv003.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv004",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv004.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv005",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv005.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "hv006",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/hv006.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "ignivar",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/ignivar.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "ilyssara",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/ilyssara.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "ironclaw-crustacean",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/ironclaw-crustacean.md",
+      "species_ref": "ironclaw-crustacean",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "iskalyth",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/iskalyth.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "lavender-gentle-bloom",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/lavender-gentle-bloom.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "lesser-millborer",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/lesser-millborer.md",
+      "species_ref": "lesser-millborer",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "marshback-crawler",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/marshback-crawler.md",
+      "species_ref": "marshback-crawler",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "mist-salvage-horse",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/mist-salvage-horse.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "morrow",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/morrow.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "nerathys",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/nerathys.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "nightveil-predator",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/nightveil-predator.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "nihilvar",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/nihilvar.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "nocthyr",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/nocthyr.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "onyx-salvage-horse",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/onyx-salvage-horse.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "phasescale-serpent",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/phasescale-serpent.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "primordial-crownbeast",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/primordial-crownbeast.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "primordial-dreadwing",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/primordial-dreadwing.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "reflection-construct",
+      "record_kind": "construct",
+      "source_ref": "entities/creatures/reflection-construct.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "rhavoryx",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/rhavoryx.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "rift-stalker",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/rift-stalker.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "river-gnawer",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/river-gnawer.md",
+      "species_ref": "river-gnawer",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "rootbreaker-titan",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/rootbreaker-titan.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "seyrath",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/seyrath.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "shade",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/shade.md",
+      "species_ref": "wolf",
+      "domestic": false,
+      "named_companion": true,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "somnerys",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/somnerys.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "ss084",
+      "record_kind": "legion-member",
+      "source_ref": "entities/creatures/ss084.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "ss085",
+      "record_kind": "legion-member",
+      "source_ref": "entities/creatures/ss085.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "ss086",
+      "record_kind": "legion-member",
+      "source_ref": "entities/creatures/ss086.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "ss087",
+      "record_kind": "legion-member",
+      "source_ref": "entities/creatures/ss087.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "stellar-lantern",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/stellar-lantern.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "stoneback-scuttler",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/stoneback-scuttler.md",
+      "species_ref": "stoneback-scuttler",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "storm-devourer",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/storm-devourer.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "sylmerath",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/sylmerath.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "terragorn",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/terragorn.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "tharosyn",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/tharosyn.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "thornback-boar",
+      "record_kind": "encounter-reference",
+      "source_ref": "entities/creatures/thornback-boar.md",
+      "species_ref": "thornback-boar",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "thundrakar",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/thundrakar.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "vaelastrion",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/vaelastrion.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "vaelkorath",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/vaelkorath.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "vaeloria",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/vaeloria.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "vaeltharion",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/vaeltharion.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "vaelzoryn",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/vaelzoryn.md",
+      "species_ref": "astral-leviathan",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "verdant-monarch",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/verdant-monarch.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "verdant-regenerator",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/verdant-regenerator.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "veyrathion",
+      "record_kind": "true-dragon",
+      "source_ref": "entities/creatures/veyrathion.md",
+      "species_ref": "true-dragon",
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "sapient",
+      "review_note": null
+    },
+    {
+      "creature_id": "vharos",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/vharos.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "voidcoil-serpent",
+      "record_kind": "unresolved",
+      "source_ref": "entities/creatures/voidcoil-serpent.md",
+      "species_ref": null,
+      "domestic": false,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "unknown",
+      "review_note": null
+    },
+    {
+      "creature_id": "willow",
+      "record_kind": "individual",
+      "source_ref": "entities/creatures/willow.md",
+      "species_ref": "horse",
+      "domestic": true,
+      "named_companion": false,
+      "identity_owner": null,
+      "sapience": "non-sapient",
+      "review_note": null
+    }
+  ],
+  "species_evidence": [
+    {
+      "species_id": "astral-leviathan",
+      "name": "Astral Leviathan",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "vaelzoryn"
+      ],
+      "sapience": "sapient"
+    },
+    {
+      "species_id": "brambleback-forager",
+      "name": "Brambleback Forager",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "brambleback-forager"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "canal-pincer",
+      "name": "Canal Pincer",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "canal-pincer"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "deepstone-burrower",
+      "name": "Deepstone Burrower",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "deepstone-burrower"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "frost-hound",
+      "name": "Frost Hound",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "frost"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "golden-eagle",
+      "name": "Golden Eagle",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "aurelion"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "greater-millborer",
+      "name": "Greater Millborer",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "greater-millborer"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "hollowfang-broodguard",
+      "name": "Hollowfang Broodguard",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "hollowfang-broodguard"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "hollowfang-stalker",
+      "name": "Hollowfang Stalker",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "hollowfang-stalker"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "horse",
+      "name": "Horse",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "barrow",
+        "bracken",
+        "bramble",
+        "bramble-crossroads",
+        "cinder",
+        "cinder-salvage-horse",
+        "cinnamon-gentle-bloom",
+        "day117-recovered-bay-riding-gelding",
+        "day117-recovered-light-bay-mare",
+        "flint",
+        "flint-crossroads",
+        "lavender-gentle-bloom",
+        "mist-salvage-horse",
+        "morrow",
+        "onyx-salvage-horse",
+        "willow"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "hunting-hound",
+      "name": "Hunting Hound",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "hounds-tomas"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "ironclaw-crustacean",
+      "name": "Ironclaw Crustacean",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "ironclaw-crustacean"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "lesser-millborer",
+      "name": "Lesser Millborer",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "lesser-millborer"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "marshback-crawler",
+      "name": "Marshback Crawler",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "marshback-crawler"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "ox",
+      "name": "Ox",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "bruno-thornroot"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "river-gnawer",
+      "name": "River Gnawer",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "river-gnawer"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "stoneback-scuttler",
+      "name": "Stoneback Scuttler",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "stoneback-scuttler"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "thornback-boar",
+      "name": "Thornback Boar",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "thornback-boar"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "true-dragon",
+      "name": "True Dragon",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "aevythera",
+        "arcanthys",
+        "aurelith",
+        "caerunth",
+        "elarathys",
+        "elyndraveth",
+        "eryndra",
+        "ignivar",
+        "ilyssara",
+        "iskalyth",
+        "nerathys",
+        "nihilvar",
+        "nocthyr",
+        "rhavoryx",
+        "somnerys",
+        "sylmerath",
+        "terragorn",
+        "tharosyn",
+        "thundrakar",
+        "vaelastrion",
+        "vaeloria",
+        "vaeltharion",
+        "veyrathion"
+      ],
+      "sapience": "sapient"
+    },
+    {
+      "species_id": "wolf",
+      "name": "Wolf",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "alpha",
+        "ember",
+        "shade"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "astral-wyvern",
+      "name": "Astral Wyvern",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "astraea"
+      ],
+      "sapience": "unknown"
+    },
+    {
+      "species_id": "glacial-wyvern",
+      "name": "Glacial Wyvern",
+      "canon_existence": "confirmed-presence",
+      "anatomy_completeness": "unknown",
+      "ability_completeness": "unknown",
+      "mechanical_certification": "owner-scoped",
+      "population_evidence": "unknown",
+      "record_refs": [
+        "glaciera"
+      ],
+      "sapience": "unknown"
+    }
+  ],
+  "name_reviews": [
+    {
+      "existing": "Giant Cave Spider",
+      "proposal": "Hollowweaver",
+      "status": "unsupported-alias",
+      "source_ref": "entities/mechanics/dungeon-ecology-and-hazards.md",
+      "origin_status": "proposed-dungeon-design"
+    },
+    {
+      "existing": "Fungal Burrower",
+      "proposal": "Sporeback Burrower",
+      "status": "unsupported-alias",
+      "source_ref": "entities/mechanics/dungeon-ecology-and-hazards.md",
+      "origin_status": "proposed-dungeon-design"
+    },
+    {
+      "existing": "Ash Sentinel",
+      "proposal": "Cinderforged Sentinel",
+      "status": "unsupported-alias",
+      "source_ref": "entities/mechanics/dungeon-ecology-and-hazards.md",
+      "origin_status": "proposed-dungeon-design"
+    },
+    {
+      "existing": "Waterbound Guardian",
+      "proposal": "Tidebound Custodian",
+      "status": "unsupported-alias",
+      "source_ref": "entities/mechanics/dungeon-ecology-and-hazards.md",
+      "origin_status": "proposed-dungeon-design"
+    },
+    {
+      "existing": "Ancient Reliquary Warden",
+      "proposal": "Reliquary Watcher",
+      "status": "unsupported-alias",
+      "source_ref": "entities/mechanics/dungeon-ecology-and-hazards.md",
+      "origin_status": "proposed-dungeon-design"
+    }
+  ],
+  "identity_reviews": [
+    {
+      "refs": [
+        "ember",
+        "frostmoon"
+      ],
+      "status": "historical-alias",
+      "reason": "Year 860 Day 365 adoption resolves same wolf. Frost is a separate frost hound."
+    },
+    {
+      "refs": [
+        "bramble",
+        "bramble-crossroads",
+        "flint",
+        "flint-crossroads",
+        "cinder",
+        "cinder-salvage-horse"
+      ],
+      "status": "distinct-records",
+      "reason": "Ownership and animal descriptions establish separate stock. Crossroads Bramble is a draft mare."
+    },
+    {
+      "refs": [
+        "alpha",
+        "gilded-sentinel-alpha",
+        "cinder-salvage-horse"
+      ],
+      "status": "distinct-records",
+      "reason": "Alpha wolf and construct are separate. Salvage Cinder explicitly differs from Legion SS020."
+    },
+    {
+      "refs": [
+        "day117-recovered-bay-riding-gelding",
+        "day117-recovered-light-bay-mare"
+      ],
+      "status": "unresolved",
+      "reason": "Owner records do not verify prior identities or title."
+    }
+  ],
+  "stat_review_ids": [
+    "brambleback-forager",
+    "broken-spire-warden",
+    "bruno-thornroot",
+    "canal-pincer",
+    "deepstone-burrower",
+    "greater-millborer",
+    "hollowfang-broodguard",
+    "hollowfang-stalker",
+    "ironclaw-crustacean",
+    "lesser-millborer",
+    "marshback-crawler",
+    "river-gnawer",
+    "stoneback-scuttler",
+    "thornback-boar"
+  ],
+  "related_owners": {
+    "inventory": "state/inventory/references.json",
+    "relationships": "state/relationships/registry.json",
+    "forms": "entities/creatures/dragon-humanoid-forms.md",
+    "magic": "state/magic/advanced-references.json",
+    "artwork": "state/characters/artwork.json",
+    "botanical": "entities/factions/sovereign-botanical-division.md",
+    "salvage": "entities/mechanics/shady-salvage.md",
+    "materials": [
+      "entities/items/dragon-scales-stock.md",
+      "entities/items/year862-salvage-stock.md",
+      "entities/items/year862-day117-allocations.md",
+      "entities/mechanics/traveling-botanical-collection.md"
+    ],
+    "geography": "entities/mechanics/world-geography.md",
+    "ecology_hazards": "entities/mechanics/dungeon-ecology-and-hazards.md",
+    "farms": "entities/locations/thornroot-family-farm.md",
+    "culture": "docs/cultural-system.md",
+    "character": "docs/character-maintenance.md",
+    "economy": "state/economy/references.json"
+  },
+  "lineage_ids": [
+    "aarakocra",
+    "aasimar",
+    "accursed",
+    "aetherborn",
+    "air-genasi",
+    "alfar",
+    "ankylier",
+    "arisen",
+    "ashborn",
+    "astral-elf",
+    "autognome",
+    "azureborn",
+    "barding",
+    "bariaur",
+    "baugsmidr-dwarf",
+    "bearfolk",
+    "beastkin",
+    "bogborn",
+    "boggart",
+    "boundary-sentinel",
+    "bronze-and-stone-construct",
+    "bugbear",
+    "canisar",
+    "celestial-construct",
+    "celestial-sentinel",
+    "centaur",
+    "cervan",
+    "changeling",
+    "children-of-seth",
+    "cnidaran",
+    "corvum",
+    "curseborn",
+    "cyclopian",
+    "dara",
+    "darakhul",
+    "dark-elf",
+    "deep-gnome",
+    "deepborn",
+    "dhampir",
+    "disembodied",
+    "djinni",
+    "downcast",
+    "dracthyr",
+    "draenei",
+    "dragonborn",
+    "dreamer",
+    "dryad",
+    "duergar",
+    "duskling",
+    "dwarf",
+    "earth-genasi",
+    "earthen",
+    "eladrin",
+    "elf",
+    "erina",
+    "etherean",
+    "fairy",
+    "feathren",
+    "firbolg",
+    "fire-genasi",
+    "fjord-dwarf",
+    "flamekin",
+    "floral-dragonborn",
+    "forsaken",
+    "gallus",
+    "gargoyle",
+    "geleton",
+    "geppettin",
+    "giantkin",
+    "giff",
+    "githyanki",
+    "githzerai",
+    "gnarlborn",
+    "gnoll",
+    "gnome",
+    "gobboc",
+    "goblin",
+    "goliath",
+    "golynn",
+    "graveborn",
+    "grudgel",
+    "grung",
+    "gynosphinx",
+    "hadozee",
+    "half-elf",
+    "half-orc",
+    "halfling",
+    "haranir",
+    "harengon",
+    "harpy",
+    "harvestborn",
+    "hederan",
+    "hedge",
+    "hexblood",
+    "high-elf",
+    "hobbit",
+    "hobgoblin",
+    "human",
+    "ice-elf",
+    "jeholrak",
+    "jerbeen",
+    "kalamer-landwalker",
+    "kalashtar",
+    "kender",
+    "kenku",
+    "kithkin",
+    "kitsune",
+    "kobold",
+    "laneshi",
+    "leonin",
+    "limukin",
+    "lizardfolk",
+    "locathah",
+    "lorwyn-shadowmoor-elf",
+    "lotol",
+    "loxodon",
+    "luma",
+    "lupin",
+    "man-of-bree",
+    "mandrake",
+    "manikin",
+    "manyhorn",
+    "mapach",
+    "mechagnome",
+    "medusa",
+    "minotaur",
+    "mycelian",
+    "nakudama",
+    "obojima-elf",
+    "ogresh",
+    "ombrask",
+    "oozekin",
+    "opteran",
+    "orc",
+    "owlin",
+    "pandaren",
+    "plagueborn",
+    "plasmoid",
+    "pluvenn",
+    "primordial-celestial",
+    "quickstep",
+    "rakin",
+    "ranger-of-the-north",
+    "raptor",
+    "ratatosk",
+    "ravenfolk",
+    "reborn",
+    "relicborn",
+    "rimekin",
+    "ruinbound",
+    "sahuagin",
+    "satarre",
+    "satyr",
+    "scourgeborne",
+    "sea-elf",
+    "shadar-kai",
+    "shade",
+    "shadow-goblin",
+    "shifter",
+    "silkborn",
+    "simic-hybrid",
+    "snowborn",
+    "stoneborn",
+    "strig",
+    "tabaxi",
+    "tarandus",
+    "tauren",
+    "threadborn",
+    "thri-kreen",
+    "tiefling",
+    "time-spirit",
+    "tortle",
+    "triton",
+    "troll",
+    "trollkin",
+    "true-dragon",
+    "umbral-human",
+    "vedalken",
+    "verdan",
+    "vulpera",
+    "vulpin",
+    "warforged",
+    "water-genasi",
+    "wechselkind",
+    "werekin",
+    "wood-elf",
+    "worg",
+    "worgen",
+    "wulven"
+  ],
+  "stat_audit": [
+    {
+      "creature_id": "brambleback-forager",
+      "rank": "E",
+      "hp": 25,
+      "mp": null,
+      "defense": 13,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/brambleback-forager.md"
+    },
+    {
+      "creature_id": "lesser-millborer",
+      "rank": "E",
+      "hp": 20,
+      "mp": null,
+      "defense": 11,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/lesser-millborer.md"
+    },
+    {
+      "creature_id": "greater-millborer",
+      "rank": "D",
+      "hp": 48,
+      "mp": null,
+      "defense": 19,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/greater-millborer.md"
+    },
+    {
+      "creature_id": "hollowfang-stalker",
+      "rank": "C",
+      "hp": 28,
+      "mp": null,
+      "defense": 15,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/hollowfang-stalker.md"
+    },
+    {
+      "creature_id": "hollowfang-broodguard",
+      "rank": "B",
+      "hp": 62,
+      "mp": null,
+      "defense": 23,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/hollowfang-broodguard.md"
+    },
+    {
+      "creature_id": "deepstone-burrower",
+      "rank": "A",
+      "hp": 140,
+      "mp": null,
+      "defense": 30,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/deepstone-burrower.md"
+    },
+    {
+      "creature_id": "canal-pincer",
+      "rank": "E",
+      "hp": 24,
+      "mp": null,
+      "defense": 12,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/canal-pincer.md"
+    },
+    {
+      "creature_id": "ironclaw-crustacean",
+      "rank": "D",
+      "hp": 42,
+      "mp": null,
+      "defense": 18,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/ironclaw-crustacean.md"
+    },
+    {
+      "creature_id": "bruno-thornroot",
+      "rank": null,
+      "hp": 48,
+      "mp": null,
+      "defense": 12,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/bruno-thornroot.md"
+    },
+    {
+      "creature_id": "river-gnawer",
+      "rank": null,
+      "hp": null,
+      "mp": null,
+      "defense": null,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/river-gnawer.md"
+    },
+    {
+      "creature_id": "marshback-crawler",
+      "rank": null,
+      "hp": null,
+      "mp": null,
+      "defense": null,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/marshback-crawler.md"
+    },
+    {
+      "creature_id": "stoneback-scuttler",
+      "rank": null,
+      "hp": null,
+      "mp": null,
+      "defense": null,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/stoneback-scuttler.md"
+    },
+    {
+      "creature_id": "thornback-boar",
+      "rank": null,
+      "hp": null,
+      "mp": null,
+      "defense": null,
+      "scope": "original-record",
+      "source_ref": "entities/creatures/thornback-boar.md"
+    },
+    {
+      "creature_id": "broken-spire-warden",
+      "rank": "B+",
+      "hp": 186,
+      "mp": 160,
+      "defense": 35,
+      "scope": "preliminary-historical",
+      "source_ref": "entities/creatures/broken-spire-warden.md"
+    }
+  ],
+  "domestic_and_companion_routes": [
+    {
+      "creature_id": "alpha",
+      "inventory_refs": [],
+      "relationship_refs": [
+        "state/relationships/records/rel-alpha--garrick-vale.json",
+        "state/relationships/records/rel-alpha--lyra-moonvale.json",
+        "state/relationships/records/rel-alpha--nyx-thorne.json",
+        "state/relationships/records/rel-alpha--theron-ashvale.json"
+      ],
+      "source_ref": "entities/creatures/alpha.md"
+    },
+    {
+      "creature_id": "astraea",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/astraea.md"
+    },
+    {
+      "creature_id": "aurelion",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/aurelion.md"
+    },
+    {
+      "creature_id": "barrow",
+      "inventory_refs": [
+        "barrow"
+      ],
+      "relationship_refs": [
+        "state/relationships/records/rel-barrow--duskiel.json"
+      ],
+      "source_ref": "entities/creatures/barrow.md"
+    },
+    {
+      "creature_id": "bracken",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/bracken.md"
+    },
+    {
+      "creature_id": "bramble",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/bramble.md"
+    },
+    {
+      "creature_id": "bramble-crossroads",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/bramble-crossroads.md"
+    },
+    {
+      "creature_id": "bruno-thornroot",
+      "inventory_refs": [
+        "bruno"
+      ],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/bruno-thornroot.md"
+    },
+    {
+      "creature_id": "cinder",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/cinder.md"
+    },
+    {
+      "creature_id": "cinder-salvage-horse",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/cinder-salvage-horse.md"
+    },
+    {
+      "creature_id": "cinnamon-gentle-bloom",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/cinnamon-gentle-bloom.md"
+    },
+    {
+      "creature_id": "day117-recovered-bay-riding-gelding",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/day117-recovered-bay-riding-gelding.md"
+    },
+    {
+      "creature_id": "day117-recovered-light-bay-mare",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/day117-recovered-light-bay-mare.md"
+    },
+    {
+      "creature_id": "ember",
+      "inventory_refs": [],
+      "relationship_refs": [
+        "state/relationships/records/rel-ember--nyx-thorne.json"
+      ],
+      "source_ref": "entities/creatures/ember.md"
+    },
+    {
+      "creature_id": "flint",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/flint.md"
+    },
+    {
+      "creature_id": "flint-crossroads",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/flint-crossroads.md"
+    },
+    {
+      "creature_id": "frost",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/frost.md"
+    },
+    {
+      "creature_id": "glaciera",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/glaciera.md"
+    },
+    {
+      "creature_id": "hounds-tomas",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/hounds-tomas.md"
+    },
+    {
+      "creature_id": "lavender-gentle-bloom",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/lavender-gentle-bloom.md"
+    },
+    {
+      "creature_id": "mist-salvage-horse",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/mist-salvage-horse.md"
+    },
+    {
+      "creature_id": "morrow",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/morrow.md"
+    },
+    {
+      "creature_id": "onyx-salvage-horse",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/onyx-salvage-horse.md"
+    },
+    {
+      "creature_id": "shade",
+      "inventory_refs": [],
+      "relationship_refs": [
+        "state/relationships/records/rel-shade--theron-ashvale.json"
+      ],
+      "source_ref": "entities/creatures/shade.md"
+    },
+    {
+      "creature_id": "willow",
+      "inventory_refs": [],
+      "relationship_refs": [],
+      "source_ref": "entities/creatures/willow.md"
+    }
+  ],
+  "material_routes": [
+    {
+      "id": "shed-dragon-scales",
+      "origin": "vaeltharion",
+      "source_ref": "entities/items/dragon-scales-stock.md",
+      "qualification": "Voluntary gift and historical shed stock. Current reserved intact holding was consumed once."
+    },
+    {
+      "id": "reedbed-creature-salvage",
+      "origin": "marshback-crawler",
+      "source_ref": "entities/creatures/marshback-crawler.md",
+      "qualification": "Historical sale only. No material balance, batch, or market price inferred."
+    },
+    {
+      "id": "tollhouse-fragment",
+      "origin": "stoneback-scuttler",
+      "source_ref": "entities/creatures/stoneback-scuttler.md",
+      "qualification": "Original owner reports an older damaged fragment. Exact material properties stay unverified."
+    },
+    {
+      "id": "botanical-specimens",
+      "origin": null,
+      "source_ref": "entities/mechanics/traveling-botanical-collection.md",
+      "qualification": "Separate living specimens and custody. Use original conditions, quantities and certification."
+    }
+  ]
+}

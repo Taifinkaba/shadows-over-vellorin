@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "source": "Player-provided Living World Expansion Phase III PR 9 handoff, section 13.",
+  "candidates": [
+    {
+      "id": "silt-mule",
+      "name": "Silt-Mule",
+      "rank": "F",
+      "hp": 18,
+      "mp": 0,
+      "defense": 9,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "salt-crow",
+      "name": "Salt-Crow",
+      "rank": "F",
+      "hp": 6,
+      "mp": 0,
+      "defense": 11,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "lime-tick",
+      "name": "Lime-Tick",
+      "rank": "E",
+      "hp": 14,
+      "mp": 0,
+      "defense": 12,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "ash-goat",
+      "name": "Ash-Goat",
+      "rank": "E",
+      "hp": 22,
+      "mp": null,
+      "defense": 12,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "tallow-hound",
+      "name": "Tallow-Hound",
+      "rank": "D",
+      "hp": 34,
+      "mp": 0,
+      "defense": 14,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "weir-eel",
+      "name": "Weir-Eel",
+      "rank": "D",
+      "hp": 30,
+      "mp": null,
+      "defense": 13,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "grout-beetle",
+      "name": "Grout-Beetle",
+      "rank": "D",
+      "hp": 40,
+      "mp": 0,
+      "defense": 18,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "rime-heron",
+      "name": "Rime-Heron",
+      "rank": "C",
+      "hp": 38,
+      "mp": null,
+      "defense": 16,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "bell-moth",
+      "name": "Bell-Moth",
+      "rank": "C",
+      "hp": 26,
+      "mp": null,
+      "defense": 15,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "cinder-jackal",
+      "name": "Cinder-Jackal",
+      "rank": "C",
+      "hp": 44,
+      "mp": null,
+      "defense": 16,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "toll-stag",
+      "name": "Toll-Stag",
+      "rank": "B",
+      "hp": 74,
+      "mp": null,
+      "defense": 20,
+      "status": "prospective",
+      "review": "Verify ecological role, behavior and scene mechanics before adoption. Missing statistics remain unknown."
+    },
+    {
+      "id": "slag-drake",
+      "name": "Slag-Drake",
+      "rank": "B",
+      "hp": 82,
+      "mp": null,
+      "defense": 22,
+      "status": "prospective",
+      "review": "Flightless draconic design. Verify lineage, abilities and mobility before certification."
+    }
+  ]
+}

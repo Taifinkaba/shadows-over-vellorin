@@ -81,3 +81,15 @@ Use the [advanced magic rules](docs/advanced-magic.md) to verify exact scene
 availability, persona, tested compatibility, distinct resource channels and
 source-specific limits. Preserve individual dragon agency and forms, voluntary
 bonds and original acquisition and certification evidence.
+
+
+### Living ecology
+
+Use the [Living Ecology System](docs/ecology-system.md) for sourced species,
+individual, habitat, observation and population references. Leave uncertain
+biology and numbers unresolved. Preserve actual animal ownership, custody,
+care, companionship, training and availability. True Dragons and sapient
+people retain independent agency. Evaluate observed behavior before combat
+and verify presence, legal access, condition and yield before hunting or
+harvesting. Reconcile significant ecology changes once with original owners.
+Maintenance never advances ecology clocks or creates encounters or materials.

@@ -1,0 +1,1186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "species": {
+      "type": "object",
+      "required": [
+        "species_id",
+        "source_refs"
+      ],
+      "properties": {
+        "species_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alternate_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "biological_classification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sapience_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "species_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anatomy_completeness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ability_completeness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mechanical_certification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "culture_evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subspecies_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "breed_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "regional_variant_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "physical_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "anatomical_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "average_size": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "weight_range": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "lifespan": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "maturity": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "reproduction": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "dietary_classification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preferred_foods": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "habitat_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "regional_distribution": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "environmental_requirements": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "seasonal_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "migration_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "social_structure": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "territorial_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "predator_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "prey_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "ecological_roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "magical_affinities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "magical_environment_dependencies": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "biological_abilities": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "mechanical_ability_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "harvestable_material_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "domestication_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conservation_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "population_evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "observed_individual_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "individual": {
+      "type": "object",
+      "required": [
+        "creature_id",
+        "source_refs"
+      ],
+      "properties": {
+        "creature_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "individual_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "species_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "breed_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regional_variant": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sex": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "height": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "length": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "weight": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "physical_condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "health": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "mana": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "defense": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "attributes": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "resistances": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "biological_abilities": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "magical_abilities": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "threat_classification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "current_location": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "territory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "owner_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custodian_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "companion_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relationship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "training_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "equipment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "observed_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "current_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "historical_event_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "habitat": {
+      "type": "object",
+      "required": [
+        "habitat_id",
+        "source_refs"
+      ],
+      "properties": {
+        "habitat_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "biome": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "region_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "environmental_requirements": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "seasonal_conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "habitat_features": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pressures": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "verification_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "population": {
+      "type": "object",
+      "required": [
+        "scope",
+        "source_refs",
+        "evidence"
+      ],
+      "properties": {
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "lower": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "upper": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "species_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "habitat_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "surveyed_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "evidence": {
+              "const": "unknown"
+            },
+            "count": {
+              "type": "null"
+            },
+            "lower": {
+              "type": "null"
+            },
+            "upper": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "required": [
+            "count"
+          ],
+          "properties": {
+            "evidence": {
+              "const": "exact"
+            },
+            "count": {
+              "type": "integer"
+            },
+            "lower": {
+              "type": "null"
+            },
+            "upper": {
+              "type": "null"
+            }
+          }
+        },
+        {
+          "required": [
+            "lower",
+            "upper"
+          ],
+          "properties": {
+            "evidence": {
+              "const": "estimated"
+            },
+            "lower": {
+              "type": "integer"
+            },
+            "upper": {
+              "type": "integer"
+            },
+            "count": {
+              "type": "null"
+            }
+          }
+        }
+      ]
+    },
+    "observation": {
+      "type": "object",
+      "required": [
+        "observation_id",
+        "source_refs"
+      ],
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "creature_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "species_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "group_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "habitat_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observer_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observed_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "encounter_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "trace",
+            "reported",
+            "observed",
+            "identified",
+            "documented",
+            "confirmed",
+            null
+          ]
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "player-observation",
+            "professional",
+            "gm-reference",
+            "hypothesis",
+            "prospective"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "domestic": {
+      "type": "object",
+      "required": [
+        "creature_id",
+        "source_refs"
+      ],
+      "properties": {
+        "creature_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "species_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "domestication_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "current_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "owner_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custodian_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "capacity_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "equipment_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "feed_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "transport_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "training_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relationship_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "training": {
+      "type": "object",
+      "required": [
+        "training_id",
+        "source_refs"
+      ],
+      "properties": {
+        "training_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "creature_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "handler_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "task_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "demonstrated_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "conditions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "outcome_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "material": {
+      "type": "object",
+      "required": [
+        "material_definition_id",
+        "source_refs"
+      ],
+      "properties": {
+        "material_definition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "species_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originating_creature_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "property_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "commercial_value_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "batch": {
+      "type": "object",
+      "required": [
+        "batch_id",
+        "source_refs"
+      ],
+      "properties": {
+        "batch_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material_definition_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "originating_creature_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "quantity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "quantity_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "weight": {
+          "type": [
+            "object",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "condition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "quality": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "harvested_time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "processing_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "preservation_method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "owner_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "custodian_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "container_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "acquisition_event_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

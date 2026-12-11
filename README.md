@@ -121,3 +121,5 @@ experiments, artifacts, independent reservoirs and manufacturing evidence.
 
 [Advanced magic and Dragon Magic](docs/advanced-magic.md) integrates the six
 Living Magic subphases, historical authority and scene availability checks.
+
+- [Living Ecology System](docs/ecology-system.md) — bestiary, habitat evidence, animal care, hunting and harvesting.

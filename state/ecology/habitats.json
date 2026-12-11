@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "observations": [
+    {
+      "location_id": "silverbrook-outlying-hive-gardens",
+      "site_type": "cultivated-hives",
+      "creature_id": "brambleback-forager",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/silverbrook-outlying-hive-gardens.md",
+      "source_ref": "entities/creatures/brambleback-forager.md",
+      "population": null,
+      "atlas_feature": "silverbrook"
+    },
+    {
+      "location_id": "lockhaven-northern-mill-district",
+      "site_type": "mill",
+      "creature_id": "lesser-millborer",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/lockhaven-northern-mill-district.md",
+      "source_ref": "entities/creatures/lesser-millborer.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "lockhaven-northern-mill-district",
+      "site_type": "mill",
+      "creature_id": "greater-millborer",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/lockhaven-northern-mill-district.md",
+      "source_ref": "entities/creatures/greater-millborer.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "lockhaven-abandoned-waterworks",
+      "site_type": "waterworks",
+      "creature_id": "canal-pincer",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/lockhaven-abandoned-waterworks.md",
+      "source_ref": "entities/creatures/canal-pincer.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "lockhaven-abandoned-waterworks",
+      "site_type": "waterworks",
+      "creature_id": "ironclaw-crustacean",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/lockhaven-abandoned-waterworks.md",
+      "source_ref": "entities/creatures/ironclaw-crustacean.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "hollowfang",
+      "site_type": "underground",
+      "creature_id": "deepstone-burrower",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/hollowfang.md",
+      "source_ref": "entities/creatures/deepstone-burrower.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "hollowfang",
+      "site_type": "underground",
+      "creature_id": "hollowfang-stalker",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/hollowfang.md",
+      "source_ref": "entities/creatures/hollowfang-stalker.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "hollowfang",
+      "site_type": "underground",
+      "creature_id": "hollowfang-broodguard",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/hollowfang.md",
+      "source_ref": "entities/creatures/hollowfang-broodguard.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "thornroot-family-farm",
+      "site_type": "farm",
+      "creature_id": "bruno-thornroot",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/thornroot-family-farm.md",
+      "source_ref": "entities/creatures/bruno-thornroot.md",
+      "population": null,
+      "atlas_feature": null
+    },
+    {
+      "location_id": "gardens-of-ilyssara",
+      "site_type": "magical-garden",
+      "creature_id": "ilyssara",
+      "evidence": "historical",
+      "visibility": "gm-reference",
+      "location_ref": "entities/locations/gardens-of-ilyssara.md",
+      "source_ref": "entities/creatures/ilyssara.md",
+      "population": null,
+      "atlas_feature": "gardens-of-ilyssara"
+    }
+  ],
+  "history": [
+    {
+      "creature_id": "ember",
+      "source_ref": "entities/creatures/ember.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "shade",
+      "source_ref": "entities/creatures/shade.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "alpha",
+      "source_ref": "entities/creatures/alpha.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "barrow",
+      "source_ref": "entities/creatures/barrow.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "thornback-boar",
+      "source_ref": "entities/creatures/thornback-boar.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "river-gnawer",
+      "source_ref": "entities/creatures/river-gnawer.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "stoneback-scuttler",
+      "source_ref": "entities/creatures/stoneback-scuttler.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "marshback-crawler",
+      "source_ref": "entities/creatures/marshback-crawler.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "cinder-salvage-horse",
+      "source_ref": "entities/creatures/cinder-salvage-horse.md",
+      "usage": "read-only-history"
+    },
+    {
+      "creature_id": "day117-recovered-light-bay-mare",
+      "source_ref": "entities/creatures/day117-recovered-light-bay-mare.md",
+      "usage": "read-only-history"
+    }
+  ]
+}

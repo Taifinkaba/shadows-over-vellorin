@@ -62,6 +62,10 @@ def validate(edition="year860-worldforge-v1"):
     if edition.endswith("-v1"):
         base=read(MAPS/"catalog.json")
         proposal=read(PROPOSAL)
+    if edition.endswith("-v1"):
+        ecology = read(ROOT / "state/ecology/habitats.json")
+        require(all(row["atlas_feature"] is None or row["atlas_feature"] in base["features"]
+                    for row in ecology["observations"]), "Ecology observation references an unknown atlas feature")
     schema("catalog",base)
     schema("geography-proposals",proposal)
     require(set(proposal["groups"])==set(base["maps"]),"Proposal map coverage differs")

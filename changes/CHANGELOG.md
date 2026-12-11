@@ -406,3 +406,11 @@ research and fabrication receipts, and inactive energy balance fixtures.
 
 Added advanced and draconic reference routes, scoped compatibility and
 independent tariff previews. Preserved original owners and campaign state.
+
+
+# Living World PR 9 · Ecology
+
+Adds the [Living Ecology System](/docs/ecology-system.md), including the bestiary audit,
+species and habitat references, independent ecology evidence, animal and material
+routes, and scoped future-play procedures. The Day 117 ended checkpoint and all
+existing creature, inventory, relationship and event owners are preserved.
