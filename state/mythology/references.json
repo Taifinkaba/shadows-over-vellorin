@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "temple-inquiry",
+      "title": "Ancient Dragon Temple inquiry",
+      "category": "draconic-mythology",
+      "origin_period": null,
+      "owner_ids": [
+        "ancient-dragon-temple",
+        "ancient-dragon-instruction-grounds"
+      ],
+      "claim_ids": [
+        "temple-inquiry:site-equivalence"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "ancestral-grounds",
+      "title": "Ancestral Dragon Grounds",
+      "category": "draconic-mythology",
+      "origin_period": null,
+      "owner_ids": [
+        "ancestral-dragon-grounds",
+        "draconic-lineage-codex"
+      ],
+      "claim_ids": [
+        "ancestral-grounds:destination",
+        "ancestral-grounds:lineage"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "first-hour",
+      "title": "The First Hour restoration",
+      "category": "historical-legend",
+      "origin_period": null,
+      "owner_ids": [
+        "hollow-first-hour",
+        "first-hour-restoration",
+        "aeloryn"
+      ],
+      "claim_ids": [
+        "first-hour:restoration",
+        "first-hour:registers",
+        "first-hour:custody"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "protective-anchors",
+      "title": "Hollow Veil protections",
+      "category": "ancient-infrastructure",
+      "origin_period": null,
+      "owner_ids": [
+        "hollow-veil",
+        "vaeltharion"
+      ],
+      "claim_ids": [
+        "protective-anchors:anchors",
+        "protective-anchors:chains"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "gardens-visit",
+      "title": "Gardens of Ilyssara",
+      "category": "historical-legend",
+      "origin_period": null,
+      "owner_ids": [
+        "gardens-of-ilyssara",
+        "ilyssara",
+        "vital-continuity"
+      ],
+      "claim_ids": [
+        "gardens-visit:seed-examination",
+        "gardens-visit:placement"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "silent-stars",
+      "title": "Silent Stars sanctuary",
+      "category": "historical-legend",
+      "origin_period": null,
+      "owner_ids": [
+        "silent-stars-sanctuary",
+        "nyxara"
+      ],
+      "claim_ids": [
+        "silent-stars:encounter",
+        "silent-stars:route"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "worldroot-crossing",
+      "title": "Worldroot and celestial exploration",
+      "category": "celestial-mythology",
+      "origin_period": null,
+      "owner_ids": [
+        "worldroot",
+        "worldroot-transit",
+        "worldroot-celestial-exploration"
+      ],
+      "claim_ids": [
+        "worldroot-crossing:transit",
+        "worldroot-crossing:catalog"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "broken-spire-inquiry",
+      "title": "The Forgotten Custodian",
+      "category": "historical-mystery",
+      "origin_period": null,
+      "owner_ids": [
+        "forgotten-custodian",
+        "broken-spire-warden"
+      ],
+      "claim_ids": [
+        "broken-spire-inquiry:archives",
+        "broken-spire-inquiry:contact"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "vaelspire",
+      "title": "Mount Vaelspire historical references",
+      "category": "mountain-tradition",
+      "origin_period": null,
+      "owner_ids": [
+        "mount-vaelspire",
+        "ancient-dragon-instruction-grounds"
+      ],
+      "claim_ids": [
+        "vaelspire:site"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-festivals",
+      "title": "Grand Festivals of Dragons",
+      "category": "recorded-festival",
+      "origin_period": null,
+      "owner_ids": [
+        "grand-festival-of-dragons-year853",
+        "grand-festival-of-dragons-year858",
+        "grand-festival-of-dragons-year859",
+        "grand-festival-of-dragons-year860"
+      ],
+      "claim_ids": [
+        "dragon-festivals:festival-records"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "equilibrium-ancestry",
+      "title": "Equilibrium ancestral testimony",
+      "category": "draconic-testimony",
+      "origin_period": null,
+      "owner_ids": [
+        "aelithyra",
+        "vaelkorath",
+        "draconic-lineage-codex"
+      ],
+      "claim_ids": [
+        "equilibrium-ancestry:testimony",
+        "equilibrium-ancestry:descent"
+      ],
+      "visibility": "gm-reference"
+    }
+  ],
+  "claims": [
+    {
+      "id": "temple-inquiry:site-equivalence",
+      "myth_id": "temple-inquiry",
+      "statement": "The instruction grounds have not been identified as the historical temple.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/ancient-dragon-temple.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "ancestral-grounds:destination",
+      "myth_id": "ancestral-grounds",
+      "statement": "The destination was discovered and remained unexplored at closing.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/ancestral-dragon-grounds.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/ancestral-dragon-grounds.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "ancestral-grounds:lineage",
+      "myth_id": "ancestral-grounds",
+      "statement": "Direct ancestry remains to be investigated.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/ancestral-dragon-grounds.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "first-hour:restoration",
+      "myth_id": "first-hour",
+      "statement": "The First Hour resumed safely after voluntary acceptance and finite stabilization.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/first-hour-restoration.md"
+      ],
+      "supporting_refs": [
+        "entities/quests/first-hour-restoration.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "first-hour:registers",
+      "myth_id": "first-hour",
+      "statement": "Three authenticated Witness registers were recovered and protected.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/first-hour-restoration.md"
+      ],
+      "supporting_refs": [
+        "entities/quests/first-hour-restoration.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "first-hour:custody",
+      "myth_id": "first-hour",
+      "statement": "The exact physical container and current custodian of the registers remain unverified.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/first-hour-restoration.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "protective-anchors:anchors",
+      "myth_id": "protective-anchors",
+      "statement": "Seven original protective anchors remain intact.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/hollow-veil.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/hollow-veil.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "protective-anchors:chains",
+      "myth_id": "protective-anchors",
+      "statement": "Zero coercive chains remain.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/hollow-veil.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/hollow-veil.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "gardens-visit:seed-examination",
+      "myth_id": "gardens-visit",
+      "statement": "Ilyssara permitted examination of a mature fallen seed.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/gardens-of-ilyssara.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/gardens-of-ilyssara.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "gardens-visit:placement",
+      "myth_id": "gardens-visit",
+      "statement": "Exact placement and route remain unverified.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/gardens-of-ilyssara.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "silent-stars:encounter",
+      "myth_id": "silent-stars",
+      "statement": "Nyxara bonded with Theron after their encounter at the sanctuary.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/silent-stars-sanctuary.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/silent-stars-sanctuary.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "silent-stars:route",
+      "myth_id": "silent-stars",
+      "statement": "The exact route and other properties remain unverified.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/silent-stars-sanctuary.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "worldroot-crossing:transit",
+      "myth_id": "worldroot-crossing",
+      "statement": "Worldroot living transit trials were completed and the expedition entered Worldroot.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/worldroot.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/worldroot.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "worldroot-crossing:catalog",
+      "myth_id": "worldroot-crossing",
+      "statement": "Exploration catalog labels retain their original unresolved classifications.",
+      "verification": "attested",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/mechanics/worldroot-celestial-exploration.md"
+      ],
+      "supporting_refs": [
+        "entities/mechanics/worldroot-celestial-exploration.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "broken-spire-inquiry:archives",
+      "myth_id": "broken-spire-inquiry",
+      "statement": "The damaged archives could not confirm links raised in the inquiry.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/forgotten-custodian.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "broken-spire-inquiry:contact",
+      "myth_id": "broken-spire-inquiry",
+      "statement": "External communication was nonfunctional in the observed investigation.",
+      "verification": "confirmed",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/quests/forgotten-custodian.md"
+      ],
+      "supporting_refs": [
+        "entities/quests/forgotten-custodian.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "vaelspire:site",
+      "myth_id": "vaelspire",
+      "statement": "Historical and geographical references preserve each location under its own owner.",
+      "verification": "attested",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/locations/mount-vaelspire.md"
+      ],
+      "supporting_refs": [
+        "entities/locations/mount-vaelspire.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "dragon-festivals:festival-records",
+      "myth_id": "dragon-festivals",
+      "statement": "The designated year-specific records are the authorities for festival events and participation.",
+      "verification": "attested",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/mechanics/grand-festival-of-dragons-year860.md"
+      ],
+      "supporting_refs": [
+        "entities/mechanics/grand-festival-of-dragons-year860.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "equilibrium-ancestry:testimony",
+      "myth_id": "equilibrium-ancestry",
+      "statement": "Aelithyra and Vaelkorath are named in historical records.",
+      "verification": "attested",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/creatures/aelithyra.md"
+      ],
+      "supporting_refs": [
+        "entities/creatures/aelithyra.md"
+      ],
+      "contradictory_refs": [],
+      "last_review_date": null
+    },
+    {
+      "id": "equilibrium-ancestry:descent",
+      "myth_id": "equilibrium-ancestry",
+      "statement": "Current existence, direct ancestry and full identity remain unresolved.",
+      "verification": "unresolved",
+      "visibility": "gm-reference",
+      "source_refs": [
+        "entities/creatures/vaelkorath.md"
+      ],
+      "supporting_refs": [],
+      "contradictory_refs": [],
+      "last_review_date": null
+    }
+  ],
+  "sites": [
+    {
+      "owner_id": "ancient-dragon-instruction-grounds",
+      "source_ref": "entities/locations/ancient-dragon-instruction-grounds.md",
+      "significance": "documented-instruction",
+      "religious_status": "unassessed",
+      "atlas_ref": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "ancestral-dragon-grounds",
+      "source_ref": "entities/locations/ancestral-dragon-grounds.md",
+      "significance": "historical-destination",
+      "religious_status": "unassessed",
+      "atlas_ref": "ancestral-dragon-grounds",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "mount-vaelspire",
+      "source_ref": "entities/locations/mount-vaelspire.md",
+      "significance": "documented-mountain",
+      "religious_status": "unassessed",
+      "atlas_ref": "mount-vaelspire",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "hollow-veil",
+      "source_ref": "entities/locations/hollow-veil.md",
+      "significance": "documented-protective-site",
+      "religious_status": "unassessed",
+      "atlas_ref": "hollow-veil",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "hollow-first-hour",
+      "source_ref": "entities/locations/hollow-first-hour.md",
+      "significance": "documented-ritual-and-history",
+      "religious_status": "unassessed",
+      "atlas_ref": "hollow-first-hour",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "gardens-of-ilyssara",
+      "source_ref": "entities/locations/gardens-of-ilyssara.md",
+      "significance": "documented-gardens",
+      "religious_status": "unassessed",
+      "atlas_ref": "gardens-of-ilyssara",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "silent-stars-sanctuary",
+      "source_ref": "entities/locations/silent-stars-sanctuary.md",
+      "significance": "documented-encounter",
+      "religious_status": "unassessed",
+      "atlas_ref": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "worldroot",
+      "source_ref": "entities/locations/worldroot.md",
+      "significance": "documented-transit",
+      "religious_status": "unassessed",
+      "atlas_ref": null,
+      "visibility": "gm-reference"
+    }
+  ],
+  "integrations": {
+    "culture": "state/cultures/registry.json",
+    "naming": "state/naming/resources.json",
+    "agency": "state/agency/registry.json",
+    "ecology": "state/ecology/bestiary.json",
+    "observations": "state/ecology/habitats.json",
+    "lineage": "entities/mechanics/species-and-lineage-registry.md",
+    "magic": "state/magic/advanced-references.json",
+    "inventory": "state/inventory/references.json",
+    "economy": "state/economy/references.json",
+    "artwork": "state/characters/artwork.json",
+    "relationships": "state/relationships/registry.json",
+    "geography": "entities/mechanics/world-geography.md",
+    "provenance": "state/open-verifications.md",
+    "events": "state/events/registry.json"
+  },
+  "unresolved": [
+    "creation-origin",
+    "regional-folklore-attestations",
+    "independent-competing-accounts",
+    "prophecy-authentication",
+    "pilgrimage-practice",
+    "ashvale-connections"
+  ]
+}

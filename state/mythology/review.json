@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic comparisons only. No campaign event, character belief, discovery or outcome.",
+  "comparisons": [
+    {"case":"Local superstition","evidence":[["telling-a","one-teller","rumor","supports"]],"expected":"rumored"},
+    {"case":"Historically supported legend","evidence":[["dated-account","first-author","record","supports"]],"expected":"attested"},
+    {"case":"Unverified creature sighting","evidence":[["testimony","observer","testimony","supports"]],"expected":"single-source"},
+    {"case":"Confirmed rare creature","evidence":[["direct-record","observer","verified-observation","supports"]],"expected":"confirmed"},
+    {"case":"Competing historical accounts","evidence":[["chronicle-a","one-author","record","supports"],["chronicle-b","other-author","record","contradicts"]],"expected":"unresolved"},
+    {"case":"Literal assertion in a symbolic creation myth","evidence":[],"expected":"unverified"},
+    {"case":"Potentially supernatural prophecy","evidence":[["recorded-verse","author-unverified","record","supports"]],"expected":"attested"},
+    {"case":"Misidentified natural phenomenon","evidence":[["report","first-witness","testimony","supports"],["observation","direct-check","verified-observation","contradicts"]],"expected":"disproven"},
+    {"case":"Deliberately fabricated legend","evidence":[["forgery-examination","document-examination","verified-deception","contradicts"]],"expected":"fabricated"},
+    {"case":"Magical phenomenon with unresolved origin","evidence":[["trace","measured-effect","trace","supports"]],"expected":"partially-corroborated"},
+    {"case":"Cultural sacred site","evidence":[["witness-a","first-teller","testimony","supports"],["witness-b","second-teller","testimony","supports"]],"expected":"independent-accounts"},
+    {"case":"Established dragon testimony retold","evidence":[["first-record","same-testimony","record","supports"],["later-copy","same-testimony","record","supports"]],"expected":"attested"}
+  ]
+}

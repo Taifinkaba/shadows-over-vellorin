@@ -93,3 +93,13 @@ people retain independent agency. Evaluate observed behavior before combat
 and verify presence, legal access, condition and yield before hunting or
 harvesting. Reconcile significant ecology changes once with original owners.
 Maintenance never advances ecology clocks or creates encounters or materials.
+
+
+### Living mythology
+
+Use the [Living Mythology System](docs/mythology-system.md) for exact claims,
+provenance and the acting persona's documented knowledge. Preserve competing
+accounts, unresolved facts and player agency. Use original geography, ecology
+and magic owners for actual sites, creatures and effects. Keep confidential
+truth and discovery receipts outside the public repository. Reconcile each
+significant verified discovery once with the original owners.

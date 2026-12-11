@@ -414,3 +414,11 @@ Adds the [Living Ecology System](/docs/ecology-system.md), including the bestiar
 species and habitat references, independent ecology evidence, animal and material
 routes, and scoped future-play procedures. The Day 117 ended checkpoint and all
 existing creature, inventory, relationship and event owners are preserved.
+
+
+# Living World PR 10 · Mythology
+
+Adds the [Living Mythology System](/docs/mythology-system.md), claim evidence,
+historical and geographical references, prospective reviews and restricted
+discovery context. The Day 117 ended checkpoint and original owners remain
+unchanged.
