@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic comparison only. No real encounter, taxonomy adoption or current population.",
+  "encounters": [
+    {"case": "harmless wildlife", "presence": true, "behavior": "feeding", "eligible": true, "expected": "observation"},
+    {"case": "small prey", "presence": true, "behavior": "avoidance", "eligible": true, "expected": "observation"},
+    {"case": "ordinary predator", "presence": true, "behavior": "defensive", "eligible": true, "expected": "observation"},
+    {"case": "low-rank magical design", "presence": true, "behavior": "curiosity", "eligible": false, "expected": "unconfirmed"},
+    {"case": "middle-rank magical design", "presence": false, "behavior": "attacking", "eligible": false, "expected": "unconfirmed"},
+    {"case": "large territorial animal", "presence": true, "behavior": "defensive", "eligible": true, "expected": "observation"},
+    {"case": "pack predator", "presence": true, "behavior": "attacking", "eligible": true, "expected": "combat-review"},
+    {"case": "domestic working animal", "presence": true, "behavior": "resting", "eligible": true, "expected": "observation"},
+    {"case": "mount", "presence": true, "behavior": "social", "eligible": true, "expected": "observation"},
+    {"case": "rare magical wildlife", "presence": false, "behavior": "curiosity", "eligible": true, "expected": "unconfirmed"},
+    {"case": "sapient exceptional creature", "presence": true, "behavior": "social", "eligible": true, "expected": "observation"},
+    {"case": "high-rank creature", "presence": true, "behavior": null, "eligible": true, "expected": "behavior-unconfirmed"}
+  ]
+}

@@ -1,6 +1,6 @@
 # Living World Expansion roadmap
 
-Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
+Phase II and the Living Magic System infrastructure are complete through PR #87. Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
 
 | PR | Phase and system | Status | Depends on | Validation | Design decision to resolve |
 | --- | --- | --- | --- | --- | --- |
@@ -16,8 +16,8 @@ Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritati
 | 08C | II · VLMS, [Progression, Mastery and Certification](magic-progression.md) | Merged in #84 | 08B | Separate progression, mastery and practical approval | Define advancement evidence |
 | 08D | II · VLMS, [Education and Spellbooks](magic-education.md) | Merged in #85 | 08C | Educational access, texts, tutoring and institutions | Review forms and qualifications |
 | 08E | II · VLMS, [Research, Enchantments and Engineering](magic-engineering.md) | Merged in #86 | 08C–08D | Prototypes, creation and independent equipment pools | Scope certification and costs |
-| 08F | II · VLMS, [Advanced Magic, Dragon Magic and Integration](advanced-magic.md) | Implemented on review branch | 08A–08E | Draconic progression, spiritual effects and system integration | Review advanced evidence and limits |
-| 09 | III · VLES, Living Ecology System | Planned | 03–04, 07 | Species authority, effects of time and information limits | Observation and population resolution |
+| 08F | II · VLMS, [Advanced Magic, Dragon Magic and Integration](advanced-magic.md) | Merged in #87 | 08A–08E | Draconic progression, spiritual effects and system integration | Review advanced evidence and limits |
+| 09 | III · VLES, [Living Ecology System](ecology-system.md) | Implemented on review branch | 03–04, 07, 08F | Species authority, effects of time and information limits | Observation and population resolution |
 | 10 | III · VLMyS, Living Mythology System | Planned | 02–03, 08F | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
 | 11 | III · VLReS, Living Religion System | Planned | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
 | 12 | III · VLFS, Living Faction System | Planned | 04, 06–07 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
