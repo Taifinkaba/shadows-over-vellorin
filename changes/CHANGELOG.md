@@ -396,3 +396,8 @@ receipts, reviewer context and synthetic training comparisons.
 
 Added educational owner references, spellbook routes, future education
 receipts, scoped context and synthetic educational cost comparisons.
+
+## Living World Expansion 08E
+
+Added engineering authority routes, candidate cross-references, staged
+research and fabrication receipts, and inactive energy balance fixtures.

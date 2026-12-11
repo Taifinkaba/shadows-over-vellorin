@@ -71,3 +71,8 @@ Use the [magical education rules](docs/magic-education.md) to verify separate
 academic, practical, licensing and inventory evidence. Check reading
 permissions, existing instructors, actual availability and approved terms.
 Reconcile only actual educational outcomes through their original owners.
+
+Use the [magical engineering rules](docs/magic-engineering.md) to distinguish
+research, test evidence, prototype, scoped certification and physical production.
+Retain versioned equipment owners, finite independent pools and actual costs.
+Reconcile each evidenced outcome once through its original owner and shared event.

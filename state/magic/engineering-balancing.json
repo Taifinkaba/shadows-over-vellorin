@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "active_campaign_rules": false,
+  "examples": [
+    {"profile":"ordinary runecrafter","input_mp":12,"output_mp":10,"loss_mp":2},
+    {"profile":"independent enchanter","input_mp":20,"output_mp":18,"loss_mp":2},
+    {"profile":"small workshop","input_mp":50,"output_mp":45,"loss_mp":5},
+    {"profile":"academy laboratory","input_mp":100,"output_mp":85,"loss_mp":15},
+    {"profile":"research institute","input_mp":150,"output_mp":130,"loss_mp":20},
+    {"profile":"artifact project","input_mp":200,"output_mp":180,"loss_mp":20},
+    {"profile":"magical vehicle","input_mp":250,"output_mp":220,"loss_mp":30},
+    {"profile":"large infrastructure","input_mp":500,"output_mp":450,"loss_mp":50}
+  ]
+}
