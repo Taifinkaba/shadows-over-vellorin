@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "id": "sacred-healing-theory",
+      "category": "magic",
+      "owner_id": "theron-skills",
+      "source_ref": "entities/mechanics/theron-skills.md",
+      "scope": "Sacred Healing Theory retains its existing specialized 3/3 progression.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sacred-healing-academy",
+      "category": "education",
+      "owner_id": "sovereign-fellowship",
+      "source_ref": "entities/factions/sovereign-fellowship.md",
+      "scope": "Existing venture reference in VLMS. Current admission and tuition remain unverified. No religious affiliation inferred.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "maternal-healing-mastery",
+      "category": "magic",
+      "owner_id": "theron-abilities",
+      "source_ref": "entities/mechanics/theron-abilities.md",
+      "scope": "Established 5/5 mastery. Retain actual techniques, tariffs and mortality boundaries.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "spirit-mana-assimilation",
+      "category": "magic",
+      "owner_id": "theron-abilities",
+      "source_ref": "entities/mechanics/theron-abilities.md",
+      "scope": "Preserve source-specific ambient mana, concentration, finite recovery and independent pools.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "celestial-soul-research",
+      "category": "magic",
+      "owner_id": "astral-and-celestial-magic",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md",
+      "scope": "Preserve actual magical research, tested scope and open questions.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "vital-continuity",
+      "category": "magic",
+      "owner_id": "vital-continuity",
+      "source_ref": "entities/mechanics/vital-continuity.md",
+      "scope": "Research does not establish resurrection, immortality or an afterlife.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "aeloryn-guardian",
+      "category": "being",
+      "owner_id": "aeloryn",
+      "source_ref": "entities/creatures/aeloryn.md",
+      "scope": "Independent Guardian of the First Hour. Preserve consent and actual oath history.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "caelrix-time-spirit",
+      "category": "being",
+      "owner_id": "caelrix",
+      "source_ref": "entities/characters/caelrix.md",
+      "scope": "Independent bonded spirit with established abilities and agency.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "draconic-covenants",
+      "category": "covenant",
+      "owner_id": "draconic-lineage-codex",
+      "source_ref": "entities/mechanics/draconic-lineage-codex.md",
+      "scope": "Individual True Dragons and voluntary covenants retain their original owners and terms.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "first-hour-oath",
+      "category": "ritual-history",
+      "owner_id": "first-hour-restoration",
+      "source_ref": "entities/quests/first-hour-restoration.md",
+      "scope": "Preserve played First Hour restoration, voluntary roles and exact owner scope.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "first-hour-accord",
+      "category": "object",
+      "owner_id": "first-hours-accord",
+      "source_ref": "entities/items/first-hours-accord.md",
+      "scope": "Existing limited recognition and communication. The item owner controls custody and powers.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-temple-inquiry",
+      "category": "inquiry",
+      "owner_id": "ancient-dragon-temple",
+      "source_ref": "entities/quests/ancient-dragon-temple.md",
+      "scope": "The instruction grounds have not been identified as the historic temple.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-festival-853",
+      "category": "festival",
+      "owner_id": "grand-festival-of-dragons-year853",
+      "source_ref": "entities/mechanics/grand-festival-of-dragons-year853.md",
+      "scope": "Year-specific documented festival source.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-festival-858",
+      "category": "festival",
+      "owner_id": "grand-festival-of-dragons-year858",
+      "source_ref": "entities/mechanics/grand-festival-of-dragons-year858.md",
+      "scope": "Year-specific documented festival source.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-festival-859",
+      "category": "festival",
+      "owner_id": "grand-festival-of-dragons-year859",
+      "source_ref": "entities/mechanics/grand-festival-of-dragons-year859.md",
+      "scope": "Year-specific documented festival source.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-festival-860",
+      "category": "festival",
+      "owner_id": "grand-festival-of-dragons-year860",
+      "source_ref": "entities/mechanics/grand-festival-of-dragons-year860.md",
+      "scope": "Year-specific documented festival source.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "pale-reliquary",
+      "category": "inquiry",
+      "owner_id": "pale-reliquary",
+      "source_ref": "entities/mechanics/pale-reliquary.md",
+      "scope": "Scope to the original evidence and disclosed claims.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sovereign-fellowship",
+      "category": "institution-reference",
+      "owner_id": "sovereign-fellowship",
+      "source_ref": "entities/factions/sovereign-fellowship.md",
+      "scope": "Retain the institution\u2019s documented nature and scope.",
+      "divine_origin": "unverified",
+      "visibility": "gm-reference"
+    }
+  ],
+  "sites": [
+    {
+      "owner_id": "ancient-dragon-instruction-grounds",
+      "source_ref": "entities/locations/ancient-dragon-instruction-grounds.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "ancestral-dragon-grounds",
+      "source_ref": "entities/locations/ancestral-dragon-grounds.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "mount-vaelspire",
+      "source_ref": "entities/locations/mount-vaelspire.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "hollow-veil",
+      "source_ref": "entities/locations/hollow-veil.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "hollow-first-hour",
+      "source_ref": "entities/locations/hollow-first-hour.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "gardens-of-ilyssara",
+      "source_ref": "entities/locations/gardens-of-ilyssara.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "silent-stars-sanctuary",
+      "source_ref": "entities/locations/silent-stars-sanctuary.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    },
+    {
+      "owner_id": "worldroot",
+      "source_ref": "entities/locations/worldroot.md",
+      "religious_status": "unassessed",
+      "visibility": "gm-reference"
+    }
+  ],
+  "lineage_reviews": [
+    {
+      "lineage_id": "aasimar",
+      "source_ref": "entities/mechanics/species-and-lineage-registry.md",
+      "scope": "Use canonical lineage existence and completeness fields. No divine ancestry, affiliation or powers inferred."
+    }
+  ],
+  "integrations": {
+    "mythology": "state/mythology/references.json",
+    "culture": "state/cultures/registry.json",
+    "relationships": "state/relationships/registry.json",
+    "characters": "state/characters/access.json",
+    "agency": "state/agency/registry.json",
+    "naming": "state/naming/resources.json",
+    "economy": "state/economy/references.json",
+    "inventory": "state/inventory/references.json",
+    "magic": "state/magic/discipline-registry.json",
+    "progression": "state/magic/progression-references.json",
+    "education": "state/magic/education-references.json",
+    "advanced-magic": "state/magic/advanced-references.json",
+    "ecology": "state/ecology/bestiary.json",
+    "events": "state/events/registry.json"
+  }
+}

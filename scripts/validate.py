@@ -888,6 +888,11 @@ def validate(root):
     else:
         from mythology import validate_mythology
     validate_mythology(root)
+    if __package__:
+        from .religion import validate_religion
+    else:
+        from religion import validate_religion
+    validate_religion(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

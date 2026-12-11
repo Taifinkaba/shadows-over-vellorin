@@ -103,3 +103,12 @@ accounts, unresolved facts and player agency. Use original geography, ecology
 and magic owners for actual sites, creatures and effects. Keep confidential
 truth and discovery receipts outside the public repository. Reconcile each
 significant verified discovery once with the original owners.
+
+
+### Living religion
+
+Use the [Living Religion System](docs/religion-system.md) for sourced practice,
+affiliation, knowledge, institutional standing, authority, and rituals.
+Preserve individual consent and private beliefs. Verify exact effect, magical
+certification and costs independently. Reconcile actual services, donations
+and significant religious activities through original owners.
