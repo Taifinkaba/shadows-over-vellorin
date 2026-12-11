@@ -45,7 +45,7 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -55,6 +55,12 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "mythology" in topics:
+        if __package__:
+            from .mythology import mythology_context
+        else:
+            from mythology import mythology_context
+        return {"scene": scene, **mythology_context(root, actor, **(mythology_query or {}))}
     if "ecology" in topics:
         if __package__:
             from .ecology import ecology_context
@@ -161,11 +167,13 @@ def main():
     parser.add_argument("--ecology-subject", help="Filter known ecology by creature or species ID")
     parser.add_argument("--ecology-category", help="Filter ecology by record category")
     parser.add_argument("--ecology-location", help="Filter ecology by existing location ID")
+    parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     args = parser.parse_args()
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
                                    magic_query={"discipline": args.discipline},
                                    ecology_query={"subject": args.ecology_subject, "location": args.ecology_location,
-                                                  "category": args.ecology_category}), indent=2, ensure_ascii=False))
+                                                  "category": args.ecology_category},
+                                   mythology_query={"subject": args.myth}), indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

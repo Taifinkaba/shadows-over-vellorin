@@ -188,7 +188,7 @@ def audit(root):
                          'vlcs-finalization-authority-revisions.json', 'living-world-event-foundation-revisions.json',
                          'living-world-naming-revisions.json', 'living-world-culture-revisions.json',
                          'living-world-agency-revisions.json', 'living-world-combat-revisions.json', 'living-world-economy-revisions.json',
-                         'living-world-inventory-revisions.json', 'living-world-magic-taxonomy-revisions.json', 'living-world-spell-registry-revisions.json', 'living-world-magic-progression-revisions.json', 'living-world-magic-education-revisions.json', 'living-world-magic-engineering-revisions.json', 'living-world-advanced-magic-revisions.json', 'living-world-ecology-revisions.json'):
+                         'living-world-inventory-revisions.json', 'living-world-magic-taxonomy-revisions.json', 'living-world-spell-registry-revisions.json', 'living-world-magic-progression-revisions.json', 'living-world-magic-education-revisions.json', 'living-world-magic-engineering-revisions.json', 'living-world-advanced-magic-revisions.json', 'living-world-ecology-revisions.json', 'living-world-mythology-revisions.json'):
             session_manifest = manifest.with_name(filename)
             revisions = json.loads(session_manifest.read_text())['revisions'] if session_manifest.is_file() else {}
             for path in set(expected) & set(revisions):

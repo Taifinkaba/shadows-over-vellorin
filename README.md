@@ -123,3 +123,5 @@ experiments, artifacts, independent reservoirs and manufacturing evidence.
 Living Magic subphases, historical authority and scene availability checks.
 
 - [Living Ecology System](docs/ecology-system.md) — bestiary, habitat evidence, animal care, hunting and harvesting.
+
+- [Living Mythology System](docs/mythology-system.md) — claim evidence, folklore and historical discovery.

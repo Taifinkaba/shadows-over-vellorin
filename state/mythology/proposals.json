@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "source": "Player-provided Living World Expansion Phase III PR 10 handoff, sections 16, 17, 21 and 27.",
+  "creatures": [
+    {
+      "id": "oar-bride",
+      "name": "Oar-Bride",
+      "rank": "C",
+      "defense": 15,
+      "hp": null,
+      "mp": null,
+      "site_ref": "drowned-weigh-house",
+      "concept": "River-fog mimic",
+      "hypothesis": "River debris, tallow or leather could be mistaken for a figure.",
+      "status": "prospective"
+    },
+    {
+      "id": "kiln-wight",
+      "name": "Kiln-Wight",
+      "rank": "B",
+      "defense": 19,
+      "hp": null,
+      "mp": null,
+      "site_ref": "cinder-arch-foundry",
+      "concept": "Furnace-associated presence",
+      "hypothesis": "Heat-dependent creature, unusual furnace phenomenon or faulty flue.",
+      "status": "prospective"
+    },
+    {
+      "id": "boundary-hound",
+      "name": "Boundary-Hound",
+      "rank": "C",
+      "defense": 17,
+      "hp": null,
+      "mp": null,
+      "site_ref": "three-oath-cairn",
+      "concept": "Guardian associated with survey stones and promises",
+      "hypothesis": null,
+      "status": "prospective"
+    },
+    {
+      "id": "tide-cantor",
+      "name": "Tide-Cantor",
+      "rank": "C",
+      "defense": 16,
+      "hp": null,
+      "mp": null,
+      "site_ref": "salt-choir-flats",
+      "concept": "Marsh or coastal chorus and possible ward interference",
+      "hypothesis": null,
+      "status": "prospective"
+    },
+    {
+      "id": "soot-stag",
+      "name": "Soot-Stag",
+      "rank": "B",
+      "defense": 20,
+      "hp": null,
+      "mp": null,
+      "site_ref": "burn-line-copse",
+      "concept": "Charred-antler forest omen associated with fire and renewal",
+      "hypothesis": null,
+      "status": "prospective"
+    },
+    {
+      "id": "loom-moth",
+      "name": "Loom-Moth",
+      "rank": "D",
+      "defense": 13,
+      "hp": null,
+      "mp": null,
+      "site_ref": "shuttle-vault-cellars",
+      "concept": "Dusk-active insect associated with weaving and damaged cloth",
+      "hypothesis": null,
+      "status": "prospective"
+    }
+  ],
+  "locations": [
+    {
+      "id": "drowned-weigh-house",
+      "name": "Drowned Weigh-House",
+      "region_hint": "Rivermere",
+      "review_note": "Reconcile any river-district overlap and ownership.",
+      "status": "prospective"
+    },
+    {
+      "id": "cinder-arch-foundry",
+      "name": "Cinder-Arch Foundry",
+      "region_hint": "Ironhollow",
+      "review_note": "Reconcile any foundry overlap and actual industrial history.",
+      "status": "prospective"
+    },
+    {
+      "id": "three-oath-cairn",
+      "name": "Three-Oath Cairn",
+      "region_hint": "Valedorn",
+      "review_note": "Historical survey and legal associations require evidence.",
+      "status": "prospective"
+    },
+    {
+      "id": "salt-choir-flats",
+      "name": "Salt-Choir Flats",
+      "region_hint": null,
+      "review_note": "Biome and placement unresolved.",
+      "status": "prospective"
+    },
+    {
+      "id": "burn-line-copse",
+      "name": "Burn-Line Copse",
+      "region_hint": "Elyndor",
+      "review_note": "Forest and fire history require both geography and chronology.",
+      "status": "prospective"
+    },
+    {
+      "id": "shuttle-vault-cellars",
+      "name": "Shuttle-Vault Cellars",
+      "region_hint": null,
+      "review_note": "Cloth district attribution and any existing site overlap unresolved.",
+      "status": "prospective"
+    }
+  ],
+  "folklore": [
+    {
+      "id": "crown-viper",
+      "name": "Crown-Viper",
+      "concept": "Missing cargo",
+      "hypothesis": "Theft, misdirection or another logistical problem.",
+      "status": "prospective"
+    },
+    {
+      "id": "bell-eater",
+      "name": "Bell-Eater",
+      "concept": "Malfunctioning ward equipment",
+      "hypothesis": "Faulty components or magical interference.",
+      "status": "prospective"
+    },
+    {
+      "id": "silver-stag",
+      "name": "Silver-Stag",
+      "concept": "Remarkably valuable or rare materials",
+      "hypothesis": "Counterfeits or misleading commercial claims.",
+      "status": "prospective"
+    },
+    {
+      "id": "oath-crow",
+      "name": "Oath-Crow",
+      "concept": "Crows and broken promises",
+      "hypothesis": "Ordinary scavenging interpreted through local belief.",
+      "status": "prospective"
+    }
+  ],
+  "symbolism": [
+    {
+      "subject": "Wolf",
+      "interpretation": "Loyalty and companionship",
+      "owner_id": "ember",
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Frostfang",
+      "interpretation": "Endurance",
+      "owner_id": "alpha",
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Eagle",
+      "interpretation": "Freedom and perspective",
+      "owner_id": "aurelion",
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Dragon",
+      "interpretation": "Wisdom and power",
+      "owner_id": "draconic-lineage-codex",
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Soot-Stag",
+      "interpretation": "Renewal",
+      "owner_id": null,
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Boundary-Hound",
+      "interpretation": "Duty and promises",
+      "owner_id": null,
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Tide-Cantor",
+      "interpretation": "Navigation and guidance",
+      "owner_id": null,
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Ashen Sunbird",
+      "interpretation": "Rebirth",
+      "owner_id": "ashen-sunbird",
+      "status": "interpretive-proposal"
+    },
+    {
+      "subject": "Astral Sailray",
+      "interpretation": "Exploration",
+      "owner_id": "astral-sailray",
+      "status": "interpretive-proposal"
+    }
+  ]
+}
