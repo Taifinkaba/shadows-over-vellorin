@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/advanced-magic.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "85b64b26ba0ebfcdc09a04034ccf98b61a226067eaf06dbda25d20436209dd0d",
+      "after_sha256": "6b5c3be04a47b0331481fcfcdfc8a860bd152b12e06d53d2febe4668c3b8eea6"
+    },
+    "README.md": {
+      "before_sha256": "bf8911d54622bc47b257a36a618e3e221e0c355a5c1765b693fc65c99df8e6b2",
+      "after_sha256": "a28bcc6229616b72ba4245ee9970451bdecef7f320e0b66eb7a94a1a25669d79"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "6da2b17f640749701c45d908a3dadda0a2ea74a78ffcfd0a2268500f6b802e6f",
+      "after_sha256": "1ed2b6e634f6569461813da25bfbea7d3ca70a35f75cd2a44793a6001f723a53"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "69cf879ced8ac58dd66a5f2076086e183de154a295d1f57e46167045765c7828",
+      "after_sha256": "5dcdafd10fc03aab05a3e206968026274a640f1c926b2f81edcfb185f1731518"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "89f236dd9e80f048fe5ffd06396187344f196a9b89b0fbb7df2db4ad8b07bc4e",
+      "after_sha256": "027db18ba15c80328074542622327aad4bbc0a146ce88a9b42e7fdf0a2a9ff2b"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "c7145b921a465e0ac0eb94f49f857b207c5b65db38700dbc9601e9f32853711c",
+      "after_sha256": "d53c37cd303acdb30e941fdc79aacd1e830869dece19409f43ea14cea6902961"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "e683559677a51b405da116ed72797d0782c8a805992d3beac67efa7e4b699c3a",
+      "after_sha256": "e9394227a1819b6ba940965d57197ebddceed0de3cb2dbbd77ad6266a253000a"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "fcc581f7820d6df7d7c86f8c0272bbf3055d84966a1b57a15e6f80bcd352871a",
+      "after_sha256": "596fb5f7b11d56536a2b62fb20cc0c43a9b9f75d1fc207db15db53f9d9caa41c"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "2b0798d619ce640a8d82f00d669ddf49052481d60dc5cb8c37d036c82ea23aff",
+      "after_sha256": "a028f3ab0b83bce51303c59391d396c13159644c67c6b1ec37a5d0d47dc2a8e1"
+    }
+  }
+}

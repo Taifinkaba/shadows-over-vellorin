@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "reference_id": "gravity",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "advanced-discipline",
+      "status": "established",
+      "scope": "Gravity and inertial effects retain specific constraints.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "astral",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "advanced-discipline",
+      "status": "established",
+      "scope": "Preserve spatial folding, independent Astral tariffs and bounded domains.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "celestial",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "advanced-discipline",
+      "status": "established",
+      "scope": "Stellar and celestial effects retain source prerequisites.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "primordial",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "advanced-discipline",
+      "status": "established",
+      "scope": "Matter, energy, harmonics and source limits apply.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "anti-unmaking",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "research-and-techniques",
+      "status": "mixed",
+      "scope": "Tested resistance and wards have bounded scope. No direct confrontation has occurred.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "anti-dragon",
+      "authority_id": "anti-dragon-magical-research",
+      "category": "research-and-techniques",
+      "status": "mixed",
+      "scope": "Individual tested effects remain separate from Slayer acquisition.",
+      "source_ref": "entities/mechanics/anti-dragon-magical-research.md"
+    },
+    {
+      "reference_id": "spatial",
+      "authority_id": "sovereign-defense-and-spatial-research",
+      "category": "spatial-and-dimensional",
+      "status": "mixed",
+      "scope": "Prepared anchors, verified receiving compartment, finite routes and actual cost.",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    },
+    {
+      "reference_id": "shadow-realm",
+      "authority_id": "sovereign-defense-and-spatial-research",
+      "category": "finite-resource-system",
+      "status": "owner-scope",
+      "scope": "Keep upkeep, conditional collection and relay capacity independent.",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    },
+    {
+      "reference_id": "sovereign-harvest",
+      "authority_id": "sovereign-defense-and-spatial-research",
+      "category": "passive",
+      "status": "owner-scope",
+      "scope": "Actual vitality carry and threshold are checkpoint fields. No automatic growth.",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    },
+    {
+      "reference_id": "life-steal-and-assimilation",
+      "authority_id": "theron-abilities",
+      "category": "passive",
+      "status": "owner-scope",
+      "scope": "Preserve target, trigger and finite recovery. Trait acquisition is separate.",
+      "source_ref": "entities/mechanics/theron-abilities.md"
+    },
+    {
+      "reference_id": "shadow-extraction",
+      "authority_id": "shadow-legion",
+      "category": "technique",
+      "status": "owner-scope",
+      "scope": "Existing control, finite costs and scope. No automatic extraction.",
+      "source_ref": "entities/mechanics/shadow-legion.md"
+    },
+    {
+      "reference_id": "shadow-legion",
+      "authority_id": "shadow-legion",
+      "category": "independent-mandate",
+      "status": "owner-scope",
+      "scope": "Existing independent reconnaissance, recovery and logistics. No automatic quest or combat completion.",
+      "source_ref": "entities/mechanics/shadow-legion.md"
+    },
+    {
+      "reference_id": "true-dragon-magic",
+      "authority_id": "draconic-lineage-codex",
+      "category": "species-specific",
+      "status": "owner-scope",
+      "scope": "Individual affinity, biology and ability evidence are separate.",
+      "source_ref": "entities/mechanics/draconic-lineage-codex.md"
+    },
+    {
+      "reference_id": "dragon-slayer",
+      "authority_id": "way-of-the-dragon",
+      "category": "separate-progression",
+      "status": "owner-scope",
+      "scope": "Preserve consent, initiation, affinity and assessment. Theron remains uninitiated.",
+      "source_ref": "entities/mechanics/way-of-the-dragon.md"
+    },
+    {
+      "reference_id": "dragon-mentorship",
+      "authority_id": "dragon-slayer-academy",
+      "category": "education",
+      "status": "owner-scope",
+      "scope": "Preserve voluntary covenants, availability and existing leadership.",
+      "source_ref": "entities/factions/dragon-slayer-academy.md"
+    },
+    {
+      "reference_id": "dragon-covenants",
+      "authority_id": "draconic-lineage-codex",
+      "category": "voluntary-agreement",
+      "status": "owner-scope",
+      "scope": "Retain donor instruction commitments and original consent.",
+      "source_ref": "entities/mechanics/draconic-lineage-codex.md"
+    },
+    {
+      "reference_id": "dragon-humanoid-forms",
+      "authority_id": "dragon-humanoid-forms",
+      "category": "appearance",
+      "status": "mixed",
+      "scope": "Depiction, permission, witnessed transformation and functional certification stay independent.",
+      "source_ref": "entities/creatures/dragon-humanoid-forms.md"
+    },
+    {
+      "reference_id": "false-dragon",
+      "authority_id": "false-dragon-transformation",
+      "category": "transformation",
+      "status": "owner-scope",
+      "scope": "Temporary artificial forms retain their own triggering conditions.",
+      "source_ref": "entities/mechanics/false-dragon-transformation.md"
+    },
+    {
+      "reference_id": "dragon-fusion",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "transformation",
+      "status": "source-specific",
+      "scope": "Existing references require appropriate fusion and proven prerequisites.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "chronos-eye",
+      "authority_id": "chronos-eye",
+      "category": "temporal",
+      "status": "owner-scope",
+      "scope": "Use source-certified modes and activation only.",
+      "source_ref": "entities/mechanics/chronos-eye.md"
+    },
+    {
+      "reference_id": "time-chamber",
+      "authority_id": "time-chamber",
+      "category": "engineering-and-temporal",
+      "status": "mixed",
+      "scope": "Established operating modes stay separate. 25,000× prototype remains unstable.",
+      "source_ref": "entities/mechanics/time-chamber.md"
+    },
+    {
+      "reference_id": "thought-acceleration",
+      "authority_id": "sovereign-thought-acceleration",
+      "category": "cognition",
+      "status": "owner-scope",
+      "scope": "6× subjective, 40 MP, 10 minute recovery. Physical time and Chronos Eye are separate.",
+      "source_ref": "entities/mechanics/sovereign-thought-acceleration.md"
+    },
+    {
+      "reference_id": "eternal-mind",
+      "authority_id": "eternal-mind",
+      "category": "cognition",
+      "status": "owner-scope",
+      "scope": "Preserve established parallel cognition and source limits.",
+      "source_ref": "entities/mechanics/eternal-mind.md"
+    },
+    {
+      "reference_id": "raze",
+      "authority_id": "fourfold-combat-network",
+      "category": "mental-construct",
+      "status": "owner-scope",
+      "scope": "Preserve independent analysis and research, no free casting.",
+      "source_ref": "entities/mechanics/fourfold-combat-network.md"
+    },
+    {
+      "reference_id": "aegis",
+      "authority_id": "fourfold-combat-network",
+      "category": "mental-construct",
+      "status": "owner-scope",
+      "scope": "Preserve monitoring, suppression and protection without free casting or immunity.",
+      "source_ref": "entities/mechanics/fourfold-combat-network.md"
+    },
+    {
+      "reference_id": "fourfold",
+      "authority_id": "fourfold-combat-network",
+      "category": "coordination",
+      "status": "owner-scope",
+      "scope": "Existing perception, handoff, targeting, action and concentration limits.",
+      "source_ref": "entities/mechanics/fourfold-combat-network.md"
+    },
+    {
+      "reference_id": "caelrix",
+      "authority_id": "caelrix",
+      "category": "independent-spirit",
+      "status": "owner-scope",
+      "scope": "Voluntary bond and approved staff abilities. Preserve their independent tariffs.",
+      "source_ref": "entities/characters/caelrix.md"
+    },
+    {
+      "reference_id": "soul-magic",
+      "authority_id": "astral-and-celestial-magic",
+      "category": "soul-and-consciousness",
+      "status": "mixed",
+      "scope": "Protection, memory and preservation have separate evidence and limits.",
+      "source_ref": "entities/mechanics/astral-and-celestial-magic.md"
+    },
+    {
+      "reference_id": "vital-continuity",
+      "authority_id": "vital-continuity",
+      "category": "biological-research",
+      "status": "experimental",
+      "scope": "Experimental living continuity. No resurrection or immortality.",
+      "source_ref": "entities/mechanics/vital-continuity.md"
+    },
+    {
+      "reference_id": "internal-mana-armor",
+      "authority_id": "sovereign-defense-and-spatial-research",
+      "category": "conditional-defense",
+      "status": "owner-scope",
+      "scope": "Apply each tested compatibility and loadout condition before any bonus.",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md"
+    },
+    {
+      "reference_id": "godforge",
+      "authority_id": "sovereign-godforge",
+      "category": "engineering",
+      "status": "owner-scope",
+      "scope": "Separate design, actual equipment and scope-approved compatibility.",
+      "source_ref": "entities/mechanics/sovereign-godforge.md"
+    },
+    {
+      "reference_id": "vault",
+      "authority_id": "sovereign-infinite-vault-i",
+      "category": "historical-reservoir",
+      "status": "historical-last-reported",
+      "scope": "40,000 MP last verified full at Year 860 close; actual current access unknown.",
+      "source_ref": "entities/items/sovereign-infinite-vault-i.md"
+    }
+  ],
+  "dragons": [
+    {
+      "dragon_id": "vaeltharion",
+      "source_ref": "entities/creatures/vaeltharion.md",
+      "affinity": "Frost",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "aurelith",
+      "source_ref": "entities/creatures/aurelith.md",
+      "affinity": "Silver/Radiant",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "tharosyn",
+      "source_ref": "entities/creatures/tharosyn.md",
+      "affinity": "Martial",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "rhavoryx",
+      "source_ref": "entities/creatures/rhavoryx.md",
+      "affinity": "Stone",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "sylmerath",
+      "source_ref": "entities/creatures/sylmerath.md",
+      "affinity": "Nature",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "veyrathion",
+      "source_ref": "entities/creatures/veyrathion.md",
+      "affinity": "Guardian Frost",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "iskalyth",
+      "source_ref": "entities/creatures/iskalyth.md",
+      "affinity": "Reflection Frost",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "ignivar",
+      "source_ref": "entities/creatures/ignivar.md",
+      "affinity": "Fire",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "somnerys",
+      "source_ref": "entities/creatures/somnerys.md",
+      "affinity": "Dream",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "eryndra",
+      "source_ref": "entities/creatures/eryndra.md",
+      "affinity": "Restoration",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "nerathys",
+      "source_ref": "entities/creatures/nerathys.md",
+      "affinity": "Water",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "caerunth",
+      "source_ref": "entities/creatures/caerunth.md",
+      "affinity": "Protection",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "thundrakar",
+      "source_ref": "entities/creatures/thundrakar.md",
+      "affinity": "Lightning",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "terragorn",
+      "source_ref": "entities/creatures/terragorn.md",
+      "affinity": "Earth",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "vaeloria",
+      "source_ref": "entities/creatures/vaeloria.md",
+      "affinity": "Celestial",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "nocthyr",
+      "source_ref": "entities/creatures/nocthyr.md",
+      "affinity": "Shadow",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "aevythera",
+      "source_ref": "entities/creatures/aevythera.md",
+      "affinity": "Time",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "vaelastrion",
+      "source_ref": "entities/creatures/vaelastrion.md",
+      "affinity": "Cosmic/Space",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "elarathys",
+      "source_ref": "entities/creatures/elarathys.md",
+      "affinity": "Life",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "nihilvar",
+      "source_ref": "entities/creatures/nihilvar.md",
+      "affinity": "Void",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "arcanthys",
+      "source_ref": "entities/creatures/arcanthys.md",
+      "affinity": "Arcane",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "elyndraveth",
+      "source_ref": "entities/creatures/elyndraveth.md",
+      "affinity": "Soul",
+      "status": "friendly-roster-reference",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "ilyssara",
+      "source_ref": "entities/creatures/ilyssara.md",
+      "affinity": null,
+      "status": "independent-established-dragon",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "aethren",
+      "source_ref": "entities/creatures/aethren.md",
+      "affinity": null,
+      "status": "historical-lead",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "vharos",
+      "source_ref": "entities/creatures/vharos.md",
+      "affinity": null,
+      "status": "historical-lead",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "vaelkorath",
+      "source_ref": "entities/creatures/vaelkorath.md",
+      "affinity": null,
+      "status": "historical-lead",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "aelithyra",
+      "source_ref": "entities/creatures/aelithyra.md",
+      "affinity": null,
+      "status": "historical-lead",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    },
+    {
+      "dragon_id": "seyrath",
+      "source_ref": "entities/creatures/seyrath.md",
+      "affinity": null,
+      "status": "historical-lead",
+      "ability_scope": "individual-owner-only",
+      "humanoid_form_scope": "reference-only-use-original-approval-and-play-evidence"
+    }
+  ],
+  "draconic_reviews": [
+    {
+      "candidate_id": "heat-sight",
+      "discipline_id": "true-dragon-magic",
+      "sourcebook_id": "breath-territory-notes",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify native form, individual lineage, environmental factors and observed use."
+    },
+    {
+      "candidate_id": "domain-pressure",
+      "discipline_id": "true-dragon-magic",
+      "sourcebook_id": "breath-territory-notes",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify native form, individual lineage, environmental factors and observed use."
+    },
+    {
+      "candidate_id": "lineage-breath",
+      "discipline_id": "true-dragon-magic",
+      "sourcebook_id": "breath-territory-notes",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify native form, individual lineage, environmental factors and observed use."
+    },
+    {
+      "candidate_id": "sovereign-claim",
+      "discipline_id": "true-dragon-magic",
+      "sourcebook_id": "breath-territory-notes",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify native form, individual lineage, environmental factors and observed use."
+    },
+    {
+      "candidate_id": "scale-edge",
+      "discipline_id": "dragon-slayer-magic",
+      "sourcebook_id": "ash-bitten-catechism",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify consent, actual initiation, affinity and independent training and scope."
+    },
+    {
+      "candidate_id": "drink-ember",
+      "discipline_id": "dragon-slayer-magic",
+      "sourcebook_id": "ash-bitten-catechism",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify consent, actual initiation, affinity and independent training and scope."
+    },
+    {
+      "candidate_id": "heart-seeker",
+      "discipline_id": "dragon-slayer-magic",
+      "sourcebook_id": "ash-bitten-catechism",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify consent, actual initiation, affinity and independent training and scope."
+    },
+    {
+      "candidate_id": "wyrm-fall",
+      "discipline_id": "dragon-slayer-magic",
+      "sourcebook_id": "ash-bitten-catechism",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify consent, actual initiation, affinity and independent training and scope."
+    },
+    {
+      "candidate_id": "slit-pupil",
+      "discipline_id": "draconic-transformation",
+      "sourcebook_id": "molt-marrow",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify exact stage, actual body changes and certification."
+    },
+    {
+      "candidate_id": "ridge-hide",
+      "discipline_id": "draconic-transformation",
+      "sourcebook_id": "molt-marrow",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify exact stage, actual body changes and certification."
+    },
+    {
+      "candidate_id": "wing-frame",
+      "discipline_id": "draconic-transformation",
+      "sourcebook_id": "molt-marrow",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify exact stage, actual body changes and certification."
+    },
+    {
+      "candidate_id": "partial-aspect",
+      "discipline_id": "draconic-transformation",
+      "sourcebook_id": "molt-marrow",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify exact stage, actual body changes and certification."
+    },
+    {
+      "candidate_id": "smoke-mantle",
+      "discipline_id": "false-dragon-transformation",
+      "sourcebook_id": "salt-scale-forgery",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Keep simulated effects apart from permanent biological or lineage claims."
+    },
+    {
+      "candidate_id": "mock-roar",
+      "discipline_id": "false-dragon-transformation",
+      "sourcebook_id": "salt-scale-forgery",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Keep simulated effects apart from permanent biological or lineage claims."
+    },
+    {
+      "candidate_id": "brittle-plates",
+      "discipline_id": "false-dragon-transformation",
+      "sourcebook_id": "salt-scale-forgery",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Keep simulated effects apart from permanent biological or lineage claims."
+    },
+    {
+      "candidate_id": "cinder-husk",
+      "discipline_id": "false-dragon-transformation",
+      "sourcebook_id": "salt-scale-forgery",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Keep simulated effects apart from permanent biological or lineage claims."
+    },
+    {
+      "candidate_id": "shared-pulse",
+      "discipline_id": "dragon-fusion",
+      "sourcebook_id": "two-heart-concordat",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify eligible participants, consent, source-specific costs and prerequisites; no new certification."
+    },
+    {
+      "candidate_id": "lent-breath",
+      "discipline_id": "dragon-fusion",
+      "sourcebook_id": "two-heart-concordat",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify eligible participants, consent, source-specific costs and prerequisites; no new certification."
+    },
+    {
+      "candidate_id": "braided-hide",
+      "discipline_id": "dragon-fusion",
+      "sourcebook_id": "two-heart-concordat",
+      "adoption_status": "proposed",
+      "disposition": "deferred",
+      "certification_status": "uncertified",
+      "qualification": "Verify eligible participants, consent, source-specific costs and prerequisites; no new certification."
+    },
+    {
+      "candidate_id": "dual-sovereign",
+      "discipline_id": "dragon-fusion",
+      "sourcebook_id": "two-heart-concordat",
+      "adoption_status": "proposed",
+      "disposition": "revision-recommended",
+      "certification_status": "uncertified",
+      "qualification": "Verify eligible participants, consent, source-specific costs and prerequisites; no new certification."
+    }
+  ],
+  "candidate_ids": [
+    "ember-dart",
+    "brine-lash",
+    "rime-lock",
+    "pressure-shear",
+    "basalt-pin",
+    "clot-thread",
+    "splint-knit",
+    "fever-break",
+    "vessel-seal",
+    "second-pulse",
+    "chalk-trip",
+    "threshold-ward",
+    "load-split-sigil",
+    "bell-mute-array",
+    "oath-bound-seal",
+    "surface-tell",
+    "fogged-count",
+    "false-alibi",
+    "split-attention",
+    "glass-mind",
+    "measure-step",
+    "hook-swap",
+    "pocket-niche",
+    "cut-corridor",
+    "folded-mile",
+    "half-beat-lag",
+    "stale-spark",
+    "borrow-breath",
+    "rewind-hinge",
+    "debt-of-hours",
+    "kindle-sense",
+    "tether-check",
+    "quiet-draw",
+    "witness-call",
+    "sever-lease",
+    "dim-edge",
+    "footfall-sink",
+    "umbral-hook",
+    "blind-lantern",
+    "second-silhouette",
+    "spark-wick",
+    "slag-spit",
+    "draft-roar",
+    "white-crucible",
+    "ash-front",
+    "siphon-thread",
+    "undertow-trip",
+    "brine-wall",
+    "lung-fill",
+    "sluice-break",
+    "frost-bite",
+    "glaze-step",
+    "seam-split",
+    "hoar-cage",
+    "whiteout",
+    "gust-check",
+    "crosswind",
+    "ear-pop",
+    "dead-calm",
+    "downburst",
+    "grit-toss",
+    "lip-raise",
+    "pin-ankle",
+    "fault-line",
+    "cairn-drop",
+    "heavy-hem",
+    "light-pack",
+    "drop-vector",
+    "crush-plate",
+    "null-well",
+    "true-bearing",
+    "drift-step",
+    "edge-slip",
+    "cold-horizon",
+    "star-cut",
+    "zenith-glint",
+    "brand-mark",
+    "corona-arc",
+    "noon-spear",
+    "conjunction",
+    "weight-of-sky",
+    "old-light",
+    "unbent-axis",
+    "first-decree",
+    "patch-clay",
+    "cast-spike",
+    "bridge-plank",
+    "true-alloy",
+    "raise-redoubt",
+    "clear-hum",
+    "purge-dross",
+    "still-riot",
+    "first-chord",
+    "unbroken-measure",
+    "name-anchor",
+    "cold-shroud",
+    "hold-thread",
+    "star-cairn",
+    "meridian-tick",
+    "high-load-sigil",
+    "anchor-coupler",
+    "vault-diagram",
+    "firmament-lattice",
+    "step-between",
+    "take-edge",
+    "brace-line",
+    "stand-fast",
+    "glance-off",
+    "return-spark",
+    "twin-angle",
+    "full-mirror",
+    "buckler-pane",
+    "door-bar",
+    "dome-of-three",
+    "siege-shutter",
+    "snuff-thread",
+    "dead-zone",
+    "strip-buff",
+    "quiet-field",
+    "ash-gag",
+    "pinion-drag",
+    "silver-bite",
+    "ground-sovereign",
+    "pin-name",
+    "hold-edge",
+    "refuse-erasure",
+    "stay-real",
+    "briar-snag",
+    "sap-seal",
+    "root-pry",
+    "thorn-curtain",
+    "weigh-breath",
+    "knot-memory",
+    "ward-vessel",
+    "call-back",
+    "peek-crack",
+    "pinch-gate",
+    "side-pocket",
+    "sever-seam",
+    "kill-slide",
+    "keep-speed",
+    "bank-turn",
+    "zero-stop",
+    "needle-arc",
+    "jump-metal",
+    "cage-discharge",
+    "zenith-fork",
+    "find-pitch",
+    "damp-ring",
+    "sync-cast",
+    "crack-bell",
+    "false-coin",
+    "extra-boot",
+    "bent-corner",
+    "empty-room",
+    "hold-face",
+    "read-habit",
+    "blur-hour",
+    "cut-witness",
+    "heavy-lid",
+    "send-errand",
+    "shared-watch",
+    "waking-trap",
+    "break-outline",
+    "kill-glint",
+    "cold-trail",
+    "no-second-look",
+    "steady-hand",
+    "borrow-heat",
+    "flush-poison",
+    "overdrive",
+    "check-leak",
+    "trim-cost",
+    "bleed-array",
+    "feed-ally",
+    "tag-shade",
+    "pull-echo",
+    "bind-slot",
+    "recall-host",
+    "drop-slow",
+    "skim-scree",
+    "hold-altitude",
+    "high-cruise",
+    "edge-hold",
+    "dry-lining",
+    "ward-rivet",
+    "named-temper",
+    "heat-sight",
+    "domain-pressure",
+    "lineage-breath",
+    "sovereign-claim",
+    "scale-edge",
+    "drink-ember",
+    "heart-seeker",
+    "wyrm-fall",
+    "slit-pupil",
+    "ridge-hide",
+    "wing-frame",
+    "partial-aspect",
+    "smoke-mantle",
+    "mock-roar",
+    "brittle-plates",
+    "cinder-husk",
+    "shared-pulse",
+    "lent-breath",
+    "braided-hide",
+    "dual-sovereign",
+    "shim-plate",
+    "latch-relay",
+    "load-bus",
+    "fail-open-valve",
+    "dead-drop-pin",
+    "hoist-track",
+    "ballast-ring",
+    "plumb-anchor",
+    "caulk-strip",
+    "baffle-frame",
+    "airlock-frame",
+    "bulkhead-seal",
+    "gimbal-mount",
+    "thermal-skin",
+    "trim-thruster",
+    "keel-spine",
+    "spark-assay",
+    "cold-quench",
+    "grain-align",
+    "star-temper",
+    "drift-gauge",
+    "clamp-ratio",
+    "pin-constant",
+    "charter-stone",
+    "bleed-tap",
+    "return-loop",
+    "surge-tank",
+    "closed-main",
+    "trickle-coil",
+    "ambient-sip",
+    "watchman-array",
+    "perpetual-ring",
+    "tap-line",
+    "relay-node",
+    "split-watch",
+    "choir-bus",
+    "index-tag",
+    "quiet-cask",
+    "still-archive",
+    "long-vault"
+  ],
+  "combination_ids": [
+    "sovereign-stillness",
+    "astral-step",
+    "immutable-horizon",
+    "astral-reflection",
+    "sovereign-threefold-ambush",
+    "frostfire-constellation",
+    "the-war-of-a-thousand-runes",
+    "sovereign-eclipse",
+    "blackscales-vanishing-abyss",
+    "sovereign-skyblade",
+    "phantom-tempest",
+    "celestial-wind-dominion",
+    "chronal-skybreaker",
+    "abyssal-windblade",
+    "blackscales-event-horizon",
+    "fourfold-combat-network"
+  ],
+  "compatibility": [
+    {
+      "abilities": [
+        "internal-mana-armor",
+        "empty-presence"
+      ],
+      "classification": "conditional",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "conditions": [
+        "tested-internal-mana-armor-ii",
+        "ordinary-tested-conditions"
+      ]
+    },
+    {
+      "abilities": [
+        "chronos-eye",
+        "thought-acceleration"
+      ],
+      "classification": "independent",
+      "source_ref": "entities/mechanics/sovereign-thought-acceleration.md",
+      "conditions": []
+    },
+    {
+      "abilities": [
+        "internal-mana-armor",
+        "false-dragon"
+      ],
+      "classification": "unknown",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "conditions": []
+    },
+    {
+      "abilities": [
+        "internal-mana-armor",
+        "godforge"
+      ],
+      "classification": "unknown",
+      "source_ref": "entities/mechanics/sovereign-defense-and-spatial-research.md",
+      "conditions": []
+    },
+    {
+      "abilities": [
+        "fourfold",
+        "caelrix"
+      ],
+      "classification": "conditional",
+      "source_ref": "entities/mechanics/fourfold-combat-network.md",
+      "conditions": [
+        "verified-staff-access",
+        "approved-spirit-action",
+        "separate-concentration"
+      ]
+    }
+  ],
+  "integration_refs": [
+    "governance/precedence.md",
+    "state/checkpoint.json",
+    "state/magic/discipline-registry.json",
+    "state/magic/authority-references.json",
+    "state/magic/spell-registry.json",
+    "state/magic/proposal-catalog.json",
+    "state/magic/proposal-intake.json",
+    "state/magic/progression-references.json",
+    "state/magic/education-references.json",
+    "state/magic/engineering-references.json",
+    "state/theron-capabilities.json",
+    "state/characters/access.json",
+    "state/relationships/registry.json",
+    "state/cultures/registry.json",
+    "state/naming/publication.json",
+    "state/finance-ledger.json",
+    "state/inventory/references.json",
+    "docs/npc-agency.md",
+    "docs/combat-system.md",
+    "docs/shared-event-ledger.md",
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+  ]
+}

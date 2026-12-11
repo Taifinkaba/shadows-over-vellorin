@@ -76,3 +76,8 @@ Use the [magical engineering rules](docs/magic-engineering.md) to distinguish
 research, test evidence, prototype, scoped certification and physical production.
 Retain versioned equipment owners, finite independent pools and actual costs.
 Reconcile each evidenced outcome once through its original owner and shared event.
+
+Use the [advanced magic rules](docs/advanced-magic.md) to verify exact scene
+availability, persona, tested compatibility, distinct resource channels and
+source-specific limits. Preserve individual dragon agency and forms, voluntary
+bonds and original acquisition and certification evidence.
