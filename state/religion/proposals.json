@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "source": "Player-provided Living World Expansion Phase III PR 11 handoff, section 7.",
+  "traditions": [
+    {
+      "id": "hearth-measure",
+      "name": "Hearth-Measure",
+      "domains": [
+        "community",
+        "justice",
+        "death",
+        "social-order",
+        "honest-dealings",
+        "remembrance"
+      ],
+      "beliefs": [
+        "Mutual responsibility sustains communities.",
+        "Keep promises and remember the deceased.",
+        "Justice uses evidence and accountability."
+      ],
+      "services": [
+        "Community assistance",
+        "Mediation",
+        "Burial and memorial services",
+        "Dispute guidance"
+      ],
+      "review": "Local authority and voluntary participation require evidence.",
+      "status": "prospective"
+    },
+    {
+      "id": "midwifes-thread",
+      "name": "Midwife\u2019s Thread",
+      "domains": [
+        "life",
+        "healing",
+        "family",
+        "care",
+        "birth",
+        "recovery"
+      ],
+      "beliefs": [
+        "Protect life and health.",
+        "Treat care and knowledge as community responsibilities.",
+        "Assistance may be offered without profit."
+      ],
+      "services": [
+        "Healthcare",
+        "Midwifery",
+        "Healing education",
+        "Family assistance",
+        "Charitable support",
+        "Recovery guidance"
+      ],
+      "review": "Any relationship to the Sacred Healing Academy requires evidence.",
+      "status": "prospective"
+    },
+    {
+      "id": "first-hour-keep",
+      "name": "First-Hour Keep",
+      "domains": [
+        "time",
+        "protection",
+        "duty",
+        "vigilance",
+        "preservation"
+      ],
+      "beliefs": [
+        "Fulfill responsibilities and preserve knowledge.",
+        "Protection requires vigilance.",
+        "Time and promises carry significance."
+      ],
+      "services": [
+        "Historical preservation",
+        "Archives",
+        "Protective guidance",
+        "Watchkeeping",
+        "Community protection"
+      ],
+      "review": "Any relationship to Hollow of the First Hour, Aeloryn or Caelrix requires evidence.",
+      "status": "prospective"
+    },
+    {
+      "id": "scale-litany",
+      "name": "Scale-Litany",
+      "domains": [
+        "dragons",
+        "wisdom",
+        "power",
+        "reverence",
+        "knowledge",
+        "covenants"
+      ],
+      "beliefs": [
+        "Dragons may hold historical knowledge.",
+        "Respect voluntary covenants.",
+        "Knowledge and power carry responsibility."
+      ],
+      "services": [
+        "Draconic scholarship",
+        "Historical research",
+        "Cultural education",
+        "Covenant guidance",
+        "Spiritual reflection"
+      ],
+      "review": "Actual dragon recognition, deification or participation requires evidence.",
+      "status": "prospective"
+    },
+    {
+      "id": "quiet-ledger",
+      "name": "Quiet Ledger",
+      "domains": [
+        "souls",
+        "death",
+        "memory",
+        "oaths",
+        "remembrance",
+        "spiritual-continuity"
+      ],
+      "beliefs": [
+        "Respect the deceased and remember promises.",
+        "Preserve personal and historical knowledge.",
+        "Approach spiritual matters with care."
+      ],
+      "services": [
+        "Funeral guidance",
+        "Memorial ceremonies",
+        "Historical records",
+        "Spiritual counseling",
+        "Personal histories"
+      ],
+      "review": "Treat metaphysical beliefs separately from actual soul abilities and permanent mortality.",
+      "status": "prospective"
+    }
+  ]
+}

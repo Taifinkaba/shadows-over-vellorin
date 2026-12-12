@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/religion-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "44acc44aece51b7ef7e4ecf36bf11aacd063265091c69c1aec90012d56ca7340",
+      "after_sha256": "21eaf1c35931100835b50122d8c9de400acfd7d3aa272f05037a44a50de43bc6"
+    },
+    "README.md": {
+      "before_sha256": "3e774eb3a958f1bcb04d5583de203c75dd8919ef9814010f2c2e4a385d9dc927",
+      "after_sha256": "de4f6311ffff334cef9f0e5f33f7a23b705178ed456355720daef1d1fa0651b2"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "3a5d7e5278462908e4ed4cf2e27ce21bfed5823322e1474b2ba9208e036fcba0",
+      "after_sha256": "dcb0737abcf9646091ca5cb7f233886829c67459a96f95b688b93380217ae112"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "75ad3911943a35edd92068826d73f28c8b9d2c1a174af9f4fdfc1e7adc740e64",
+      "after_sha256": "5bfef9c7c520fa08f5602e3c1e7069b911233528d0b1ee16e2ed49260d8bec34"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "15fa36748a51cfaeeb4eca530caea5acef3cecb35e6b34cd6292258dcb5cddab",
+      "after_sha256": "af45b6ac37f5ade3828f27182e408b56d05bcff95b7fd3cb56425a79733e2323"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "59f5c7f3dba9064abfbb527cec83e9ece565e0ff05bfdbb4da6c52718c58d8c7",
+      "after_sha256": "68fa112f6e3f557dfac2df1f350a3373da01bcccf50c94f6ed52e5931ac3321e"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "5d7eb6d2c6a755ca766606b5de2d1b07f65424fc8e5ded6c1919f14e62fc7379",
+      "after_sha256": "af226ec8f1fba92d68b71c7660c97aa8da978878f57ed17e7fdad5701d9e2c1d"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "8d99d7ab5e8b5f6e4295d978398182051e16d61c465dbdf313c8f0600b18aa38",
+      "after_sha256": "613e061b4230375496201c148d1401459f7a5d7f357c7167688744e6fe51dcc0"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "5f559f041ec06803e55f6cfbe76c639d2bad8f4b18589dcae0198741073f4506",
+      "after_sha256": "0ab629da5489038d595a248b820443a2e01a4e6e3f8cca66b04d0878c3cbc53d"
+    }
+  }
+}

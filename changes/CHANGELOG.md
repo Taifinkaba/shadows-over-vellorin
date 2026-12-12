@@ -422,3 +422,11 @@ Adds the [Living Mythology System](/docs/mythology-system.md), claim evidence,
 historical and geographical references, prospective reviews and restricted
 discovery context. The Day 117 ended checkpoint and original owners remain
 unchanged.
+
+
+# Living World PR 11 · Religion
+
+Adds [Living Religion](/docs/religion-system.md), prospective traditions,
+original-source references, scoped practice and religious service rules,
+and restricted event reconciliation. Campaign time and original owners
+remain unchanged.

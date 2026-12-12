@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic comparisons. No live religious profiles, benefits, services or powers.",
+  "comparisons": [
+    {
+      "case": "unaffiliated-civilian",
+      "participation": false,
+      "belief": false,
+      "devotion": false,
+      "knowledge": false,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "culturally-affiliated-individual",
+      "participation": true,
+      "belief": false,
+      "devotion": false,
+      "knowledge": false,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "lay-believer",
+      "participation": true,
+      "belief": true,
+      "devotion": false,
+      "knowledge": false,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "independent-spiritual-practitioner",
+      "participation": false,
+      "belief": true,
+      "devotion": true,
+      "knowledge": false,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "devoted-worshipper",
+      "participation": true,
+      "belief": true,
+      "devotion": true,
+      "knowledge": false,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "religious-scholar",
+      "participation": false,
+      "belief": false,
+      "devotion": false,
+      "knowledge": true,
+      "standing": false,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "religious-healer",
+      "participation": true,
+      "belief": true,
+      "devotion": false,
+      "knowledge": true,
+      "standing": false,
+      "resources": true,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "ordained-clergy",
+      "participation": true,
+      "belief": true,
+      "devotion": true,
+      "knowledge": true,
+      "standing": true,
+      "resources": true,
+      "expected_service": true,
+      "expected_divine_use": false
+    },
+    {
+      "case": "small-rural-shrine",
+      "participation": false,
+      "belief": false,
+      "devotion": false,
+      "knowledge": false,
+      "standing": true,
+      "resources": false,
+      "expected_service": false,
+      "expected_divine_use": false
+    },
+    {
+      "case": "regional-institution",
+      "participation": false,
+      "belief": false,
+      "devotion": false,
+      "knowledge": true,
+      "standing": true,
+      "resources": true,
+      "expected_service": true,
+      "expected_divine_use": false
+    },
+    {
+      "case": "charitable-organization",
+      "participation": false,
+      "belief": false,
+      "devotion": false,
+      "knowledge": false,
+      "standing": true,
+      "resources": true,
+      "expected_service": true,
+      "expected_divine_use": false
+    },
+    {
+      "case": "prospective-divine-ability-practitioner",
+      "participation": true,
+      "belief": true,
+      "devotion": true,
+      "knowledge": true,
+      "standing": true,
+      "resources": true,
+      "expected_service": true,
+      "expected_divine_use": false
+    }
+  ]
+}
