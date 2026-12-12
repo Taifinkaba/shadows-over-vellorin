@@ -1,0 +1,33 @@
+{
+  "source_ref": "docs/underworld-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "d16b4230603d40fa68e4f48bc4743679dae12177388f8ca69ede46669df30334",
+      "after_sha256": "fe234715524999d135e3f962b2f8a94eb53fb65014ea2c388b99bdf8b011a9ea"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "c8b53606288e6690b8f2522836a58cef5daae681502a8303e9508f0c9b8073da",
+      "after_sha256": "48292b315bbfcb4d60fc4ffee570b2d3029d39150c6c07613beee5836aba0990"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "80f880f291b4b1624a2f1726874a6237db3624c66bce5668ee190bfa032074a4",
+      "after_sha256": "29617e8dec298cbf8b73046a7dde956a68be796be21b10f188ace71df8373f9b"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "20c9c3ee1b6adf08b3548832e2e09f2a06a773c0a865dceed3a90631da5b748a",
+      "after_sha256": "620d9834010f47151dacc7b8626a67ae6d6c674e39f6da913bbb5a2142b00dc5"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "b1752edd75ec2aec6643929dbdb10d5d12de689014f7f39571c6abc4a2eaf9fb",
+      "after_sha256": "4affe7088b3174fa650cd6abddd97714f4eeee08e2d9e68b8569d8c2e0d1cab8"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "1d1b9fbaaec98cc914e616236b08aad787933ab5d8f3b3f7913ebfead2102c7f",
+      "after_sha256": "3990efafed6feb1578073c5ea7ce6efa409a4c34880aa2d610ae07025d61352f"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "ebcea6deb80ace787f18b0ee372eaf1e32e4823337036ac224696e4a69d323cc",
+      "after_sha256": "003f1862eed74c5827542279eb3b4956e701fb3744c26dc6d31bf131c7598328"
+    }
+  }
+}
