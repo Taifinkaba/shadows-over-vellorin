@@ -1,0 +1,33 @@
+{
+  "source_ref": "docs/guild-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "fe234715524999d135e3f962b2f8a94eb53fb65014ea2c388b99bdf8b011a9ea",
+      "after_sha256": "1b3b244d51256d75fc618f38211610392718be2fcd2910cd081a51552704723c"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "48292b315bbfcb4d60fc4ffee570b2d3029d39150c6c07613beee5836aba0990",
+      "after_sha256": "975254523ec92534f6701d38dd9eae14e1a8ec2aa9e54d9cbff714e451e8ce97"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "29617e8dec298cbf8b73046a7dde956a68be796be21b10f188ace71df8373f9b",
+      "after_sha256": "0a535d20ab98a973cd5980a2e1c651a0cbb0a142fc6a25545dde4404af52a703"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "620d9834010f47151dacc7b8626a67ae6d6c674e39f6da913bbb5a2142b00dc5",
+      "after_sha256": "357bd991dd6ba53d2211ab450c033e5e355993cc9e5220b5e690e338cff34913"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "4affe7088b3174fa650cd6abddd97714f4eeee08e2d9e68b8569d8c2e0d1cab8",
+      "after_sha256": "dda0ae5cdaa4f4f1fdf6c685e341c3c42579c1669b36d10aba8726dc8ea29f7b"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3990efafed6feb1578073c5ea7ce6efa409a4c34880aa2d610ae07025d61352f",
+      "after_sha256": "ffa617aec304ee67c5909a125523009d423ea2094ae48bc2f5857153a0ea86a5"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "003f1862eed74c5827542279eb3b4956e701fb3744c26dc6d31bf131c7598328",
+      "after_sha256": "5664737f2d5bce3146f117e2dbd291de4930e9a1643279951f896b1bcfd72546"
+    }
+  }
+}

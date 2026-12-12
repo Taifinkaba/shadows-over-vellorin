@@ -134,3 +134,19 @@ custody, and VLEcS actual transactions. Preserve independent motives,
 resources and relationships, including peaceful responses. Never auto-start
 operations or advance clocks. Keep GM information private. Reconcile each
 significant change once at END SESSION. Maintenance advances no time.
+
+### Living guilds
+
+Consult [VLGS](docs/guild-system.md) for the acting persona, actual Guild,
+branch, membership, credentials, qualifications, reputation and commitments.
+Keep rank, level, combat capability, professional qualifications and magical
+mastery separate. Preserve historical accomplishments and intentional
+concealment. Advancement requires an evidenced institutional decision.
+Duskiel remains an ordinary E Rank member. Garrun leads Crossroads independently.
+
+Respect independent practitioners, actual staff authority, facilities, time,
+resources and local service availability. Guild discipline grants no civil or
+criminal powers. Apply fees and commissions only to their documented scope.
+Keep individual and company ownership separate. Reconcile each significant
+change, reward and deduction once. Guilds may act independently in authorized
+play. Maintenance advances no clock or campaign time.

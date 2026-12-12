@@ -1,0 +1,100 @@
+[
+  {
+    "kind": "branch",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "Caelthorne headquarters. Other established branches have unspecified locations.",
+    "persona": null
+  },
+  {
+    "kind": "service",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "Contracts, escorts, expeditions and bounties. Check local availability.",
+    "persona": null
+  },
+  {
+    "kind": "fee",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "Registered contracts have a 10% commission policy. Confirm applicable terms.",
+    "persona": null
+  },
+  {
+    "kind": "membership",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "Registered at Bramblehaven on Year 861 Day 48.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "rank",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "E Rank by practical assessment on Year 861 Day 76.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "credential",
+    "subject": "wayfarers-guild",
+    "owner": "wayfarers-guild",
+    "summary": "Bramblehaven registration card WG-BH-861-048-017.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "fee",
+    "subject": "bramblehaven",
+    "owner": "wayfarers-guild",
+    "summary": "Historical registration fee paid on Year 861 Day 48 was 50 CP.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "rank",
+    "subject": "wayfarers-guild",
+    "owner": "theron-ashvale",
+    "summary": "S+ adventurer rank.",
+    "persona": "theron-ashvale"
+  },
+  {
+    "kind": "company",
+    "subject": "crossroads-company",
+    "owner": "crossroads-company",
+    "summary": "Ordinary permanent member.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "leadership",
+    "subject": "crossroads-company",
+    "owner": "crossroads-company",
+    "summary": "Garrun Flintbeard directs contracts and tactics.",
+    "persona": null
+  },
+  {
+    "kind": "eligibility",
+    "subject": "crossroads-company",
+    "owner": "crossroads-company",
+    "summary": "Mainly C assignments, worthwhile D work and suitably prepared or joint B work.",
+    "persona": null
+  },
+  {
+    "kind": "leadership",
+    "subject": "iron-vultures",
+    "owner": "iron-vultures",
+    "summary": "Darric Voss is captain.",
+    "persona": null
+  },
+  {
+    "kind": "history",
+    "subject": "WG-SB-861-101-001",
+    "owner": "wg-sb-861-101-001",
+    "summary": "Stolen Beekeeping Supplies settlement remains unverified.",
+    "persona": "duskiel"
+  },
+  {
+    "kind": "history",
+    "subject": "WG-CT-862-110-001",
+    "owner": "wg-ct-862-110-001",
+    "summary": "Broken Spire completed and paid on Year 862 Day 117.",
+    "persona": "duskiel"
+  }
+]

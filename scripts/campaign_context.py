@@ -45,9 +45,15 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "guilds" in topics:
+        if __package__:
+            from .guild_context import context
+        else:
+            from guild_context import context
+        return {"guilds": context(root, actor, **(guild_query or {}))}
     if "underworld" in topics:
         if __package__:
             from .underworld import context
@@ -188,6 +194,8 @@ def main():
     parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     parser.add_argument("--religion", help="Filter religion context by exact reference or owner ID")
     parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
+    parser.add_argument("--guild-subject")
+    parser.add_argument("--guild-kind")
     parser.add_argument("--underworld-subject")
     parser.add_argument("--underworld-kind")
     args = parser.parse_args()
@@ -197,6 +205,7 @@ def main():
                                                   "category": args.ecology_category},
                                    mythology_query={"subject": args.myth},
                                    religion_query={"subject": args.religion},
+                                   guild_query={"subject": args.guild_subject, "kind": args.guild_kind},
                                    underworld_query={"subject": args.underworld_subject, "kind": args.underworld_kind},
                                    faction_query={"subject": args.faction}), indent=2, ensure_ascii=False))
 

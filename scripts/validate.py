@@ -903,6 +903,11 @@ def validate(root):
     else:
         from underworld import validate_underworld
     validate_underworld(root)
+    if __package__:
+        from .guild_context import validate_living_guilds
+    else:
+        from guild_context import validate_living_guilds
+    validate_living_guilds(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note
