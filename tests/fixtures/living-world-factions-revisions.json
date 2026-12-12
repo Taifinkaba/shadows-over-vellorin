@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/faction-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "21eaf1c35931100835b50122d8c9de400acfd7d3aa272f05037a44a50de43bc6",
+      "after_sha256": "d16b4230603d40fa68e4f48bc4743679dae12177388f8ca69ede46669df30334"
+    },
+    "README.md": {
+      "before_sha256": "de4f6311ffff334cef9f0e5f33f7a23b705178ed456355720daef1d1fa0651b2",
+      "after_sha256": "c1521136e7f96e9dce644c275ad753d05f7334aed325955554b44647a00ca63b"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "dcb0737abcf9646091ca5cb7f233886829c67459a96f95b688b93380217ae112",
+      "after_sha256": "c8b53606288e6690b8f2522836a58cef5daae681502a8303e9508f0c9b8073da"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "5bfef9c7c520fa08f5602e3c1e7069b911233528d0b1ee16e2ed49260d8bec34",
+      "after_sha256": "80f880f291b4b1624a2f1726874a6237db3624c66bce5668ee190bfa032074a4"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "af45b6ac37f5ade3828f27182e408b56d05bcff95b7fd3cb56425a79733e2323",
+      "after_sha256": "20c9c3ee1b6adf08b3548832e2e09f2a06a773c0a865dceed3a90631da5b748a"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "68fa112f6e3f557dfac2df1f350a3373da01bcccf50c94f6ed52e5931ac3321e",
+      "after_sha256": "e44c1592d4c072bd6a676abef94a5e4e2050941d83eb0094066b091989beec1f"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "af226ec8f1fba92d68b71c7660c97aa8da978878f57ed17e7fdad5701d9e2c1d",
+      "after_sha256": "b1752edd75ec2aec6643929dbdb10d5d12de689014f7f39571c6abc4a2eaf9fb"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "613e061b4230375496201c148d1401459f7a5d7f357c7167688744e6fe51dcc0",
+      "after_sha256": "1d1b9fbaaec98cc914e616236b08aad787933ab5d8f3b3f7913ebfead2102c7f"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "0ab629da5489038d595a248b820443a2e01a4e6e3f8cca66b04d0878c3cbc53d",
+      "after_sha256": "ebcea6deb80ace787f18b0ee372eaf1e32e4823337036ac224696e4a69d323cc"
+    }
+  }
+}

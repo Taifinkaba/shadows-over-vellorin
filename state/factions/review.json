@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic comparisons. No campaign faction, transaction, conflict, change, or agreement.",
+  "comparisons": [
+    {"case":"Small adventuring company","condition":"captain leads a routine operation within scope","authority":true,"available":true,"matches":true,"expected":true},
+    {"case":"Local merchant business","condition":"peaceful commercial rivalry creates no police authority","authority":false,"available":true,"matches":true,"expected":false},
+    {"case":"Regional trade association","condition":"limited trade treaty resolves only an authorized negotiation","authority":true,"available":true,"matches":true,"expected":true},
+    {"case":"Research institution","condition":"voluntary research cooperation uses an actual delegated role","authority":true,"available":true,"matches":true,"expected":true},
+    {"case":"Educational institution","condition":"another institution cannot delegate use of independent funds","authority":true,"available":true,"matches":false,"expected":false},
+    {"case":"Religious organization","condition":"actual delegated services remain institution-specific","authority":true,"available":true,"matches":true,"expected":true},
+    {"case":"Noble estate","condition":"absent owner does not end valid ordinary management","authority":true,"available":true,"matches":true,"expected":true},
+    {"case":"Regional civic administration","condition":"no jurisdiction outside documented scope","authority":true,"available":true,"matches":false,"expected":false},
+    {"case":"Independent military organization","condition":"actual authorized personnel unavailable","authority":true,"available":false,"matches":true,"expected":false},
+    {"case":"Voluntary dragon coalition","condition":"cooperation creates no command of other participants","authority":true,"available":true,"matches":false,"expected":false},
+    {"case":"Criminal organization","condition":"safe design supplies no operational authorization","authority":false,"available":false,"matches":true,"expected":false},
+    {"case":"Large multidiscipline organization","condition":"no scope to commandeer separate venture resources","authority":true,"available":true,"matches":false,"expected":false}
+  ]
+}
