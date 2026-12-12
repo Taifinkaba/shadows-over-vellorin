@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "organizations": [
+    {
+      "id": "aetherion-civic-administration",
+      "category": "government",
+      "source_ref": "entities/factions/aetherion-civic-administration.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "black-pick-syndicate",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/black-pick-syndicate.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "broken-seal-society",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/broken-seal-society.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "circle-of-seven-lamps",
+      "category": "guild",
+      "source_ref": "entities/factions/circle-of-seven-lamps.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "continental-guild-concord",
+      "category": "guild",
+      "source_ref": "entities/factions/continental-guild-concord.md",
+      "operating_status": "proposed",
+      "source_status": "research",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "copper-serpents",
+      "category": "local-crew",
+      "source_ref": "entities/factions/copper-serpents.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "crescent-concord",
+      "category": "affiliation",
+      "source_ref": "entities/factions/crescent-concord.md",
+      "operating_status": "unresolved",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "crossroads-company",
+      "category": "adventuring-company",
+      "source_ref": "entities/factions/crossroads-company.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "crown-black-ledger",
+      "category": "historical-authority",
+      "source_ref": "entities/factions/crown-black-ledger.md",
+      "operating_status": "historical",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-slayer-academy",
+      "category": "education",
+      "source_ref": "entities/factions/dragon-slayer-academy.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "edrans-produce-traders",
+      "category": "merchant",
+      "source_ref": "entities/factions/edrans-produce-traders.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "elarian-enclave",
+      "category": "government",
+      "source_ref": "entities/factions/elarian-enclave.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "gilded-hand",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/gilded-hand.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "greenward-covenant",
+      "category": "guild",
+      "source_ref": "entities/factions/greenward-covenant.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "halvek-timber-trading",
+      "category": "merchant",
+      "source_ref": "entities/factions/halvek-timber-trading.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "iron-vultures",
+      "category": "adventuring-company",
+      "source_ref": "entities/factions/iron-vultures.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "ironhand-smiths-compact",
+      "category": "guild",
+      "source_ref": "entities/factions/ironhand-smiths-compact.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "nightglass-circle",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/nightglass-circle.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "northern-provisioning-consortium",
+      "category": "merchant",
+      "source_ref": "entities/factions/northern-provisioning-consortium.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "red-antler-brotherhood",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/red-antler-brotherhood.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "river-charter-league",
+      "category": "guild",
+      "source_ref": "entities/factions/river-charter-league.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sable-current",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/sable-current.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "scribes-collegium",
+      "category": "guild",
+      "source_ref": "entities/factions/scribes-collegium.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sovereign-botanical-division",
+      "category": "research",
+      "source_ref": "entities/factions/sovereign-botanical-division.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sovereign-fellowship",
+      "category": "umbrella",
+      "source_ref": "entities/factions/sovereign-fellowship.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "sovereign-research-consortium",
+      "category": "research",
+      "source_ref": "entities/factions/sovereign-research-consortium.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "stonewatch-wardens",
+      "category": "guild",
+      "source_ref": "entities/factions/stonewatch-wardens.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "thornless-circle",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/thornless-circle.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "veiled-coin-exchange",
+      "category": "criminal-design",
+      "source_ref": "entities/factions/veiled-coin-exchange.md",
+      "operating_status": "proposed",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "wardens",
+      "category": "historical-authority",
+      "source_ref": "entities/factions/wardens.md",
+      "operating_status": "historical",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "wayfarers-guild",
+      "category": "guild",
+      "source_ref": "entities/factions/wayfarers-guild.md",
+      "operating_status": "active",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    }
+  ],
+  "authorities": [
+    {
+      "id": "estate-governance",
+      "owner_id": "ashvale-estate",
+      "source_ref": "entities/locations/ashvale-estate.md",
+      "scope": "Theron retains ownership. Tomas exercises delegated management within original scope. Preserve independent estate accounts and personnel.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "fellowship-ventures",
+      "owner_id": "sovereign-fellowship",
+      "source_ref": "entities/factions/sovereign-fellowship.md",
+      "scope": "Seven distinct ventures retain independent management, finances and responsibilities.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "research-operations",
+      "owner_id": "sovereign-research-consortium",
+      "source_ref": "entities/factions/sovereign-research-consortium.md",
+      "scope": "Use the original research owners, institutional library, partnerships and allocated resources.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "botanical-operations",
+      "owner_id": "sovereign-botanical-division",
+      "source_ref": "entities/factions/sovereign-botanical-division.md",
+      "scope": "Eryndra and Sylmerath direct research. Tomas and Elowra administer. Aelunara, Elarathys and Ilyssara advise voluntarily.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "crossroads-command",
+      "owner_id": "crossroads-company",
+      "source_ref": "entities/factions/crossroads-company.md",
+      "scope": "Garrun is independent captain. Duskiel is a member. Keep company resources and individual shares separate.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "iron-vultures-command",
+      "owner_id": "iron-vultures",
+      "source_ref": "entities/factions/iron-vultures.md",
+      "scope": "Darric Voss is captain of the four documented members. Individual conduct establishes no criminal affiliation.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "legion-command",
+      "owner_id": "shadow-legion",
+      "source_ref": "entities/mechanics/shadow-legion.md",
+      "scope": "Use scoped established command, resource and availability. No automatic deployment or quest completion.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-autonomy",
+      "owner_id": "draconic-lineage-codex",
+      "source_ref": "entities/mechanics/draconic-lineage-codex.md",
+      "scope": "Dragon affiliations, affinity evidence and willing participation remain individually scoped.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "dragon-cooperation",
+      "owner_id": "dragon-friendship-retreat",
+      "source_ref": "entities/locations/dragon-friendship-retreat.md",
+      "scope": "Preserve voluntary research and agreements with exact participants and terms.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "academy-authority",
+      "owner_id": "dragon-slayer-academy",
+      "source_ref": "entities/factions/dragon-slayer-academy.md",
+      "scope": "Independent academy and resources in Greyhaven Valley. Use original scope and leadership.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "original-warden-oath",
+      "owner_id": "wardens",
+      "source_ref": "entities/factions/wardens.md",
+      "scope": "Original voluntary oath and protective responsibilities are historically attested. Later abuses require separate evidence.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "jurisdiction",
+      "owner_id": "justice-and-jurisdiction",
+      "source_ref": "entities/rules/justice-and-jurisdiction.md",
+      "scope": "Authority follows original local jurisdiction, applicable procedure, and actual law.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "trade-authority",
+      "owner_id": "settlement-trade",
+      "source_ref": "entities/mechanics/settlement-trade.md",
+      "scope": "Trade access and terms depend on documented market, counterparties and locality.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "historic-patronage",
+      "owner_id": "crescent-concord",
+      "source_ref": "entities/factions/crescent-concord.md",
+      "scope": "Distinct historical patronage evidence. Membership, liability and current operating scope are unresolved.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "ashvale-political-evidence",
+      "owner_id": "crown-black-ledger",
+      "source_ref": "entities/factions/crown-black-ledger.md",
+      "scope": "Use original records for separately evidenced roles, withdrawn authority and outstanding investigations.",
+      "visibility": "gm-reference"
+    }
+  ],
+  "integrations": {
+    "agency": "state/agency/registry.json",
+    "relationships": "state/relationships/registry.json",
+    "culture": "state/cultures/registry.json",
+    "naming": "state/naming/resources.json",
+    "economy": "state/economy/references.json",
+    "estate-finance": "state/finance-ledger.json",
+    "academy-finance": "state/dsi-finance-ledger.json",
+    "inventory": "state/inventory/references.json",
+    "magic": "state/magic/advanced-references.json",
+    "combat": "state/combat/balancing-report.json",
+    "ecology": "state/ecology/bestiary.json",
+    "mythology": "state/mythology/references.json",
+    "religion": "state/religion/references.json",
+    "geography": "entities/mechanics/world-geography.md",
+    "events": "state/events/registry.json",
+    "characters": "state/characters/access.json"
+  },
+  "localities": [
+    {
+      "id": "jurisdiction-valedorn",
+      "owner_id": "valedorn",
+      "source_ref": "entities/locations/valedorn.md",
+      "scope": "Geographic and jurisdiction evidence only. No territorial change inferred.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "jurisdiction-ironhollow-holds",
+      "owner_id": "ironhollow-holds",
+      "source_ref": "entities/locations/ironhollow-holds.md",
+      "scope": "Geographic and jurisdiction evidence only. No territorial change inferred.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "jurisdiction-elyndor",
+      "owner_id": "elyndor",
+      "source_ref": "entities/locations/elyndor.md",
+      "scope": "Geographic and jurisdiction evidence only. No territorial change inferred.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "jurisdiction-rivermere-league",
+      "owner_id": "rivermere-league",
+      "source_ref": "entities/locations/rivermere-league.md",
+      "scope": "Geographic and jurisdiction evidence only. No territorial change inferred.",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "jurisdiction-frostmarch",
+      "owner_id": "frostmarch",
+      "source_ref": "entities/locations/frostmarch.md",
+      "scope": "Geographic and jurisdiction evidence only. No territorial change inferred.",
+      "visibility": "gm-reference"
+    }
+  ]
+}

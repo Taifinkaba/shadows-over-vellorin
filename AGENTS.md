@@ -112,3 +112,12 @@ affiliation, knowledge, institutional standing, authority, and rituals.
 Preserve individual consent and private beliefs. Verify exact effect, magical
 certification and costs independently. Reconcile actual services, donations
 and significant religious activities through original owners.
+
+
+### Living factions
+
+Use the [Living Faction System](docs/faction-system.md) to verify leadership,
+decision authority, separate resources, political jurisdiction and consent.
+Resolve independent operations through VLAS with actual elapsed play time and
+available capacity. Keep intelligence and reputation scoped to the observer
+and persona. Reconcile significant events once with their original owners.

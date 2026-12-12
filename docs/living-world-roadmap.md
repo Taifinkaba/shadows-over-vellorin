@@ -19,8 +19,8 @@ Phase II and the Living Magic System infrastructure are complete through PR #87.
 | 08F | II · VLMS, [Advanced Magic, Dragon Magic and Integration](advanced-magic.md) | Merged in #87 | 08A–08E | Draconic progression, spiritual effects and system integration | Review advanced evidence and limits |
 | 09 | III · VLES, [Living Ecology System](ecology-system.md) | Merged in #88 | 03–04, 07, 08F | Species authority, effects of time and information limits | Observation and population resolution |
 | 10 | III · VLMyS, [Living Mythology System](mythology-system.md) | Merged in #89 | 02–03, 08F, 09 | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
-| 11 | III · VLReS, [Living Religion System](religion-system.md) | Implemented on review branch | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
-| 12 | III · VLFS, Living Faction System | Planned | 04, 06–07 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
+| 11 | III · VLReS, [Living Religion System](religion-system.md) | Merged in #90 | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
+| 12 | III · VLFS, [Living Faction System](faction-system.md) | Implemented on review branch | 04, 06–07, 11 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
 | 13 | III · VLUS, Living Underworld System | Planned | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
 | 14 | IV · VLGS, Living Guild System | Planned | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
 | 15 | IV · VLQS, Living Quest System | Planned | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |

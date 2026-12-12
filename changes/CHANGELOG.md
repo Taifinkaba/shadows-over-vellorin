@@ -430,3 +430,10 @@ Adds [Living Religion](/docs/religion-system.md), prospective traditions,
 original-source references, scoped practice and religious service rules,
 and restricted event reconciliation. Campaign time and original owners
 remain unchanged.
+
+
+# Living World PR 12 · Factions
+
+Adds the [Living Faction System](/docs/faction-system.md), original faction
+references, scoped authority, prospective operations and restricted event
+reconciliation. Campaign time and historical outcomes remain unchanged.

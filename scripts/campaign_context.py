@@ -45,7 +45,7 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "combat-scene" in topics:
@@ -55,6 +55,12 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
         return {"scene": scene, "actor": actor, **view}
+    if "factions" in topics:
+        if __package__:
+            from .factions import faction_context
+        else:
+            from factions import faction_context
+        return {"scene": scene, **faction_context(root, actor, **(faction_query or {}))}
     if "religion" in topics:
         if __package__:
             from .religion import religion_context
@@ -175,13 +181,15 @@ def main():
     parser.add_argument("--ecology-location", help="Filter ecology by existing location ID")
     parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     parser.add_argument("--religion", help="Filter religion context by exact reference or owner ID")
+    parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
     args = parser.parse_args()
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
                                    magic_query={"discipline": args.discipline},
                                    ecology_query={"subject": args.ecology_subject, "location": args.ecology_location,
                                                   "category": args.ecology_category},
                                    mythology_query={"subject": args.myth},
-                                   religion_query={"subject": args.religion}), indent=2, ensure_ascii=False))
+                                   religion_query={"subject": args.religion},
+                                   faction_query={"subject": args.faction}), indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

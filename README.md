@@ -127,3 +127,5 @@ Living Magic subphases, historical authority and scene availability checks.
 - [Living Mythology System](docs/mythology-system.md) — claim evidence, folklore and historical discovery.
 
 - [Living Religion System](docs/religion-system.md) — religious evidence, consent, services, institutions and rituals.
+
+- [Living Faction System](docs/faction-system.md) — faction authority, diplomacy, concurrent operations and resource ownership.
