@@ -45,9 +45,15 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "underworld" in topics:
+        if __package__:
+            from .underworld import context
+        else:
+            from underworld import context
+        return {"underworld": context(root, actor, **(underworld_query or {}))}
     if "combat-scene" in topics:
         if __package__:
             from .combat_context import public_combat_view
@@ -182,6 +188,8 @@ def main():
     parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     parser.add_argument("--religion", help="Filter religion context by exact reference or owner ID")
     parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
+    parser.add_argument("--underworld-subject")
+    parser.add_argument("--underworld-kind")
     args = parser.parse_args()
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
                                    magic_query={"discipline": args.discipline},
@@ -189,6 +197,7 @@ def main():
                                                   "category": args.ecology_category},
                                    mythology_query={"subject": args.myth},
                                    religion_query={"subject": args.religion},
+                                   underworld_query={"subject": args.underworld_subject, "kind": args.underworld_kind},
                                    faction_query={"subject": args.faction}), indent=2, ensure_ascii=False))
 
 

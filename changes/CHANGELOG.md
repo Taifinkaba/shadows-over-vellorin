@@ -437,3 +437,9 @@ remain unchanged.
 Adds the [Living Faction System](/docs/faction-system.md), original faction
 references, scoped authority, prospective operations and restricted event
 reconciliation. Campaign time and historical outcomes remain unchanged.
+
+## Living World Expansion 13 — Living Underworld System
+
+Added [VLUS](../docs/underworld-system.md) scoped retrieval, evidence checks,
+historical crosswalk and synthetic tests. Recorded VLFS merge in #91.
+Maintenance only at Year 862 Day 117, 21:00. No gameplay or ledger changes.

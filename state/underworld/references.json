@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "contact",
+    "subject": "brond-ashfinger",
+    "summary": "Weapons and armor at Hollow Exchange.",
+    "owner": "brond-ashfinger",
+    "persona": null
+  },
+  {
+    "kind": "contact",
+    "subject": "velithra-nox",
+    "summary": "Arcane antiquities, books and magical materials at Hollow Exchange.",
+    "owner": "velithra-nox",
+    "persona": null
+  },
+  {
+    "kind": "contact",
+    "subject": "gribble-coppertooth",
+    "summary": "Salvage and tools at Hollow Exchange.",
+    "owner": "gribble-coppertooth",
+    "persona": null
+  },
+  {
+    "kind": "contact",
+    "subject": "krag-ironrein",
+    "summary": "Horses and transport at Hollow Exchange.",
+    "owner": "krag-ironrein",
+    "persona": null
+  },
+  {
+    "kind": "contact",
+    "subject": "mavena-voss",
+    "summary": "Negotiated information at Hollow Exchange.",
+    "owner": "mavena-voss",
+    "persona": null
+  },
+  {
+    "kind": "affiliation",
+    "subject": "kaedric-voss",
+    "summary": "Local Copper Serpents crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "affiliation",
+    "subject": "nyssara-duskveil",
+    "summary": "Local Copper Serpents crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "affiliation",
+    "subject": "grask-ironjaw",
+    "summary": "Local Copper Serpents crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "affiliation",
+    "subject": "pip-brassfinger",
+    "summary": "Local Copper Serpents crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "affiliation",
+    "subject": "sarethi-vex",
+    "summary": "Local Copper Serpents crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "organization",
+    "subject": "copper-serpents",
+    "summary": "Independent local crew.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "relationship",
+    "subject": "copper-serpents",
+    "summary": "No wider affiliation established.",
+    "owner": "copper-serpents",
+    "persona": null
+  },
+  {
+    "kind": "obligation",
+    "subject": "lady-vespara",
+    "summary": "Day 118 evening meeting scheduled. Commission pending.",
+    "owner": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "persona": "venom"
+  },
+  {
+    "kind": "contract",
+    "subject": "gilded-shipment",
+    "summary": "Completed and paid in Days 108\u2013110.",
+    "owner": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "persona": "venom"
+  },
+  {
+    "kind": "contract",
+    "subject": "venom-lead-the-silent-auction",
+    "summary": "Reported opportunity only.",
+    "owner": "venom-lead-the-silent-auction",
+    "persona": "venom"
+  },
+  {
+    "kind": "contract",
+    "subject": "venom-lead-the-black-ledger",
+    "summary": "Reported opportunity only.",
+    "owner": "venom-lead-the-black-ledger",
+    "persona": "venom"
+  },
+  {
+    "kind": "contract",
+    "subject": "venom-lead-the-hollow-crown",
+    "summary": "Reported opportunity only.",
+    "owner": "venom-lead-the-hollow-crown",
+    "persona": "venom"
+  },
+  {
+    "kind": "contract",
+    "subject": "venom-lead-the-traitors-fortune",
+    "summary": "Reported opportunity only.",
+    "owner": "venom-lead-the-traitors-fortune",
+    "persona": "venom"
+  },
+  {
+    "kind": "reputation",
+    "subject": "hollow-exchange",
+    "summary": "Local familiarity 14 and criminal reputation 18 after Gilded Shipment.",
+    "owner": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "persona": "venom"
+  },
+  {
+    "kind": "provenance",
+    "subject": "gilded-shipment",
+    "summary": "Commissioned Triad delivered. Retained goods appraised separately.",
+    "owner": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "persona": "venom"
+  },
+  {
+    "kind": "reliability",
+    "subject": "mavena-voss",
+    "summary": "Salvage leads require independent corroboration.",
+    "owner": "hollow-exchange",
+    "persona": null
+  },
+  {
+    "kind": "offer",
+    "subject": "south-gate-freight-storehouse",
+    "summary": "Historical offer revised to 188 GP. No purchase.",
+    "owner": "south-gate-freight-storehouse",
+    "persona": null
+  },
+  {
+    "kind": "obligation",
+    "subject": "salvage-freight-wagon-i",
+    "summary": "Day 104 rental balance of 10 GP due Day 118.",
+    "owner": "salvage-freight-wagon-i",
+    "persona": null
+  },
+  {
+    "kind": "offer",
+    "subject": "old-lantern-artisan-workshop",
+    "summary": "Historical offer of 83 GP. No purchase.",
+    "owner": "old-lantern-artisan-workshop",
+    "persona": null
+  },
+  {
+    "kind": "offer",
+    "subject": "willow-lane-townhouse",
+    "summary": "Historical offer of 116 GP. No purchase.",
+    "owner": "willow-lane-townhouse",
+    "persona": null
+  },
+  {
+    "kind": "obligation",
+    "subject": "freight-wagon-ii-day117",
+    "summary": "Returned and balance paid Day 111.",
+    "owner": "freight-wagon-ii-day117",
+    "persona": null
+  },
+  {
+    "kind": "obligation",
+    "subject": "freight-cart-ii-day117",
+    "summary": "Returned undamaged and balance paid Day 117.",
+    "owner": "freight-cart-ii-day117",
+    "persona": null
+  },
+  {
+    "kind": "legal",
+    "subject": "seven-bells-investigation",
+    "summary": "Pending reviews do not establish guilt.",
+    "owner": "seven-bells-investigation",
+    "persona": null
+  },
+  {
+    "kind": "relationship",
+    "subject": "crescent-concord",
+    "summary": "Other faction connections remain unresolved.",
+    "owner": "crescent-concord",
+    "persona": null
+  },
+  {
+    "kind": "reliability",
+    "subject": "gilded-vault-trading-complex",
+    "summary": "Historical installation remains unverified.",
+    "owner": "gilded-vault-trading-complex",
+    "persona": null
+  }
+]

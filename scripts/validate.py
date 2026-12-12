@@ -898,6 +898,11 @@ def validate(root):
     else:
         from factions import validate_factions
     validate_factions(root)
+    if __package__:
+        from .underworld import validate_underworld
+    else:
+        from underworld import validate_underworld
+    validate_underworld(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note
