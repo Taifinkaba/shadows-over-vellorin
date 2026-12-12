@@ -121,3 +121,16 @@ decision authority, separate resources, political jurisdiction and consent.
 Resolve independent operations through VLAS with actual elapsed play time and
 available capacity. Keep intelligence and reputation scoped to the observer
 and persona. Reconcile significant events once with their original owners.
+
+### Living underworld
+
+Use the [Living Underworld System](docs/underworld-system.md) for abstract
+fictional adjudication. Retrieve the current persona, observer knowledge and
+actual commitments. Separate affiliation, conduct, recognition, legal status
+and reputation. Suspicion establishes neither identity nor guilt. Require
+evidence, jurisdiction and a competent decision for legal consequences.
+Respect Day 61 salvage rights and restrictions, VLILS provenance, title and
+custody, and VLEcS actual transactions. Preserve independent motives,
+resources and relationships, including peaceful responses. Never auto-start
+operations or advance clocks. Keep GM information private. Reconcile each
+significant change once at END SESSION. Maintenance advances no time.
