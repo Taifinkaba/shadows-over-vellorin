@@ -193,9 +193,45 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
 
 
 
+def unified(root, level, *, gm=False, subject="", section="", filters=None, offset=0,
+            participants=(), library=None, exact=False):
+    """The trusted caller selects scope. Public requests never use owner indexes."""
+    if __package__:
+        from .campaign_library import Library
+        from .session_bridge import startup
+    else:
+        from campaign_library import Library
+        from session_bridge import startup
+    require(level in range(1, 6), "invalid detail level")
+    if level <= 2:
+        return startup(root, scene=level == 2, participants=participants) if gm is True else {"scope": "player-reviewed"}
+    lib = library or Library(root, gm=gm)
+    require(lib.gm == (gm is True), "wrong disclosure scope")
+    if level == 3:
+        require(section and section in lib.sections, "unknown system")
+        guide = "guide:" + section
+        return {"guidance": lib.dossier(guide) if guide in lib.rows else None,
+                "references": lib.search(section, subject, filters=filters, offset=offset)}
+    if level == 4:
+        require(subject, "supply an exact name or ID")
+        matches = lib.search(section, subject, exact=True, filters=filters, limit=100)
+        if matches["total"] == 1:
+            return lib.dossier(matches["results"][0]["id"])
+        return matches
+    return dict(sections=lib.sections, **lib.search(section, subject, filters=filters, offset=offset, exact=exact))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("actor", choices=["duskiel", "venom", "theron-ashvale"])
+    parser.add_argument("--level", type=int, choices=range(1, 6))
+    parser.add_argument("--gm", action="store_true", help="Local trusted GM view only")
+    parser.add_argument("--handoff", action="store_true")
+    parser.add_argument("--section", default="")
+    parser.add_argument("--find", default="")
+    parser.add_argument("--exact", action="store_true")
+    parser.add_argument("--filter", action="append", default=[], metavar="FIELD=VALUE")
+    parser.add_argument("--offset", type=int, default=0)
+    parser.add_argument("actor", nargs="?", choices=["duskiel", "venom", "theron-ashvale"])
     parser.add_argument("--topic", action="append", default=[])
     parser.add_argument("--entity", action="append", default=[])
     parser.add_argument("--participant", action="append", default=[])
@@ -216,6 +252,24 @@ def main():
     parser.add_argument("--underworld-subject")
     parser.add_argument("--underworld-kind")
     args = parser.parse_args()
+    if args.handoff:
+        if not args.gm:
+            parser.error("handoff requires explicit local --gm")
+        if __package__:
+            from .session_bridge import handoff
+        else:
+            from session_bridge import handoff
+        print(handoff(ROOT))
+        return
+    if args.level:
+        if args.actor:
+            parser.error("use --filter persona=ID for reference search or actor --topic for scoped gameplay")
+        print(json.dumps(unified(ROOT, args.level, gm=args.gm, section=args.section, subject=args.find,
+                                 participants=args.participant, offset=args.offset, exact=args.exact,
+                                 filters=dict(pair.split("=", 1) for pair in args.filter)), indent=2, ensure_ascii=False))
+        return
+    if not args.actor:
+        parser.error("supply an actor or --level")
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
                                    magic_query={"discipline": args.discipline},
                                    ecology_query={"subject": args.ecology_subject, "location": args.ecology_location,

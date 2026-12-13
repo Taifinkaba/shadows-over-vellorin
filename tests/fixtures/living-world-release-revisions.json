@@ -1,0 +1,49 @@
+{
+  "source_ref": "docs/living-world-release.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "b35b1feb176e1ac384a67d79d518c62035acf25f93c16039fb404e534642ab81",
+      "after_sha256": "d515c7f2ad9861fb36f2e1d05da93411d44b2b9d08eac6b5b8d742cc5b78152b"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "988081265160e8c9298cbe8ecdd8498b9f5be9394330a4f7065360f03eaaede3",
+      "after_sha256": "a320a42eda645480ac6fed299afe2bad57e264beb222e454b025f1ca6e270c01"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "dde6da7cf91af8130b63921cef251b7cbb2c3910e0f12937fab462118885b827",
+      "after_sha256": "39af947b5cd45eb24326d68ca447015cc5a4411eaa8e292434c98330f07b3d45"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "7f98b26592e6da59741edd42799afd1a5ddd1f51bf911fe348b1b6a35187892b",
+      "after_sha256": "32cae7a00888f9a8c2b103215f72f182a59990d916f5ec57329231e8445e721c"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "f05635267075b240c4be502123f0c635dec8dd1190ea23d727d077964c7eeec2",
+      "after_sha256": "493f25379983111355b299f5544ba741794bed8113a7b0f395abc61204996637"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "341b63220b33b6ccbc7762baf328b4da522a78aaa62cc853dd276c0ee863cb13",
+      "after_sha256": "849c1f7e046b91d3c188b01f22cf769cd10d16802a923089844f4663faa972b8"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "87d0927931ee30ef02b3d3ba9c052d408f8969545854a1313a50bce7c5788d42",
+      "after_sha256": "2303d85fbfc590f80fdee8222d6376ecab65b081e9f966a9e995dbfd8ce5e0e2"
+    },
+    "tools/atlas-viewer/index.html": {
+      "before_sha256": "45f893c87aefbdefcfbbd8e81fc8b3e73be501ae17ee40398f8d2e0b64a8df27",
+      "after_sha256": "f54bb38a2f1b2bd2e0b06b6ea492578913da7e74b96d53bc16b3b5c7983b0907"
+    },
+    "tools/atlas-viewer/package.json": {
+      "before_sha256": "f33ea5c5b01e81c94f4aca28e9ad32bc3058d966b4ea844c1f8e3659ccc267c4",
+      "after_sha256": "34cf8d9320b2398ed2bcec667ce6248b44f0876b20fb6ef1a98740df60171482"
+    },
+    "tools/atlas-viewer/people.html": {
+      "before_sha256": "780c1987fd1e670d6b970eaa4d268811f12cac9f98af66c9550b5d1938d55e02",
+      "after_sha256": "f0f46b5bcdebd8acd1a5dce2b0da0053e9d484f01282bf3ced893200f4a63ce3"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "b8a06ac96f6edcc4f7091e47b23d2d093d9201b7c3344bce2db67cd96d063d3a",
+      "after_sha256": "554097384f6ec6858aff879b53ff9583769c1c1323767819bcde28441c26b301"
+    }
+  }
+}
