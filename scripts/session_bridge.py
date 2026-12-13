@@ -121,6 +121,10 @@ def personas(root):
 def release_check(root):
     """Cheap joins for every full validation. Deep catalog checks run in release tests."""
     cp = read_json(root/START[2])
+    # Historical checkpoints can share a checkout with a newer ledger.
+    # Only schema 6 onward carries the persona provenance used here.
+    if cp["schema_version"] < 6:
+        return
     ledger = read_json(root/"state/finance-ledger.json")
     # The combined Day 117 persona and account projection starts at ledger v17.
     if ledger["schema_version"] < 17:
