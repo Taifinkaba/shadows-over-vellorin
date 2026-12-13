@@ -1,6 +1,6 @@
 # Living World Expansion roadmap
 
-Phase II and the Living Magic System infrastructure are complete through PR #87. Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
+Phase III is complete through PR #92. Phase IV begins with the Living Guild System. Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
 
 | PR | Phase and system | Status | Depends on | Validation | Design decision to resolve |
 | --- | --- | --- | --- | --- | --- |
@@ -21,8 +21,8 @@ Phase II and the Living Magic System infrastructure are complete through PR #87.
 | 10 | III · VLMyS, [Living Mythology System](mythology-system.md) | Merged in #89 | 02–03, 08F, 09 | Provenance and myth versus confirmed event | Competing traditions and uncertainty |
 | 11 | III · VLReS, [Living Religion System](religion-system.md) | Merged in #90 | 03–04, 10 | Provenance, discovery and agency | Worship and relationship boundaries |
 | 12 | III · VLFS, [Living Faction System](faction-system.md) | Merged in #91 | 04, 06–07, 11 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
-| 13 | III · VLUS, [Living Underworld System](underworld-system.md) | Implemented on review branch | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
-| 14 | IV · VLGS, Living Guild System | Planned | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
+| 13 | III · VLUS, [Living Underworld System](underworld-system.md) | Merged in #92 | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
+| 14 | IV · VLGS, [Living Guild System](guild-system.md) | Implemented on review branch | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
 | 15 | IV · VLQS, Living Quest System | Planned | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
 | 16 | IV · VLTS, Living Travel System | Planned | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
 | 17 | V · Integration, campaign UI and GPT context | Planned | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |

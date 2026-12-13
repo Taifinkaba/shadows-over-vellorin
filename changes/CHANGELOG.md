@@ -443,3 +443,10 @@ reconciliation. Campaign time and historical outcomes remain unchanged.
 Added [VLUS](../docs/underworld-system.md) scoped retrieval, evidence checks,
 historical crosswalk and synthetic tests. Recorded VLFS merge in #91.
 Maintenance only at Year 862 Day 117, 21:00. No gameplay or ledger changes.
+
+## Living World Expansion 14 — Living Guild System
+
+Phase III closed with #92. Added [Guild reference and decision support](../docs/guild-system.md)
+for credentials, services, companies, recognition, terms and settlement,
+including source-routed history and scoped context. Maintenance preserved
+Year 862 Day 117 at 21:00 and all existing owners.
