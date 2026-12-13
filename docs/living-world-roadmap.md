@@ -23,6 +23,6 @@ Phase III is complete through PR #92. Phase IV begins with the Living Guild Syst
 | 12 | III · VLFS, [Living Faction System](faction-system.md) | Merged in #91 | 04, 06–07, 11 | Clock evidence, resource ownership and concurrent operations | Cross-faction conflict adjudication |
 | 13 | III · VLUS, [Living Underworld System](underworld-system.md) | Merged in #92 | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
 | 14 | IV · VLGS, [Living Guild System](guild-system.md) | Merged in #93 | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
-| 15 | IV · VLQS, [Living Quest System](quest-system.md) | Implemented on review branch | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
-| 16 | IV · VLTS, Living Travel System | Planned | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
+| 15 | IV · VLQS, [Living Quest System](quest-system.md) | Merged in #94 | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
+| 16 | IV · VLTS, [Living Travel System](travel-system.md) | Implemented on review branch | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
 | 17 | V · Integration, campaign UI and GPT context | Planned | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |

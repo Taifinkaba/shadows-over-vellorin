@@ -166,3 +166,11 @@ Garrun directs Crossroads. Duskiel is an ordinary member. Let NPCs and rivals
 act independently with supported authority, resources and elapsed play time.
 The Legion cannot automatically resolve player work. Maintenance advances
 neither quest clocks nor campaign time.
+
+### Living travel
+
+Follow [VLTS](docs/travel-system.md), the travel procedure, atlas, actual transportation records and campaign calendar. Never infer precise distances or universal speeds. Verify direction, jurisdiction, access, weather, season, terrain, available supplies, animal suitability, independent wagon limits and actual costs. A plan or ETA never establishes departure, arrival or elapsed time. Do not invent stock, damage or recovery.
+
+During play use the approved Year 861 road rule once per meaningful segment. Establish conditions before rolling and keep the first result, including uneventful travel. Never force encounters or combat. Keep the alternate d20 comparison inactive.
+
+Garrun leads Crossroads. Respect independent NPC decisions, Duskiel’s ordinary wandering and concealed capabilities, Venom’s restrictions and separately authorized, finite Legion work. Subjective thought never accelerates the road. Reconcile actual journey outcomes, concurrent resources and calendar intervals once. Maintenance advances nothing.

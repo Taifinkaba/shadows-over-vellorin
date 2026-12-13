@@ -1,0 +1,212 @@
+[
+  {
+    "historical_journey_id": "flight-859",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": null,
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": [
+      "independent flight"
+    ],
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Days 69–73 expedition window. Theron flew beside dragons independently.",
+    "source_refs": [
+      "changes/chronicles/year859-day74-beyond-the-veil.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "worldroot-860",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": "worldroot",
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Entered Day 47. Equilibrium Sanctuary by Day 60. Tested transit only.",
+    "source_refs": [
+      "changes/chronicles/year860-day60-worldroot-equilibrium.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "celestial-860",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": null,
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Exploration register. No general route or inference of Ark use.",
+    "source_refs": [
+      "entities/mechanics/worldroot-celestial-exploration.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "wandering-861",
+    "participant_refs": null,
+    "origin_ref": "Ashvale",
+    "destination_ref": "Silverbrook",
+    "intermediate_refs": [
+      "Willowbrook",
+      "Briarford",
+      "Alderwick",
+      "Reedmere",
+      "Hawthorn",
+      "Bramblehaven",
+      "Hollowfang",
+      "Bramblehaven",
+      "Rivergate",
+      "Sunken-Bell-Tower",
+      "Rivergate",
+      "Forgotten-Tollhouse",
+      "Lockhaven"
+    ],
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Observed sequence with repeated stops, not a road survey.",
+    "source_refs": [
+      "entities/mechanics/year-861-travel-observations.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "lake-861",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": null,
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Days 16–24 Reedmere, Watcher's Isle and Lantern’s Refuge on Lake Aldermere. Days 36–47 Bramblehaven and Whispering Woods.",
+    "source_refs": [
+      "changes/chronicles/year861-days001-078-wandering-bard.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "escort-861",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": "Silverbrook",
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": "Year 861 Day 95 15:30",
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Merchant escort. Day 94 Lavenderbell discovery.",
+    "source_refs": [
+      "changes/chronicles/year861-days079-102-wandering-bard.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "woodland-861",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": null,
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": [
+      "6 minus 2 gives 4, criminal activity"
+    ],
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Day 102 Silverbrook eastern woodland track.",
+    "source_refs": [
+      "entities/rules/road-encounter-system.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "company-862",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": "Caelthorne",
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": "Year 862 Day 19 11:20",
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Day 12 decision, seven days played. No universal rate.",
+    "source_refs": [
+      "changes/chronicles/year862-day61-hidden-treasures.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "greenhollow-862",
+    "participant_refs": null,
+    "origin_ref": "Greenhollow",
+    "destination_ref": "Caelthorne",
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": null,
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Return with Veyla. Preserve separate company return evidence.",
+    "source_refs": [
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "historical_journey_id": "greyhaven-848",
+    "participant_refs": null,
+    "origin_ref": null,
+    "destination_ref": null,
+    "intermediate_refs": null,
+    "departure_time": null,
+    "arrival_time": null,
+    "transportation_refs": [
+      "vanguard-wagon"
+    ],
+    "supported_distance": null,
+    "documented_encounters": null,
+    "documented_expenses": null,
+    "documented_discoveries": null,
+    "historical_outcomes": "Year 848 Suncrest 262 update records the horse market trip. The update date alone cannot date departure.",
+    "source_refs": [
+      "entities/items/vanguard-wagon.md"
+    ],
+    "verification_status": "partial"
+  }
+]

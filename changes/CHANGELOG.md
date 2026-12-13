@@ -457,3 +457,7 @@ Recorded the Guild merge in #93. Added [quest adjudication](../docs/quest-system
 private journal and regional board projections, outcome and settlement
 checks, historical owner routing and 28 inactive design reviews.
 Maintenance preserves the existing checkpoint and all campaign outcomes.
+
+## Living World IV · PR 16
+
+Added [Living Travel](../docs/travel-system.md) with read-only route comparison, journey and manifest checks, private encounter receipts, scoped travel context, historical review and synthetic tests. The Year 861 road table remains active. The alternate table is comparison-only. Recorded #94 as merged. No journey, roll, resource, map or clock change.
