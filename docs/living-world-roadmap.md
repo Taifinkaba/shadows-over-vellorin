@@ -1,6 +1,6 @@
 # Living World Expansion roadmap
 
-Phase III is complete through PR #92. Phase IV begins with the Living Guild System. Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). Later rows are planned scope and questions for review.
+Phase IV is complete through PR #95. Phase V is awaiting player review and independent post-merge verification. Each entry is a separately reviewed PR. Preserve VLCS, VLRS, and the authoritative owners listed in the [event foundation](shared-event-ledger.md). See the [release and ownership map](living-world-release.md) for the integration audit.
 
 | PR | Phase and system | Status | Depends on | Validation | Design decision to resolve |
 | --- | --- | --- | --- | --- | --- |
@@ -24,5 +24,5 @@ Phase III is complete through PR #92. Phase IV begins with the Living Guild Syst
 | 13 | III · VLUS, [Living Underworld System](underworld-system.md) | Merged in #92 | 12 | Private operations, discovery and custody | Publication-safe intelligence levels |
 | 14 | IV · VLGS, [Living Guild System](guild-system.md) | Merged in #93 | 05–07, 12 | Contracts, ranks, fees and reward uniqueness | Promotion and authority boundaries |
 | 15 | IV · VLQS, [Living Quest System](quest-system.md) | Merged in #94 | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
-| 16 | IV · VLTS, [Living Travel System](travel-system.md) | Implemented on review branch | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
-| 17 | V · Integration, campaign UI and GPT context | Planned | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |
+| 16 | IV · VLTS, [Living Travel System](travel-system.md) | Merged in #95 | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
+| 17 | V · [Integration, campaign UI and GPT context](living-world-release.md) | Implemented on review branch | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |

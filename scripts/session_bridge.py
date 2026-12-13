@@ -1,0 +1,142 @@
+"""Read-only session boundaries and all-or-nothing verification of a candidate checkout."""
+from types import MappingProxyType
+import re
+
+if __package__:
+    from .agency import INTENSITY
+    from .inventory_context import build_inventory_context
+    from .relationship_context import build_relationship_context
+    from .shared_events import CHANGE_FIELDS, LIVE, validate_ledger
+    from .reconcile_events import verify_batch
+    from .validate import read_json, require
+else:
+    from agency import INTENSITY
+    from inventory_context import build_inventory_context
+    from relationship_context import build_relationship_context
+    from shared_events import CHANGE_FIELDS, LIVE, validate_ledger
+    from reconcile_events import verify_batch
+    from validate import read_json, require
+
+URL = "https://github.com/Taifinkaba/shadows-over-vellorin"
+START = ["AGENTS.md", "governance/precedence.md", "state/checkpoint.json", "state/next-chat-handoff.md",
+         "docs/living-world-sessions.md", "state/open-verifications.md"]
+END = ["chronology", "checkpoint", "events", "resources", "progression", "inventory", "finances",
+       "relationships", "creatures", "quests", "operations", "research", "travel", "new_entities",
+       "indexes", "private_review", "uncertainties", "implementation_handoff", "next_session_handoff"]
+
+
+def startup(root, *, scene=False, participants=()):
+    cp = read_json(root/START[2])
+    bard, ctx = cp["provenance"]["wandering_bard"], cp["context"]
+    actor = bard["active_persona"].casefold()
+    require(cp["status"] == "ENDED" and all((root/path).is_file() for path in START), "review startup state")
+    policy = read_json(root/"state/theron-capabilities.json")
+    info = dict(scope="GM only", branch="main", repository=URL,
+                checkpoint={k: cp[k] for k in ("date", "time", "location", "status")},
+                persona=bard["active_persona"], next_scene=ctx["projects"]["next_playable"],
+                situation=ctx["safety"], companions=ctx["companions_present"], stats=cp["theron"],
+                equipped_defense=cp["resources"]["equipped_defense"], objectives=ctx["outstanding_clues"],
+                verification=ctx["projects"]["advancement"], sources=START + [cp["source"], "state/theron-capabilities.json",
+                "entities/mechanics/shadow-legion.md", "state/finance-ledger.json", "state/inventory/references.json"],
+                settings=INTENSITY, party=ctx["party_roles"], wandering=bard,
+                permissions=policy.get(actor+"_policy"), equipment=build_inventory_context(
+                    root, actor, observer="player", panels=["equipped-gear"])["inventory"])
+    if scene:
+        date = re.fullmatch(r"Year (\d+) Day (\d+)", cp["date"])
+        stamp = dict(year=int(date[1]), day=int(date[2]), time=cp["time"])
+        info.update(resources=cp["resources"], capability_routes=policy["entries"],
+                    relationships=build_relationship_context(root, actor, participants, "player", stamp)
+                    if participants else None, local_conditions=None)
+    return info
+
+
+def handoff(root):
+    s = startup(root)
+    b, p, c = s["wandering"], s["stats"], s["checkpoint"]
+    policy = s["permissions"] or {}
+    return "\n".join([
+        f'GM only · {s["repository"]} · {s["branch"]}',
+        f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
+        s["situation"], s["next_scene"],
+        f'Level {p["level"]} · HP {p["hp"]}/{p["hp_max"]} · personal MP {p["mp"]}/{p["mp_max"]} · '
+        f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b.get("venom_public_rank") or "unverified"}',
+        "Companions recorded here — " + (", ".join(s["companions"]) or "none listed"),
+        f'Company {b["party_id"]} · captain {b["captain_id"]} · contract {b["active_contract"] or "none recorded"}',
+        f'Earned {b["earned_purse_cp"]:,} CP · reserve {b["emergency_reserve_cp"]:,} CP · keep estate funds separate.',
+        "Equipment and permitted effects — " + ", ".join(policy.get("approved", [])),
+        "Restricted — " + ", ".join(policy.get("restricted", [])),
+        "Objectives — " + " / ".join(s["objectives"]), s["verification"],
+        f'Legion {b["legion_total"]} · verify individual orders and resources. No automatic progress.',
+        "Settings out of five — " + ", ".join(f"{k} {v}" for k, v in s["settings"].items()),
+        "START SESSION — verify main and these owners, then resume here on player instruction. No replay or time skip.",
+        "END SESSION — stop at the last played instant. Reconcile evidence once and produce both handoffs.",
+        "Read — " + ", ".join(s["sources"])])
+
+
+def close_review(report, last_played, *, stopped=False):
+    """Check completeness of a private close packet. Explicit unchanged findings are valid."""
+    require(stopped is True and report.get("checkpoint") == last_played and last_played
+            and all(report.get(key) for key in END), "incomplete or advanced session close")
+    return tuple(report[key] for key in ("implementation_handoff", "next_session_handoff"))
+
+
+def reviewed_batch(root, previous, current, original, expected, *, allow_calendar=False):
+    """Verify an isolated candidate checkout before publication. Never write into the source checkout."""
+    validate_ledger(root, current, private=True, committed=True)
+    fresh = current["events"][len(previous["events"]):]
+    effects = {(e["event_id"], c["domain"], c["claim_id"], c["owner_path"])
+               for e in fresh if e["reconciliation_status"] in LIVE for field in CHANGE_FIELDS for c in e[field]}
+    require(effects and effects == set(expected) and len(expected) == len(effects), "incomplete effect set")
+    paths = {key[-1] for key in effects}
+    require(set(original) == paths | {"state/checkpoint.json"}, "missing or unrelated snapshot")
+    proposed = {path: (root/path).read_bytes() for path in original}
+    verify_batch(previous, current, original.__getitem__, proposed.__getitem__, allow_calendar=allow_calendar)
+    return MappingProxyType({path: proposed[path] for path in paths})
+
+
+def personas(root):
+    """Private crosswalk. A capability reference is neither a grant nor a casting."""
+    cp = read_json(root/START[2])
+    bard = cp["provenance"]["wandering_bard"]
+    registry = read_json(root/"state/theron-capabilities.json")
+    current = bard["active_persona"].casefold()
+    views = {
+        "theron": dict(rank=cp["theron"]["rank"], learned_routes=registry["entries"],
+                       owner="entities/characters/theron-ashvale.md", pools=cp["resources"]),
+        "blackscale": dict(rank=cp["theron"]["rank"], owner="entities/characters/theron-ashvale.md",
+                           recognition="Historical recognition only where witnessed"),
+        "duskiel": dict(rank=bard["public_rank"], owner="entities/factions/crossroads-company.md",
+                        travel="entities/rules/travel-procedure.md", captain=bard["captain_id"]),
+        "venom": dict(rank=bard["venom_public_rank"], owner="entities/mechanics/venom-persona.md",
+                      **registry["venom_policy"]),
+    }
+    for persona, row in views.items():
+        row.update(active=persona == current, demonstrated_to_observer=None, verified_exceptions=None,
+                   scene_access=None, conditions="Check actual equipment, resource pool, permission and observer evidence",
+                   inventory=build_inventory_context(root, persona, observer="player", panels=["equipped-gear"]),
+                   equipment_source="state/inventory/references.json", credential_source="entities/factions/wayfarers-guild.md")
+    return views
+
+
+def release_check(root):
+    """Cheap joins for every full validation. Deep catalog checks run in release tests."""
+    cp = read_json(root/START[2])
+    # Historical checkpoints can share a checkout with a newer ledger.
+    # Only schema 6 onward carries the persona provenance used here.
+    if cp["schema_version"] < 6:
+        return
+    ledger = read_json(root/"state/finance-ledger.json")
+    # The combined Day 117 persona and account projection starts at ledger v17.
+    if ledger["schema_version"] < 17:
+        return
+    finance = ledger["as_of"]
+    require(all(finance[k] == cp[k] for k in ("date", "time", "location"))
+            and finance["session_status"] == cp["status"], "checkpoint and ledger need reconciliation")
+    bard = cp["provenance"]["wandering_bard"]
+    accounts = ledger["wandering_accounts"]
+    require(accounts["earned-personal-purse"]["balance_cp"] == bard["earned_purse_cp"]
+            and accounts["original-emergency-reserve"]["balance_cp"] == bard["emergency_reserve_cp"],
+            "review wandering balances against their ledger")
+    refs = read_json(root/"state/relationships/registry.json")["public_identity_refs"]
+    require(refs.get(bard["active_persona"].casefold()) == bard["active_persona"]
+            and bard["captain_id"] in cp["context"]["party_roles"], "review active persona and captain")

@@ -174,3 +174,9 @@ Follow [VLTS](docs/travel-system.md), the travel procedure, atlas, actual transp
 During play use the approved Year 861 road rule once per meaningful segment. Establish conditions before rolling and keep the first result, including uneventful travel. Never force encounters or combat. Keep the alternate d20 comparison inactive.
 
 Garrun leads Crossroads. Respect independent NPC decisions, Duskiel’s ordinary wandering and concealed capabilities, Venom’s restrictions and separately authorized, finite Legion work. Subjective thought never accelerates the road. Reconcile actual journey outcomes, concurrent resources and calendar intervals once. Maintenance advances nothing.
+
+### Unified session workflow
+
+Use [Living World sessions](docs/living-world-sessions.md) and the [release authority map](docs/living-world-release.md). START SESSION verifies current main, precedence, checkpoint, handoff, active persona, actual resources, party, relationships, appointments, rules and unresolved evidence. Resume exactly where play stopped. Use the compact local GM handoff and current scene, then retrieve only needed mechanics and owners. GM access never establishes character knowledge. Do not publish private links, receipts, secrets or unrestricted generated context.
+
+Resolve each meaningful action against available resources, consent, identity, rules and one physical clock. Preserve dice, independent activity and explicit player choice. END SESSION stops play immediately. Capture the final instant, chronology, all owner changes, uncertainties, private review and both handoffs before implementation. Verify complete shared-event batches in isolation. Use a dedicated session branch, run validation and open a PR for player review. Never merge or resume play automatically.

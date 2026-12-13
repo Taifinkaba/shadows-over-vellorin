@@ -461,3 +461,7 @@ Maintenance preserves the existing checkpoint and all campaign outcomes.
 ## Living World IV · PR 16
 
 Added [Living Travel](../docs/travel-system.md) with read-only route comparison, journey and manifest checks, private encounter receipts, scoped travel context, historical review and synthetic tests. The Year 861 road table remains active. The alternate table is comparison-only. Recorded #94 as merged. No journey, roll, resource, map or clock change.
+
+## Living World V · PR 17
+
+Recorded the Phase IV merge in #95. Added the [unified campaign journal, reference search and release audit](../docs/living-world-release.md), scoped GM startup and handoff, session boundary checks, cross-system integration fixtures and Chromium coverage. Existing campaign owners and played chronology remain unchanged. Pending review and post-merge verification.

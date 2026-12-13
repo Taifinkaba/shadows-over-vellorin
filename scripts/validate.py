@@ -918,6 +918,11 @@ def validate(root):
     else:
         from travel_context import validate_travel
     validate_travel(root)
+    if __package__:
+        from .session_bridge import release_check
+    else:
+        from session_bridge import release_check
+    release_check(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

@@ -1,5 +1,7 @@
 """Serve the player-filtered atlas on loopback only."""
 import argparse
+from functools import lru_cache
+import secrets
 import json
 import math
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -10,12 +12,18 @@ from urllib.parse import parse_qs, urlsplit
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
+from campaign_library import Library, FACETS
+from campaign_context import unified
+from session_bridge import handoff
 from character_context import art_manifest, directory
 from character_artwork import ART_MIMES, CANDIDATE
 from cartography import default_theme, scene
 from worldforge import ACTIVE_EDITION, approved, edition_inputs, journey, load_atlas, player_export, straight_line
 
 STATIC={
+    "/campaign": (HERE/"campaign.html","text/html"),
+    "/campaign.css": (HERE/"campaign.css","text/css"),
+    "/campaign.js": (HERE/"campaign.js","text/javascript"),
     "/people": (HERE/"people.html","text/html"),
     "/artwork-review": (HERE/"artwork-review.html","text/html"),
     "/artwork-review.js": (HERE/"artwork-review.js","text/javascript"),
@@ -32,11 +40,49 @@ for roman in ("i","ii","iii","iv"):
     STATIC[f"/history/{roman}.png"]=(ROOT/f"artwork/maps/year860-expanded-atlas-sheet-{roman}.png","image/png")
 
 
+@lru_cache(maxsize=2)
+def library(gm):
+    return Library(ROOT, gm=gm)
+
+
 class Handler(BaseHTTPRequestHandler):
+    def log_request(self, code="-", size="-"):
+        if not self.path.startswith("/api/campaign"):
+            super().log_request(code, size)
+
+    def campaign(self, query):
+        auth = self.headers.get("Authorization", "")
+        secret = self.server.campaign_key
+        gm = bool(secret and secrets.compare_digest(auth.encode(), ("Bearer " + secret).encode()))
+        if auth and not gm:
+            return self.send(403, "application/json", b'{"error":"Access denied"}')
+        try:
+            action = query.get("action", "home")
+            lib = library(gm)
+            if action == "home":
+                featured = [r for r in lib.rows.values() if r.get("art") and "party" in r["sections"]]
+                result = dict(gm=gm, sections=lib.sections, facets=sorted(FACETS), featured=featured[:6],
+                              summary=unified(ROOT, 1, gm=gm))
+            elif action == "handoff" and gm:
+                result = {"text": handoff(ROOT)}
+            elif action == "record":
+                result = lib.dossier(query["id"])
+            elif action == "search":
+                filters = {k:v for k,v in query.items() if k in FACETS}
+                result = lib.search(query.get("section", ""), query.get("q", ""), filters=filters,
+                                    offset=int(query.get("offset","0")), limit=18)
+            else:
+                raise ValueError()
+            return self.send(200, "application/json", json.dumps(result, ensure_ascii=False).encode())
+        except (ValueError, KeyError, OSError):
+            return self.send(404, "application/json", b'{"error":"Unavailable"}')
+
     def send(self, status, mime, content):
         self.send_response(status)
         self.send_header("Content-Type",mime)
         self.send_header("Cache-Control","no-store")
+        self.send_header("Referrer-Policy","no-referrer")
+        self.send_header("X-Frame-Options","DENY")
         self.send_header("Content-Length",str(len(content)))
         self.send_header("X-Content-Type-Options","nosniff")
         self.end_headers()
@@ -48,6 +94,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         target=urlsplit(self.path)
         query={key:values[0] for key,values in parse_qs(target.query).items()}
+        if target.path == "/api/campaign":
+            return self.campaign(query)
         if target.path in STATIC:
             path,mime=STATIC[target.path]
             if path.is_file():
@@ -100,7 +148,11 @@ class Handler(BaseHTTPRequestHandler):
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port",type=int,default=4173)
+    parser.add_argument("--gm", action="store_true", help="Create a temporary local GM link. Keep it private.")
     opts=parser.parse_args()
     with ThreadingHTTPServer(("127.0.0.1",opts.port),Handler) as server:
+        server.campaign_key = secrets.token_urlsafe(32) if opts.gm else None
+        if opts.gm:
+            print(f"Private GM: http://127.0.0.1:{server.server_port}/campaign#{server.campaign_key}", file=sys.stderr, flush=True)
         print(f"Worldforge: http://127.0.0.1:{server.server_port}",flush=True)
         server.serve_forever()

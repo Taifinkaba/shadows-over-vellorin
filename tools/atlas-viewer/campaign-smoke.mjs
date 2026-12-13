@@ -1,0 +1,84 @@
+import assert from "node:assert/strict";
+import {spawn} from "node:child_process";
+import {once} from "node:events";
+import {chromium} from "playwright";
+
+const server=spawn("python",["server.py","--port","0","--gm"]);
+let browser;
+try {
+  const [[out],[privateLink]]=await Promise.all([once(server.stdout,"data"),once(server.stderr,"data")]);
+  const base=String(out).trim().split(" ")[1];
+  const token=String(privateLink).trim().split("#")[1];
+  assert.ok(token);
+  browser=await chromium.launch({args:["--no-sandbox"]});
+  const page=await browser.newPage();
+  const errors=[];
+  page.on("pageerror",e=>errors.push(e.message));
+  const get=path=>page.request.get(base+"/api/campaign?"+path);
+  const privateTerms=/theron-ashvale|165647|Vespara|emergency_reserve_cp|venom_policy/i;
+  for (const q of ["action=home","action=search&q=theron-ashvale","action=record&id=duskiel",
+                   "action=search&section=finances&gm=true","action=record&id=theron-ashvale","action=handoff"]) {
+    assert.doesNotMatch(await (await get(q)).text(),privateTerms);
+  }
+  await page.goto(base+"/campaign");
+  await page.locator(".portraits img").first().waitFor();
+  assert.doesNotMatch(await page.content(),privateTerms);
+  await page.locator(".portraits button").first().click();
+  await page.locator(".record").first().waitFor();
+  assert.equal(await page.locator("details[open]").count(),0);
+  await page.locator(".record summary").first().focus();
+  await page.keyboard.press("Enter");
+  assert.equal(await page.locator("details[open]").count(),1);
+  await page.goto("about:blank");
+  await page.goto(base+"/campaign#"+token);
+  await page.getByText("Open GPT handoff").waitFor();
+  assert.equal(new URL(page.url()).hash,"");
+  await page.waitForFunction(()=>document.querySelector(".portraits img")?.naturalWidth>0);
+  assert.ok(await page.locator(".portraits img").first().getAttribute("alt"));
+  await page.getByText("Open GPT handoff").click();
+  assert.match(await page.locator("textarea").inputValue(),/END SESSION/);
+  async function search(section,query) {
+    await page.locator("#query").fill(query);
+    await page.locator("#section").selectOption(section);
+    await page.locator(".result").first().waitFor();
+  }
+  for (const section of ["characters","creatures","relationships","inventory","finances","properties",
+      "businesses","magic","research","organizations","guilds","quests","travel","history","documentation"]) {
+    await search(section,"");
+    await page.locator(".result").first().click();
+    await page.locator(".record summary").first().waitFor();
+    await page.locator(".record summary").first().click();
+  }
+  await search("characters","veyla-thornroot");
+  await page.locator(".result").first().click();
+  await page.locator("h1").filter({hasText:"Veyla"}).waitFor();
+  await page.locator("#filters summary").click();
+  await page.locator("#field").selectOption("organization");
+  await page.locator("#value").fill("crossroads-company");
+  await page.locator("#query").fill("");
+  await page.getByRole("button",{name:"Search",exact:true}).click();
+  await page.locator(".result").first().waitFor();
+  assert.equal(await page.locator(".result").count(),9);
+  await page.locator("#query").fill("no-such-record-000");
+  await page.locator("#query").press("Enter");
+  await page.getByText(/No matching records/).waitFor();
+  for(const width of [1440,768,360]){
+    await page.setViewportSize({width,height:850});
+    await page.locator("#home").click();
+    await page.locator(".hero").waitFor();
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await search("properties","chandlers-house");
+    await page.locator(".result").first().click();
+    await page.locator(".record summary").first().click();
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  }
+  for(const link of ["/","/people"]) assert.equal((await page.request.get(base+link)).status(),200);
+  await page.goto(base+"/campaign#invalid");
+  await page.reload();
+  await page.getByText(/Unable to open/).waitFor();
+  assert.deepEqual(errors,[]);
+  console.log("Campaign Chromium checks passed");
+} finally {
+  await browser?.close();
+  server.kill();
+}
