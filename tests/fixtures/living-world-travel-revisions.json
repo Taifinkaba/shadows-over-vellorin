@@ -1,0 +1,33 @@
+{
+  "source_ref": "docs/travel-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "b573e2353c4d74bd06cac1fca8ce8fe5004247496666ee1f0679ddeb1913df44",
+      "after_sha256": "b35b1feb176e1ac384a67d79d518c62035acf25f93c16039fb404e534642ab81"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "14da45418546d79836ccadfb15640a311b64605c00ec7945b8c02b6080d969a8",
+      "after_sha256": "988081265160e8c9298cbe8ecdd8498b9f5be9394330a4f7065360f03eaaede3"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "69778e8974147a1ad938168e3b2835a4986c40e0931f955c6bece18514c7bf7c",
+      "after_sha256": "dde6da7cf91af8130b63921cef251b7cbb2c3910e0f12937fab462118885b827"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "02e8f7125a98bb1098fff3e390a22729a8dee45c204a975e36f9e71d71d85028",
+      "after_sha256": "7f98b26592e6da59741edd42799afd1a5ddd1f51bf911fe348b1b6a35187892b"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "ebdb3d4e825a34338939c6c33de0040af275d3a8a735d010d594d1fe050884e8",
+      "after_sha256": "f05635267075b240c4be502123f0c635dec8dd1190ea23d727d077964c7eeec2"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "3fa7f9758d8d2b572ae8adc4700e828e37be57772ae78e455b6e2720c6227be7",
+      "after_sha256": "341b63220b33b6ccbc7762baf328b4da522a78aaa62cc853dd276c0ee863cb13"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "79f1714d0431712f760314d304c3ba568e06a4067d42d66d5a3eeef69729d28b",
+      "after_sha256": "87d0927931ee30ef02b3d3ba9c052d408f8969545854a1313a50bce7c5788d42"
+    }
+  }
+}

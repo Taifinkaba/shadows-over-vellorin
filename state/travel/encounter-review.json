@@ -1,0 +1,43 @@
+{
+  "authority": "entities/rules/road-encounter-system.md",
+  "comparison_only": true,
+  "source": "Player PR 16 section 47",
+  "upper_bounds": [
+    [
+      5,
+      "uneventful"
+    ],
+    [
+      8,
+      "social"
+    ],
+    [
+      10,
+      "commercial"
+    ],
+    [
+      12,
+      "wildlife-or-discovery"
+    ],
+    [
+      14,
+      "environment"
+    ],
+    [
+      16,
+      "assistance"
+    ],
+    [
+      17,
+      "suspicious"
+    ],
+    [
+      19,
+      "hostile"
+    ],
+    [
+      20,
+      "exceptional"
+    ]
+  ]
+}

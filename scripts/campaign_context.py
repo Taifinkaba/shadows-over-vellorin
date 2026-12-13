@@ -45,9 +45,15 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "travel" in topics:
+        if __package__:
+            from .travel_context import context
+        else:
+            from travel_context import context
+        return {"travel": context(root, actor, **(travel_query or {}))}
     if "quests" in topics:
         if __package__:
             from .quest_context import context
@@ -200,6 +206,8 @@ def main():
     parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     parser.add_argument("--religion", help="Filter religion context by exact reference or owner ID")
     parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
+    parser.add_argument("--travel-section")
+    parser.add_argument("--travel-subject")
     parser.add_argument("--quest-section")
     parser.add_argument("--quest-subject")
     parser.add_argument("--quest-region")
@@ -214,6 +222,7 @@ def main():
                                                   "category": args.ecology_category},
                                    mythology_query={"subject": args.myth},
                                    religion_query={"subject": args.religion},
+                                   travel_query={"section": args.travel_section, "subject": args.travel_subject},
                                    quest_query={"section": args.quest_section, "subject": args.quest_subject,
                                                 "region": args.quest_region},
                                    guild_query={"subject": args.guild_subject, "kind": args.guild_kind},
