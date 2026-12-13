@@ -1,0 +1,54 @@
+[
+  {
+    "key": "forgotten-custodian",
+    "section": "investigation",
+    "persona": "theron-ashvale",
+    "status": "Active",
+    "fields": {
+      "title": "The Forgotten Custodian",
+      "progress": "The archive comparison remains open."
+    },
+    "region": null,
+    "owner": "entities/quests/forgotten-custodian.md",
+    "sha256": "8aa72fb153a8791963ba45bfb0586e9e1e566bda0371c61e09e67516860c55f5"
+  },
+  {
+    "key": "wg-ct-862-110-001",
+    "section": "company",
+    "persona": "duskiel",
+    "status": "Paid",
+    "fields": {
+      "title": "Broken Spire",
+      "history": "Completed and paid. Nine participants received 43 GP each."
+    },
+    "region": "caelthorne",
+    "owner": "entities/quests/wg-ct-862-110-001.md",
+    "sha256": "57573d9bd515d0a427ddeb9d7dd7b6c16de5d1bb46a5be7938b382afee2eb7e5"
+  },
+  {
+    "key": "bg-ct-862-105-001",
+    "section": "independent",
+    "persona": "venom",
+    "status": "Paid",
+    "fields": {
+      "title": "The Gilded Shipment",
+      "history": "Commission completed and 150 GP paid."
+    },
+    "region": null,
+    "owner": "entities/quests/bg-ct-862-105-001.md",
+    "sha256": "e2fb47017f694aa11746468d3a82e43a66e78c107ee9a21c5c5397c4641a5234"
+  },
+  {
+    "key": "wg-sb-861-101-001",
+    "section": "guild",
+    "persona": "duskiel",
+    "status": "Historical",
+    "fields": {
+      "title": "Stolen Beekeeping Supplies",
+      "history": "Later disposition and settlement unverified."
+    },
+    "region": "silverbrook",
+    "owner": "entities/quests/wg-sb-861-101-001.md",
+    "sha256": "63af518e7f665aea1bac74093ed3df54c5c06c19c99b86a52726cc56041eff32"
+  }
+]

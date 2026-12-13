@@ -450,3 +450,10 @@ Phase III closed with #92. Added [Guild reference and decision support](../docs/
 for credentials, services, companies, recognition, terms and settlement,
 including source-routed history and scoped context. Maintenance preserved
 Year 862 Day 117 at 21:00 and all existing owners.
+
+## Living World Expansion 15 — Living Quest System
+
+Recorded the Guild merge in #93. Added [quest adjudication](../docs/quest-system.md),
+private journal and regional board projections, outcome and settlement
+checks, historical owner routing and 28 inactive design reviews.
+Maintenance preserves the existing checkpoint and all campaign outcomes.
