@@ -1,0 +1,33 @@
+{
+  "source_ref": "docs/quest-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "1b3b244d51256d75fc618f38211610392718be2fcd2910cd081a51552704723c",
+      "after_sha256": "b573e2353c4d74bd06cac1fca8ce8fe5004247496666ee1f0679ddeb1913df44"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "975254523ec92534f6701d38dd9eae14e1a8ec2aa9e54d9cbff714e451e8ce97",
+      "after_sha256": "14da45418546d79836ccadfb15640a311b64605c00ec7945b8c02b6080d969a8"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "0a535d20ab98a973cd5980a2e1c651a0cbb0a142fc6a25545dde4404af52a703",
+      "after_sha256": "69778e8974147a1ad938168e3b2835a4986c40e0931f955c6bece18514c7bf7c"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "357bd991dd6ba53d2211ab450c033e5e355993cc9e5220b5e690e338cff34913",
+      "after_sha256": "02e8f7125a98bb1098fff3e390a22729a8dee45c204a975e36f9e71d71d85028"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "dda0ae5cdaa4f4f1fdf6c685e341c3c42579c1669b36d10aba8726dc8ea29f7b",
+      "after_sha256": "ebdb3d4e825a34338939c6c33de0040af275d3a8a735d010d594d1fe050884e8"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "ffa617aec304ee67c5909a125523009d423ea2094ae48bc2f5857153a0ea86a5",
+      "after_sha256": "3fa7f9758d8d2b572ae8adc4700e828e37be57772ae78e455b6e2720c6227be7"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "5664737f2d5bce3146f117e2dbd291de4930e9a1643279951f896b1bcfd72546",
+      "after_sha256": "79f1714d0431712f760314d304c3ba568e06a4067d42d66d5a3eeef69729d28b"
+    }
+  }
+}

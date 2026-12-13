@@ -150,3 +150,19 @@ criminal powers. Apply fees and commissions only to their documented scope.
 Keep individual and company ownership separate. Reconcile each significant
 change, reward and deduction once. Guilds may act independently in authorized
 play. Maintenance advances no clock or campaign time.
+
+### Living quests
+
+Use [VLQS](docs/quest-system.md) to retrieve the relevant owner and the
+acting persona’s actual knowledge. Ground opportunities in real needs,
+relationships, locations and circumstances. Preserve ordinary work, favors,
+peaceful alternatives, partial outcomes and withdrawal. Keep proposals
+inactive and undiscovered facts private. Respect agreed obligations and
+salvage rights. Keep resolution, verification, payment and closure separate.
+Preserve individual accounts. Reconcile each significant outcome, award
+and deduction once through its original owner and the shared event ledger.
+
+Garrun directs Crossroads. Duskiel is an ordinary member. Let NPCs and rivals
+act independently with supported authority, resources and elapsed play time.
+The Legion cannot automatically resolve player work. Maintenance advances
+neither quest clocks nor campaign time.
