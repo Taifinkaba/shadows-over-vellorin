@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -63,3 +64,7 @@ Do not treat documented recent earnings as complete personal cash balances.
 Record equipment purchases in respective NPC accounts. Preserve previous gear and outstanding historical proceeds.
 
 Day 117: no active expedition. All nine permanent participants received 4,300 CP each for Broken Spire. See [current group cohesion](/state/relationships/groups/year862-day117-crossroads.json).
+
+## Year 862 Day 241
+
+Garrun retains command of nine. Rhovan is a ranger and archer. Sylvara has equipped DEF 15. Beneath Thornbridge remains open. Company receipts total 18,100 CP with personal settlement pending. No distribution formula inferred from the six-person record. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)

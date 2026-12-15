@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class MindBehindMaskTests(unittest.TestCase):
     def test_checkpoint_and_noninterference(self):
-        state = read_json(ROOT / "state/checkpoint.json")
+        state = read_json(ROOT / "archive/checkpoints/year862-day117.json")
         validate_checkpoint(ROOT, state)
         self.assertEqual((state["date"], state["time"], state["location"], state["status"]),
                          ("Year 862 Day 117", "21:00", "Hollow Exchange, Caelthorne", "ENDED"))
@@ -26,8 +26,8 @@ class MindBehindMaskTests(unittest.TestCase):
         self.assertIn("Garrun commands independently", company)
 
     def test_purse_boundaries_and_duplicate_royalty(self):
-        state = read_json(ROOT / "state/checkpoint.json")
-        ledger = read_json(ROOT / "state/finance-ledger.json")
+        state = read_json(ROOT / "archive/checkpoints/year862-day117.json")
+        ledger = read_json(ROOT / "archive/checkpoints/year862-day117-finance-ledger.json")
         validate_finances(ROOT, state, ledger)
         purse = ledger["wandering_accounts"]["earned-personal-purse"]
         self.assertEqual(purse["balance_cp"], 165647)
@@ -39,8 +39,8 @@ class MindBehindMaskTests(unittest.TestCase):
             validate_finances(ROOT, state, ledger)
 
     def test_non_cash_cannot_be_posted_to_the_purse(self):
-        state = read_json(ROOT / "state/checkpoint.json")
-        ledger = read_json(ROOT / "state/finance-ledger.json")
+        state = read_json(ROOT / "archive/checkpoints/year862-day117.json")
+        ledger = read_json(ROOT / "archive/checkpoints/year862-day117-finance-ledger.json")
         receipt = next(row for row in ledger["transactions"] if row["id"] == "y862-d117-gilded-vault-currency")
         receipt["account_id"] = "appraised-noncash"
         with self.assertRaisesRegex(ValidationError, "improperly scoped"):

@@ -98,7 +98,7 @@ class EcologyTests(unittest.TestCase):
             for path in ("index.json", "state/checkpoint.json", "state/events/schema.json",
                          "state/relationships/registry.json", "state/characters/access.json", BRUNO):
                 (root / path).parent.mkdir(parents=True, exist_ok=True)
-                copyfile(ROOT / path, root / path)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if path == "state/checkpoint.json" else path), root / path)
             after = (root / BRUNO).read_bytes()
             event = base | dict(event_id=receipt.event_id, event_type="ecological-development",
                                 originating_system="ecology", actor_ids=["duskiel"], affected_entity_ids=["bruno-thornroot"],

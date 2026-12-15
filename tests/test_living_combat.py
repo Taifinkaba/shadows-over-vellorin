@@ -166,7 +166,7 @@ class CombatTests(unittest.TestCase):
         self.assertIsNone(public_combat_view(resolved, grant, observer="observer", persona="venom")["active_encounter"])
         for persona in ("duskiel", "venom"):
             self.assertEqual(build_context(ROOT, persona, topics=("combat-scene",))["scene"],
-                {"date": "Year 862 Day 117", "time": "21:00", "location": "Hollow Exchange, Caelthorne", "status": "ENDED"})
+                {"date": "Year 862 Day 241", "time": "22:30", "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "status": "ENDED"})
 
     def test_restricted_shared_event_and_history_isolation(self):
         registry = read_json(ROOT / "state/events/registry.json")

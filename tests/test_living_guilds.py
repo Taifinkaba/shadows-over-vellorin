@@ -76,7 +76,7 @@ class GuildTests(unittest.TestCase):
         cp = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual(cp["theron"]["rank"], "S+")
         for file, facts in {
-            "state/checkpoint.json": ['"public_rank": "E"', '"venom_public_rank": null', "No active Guild expedition"],
+            "state/checkpoint.json": ['"public_rank": "E"', '"venom_public_rank": null', "Beneath Thornbridge"],
             "entities/characters/theron-ashvale.md": ["Alias: Blackscale", "Guild rank: S+"],
             "entities/factions/wayfarers-guild.md": ["WG-BH-861-048-017", "50 CP", "Day 76", "S+ credential"],
             "entities/factions/crossroads-company.md": ["Garrun commands independently", "Nine permanent members",
@@ -303,7 +303,7 @@ class GuildTests(unittest.TestCase):
         for kind in ("credential", "registration", "promotion"):
             change = dict(owner_path=owner, domain="guild", claim_id=g.claim(kind, WAY, "record"),
                           before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(
+            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
                 event_id="fixture-event", event_type="guild-activity", originating_system="guild",
                 actor_ids=["duskiel"], affected_entity_ids=[WAY], faction_refs=[WAY], public_persona_id="duskiel",
                 visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

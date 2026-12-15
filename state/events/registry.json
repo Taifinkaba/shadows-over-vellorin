@@ -33,6 +33,47 @@
       "correction_of": null,
       "correction_note": null,
       "reconciliation_status": "historical-reference"
+    },
+    {
+      "event_id": "y862-d241-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 241,
+      "campaign_time": "22:30",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 1,
+      "session_id": "session-3",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days117-241-thornbridge.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s3-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "dc8a3bd46fef5c0c38d86b40785de365591bc27cd9133dc6e8b4ef93047b8770",
+          "after_sha256": "c684bdb1ad7895e23c685e1c024199fd69a82f9b8d48863613a21c0a2b5b7edd"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
     }
   ]
 }

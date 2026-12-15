@@ -474,3 +474,7 @@ The Phase IV review preserves the same four identity flags and the existing Ashv
 ## VLCS Phase V population coverage
 
 Four unresolved identity flags retain separate records in the [comparison report](/state/characters/phase-v-identity-comparisons.json). The [remaining owner gaps](/state/characters/phase-v-coverage.json) distinguish covered compact designs from exempt catalog, collective and unresolved identities. Verified current readiness still requires direct readings. Thirty deferred technique definitions await corroboration of their historical or proposed owners. Three previously reserved portraits still require original files and review.
+
+## Session 3 · Year 862 Day 241
+
+[Issue-by-issue verification queue](/changes/chronicles/year862-days117-241-thornbridge.md#reconciliation-and-verification-queue). Obtain the full source before certifying scene order, transfers, rewrites or progression. Preserve the closing reports without synthetic receipts.

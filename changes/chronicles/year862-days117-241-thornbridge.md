@@ -1,0 +1,32 @@
+# Session 3 · Chapter IV · Thornbridge
+
+## Evidence and chronology
+
+The player’s Session 3 END SESSION implementation handoff is H below. The named chat “Shadow Of Vellorin Session 3” was unavailable for direct comparison. This is a partial adoption. The [Day 117 checkpoint](/archive/checkpoints/year862-day117.json) and [opening ledger](/archive/checkpoints/year862-day117-finance-ledger.json) preserve the earlier stop. The [session index](/state/session3.json) records H section numbers. Its s3-1 through s3-28 follow H §3 list order, without implying exact chronology, additional effects or a second copy of any scene.
+
+| Year 862 | Evidence | Outcome |
+|---|---|---|
+| Day 117, 21:00 | Opening checkpoint | Hollow Exchange, Caelthorne. The Day 118 evening meeting was prospective. |
+| Within the interval | H §§3, 6–9 | Midnight Affairs and Infinite Scholar, Vespara’s commissions, Hollow Crown and ancient installations, Ordelain and its Dominion Engine, Merovar’s exhibition, Golden Crown and its aftermath. Exact meetings, acquisitions and payments await verification. |
+| Within the interval | H §§3, 10–13 | Silent Foothills, the wolves, Riverward and western aqueduct operations, Stoneback recovery, drake care, parasite investigations, Celestial Harvest, Dunmarrow construction and research. No inferred species, rolls, durations or harvest grants. |
+| By the close | H §§12–17 | Eastern Road salvage, Thornbridge commerce and irrigation investigation. Kaelen and Liora rescued alive with Ragnar participating. Two smaller drakes defeated. See the contract and salvage lists. |
+| Day 241, 22:30 | H §§1, 20 | Duskiel in Roadhouse Mk II at Stonebridge Stables. ENDED. Elapsed 178,650 minutes, including concurrent work. No maintenance time. |
+| Day 242 | H §§17, 20 | Garrun intends further work. Liora accepted dinner at The Thorned Stag in the evening. Table reserved, no advance due. Both pending. |
+
+## Reconciliation and verification queue
+
+The numbered rows follow H §19. File names below refer to [checkpoint](/state/checkpoint.json), [finance](/state/finance-ledger.json), [supplement](/state/session3.json) and the linked owners. Null means evidence needed. No unresolved entry authorizes a simulated result.
+
+| Issue | Evidence and ruling | Outstanding evidence |
+|---|---|---|
+| 1–3, 29 | H §§1–3, 18 and checkpoint. Session 3 and chapter IV are distinct. Count the interval once. Later player corrections supersede original scenes. | Obtain source turns, replacement boundaries, dice, costs and parallel intervals before posting any detailed replay. |
+| 4–5 | H §9 and [Eternal Mind](/entities/mechanics/eternal-mind.md). Supersede earlier 6×, 12× and 15× tests with 24× for the measured cycle. 48× experimental. Discard duplicate Sovereign Inner Eternity. One subjective year per second remains a goal. | Verify recovery, longer trials and other costs. No physical acceleration. |
+| 6–8 | H §6 and [Legion](/entities/mechanics/shadow-legion.md). Net membership change +2,506 from 89. Objective met. Preserve command. Recon may locate and preserve remains. Automatic Arise requires personal eligibility and range. No distant extraction or presumed souls. | Verify individual batches, losses, assignments, relay and dimensional limits, manifestation ceiling and preservation headroom. Raze and Aegis have no physical agency. |
+| 9–12 | H §§4–5 and finance. Earned purse reported 155,743 CP against 165,647 CP opening. Difference −9,904 CP unexplained. Reserve unchanged. 500 CP animal allocation may overlap other funds. Golden Crown cash includes 371,500 CP disposition. Appraisals add 347,000 CP to assets only. Company receipts are separate from personal income. | Verify counterparties, sale receipts, fund sources, royalties, private transfers, business and estate movements and Garrun’s distribution. No invented balancing transaction. |
+| 13–14 | H §§7–8 and supplement. One team under Rhazek, ordinary and operational affiliations. Independent commissions authorized. Three constructs and Dominion Engine reported. Custodial recognition gives provisional administration only. | Verify six-person roster, compensation, facilities, boundaries, archives, permissions and succession. |
+| 15 | H §12 and transport. Six heavy drafts transferred from Venom and six woodland acquisitions are already within Duskiel’s reported 13. Separate fleet reports stand. | Verify animal IDs, including Barrow’s current placement, remaining horse, vehicle history, draft roles and enchantment tests. |
+| 16–18 | H §§1, 11, 16 and [company](/entities/factions/crossroads-company.md). Prior equipped 78 belonged to a different loadout. Use 72 natural, reported 90 equipped and conditional 108. No armor credit from formal clothing. Sylvara’s sheet supports 15. Rhovan is a ranger and archer. | Verify actual worn pieces, active effects, equipment charges and companion changes. Other inherited resource readings are last reports. |
+| 19–21 | H §§11–12 and construction. Bench and controlled results apply only in tested conditions. Environment matters for communication. Last Encore remains separate. Fabrication confers no extra certification. | Recover blueprints, materials, storage, prices, field trials and recharge evidence. |
+| 22–23 | H §§10, 13, 17 and companions, research and salvage. Surface purification, suppression, internal treatment and removal are distinct. No cure. Waterborne mana response establishes no mineral identity. | Verify injuries, care, drake classification, celestial specimens, consumption, attempted traits and Harvest capacity. Earlier 30/40 is historical. |
+| 24–26 | H §§14, 18 and relationships. Restore routine speech. Dinner establishes acceptance only. Respect Liora’s boundary. No unmasking evidence for Vespara. No automatic identity discovery. | Verify individual perceptions, gifts, measurements, artwork and encounter history. Keep Kaelen, Tessa and Aldren distinct from possible namesakes pending evidence. Brassbutton is distinct from Brasswick. |
+| 27–28, 30 | H §§9–17 and supplement. No extra rewards or duplicate study. Supplies predate consumption and gifts. Reinforced hemp purchase is continuous, overlap with two coils unknown. Eight books at 16,000 CP and components unpurchased. Ordinary textile discount 10%. | Verify Level 13/16 benefits, XP, Hidden Ascension, food, water, medicine, rope, other custody, prices and all omitted events against full transcript. |

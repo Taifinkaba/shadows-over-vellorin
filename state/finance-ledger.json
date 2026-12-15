@@ -1,14 +1,14 @@
 {
-  "schema_version": 17,
+  "schema_version": 18,
   "as_of": {
-    "date": "Year 862 Day 117",
-    "time": "21:00",
-    "location": "Hollow Exchange, Caelthorne",
-    "annual_day": 117,
+    "date": "Year 862 Day 241",
+    "time": "22:30",
+    "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
+    "annual_day": 241,
     "season": null,
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+  "source": "changes/chronicles/year862-days117-241-thornbridge.md",
   "qualification": "Historical domestic report and separate earned purse. Unitemized milestone residuals are comparisons, not postings.",
   "currency": {
     "unit": "cp",
@@ -18,15 +18,15 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 862 Day 117",
-      "time": "21:00",
-      "location": "Hollow Exchange, Caelthorne",
-      "annual_day": 117,
+      "date": "Year 862 Day 241",
+      "time": "22:30",
+      "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
+      "annual_day": 241,
       "season": null,
       "session_status": "ENDED"
     },
     "total_cp": 55818800,
-    "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "source_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
     "classification": "LAST REPORTED DOMESTIC BALANCE; LATER ACTIVITY UNVERIFIED"
   },
   "bridge": {
@@ -5543,7 +5543,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year862-day61-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year862-day117-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -5783,7 +5783,7 @@
       }
     },
     "earned-personal-purse": {
-      "balance_cp": 165647,
+      "balance_cp": 155743,
       "period_end_anchors_cp": {
         "15/16": 651,
         "36": 2981,
@@ -6134,6 +6134,12 @@
             ]
           }
         ]
+      },
+      "day241_reconciliation": {
+        "opening_cp": 165647,
+        "reported_cp": 155743,
+        "unexplained_cp": -9904,
+        "postings": []
       }
     },
     "independent-holdings": {
@@ -6193,5 +6199,32 @@
         "gilded_vault_appraisal_cp": 7300
       }
     }
+  },
+  "session3_reports_cp": {
+    "animal_allocation": 500,
+    "allocation_parent": null,
+    "golden_crown_currency": 2275500,
+    "included_disposition": 371500,
+    "appraisals": {
+      "ornaments": 98000,
+      "casket": 115000,
+      "signet": 80000,
+      "chalice": 54000
+    },
+    "gross_assets": 2622500,
+    "crossroads_receipts": {
+      "seven_bandits": 5600,
+      "kaelen": 4000,
+      "liora": 4000,
+      "aldren": 4500
+    },
+    "crossroads_total": 18100,
+    "distribution": null,
+    "unearned": 42000,
+    "black_company": null,
+    "royalties": null,
+    "deposits": null,
+    "legion_recovery": null,
+    "businesses": null
   }
 }

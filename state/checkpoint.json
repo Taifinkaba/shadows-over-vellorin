@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 117",
-  "time": "21:00",
-  "location": "Hollow Exchange, Caelthorne",
+  "date": "Year 862 Day 241",
+  "time": "22:30",
+  "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
   "theron": {
     "hp": 5451,
     "hp_max": 5451,
@@ -32,16 +32,16 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+  "source": "changes/chronicles/year862-days117-241-thornbridge.md",
   "context": {
-    "safety": "Session ended. No active Guild expedition. Vespara meeting scheduled for Day 118 evening.",
+    "safety": "Session 3 ended. Irrigation work incomplete. Company settlement pending.",
     "companions_present": [],
     "party_roles": {
       "garrun-flintbeard": "Independent captain",
       "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
     },
     "projects": {
-      "next_playable": "The Mind Behind the Mask. Await START SESSION or player choice.",
+      "next_playable": "Await Session 4 authorization at the same instant.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
       "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
     },
@@ -53,6 +53,9 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
+      "Day 242 evening, Liora Fernwhisper at The Thorned Stag",
+      "Garrun intends to resume Day 242. No reward yet.",
+      "Seven imprints await personal assessment.",
       "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
       "Gilded Triad inscriptions retained; associated site and origins unverified."
     ],
@@ -60,7 +63,7 @@
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 78,
+    "equipped_defense": 90,
     "bracers_defense_bonus": null,
     "staff_mp": 100000,
     "staff_mp_max": 100000,
@@ -101,12 +104,12 @@
       }
     },
     "equipped_defense_contributions": {
-      "venom-loadout": 6
+      "reported-kit-total-bonus": 18
     }
   },
   "calendar": {
     "season": null,
-    "annual_day": 117,
+    "annual_day": 241,
     "historical_label": "Played endpoint. Season unverified."
   },
   "custody": {
@@ -120,20 +123,22 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day61.json",
+    "adoption_source_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day117.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Venom at Hollow Exchange. Other individual closing locations unverified.",
-      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+      "status": "Duskiel at Stonebridge Stables. Others unverified.",
+      "evidence_ref": "changes/chronicles/year862-days117-241-thornbridge.md"
     },
     "current_equipment": {
-      "status": "Venom equipment only. Ashvale reservoir readings are historical. Last Encore is not carried as Venom.",
-      "evidence_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "status": "Reported equipped DEF 90. Verify worn pieces. Independent charges are last reports.",
+      "evidence_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
-    "conditional_defense": null,
+    "conditional_defense": {
+      "internal_mana_armor_ii": 108
+    },
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
@@ -202,16 +207,16 @@
     "wandering_bard": {
       "public_identity": "Duskiel",
       "public_rank": "E",
-      "active_contract": null,
+      "active_contract": "Beneath Thornbridge",
       "captain_id": "garrun-flintbeard",
       "party_id": "crossroads-company",
       "combat_started": false,
       "mana_suppression_active": true,
       "ashvale_equipment_equipped": false,
       "residence_id": "chandlers-house",
-      "earned_purse_cp": 165647,
+      "earned_purse_cp": 155743,
       "emergency_reserve_cp": 42420,
-      "legion_total": 89,
+      "legion_total": 2595,
       "harvest_vitality": 30,
       "harvest_threshold": 40,
       "innate_physical_resistance_percent": 16,
@@ -226,11 +231,13 @@
       "research_books": 60,
       "botanical_specimens_last_count": 35,
       "ordinary_recovered_books": 16,
-      "active_persona": "Venom",
+      "active_persona": "Duskiel",
       "venom_public_rank": null,
       "venom_criminal_reputation": 18,
-      "next_chapter": "The Mind Behind the Mask",
-      "next_meeting": "Day 118 evening, Lady Vespara"
-    }
+      "next_chapter": null,
+      "next_meeting": "Day 242 evening, Liora Fernwhisper at The Thorned Stag"
+    },
+    "session": 3,
+    "chapter": "IV"
   }
 }

@@ -4,9 +4,9 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 117"
-  time: "21:00"
-  location: "Hollow Exchange, Caelthorne"
+  date: "Year 862 Day 241"
+  time: "22:30"
+  location: "Roadhouse Mk II, Stonebridge Stables, Thornbridge"
   status: "ENDED"
   theron.hp: 5451
   theron.hp_max: 5451
@@ -22,7 +22,7 @@ checkpoint_values:
   theron.wis: 30
   theron.cha: 21
   theron.unspent_attributes: 0
-  resources.equipped_defense: 78
+  resources.equipped_defense: 90
   resources.bracers_defense_bonus: null
   resources.staff_mp: 100000
   resources.staff_mp_max: 100000
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -629,7 +630,7 @@ character_sheet:
   mp: 7180
   mp_max: 7180
   defense: 72
-  equipped_defense: 78
+  equipped_defense: 90
   str: 33
   dex: 33
   con: 38
@@ -664,7 +665,7 @@ character_sheet:
   - Traveling musical instruments
   - Infinite Vault V
   mount: Barrow
-  personal_cash: 1,656 GP 4 SP 7 CP earned; 424 GP 2 SP original emergency reserve
+  personal_cash: 1,557 GP 4 SP 3 CP reported earned; 424 GP 2 SP original emergency reserve
   relationships:
     father: aric-ashvale
     sister: lyanna-ashvale
@@ -673,8 +674,8 @@ character_sheet:
     mother: therons-mother
   assessment: General level 16. Level 13 historical and level 16 numerical rewards
     remain open.
-  recorded_context: Year 862 Day 117 at 21:00. Hollow Exchange, Caelthorne. Session ended.
-    Mana suppression active. Ashvale equipment reservoirs are last-recorded charges.
+  recorded_context: Year 862 Day 241 at 22:30. Roadhouse Mk II, Stonebridge Stables, Thornbridge. Session ended.
+    Verify active effects. Ashvale equipment reservoirs are last-recorded charges.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
@@ -682,7 +683,7 @@ character_sheet:
   - wandering-instruments-and-equipment
   - sovereign-infinite-vault-i
   resources:
-    equipped_defense: 78
+    equipped_defense: 90
     bracers_defense_bonus: null
     staff_mp: 100000
     staff_mp_max: 100000
@@ -714,7 +715,7 @@ character_sheet:
         current: null
         max: 250
     equipped_defense_contributions:
-      blackscale-sovereign-regalia: 185
+      reported-kit-total-bonus: 18
   physical_details:
     height: 5 ft 5 in
     weight_lb: 400

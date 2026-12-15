@@ -80,5 +80,5 @@ class CharacterPopulationTests(unittest.TestCase):
         self.assertIn("Borin Stringwright", local_context(ROOT, "borin-stringwright", "artwork")["image_prompt"])
         checkpoint = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 117", "21:00", "Hollow Exchange, Caelthorne", "ENDED"))
+                         ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED"))
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"], checkpoint["resources"])

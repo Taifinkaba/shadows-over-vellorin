@@ -102,16 +102,16 @@ class LivingEconomyTests(unittest.TestCase):
     def test_sources_privacy_and_checkpoint(self):
         validate_references(ROOT)
         refs = read_json(ROOT / "state/economy/references.json")["accounts"]
-        expected = [55818800, 165647, 42420, None, None, None, None]
+        expected = [55818800, 155743, 42420, None, None, None, None]
         self.assertEqual([reference_value(ROOT, row["authoritative_balance_ref"]) for row in refs], expected)
         accounts = [row["account_id"] for row in refs]
         for persona in ("venom", "blackscale", "theron-ashvale"):
             self.assertEqual(build_economy_context(ROOT, persona, observer="player", account_ids=accounts)["accounts"], [])
         self.assertEqual(build_economy_context(ROOT, "duskiel", observer="vendor", account_ids=accounts)["accounts"], [])
         view = build_context(ROOT, "duskiel", ("economy",), observer="player", economy_accounts=accounts, market="caelthorne")
-        self.assertEqual([a["reported_balance"] for a in view["accounts"]], [165647, 42420])
+        self.assertEqual([a["reported_balance"] for a in view["accounts"]], [155743, 42420])
         self.assertEqual((view["scene"]["date"], view["scene"]["time"], view["scene"]["status"]),
-                         ("Year 862 Day 117", "21:00", "ENDED"))
+                         ("Year 862 Day 241", "22:30", "ENDED"))
 
     def test_synthetic_economic_sensitivity(self):
         fixtures = [
@@ -157,7 +157,7 @@ class LivingEconomyTests(unittest.TestCase):
                 for path in ("index.json", "state/checkpoint.json", "state/events/schema.json",
                              "state/relationships/registry.json", "state/characters/access.json", RULE):
                     (root / path).parent.mkdir(exist_ok=True, parents=True)
-                    copyfile(ROOT / path, root / path)
+                    copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if path == "state/checkpoint.json" else path), root / path)
                 prior_bytes = json.dumps(original).encode()
                 current_bytes = json.dumps(after | {"comment": "test"}).encode()
                 (root / ledger_path).write_bytes(current_bytes)

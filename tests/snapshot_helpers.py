@@ -6,7 +6,13 @@ import yaml
 from pathlib import Path
 
 
+def restore_pre_session_events(root):
+    """Use the registry before Day 241 for historical checkpoint fixtures."""
+    (root/"state/events/registry.json").write_bytes(Path(__file__).with_name("fixtures").joinpath("day117-events.json").read_bytes())
+
+
 def restore_day156(root):
+    restore_pre_session_events(root)
     (root/'state/checkpoint.json').write_bytes((root/'archive/checkpoints/year848-day156-2015.json').read_bytes())
     (root/'state/finance-ledger.json').write_bytes((root/'archive/checkpoints/year848-day156-finance-ledger.json').read_bytes())
     for path,content in json.loads((root/'archive/checkpoints/year848-day156-entity-records.json').read_text()).items():
@@ -14,6 +20,7 @@ def restore_day156(root):
 
 
 def restore_unresolved_day181(root):
+    restore_pre_session_events(root)
     snapshot=json.loads((root/'archive/checkpoints/year848-day181-unresolved-adoption.json').read_text())
     for path,key in [('state/checkpoint.json','checkpoint'),('state/finance-ledger.json','ledger')]:
         (root/path).write_text(json.dumps(snapshot[key]))
@@ -30,6 +37,7 @@ SUNCREST262_REVISED_AUTHORITIES = json.loads(SUNCREST262_MANIFEST.read_text())['
 
 
 def restore_day196(root):
+    restore_pre_session_events(root)
     for name in ('checkpoint', 'finance-ledger'):
         suffix = '' if name == 'checkpoint' else '-finance-ledger'
         (root/f'state/{name}.json').write_bytes(
@@ -39,6 +47,7 @@ def restore_day196(root):
 
 
 def restore_checkpoint_owner_values(root):
+    restore_pre_session_events(root)
     checkpoint = json.loads((root/'state/checkpoint.json').read_text())
     for relative in ('characters/theron-ashvale.md', 'mechanics/party-finances.md'):
         path = root/'entities'/relative
@@ -293,4 +302,9 @@ RELEASE_REVISIONS = json.loads(
 )["revisions"]
 
 
-YEAR853_REVISIONS = YEAR853_HOLLOW_VEIL_REVISIONS | WESTBRIDGE_REVISIONS | DAY52_CLEANUP_REVISIONS | HISTORICAL_LINK_REVISIONS | CHARACTER_ENRICHMENT_REVISIONS | COMPLETE_CHARACTER_DESIGN_REVISIONS | DAY145_REVISIONS | CONFLUENCE_REVISIONS | BEYOND_REVISIONS | WORLDROOT_REVISIONS | DRAGON_OVERHAUL_REVISIONS | ETERNAL_LEGACY_REVISIONS | WANDERING_BARD_REVISIONS | HIDDEN_TREASURES_REVISIONS | VLRS_REVISIONS | MASK_REVISIONS | VLCS_REVISIONS | POPULATION_REVISIONS | COMPLETION_REVISIONS | ADOPTION_REVISIONS | POPULATION_COMPLETION_REVISIONS | ARTWORK_REVISIONS | ARTWORK_ADOPTION_REVISIONS | SHARED_EVENT_REVISIONS | NAMING_REVISIONS | CULTURE_REVISIONS | AGENCY_REVISIONS | COMBAT_REVISIONS | ECONOMY_REVISIONS | INVENTORY_REVISIONS | MAGIC_TAXONOMY_REVISIONS | SPELL_REGISTRY_REVISIONS | MAGIC_PROGRESSION_REVISIONS | MAGIC_EDUCATION_REVISIONS | MAGIC_ENGINEERING_REVISIONS | ADVANCED_MAGIC_REVISIONS | ECOLOGY_REVISIONS | MYTHOLOGY_REVISIONS | RELIGION_REVISIONS | FACTION_REVISIONS | UNDERWORLD_REVISIONS | GUILD_REVISIONS | QUEST_REVISIONS | TRAVEL_REVISIONS | RELEASE_REVISIONS
+SESSION3_REVISIONS = json.loads(
+    DAY196_MANIFEST.with_name("session3-revisions.json").read_text()
+)["revisions"]
+
+
+YEAR853_REVISIONS = YEAR853_HOLLOW_VEIL_REVISIONS | WESTBRIDGE_REVISIONS | DAY52_CLEANUP_REVISIONS | HISTORICAL_LINK_REVISIONS | CHARACTER_ENRICHMENT_REVISIONS | COMPLETE_CHARACTER_DESIGN_REVISIONS | DAY145_REVISIONS | CONFLUENCE_REVISIONS | BEYOND_REVISIONS | WORLDROOT_REVISIONS | DRAGON_OVERHAUL_REVISIONS | ETERNAL_LEGACY_REVISIONS | WANDERING_BARD_REVISIONS | HIDDEN_TREASURES_REVISIONS | VLRS_REVISIONS | MASK_REVISIONS | VLCS_REVISIONS | POPULATION_REVISIONS | COMPLETION_REVISIONS | ADOPTION_REVISIONS | POPULATION_COMPLETION_REVISIONS | ARTWORK_REVISIONS | ARTWORK_ADOPTION_REVISIONS | SHARED_EVENT_REVISIONS | NAMING_REVISIONS | CULTURE_REVISIONS | AGENCY_REVISIONS | COMBAT_REVISIONS | ECONOMY_REVISIONS | INVENTORY_REVISIONS | MAGIC_TAXONOMY_REVISIONS | SPELL_REGISTRY_REVISIONS | MAGIC_PROGRESSION_REVISIONS | MAGIC_EDUCATION_REVISIONS | MAGIC_ENGINEERING_REVISIONS | ADVANCED_MAGIC_REVISIONS | ECOLOGY_REVISIONS | MYTHOLOGY_REVISIONS | RELIGION_REVISIONS | FACTION_REVISIONS | UNDERWORLD_REVISIONS | GUILD_REVISIONS | QUEST_REVISIONS | TRAVEL_REVISIONS | RELEASE_REVISIONS | SESSION3_REVISIONS

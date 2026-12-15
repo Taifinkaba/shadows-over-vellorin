@@ -41,6 +41,9 @@ def startup(root, *, scene=False, participants=()):
                 settings=INTENSITY, party=ctx["party_roles"], wandering=bard,
                 permissions=policy.get(actor+"_policy"), equipment=build_inventory_context(
                     root, actor, observer="player", panels=["equipped-gear"])["inventory"])
+    if cp["provenance"].get("session") == 3:
+        info["session3"] = read_json(root / "state/session3.json")
+        info["sources"].append("state/session3.json")
     if scene:
         date = re.fullmatch(r"Year (\d+) Day (\d+)", cp["date"])
         stamp = dict(year=int(date[1]), day=int(date[2]), time=cp["time"])
@@ -59,7 +62,7 @@ def handoff(root):
         f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
         s["situation"], s["next_scene"],
         f'Level {p["level"]} · HP {p["hp"]}/{p["hp_max"]} · personal MP {p["mp"]}/{p["mp_max"]} · '
-        f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b.get("venom_public_rank") or "unverified"}',
+        f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b["public_rank"] if s["persona"] == "Duskiel" else b.get("venom_public_rank") or "unverified"}',
         "Companions recorded here — " + (", ".join(s["companions"]) or "none listed"),
         f'Company {b["party_id"]} · captain {b["captain_id"]} · contract {b["active_contract"] or "none recorded"}',
         f'Earned {b["earned_purse_cp"]:,} CP · reserve {b["emergency_reserve_cp"]:,} CP · keep estate funds separate.',

@@ -27,6 +27,7 @@ class RepositoryValidationTests(unittest.TestCase):
             shutil.copytree(ROOT / name, self.root / name)
         shutil.copy2(ROOT / "index.json", self.root / "index.json")
         if self.__class__ is RepositoryValidationTests:
+            shutil.copy2(ROOT / "tests/fixtures/day117-events.json", self.root / "state/events/registry.json")
             shutil.copy2(ROOT / "archive/checkpoints/year847-day153-2205.json", self.root / "state/checkpoint.json")
             historical = json.loads((ROOT / "archive/checkpoints/year847-day153-entity-values.json").read_text())
             for ident, values in historical.items():
@@ -318,6 +319,7 @@ class CurrentCheckpointTests(unittest.TestCase):
             shutil.copytree(ROOT / name, self.root / name)
         shutil.copy2(ROOT / "index.json", self.root / "index.json")
 
+        shutil.copy2(ROOT / "tests/fixtures/day117-events.json", self.root / "state/events/registry.json")
         shutil.copy2(ROOT / "archive/checkpoints/year847-day472-1610.json", self.root / "state/checkpoint.json")
         historical = json.loads((ROOT / "archive/checkpoints/year847-day472-entity-values.json").read_text())
         for ident, values in historical.items():

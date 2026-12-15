@@ -95,7 +95,7 @@ class EngineeringTests(unittest.TestCase):
             for path in ("index.json", "state/checkpoint.json", "state/events/schema.json",
                          "state/relationships/registry.json", "state/characters/access.json"):
                 (root / path).parent.mkdir(exist_ok=True, parents=True)
-                copyfile(ROOT / path, root / path)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if path == "state/checkpoint.json" else path), root / path)
             (root / OWNER).parent.mkdir(parents=True)
             (root / OWNER).write_bytes(b"after")
             (root / "trial").write_text("fixture")

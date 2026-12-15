@@ -235,7 +235,7 @@ class ReleaseViews(unittest.TestCase):
         self.assertEqual(len(library.GUIDES),27)
         for group, name in library.GUIDES.items():
             self.assertIn("docs/"+name+".md", self.context(3,section=group)["guidance"]["owner"])
-        self.assertEqual(self.context(5,section="businesses")["total"],30)
+        self.assertEqual(self.context(5,section="businesses")["total"],38)
         self.assertEqual(self.context(5,section="properties")["total"],11)
         self.assertEqual(self.context(4,subject="brackenford:willow-lantern")["content"]["service"]["operator_id"],
                          "mara-fenwick")
@@ -244,15 +244,20 @@ class ReleaseViews(unittest.TestCase):
         self.assertEqual(self.context(5,section="quests",filters={"quest":"Active"})["results"][0]["id"],
                          "forgotten-custodian")
 
+    def test_thornbridge_index(self):
+        self.assertEqual(self.gm.search(query="Brassbutton")["results"][0]["title"], "Copperleaf Artificers")
+        self.assertEqual(self.gm.dossier("s3:contract")["content"]["paid"], False)
+        self.assertFalse(self.public.search(query="Liora Fernwhisper")["results"])
+
     def test_start_and_end(self):
         bridge.release_check(ROOT)
         one=self.context(1)
         self.assertEqual(one["checkpoint"]["status"],"ENDED")
-        self.assertEqual(one["persona"],"Venom")
+        self.assertEqual(one["persona"],"Duskiel")
         self.assertNotIn("capability_routes",one)
-        self.assertEqual(self.context(2)["resources"]["equipped_defense"],78)
+        self.assertEqual(self.context(2)["resources"]["equipped_defense"],90)
         text=bridge.handoff(ROOT)
-        for word in ("Day 117","21:00","Vespara","START SESSION","END SESSION","165,647","42,420"):
+        for word in ("Day 241","22:30","Liora","START SESSION","END SESSION","155,743","42,420"):
             self.assertIn(word,text)
         self.assertLess(len(text),3200)
         packet=dict.fromkeys(bridge.END,"verified unchanged")

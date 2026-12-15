@@ -465,3 +465,7 @@ Added [Living Travel](../docs/travel-system.md) with read-only route comparison,
 ## Living World V · PR 17
 
 Recorded the Phase IV merge in #95. Added the [unified campaign journal, reference search and release audit](../docs/living-world-release.md), scoped GM startup and handoff, session boundary checks, cross-system integration fixtures and Chromium coverage. Existing campaign owners and played chronology remain unchanged. Pending review and post-merge verification.
+
+## Year 862 Day 241 · Session 3 ended
+
+[Thornbridge handoff reconciliation](chronicles/year862-days117-241-thornbridge.md) preserves Day 117, separates reported balances from receipts and leaves transcript review open. Session 4 has not started.

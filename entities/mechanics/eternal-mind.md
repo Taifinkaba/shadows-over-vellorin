@@ -4,12 +4,13 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
 
 # Project Eternal Mind
 
-Existing Sovereign Thought Acceleration5/5:
+Historical Day 117 Sovereign Thought Acceleration5/5:
 -6× certified subjective cognition.
 -40MP activation.
 -10-minute recovery interval.
@@ -46,3 +47,7 @@ Do not create duplicate tracks for already mastered mental analysis, martial dis
 Historical +120MP internal training reward is already included in prior progression.
 
 Historical Time Chamber owner: [Time Chamber](/entities/mechanics/time-chamber.md).
+
+## Year 862 Day 241
+
+Sovereign Thought Acceleration at 24× sustained complex cognition and memory continuity for 10 physical minutes (4 subjective hours, 90 MP). 6×, 12× and 15× are historical. 48× remains experimental. No duplicate ability, one-year cycle or accelerated physical work. Verify recovery outside the measured cycle. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)

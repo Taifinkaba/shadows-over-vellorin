@@ -15,7 +15,7 @@ try {
   const errors=[];
   page.on("pageerror",e=>errors.push(e.message));
   const get=path=>page.request.get(base+"/api/campaign?"+path);
-  const privateTerms=/theron-ashvale|165647|Vespara|emergency_reserve_cp|venom_policy/i;
+  const privateTerms=/theron-ashvale|165647|155743|Liora Fernwhisper|Vespara|emergency_reserve_cp|venom_policy/i;
   for (const q of ["action=home","action=search&q=theron-ashvale","action=record&id=duskiel",
                    "action=search&section=finances&gm=true","action=record&id=theron-ashvale","action=handoff"]) {
     assert.doesNotMatch(await (await get(q)).text(),privateTerms);

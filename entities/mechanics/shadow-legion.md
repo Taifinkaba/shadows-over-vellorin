@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
@@ -108,3 +109,7 @@ Gloomfang coordinates Forgotten Fortune. Truthwing scouts, Ironhide handles heav
 ## Year 862 Day 117 adoption
 
 Closing 89 members: 87 extracted and two mana-born. SS084, SS085, SS086 and SS087 are distinct Thornwolf extractions after safe passage. Individual names, tariffs and stats are unavailable in the handoff. [Noninterference and standing assignments](/changes/chronicles/year862-days062-117-mind-behind-the-mask.md#standing-rulings). No routine quest combat, hidden protection or substitution for Garrun.
+
+## Year 862 Day 241
+
+2,595 reported members, including 2,573 protected and 22 under experimental preservation. Seven imprints await personal assessment and remain excluded. Earlier limits and objectives do not establish simultaneous manifestation capacity. See the Session 3 roster supplement for three named recruits and current exploration. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)
