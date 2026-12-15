@@ -65,6 +65,10 @@
       "before_sha256": "493f25379983111355b299f5544ba741794bed8113a7b0f395abc61204996637",
       "after_sha256": "374da66ac51eb00ab47104dbb1ad107a3d5da0bf0686c259f0049678b0962752"
     },
+    "state/characters/completeness.json": {
+      "before_sha256": "dba1aef74dee6d5a62f04dc43236522486c67753e5b5a4cf129f9bc29f70f29c",
+      "after_sha256": "14c15ffa9293afa4be22fa020b9efedc6947b42af4931de2d3451bae9c55b84d"
+    },
     "state/checkpoint.json": {
       "before_sha256": "dc8a3bd46fef5c0c38d86b40785de365591bc27cd9133dc6e8b4ef93047b8770",
       "after_sha256": "c684bdb1ad7895e23c685e1c024199fd69a82f9b8d48863613a21c0a2b5b7edd"
@@ -155,7 +159,7 @@
     },
     "tests/test_living_guilds.py": {
       "before_sha256": "d40c587ea311a3135cce504f0dbf8babe1ee8673065097558909f5ea6b932d17",
-      "after_sha256": "71bc7f4326c5cc7e7aba1b97edfbfe36700641543a360ca4010374e17d2692c2"
+      "after_sha256": "4ba88b12fb2e508aa90410122f402469983ff4d9d2d9b3cc35278ad49bec8825"
     },
     "tests/test_living_inventory.py": {
       "before_sha256": "151c00ac1d8e939861a4ef7e6ff97449607916d3c66d7871fe821cc414372b1d",
@@ -163,7 +167,7 @@
     },
     "tests/test_living_travel.py": {
       "before_sha256": "d0fed3669779102132fb77dcbdfeef856fca89aab4d3f1a9204c415a52b66692",
-      "after_sha256": "cc91ddb22278aec7454c259c01b8936d1124b86ab9aab4bc7a2f6bb8f01ef249"
+      "after_sha256": "34bc4ffa43feb7d942c671b66e51cc540dbbfba8bd71b826b097bf36653ae6fd"
     },
     "tests/test_magic_education.py": {
       "before_sha256": "1b8303b4d75e34f84f7a695c4d08f852407489e39baa302857b848e466de2c4c",

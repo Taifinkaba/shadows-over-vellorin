@@ -208,9 +208,10 @@ class LivingTravel(unittest.TestCase):
         self.assertFalse(ui.context(ROOT, "duskiel", **(query | dict(grants=[("duskiel", replace(card, digest="x"))]))))
         panel = ui.render(ROOT, "duskiel", [("animal", "barrow"), ("location", "current")], query["grants"])
         self.assertIn("&lt;sample&gt;", panel)
-        self.assertEqual(panel.count("</details>"), 1)
+        self.assertEqual(panel.count("</details>"), 2)
         self.assertNotIn("Hollow Exchange", panel)
-        self.assertNotIn("Thornbridge", panel)
+        self.assertIn("Thornbridge", panel)
+        self.assertFalse(ui.context(ROOT, "venom", section="location", subject="current"))
         self.assertFalse(ui.context(ROOT, "venom", section="pin", subject="secret"))
     def test_shared_owner_and_replay(self):
         quest = "travel-routes"

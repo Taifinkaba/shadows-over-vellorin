@@ -76,7 +76,7 @@ class GuildTests(unittest.TestCase):
         cp = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual(cp["theron"]["rank"], "S+")
         for file, facts in {
-            "state/checkpoint.json": ['"public_rank": "E"', '"venom_public_rank": null', "No active Guild expedition"],
+            "state/checkpoint.json": ['"public_rank": "E"', '"venom_public_rank": null', "Beneath Thornbridge"],
             "entities/characters/theron-ashvale.md": ["Alias: Blackscale", "Guild rank: S+"],
             "entities/factions/wayfarers-guild.md": ["WG-BH-861-048-017", "50 CP", "Day 76", "S+ credential"],
             "entities/factions/crossroads-company.md": ["Garrun commands independently", "Nine permanent members",
