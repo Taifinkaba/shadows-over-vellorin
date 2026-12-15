@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year860-day365-eternal-legacy.md
@@ -253,3 +254,7 @@ The Year 852 entries route four completed funded expedition contracts. [Session 
 ## Year 862 Day 61 adoption
 
 Caelthorne settlements: [Textile escort](/entities/quests/wg-ct-862-025-001.md), [Missing freight documents](/entities/quests/wg-ct-862-040-001.md), [Freight-yard reptiles](/entities/quests/wg-ct-862-051-001.md), [Abandoned toll station merchant attacks](/entities/quests/wg-ct-862-058-001.md).
+
+## Year 862 Day 241
+
+C rank Beneath Thornbridge remains with Crossroads. Two adventurers rescued alive and two smaller drakes defeated. The escaped drake, adult threat, irrigation repairs, foundations, prevention and mineralized remains still require attention. No main payment. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)

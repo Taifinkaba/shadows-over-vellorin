@@ -98,8 +98,8 @@ class AdvancedMagicTests(unittest.TestCase):
         view = build_context(ROOT,"duskiel",("advanced-magic",),observer="gm",
                              advanced_query={"subject":"aurelith","review":True})
         self.assertEqual(view["dragon_references"][0]["dragon_id"],"aurelith")
-        self.assertEqual(view["scene"],{"date":"Year 862 Day 117","time":"21:00",
-                                        "location":"Hollow Exchange, Caelthorne","status":"ENDED"})
+        self.assertEqual(view["scene"],{"date":"Year 862 Day 241","time":"22:30",
+                                        "location":"Roadhouse Mk II, Stonebridge Stables, Thornbridge","status":"ENDED"})
 
     def test_shared_event_requires_actual_reconciled_resource_delta(self):
         receipt = self.stage()
@@ -110,7 +110,7 @@ class AdvancedMagicTests(unittest.TestCase):
             for path in ("index.json","state/checkpoint.json","state/events/schema.json",
                          "state/relationships/registry.json","state/characters/access.json",self.owner):
                 (root/path).parent.mkdir(parents=True,exist_ok=True)
-                copyfile(ROOT/path,root/path)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if path == "state/checkpoint.json" else path), root/path)
             (root/owner).parent.mkdir(parents=True)
             (root/owner).write_bytes(b"after")
             event = base | dict(event_id=receipt.event_id,event_type="magical-training",originating_system="magic",

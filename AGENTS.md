@@ -180,3 +180,11 @@ Garrun leads Crossroads. Respect independent NPC decisions, Duskiel’s ordinary
 Use [Living World sessions](docs/living-world-sessions.md) and the [release authority map](docs/living-world-release.md). START SESSION verifies current main, precedence, checkpoint, handoff, active persona, actual resources, party, relationships, appointments, rules and unresolved evidence. Resume exactly where play stopped. Use the compact local GM handoff and current scene, then retrieve only needed mechanics and owners. GM access never establishes character knowledge. Do not publish private links, receipts, secrets or unrestricted generated context.
 
 Resolve each meaningful action against available resources, consent, identity, rules and one physical clock. Preserve dice, independent activity and explicit player choice. END SESSION stops play immediately. Capture the final instant, chronology, all owner changes, uncertainties, private review and both handoffs before implementation. Verify complete shared-event batches in isolation. Use a dedicated session branch, run validation and open a PR for player review. Never merge or resume play automatically.
+
+### Session 3 standing play instructions
+
+Use genuine random dice for uncertain actions. Show rolls, modifiers, DCs and consequences. Track initiative, turns, defense, injuries, damage and expenditure. Preserve failures. Routine mastered work can proceed without a roll. Never reconstruct missing rolls.
+
+Give the protagonist natural routine speech. Theron is analytical, confident, reserved and sometimes sarcastic. Duskiel is playful, witty, sociable and affectionate. Venom is serious, intimidating and economical. Leave major choices, declarations, commitments and sensitive disclosures to the player. Preserve independent memories, objectives, disagreement and consequences. Never grant persona knowledge by association. Maintain Venom’s direct magic restrictions.
+
+During authorized play, automatically pursue compatible unfinished research and eligible mental training alongside other operations on one physical clock. Raze analyzes and Aegis monitors and protects within consciousness. Theron validates practical work. Actual qualified personnel handle physical tasks. Simulation cannot supply unknown external facts. Respect finite communication, recovery and travel. Closure performs no work.

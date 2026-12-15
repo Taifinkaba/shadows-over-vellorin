@@ -1,0 +1,540 @@
+{
+  "source": "changes/chronicles/year862-days117-241-thornbridge.md",
+  "scope": "GM reference only. Section numbers cite the Session 3 implementation handoff. No observer grants.",
+  "elapsed_minutes": 178650,
+  "events": [
+    {
+      "id": "s3-1",
+      "topic": "Operation Midnight Affairs.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-2",
+      "topic": "Operation Infinite Scholar.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-3",
+      "topic": "Eternal Mind development and mental training.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-4",
+      "topic": "Vespara's commissions and private interactions.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-5",
+      "topic": "Hollow Crown investigation.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-6",
+      "topic": "Ancient custodial installations.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-7",
+      "topic": "Ordelain Estate and Dominion Engine.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-8",
+      "topic": "Merovar's exhibition.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-9",
+      "topic": "Black Banner and Black Company development.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-10",
+      "topic": "Golden Crown operations and aftermath.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-11",
+      "topic": "Silent Foothills expedition.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-12",
+      "topic": "Luna and Ragnar's rescue, bonding and treatment.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-13",
+      "topic": "Riverward and western aqueduct operations.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-14",
+      "topic": "Stoneback recovery.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-15",
+      "topic": "Rescued drake treatment.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-16",
+      "topic": "Magical parasite investigations.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-17",
+      "topic": "Celestial Harvest expeditions.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-18",
+      "topic": "Celestial creatures and harvested materials.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-19",
+      "topic": "Dunmarrow construction and research.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-20",
+      "topic": "Sovereign Encore development.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-21",
+      "topic": "Shadow Legion expansion and ascension.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-22",
+      "topic": "Roadhouse Mk II and animal transport construction.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-23",
+      "topic": "Eastern Road encounters and salvage.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-24",
+      "topic": "Thornbridge arrival.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-25",
+      "topic": "Thornbridge commercial activities.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-26",
+      "topic": "Rescue of Kaelen and Liora.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-27",
+      "topic": "Irrigation investigation.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    },
+    {
+      "id": "s3-28",
+      "topic": "Final independent exploration and research activities.",
+      "section": 3,
+      "precision": "within-session",
+      "status": "reported topic",
+      "effects": []
+    }
+  ],
+  "legion": {
+    "section": 6,
+    "opening": 89,
+    "total": 2595,
+    "protected": 2573,
+    "experimental": 22,
+    "manifest_limit": null,
+    "personal_assessment_pending": 7,
+    "automatic_remote_extraction": false,
+    "recruits": [
+      "Gravewarden — Commander; defensive formations and interception.",
+      "Emberwright — Elite Knight; magical metalworking and artificing.",
+      "Nightmaw — Commander; predatory combat and enhanced senses."
+    ],
+    "exploration": [
+      "Silkweaver",
+      "Riptide",
+      "Depthsense"
+    ]
+  },
+  "affiliations": {
+    "section": 7,
+    "captain": "Rhazek",
+    "personnel_reported": 6,
+    "names": [
+      "Black Banner",
+      "Black Company"
+    ],
+    "headquarters": "Ordelain Estate",
+    "independent_commissions": true,
+    "authority": "provisional administration",
+    "succession": null,
+    "constructs": 3
+  },
+  "research": {
+    "section": 9,
+    "mental": {
+      "certified": 24,
+      "experimental": 48,
+      "minutes": 10,
+      "subjective_minutes": 240,
+      "cost_mp": 90,
+      "regen_max_per_second": 54,
+      "physical_acceleration": false
+    },
+    "review_tracks": [
+      "Eternal Research Domain.",
+      "Distributed Consciousness.",
+      "Independent Dual-Mind.",
+      "Sovereign Thought Acceleration.",
+      "Automatic Ward Sense.",
+      "Enhanced Ward Sense.",
+      "Automatic Arise.",
+      "Internal Mana Armor II.",
+      "Reactive Armor Reinforcement.",
+      "Passive Mana Assimilation.",
+      "Mana Siphoning.",
+      "Adaptive Internal Regeneration.",
+      "Hidden Ascension.",
+      "Shadow Ascension.",
+      "Mental Magic.",
+      "Memory and Dream Magic.",
+      "Harmonic Magic.",
+      "Vitality and Restoration.",
+      "Runecrafting and Enchantment.",
+      "Temporal, Spatial and Dimensional Magic.",
+      "Draconic and ancestry-related development.",
+      "Celestial abilities and harvested traits."
+    ],
+    "new_rewards": [],
+    "harvest_remaining": null
+  },
+  "construction": {
+    "section": 11,
+    "encore": {
+      "complete": [
+        "acoustic instrument",
+        "detachable miniature piano",
+        "combat frame"
+      ],
+      "demonstrated_mp": 50000,
+      "target_mp": 100000,
+      "expansion": "failed",
+      "crescendo": "partial",
+      "release": "pending",
+      "recharge": "experimental"
+    },
+    "links": {
+      "mp_per_collar": 300,
+      "controlled_km": 5,
+      "target_km": 15,
+      "operational": [
+        "vital monitoring",
+        "owner authentication"
+      ],
+      "barrier": "bench validated",
+      "experimental": [
+        "automatic healing",
+        "sensory sharing"
+      ]
+    },
+    "review_only": [
+      "Last Encore.",
+      "Whisperfang I and II.",
+      "Blackfang.",
+      "Twin Vipers.",
+      "Obsidian Visage.",
+      "Nightweave Mantle.",
+      "Ashwalker Boots.",
+      "Nightgrip Gloves.",
+      "Eclipse equipment.",
+      "Whisperweave Chainmail.",
+      "Midnight Cowl.",
+      "Wanderer's Attire.",
+      "Silentstride Boots.",
+      "Runebound Gloves.",
+      "Runic Coldstore II.",
+      "Portable Workshop.",
+      "Throwing weapons.",
+      "Hidden blades.",
+      "All additional equipment introduced or modified."
+    ]
+  },
+  "transport": {
+    "section": 12,
+    "Duskiel": {
+      "horses": 13,
+      "vehicles": {
+        "Roadhouse Mk II": "good working condition",
+        "Animal transport carriage": "good working condition",
+        "Covered freight wagon": "good working condition",
+        "Utility cart": "good working condition"
+      },
+      "received_heavy_draft": 6,
+      "woodland": 6
+    },
+    "Venom": {
+      "horses": 28,
+      "vehicle_count": 20
+    },
+    "design_only": [
+      "Six-horse harness.",
+      "High-capacity traveling residence.",
+      "Sleeping accommodations.",
+      "Driver-accessible bed.",
+      "Kitchen.",
+      "Dining space.",
+      "Interior and exterior storage.",
+      "Roof storage.",
+      "Side and rear storage.",
+      "Portable workshop.",
+      "Cold storage.",
+      "Medical storage.",
+      "Water storage.",
+      "Animal transportation linkage.",
+      "Emergency floor access.",
+      "Concealed underfloor compartment.",
+      "Reinforced structural components.",
+      "Mana crystals.",
+      "Weight-reduction runes.",
+      "Mobility-enhancement runes.",
+      "Protective enchantments.",
+      "Healing-related systems.",
+      "Recharge mechanisms.",
+      "Approved appearance and color scheme."
+    ]
+  },
+  "companions": {
+    "section": 13,
+    "owner": "Duskiel",
+    "Luna": "Female wolf, Guardian Links recipient. Verify treatment and current assignment.",
+    "Ragnar": "Male wolf, Guardian Links recipient. Participated in the rescue. Verify tracking and combat values.",
+    "drake": "Rescued, provisional classification. Parasite treatment open. Verify injuries and housing.",
+    "cure_confirmed": false,
+    "supplies_before_use": {
+      "hay_lb": 1107,
+      "grain_lb": 376,
+      "meat_lb": 438,
+      "salt_blocks": 4,
+      "rope_ft": 160,
+      "coils": 2
+    },
+    "reinforced_hemp_purchase_ft": 100,
+    "closing_supplies": null
+  },
+  "relationships": {
+    "section": 14,
+    "review": [
+      "Veyla Thornroot.",
+      "Elira Dawnpetal.",
+      "Lady Vespara.",
+      "Liora Fernwhisper.",
+      "Garrun Flintbeard.",
+      "Fenn Quickwhistle.",
+      "Sylvara Emberveil.",
+      "Rhovan.",
+      "Morga.",
+      "Iselle.",
+      "Kaelen.",
+      "Rhazek.",
+      "All other characters introduced or developed."
+    ],
+    "liora": {
+      "persona": "Duskiel",
+      "dinner": "accepted",
+      "romance": null,
+      "boundary": "Respect her boundary about questions concerning children.",
+      "discovery_grants": []
+    },
+    "vespara_face_seen": false
+  },
+  "atlas": {
+    "section": 15,
+    "settlement": "Thornbridge",
+    "coordinates": null,
+    "points": [
+      "The Ink & Quill — Oswin Parchwell.",
+      "Copperleaf Artificers — Tinkara Brassbutton.",
+      "The Weaver's Rest — Nessa Threadwillow.",
+      "Riverstone Properties — Halvor Reedbank.",
+      "Willow & Reed — Maeriel Willowbloom.",
+      "Aldren's Fine Textiles — Aldren.",
+      "The Thorned Stag — Tessa, established contact.",
+      "Stonebridge Stables.",
+      "Thornbridge Medical Hall.",
+      "Thornbridge Guild Outpost.",
+      "Council Hall."
+    ],
+    "ordinary_textiles_discount_percent": 10,
+    "unbought_books": 8,
+    "quote_cp": 16000,
+    "components_bought": false
+  },
+  "company": {
+    "section": 16,
+    "members": 9,
+    "captain": "garrun-flintbeard",
+    "duskiel_commands": false,
+    "sylvara_equipped_def": 15,
+    "rhovan": "ranger and archer"
+  },
+  "contract": {
+    "section": 17,
+    "name": "Beneath Thornbridge",
+    "holder": "Crossroads Company",
+    "rank": "C",
+    "completed": [
+      "Locate both missing adventurers.",
+      "Rescue Kaelen alive.",
+      "Rescue Liora alive.",
+      "Investigate irrigation damage.",
+      "Identify subterranean drake activity.",
+      "Defeat two smaller drakes."
+    ],
+    "open": [
+      "Locate the escaped smaller drake.",
+      "Resolve the large adult drake threat.",
+      "Restore damaged irrigation channels.",
+      "Reinforce compromised foundations.",
+      "Prevent recurring damage.",
+      "Investigate unidentified mineralized biological material."
+    ],
+    "resume_intent_day": 242,
+    "paid": false
+  },
+  "salvage": {
+    "section": 17,
+    "owner": "Duskiel",
+    "blue_crystals": 14,
+    "parasite_fragments": 9,
+    "damaged_mining_tools": 8,
+    "iron_lb": 36,
+    "copper_lb": 22,
+    "damaged_armor_sets": 2,
+    "broken_weapons": 3,
+    "document_sheets": 4,
+    "crystal_identity": null,
+    "response": "waterborne mana"
+  },
+  "pending": [
+    "Personally assess seven deceased creature imprints.",
+    "Continue private Arise recruitment.",
+    "Continue Eternal Mind research.",
+    "Continue Shadow Ascension.",
+    "Continue Sovereign Encore development.",
+    "Continue Guardian Links validation.",
+    "Continue animal parasite treatment.",
+    "Examine unidentified blue crystals.",
+    "Investigate recovered underground documents.",
+    "Consider northern quarry exploration.",
+    "Consider purchasing available grimoires.",
+    "Consider purchasing artificer components.",
+    "Monitor Garrun's irrigation assignment.",
+    "Reconcile personal distribution of company rewards.",
+    "Continue Venom's independent operations.",
+    "Continue Black Company assignments.",
+    "Continue Legion recruitment and research.",
+    "Attend outstanding appointments."
+  ],
+  "appointment": {
+    "section": 20,
+    "year": 862,
+    "day": 242,
+    "when": "evening",
+    "guest": "Liora Fernwhisper",
+    "venue": "The Thorned Stag",
+    "reserved": true,
+    "advance_due_cp": 0
+  }
+}

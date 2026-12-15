@@ -1,0 +1,241 @@
+{
+  "source_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "d515c7f2ad9861fb36f2e1d05da93411d44b2b9d08eac6b5b8d742cc5b78152b",
+      "after_sha256": "0918132dd6e1d963f046ce4c6d536159390240c9377895640965dd2a2c201dd3"
+    },
+    "README.md": {
+      "before_sha256": "c1521136e7f96e9dce644c275ad753d05f7334aed325955554b44647a00ca63b",
+      "after_sha256": "2eeb397454a1776e8c90d1936603de886c687e08c3e5608d90755ca816162b6a"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "a320a42eda645480ac6fed299afe2bad57e264beb222e454b025f1ca6e270c01",
+      "after_sha256": "9064a79f92bd400c0fafd6e0c73179f1c7946ffc0287736fc43446bca7df64cb"
+    },
+    "entities/characters/theron-ashvale.md": {
+      "before_sha256": "34374adbe516b351c38d6fb1be21adff88807239e76f2b26d81f4f99b332dc65",
+      "after_sha256": "5c2917595b75069e774a27cd451232011608aebf216f886d8bdb32e5a737fae1"
+    },
+    "entities/factions/crossroads-company.md": {
+      "before_sha256": "8eb80f3a1b23d55b70cdd60e512defbc8fa49c912f0cd7c48f5743dd8c794d71",
+      "after_sha256": "7122df66126ba7191cfb9d22d0d1b954b737f2897043de79fc9786db2a8b69b1"
+    },
+    "entities/mechanics/contract-registry.md": {
+      "before_sha256": "fc11b3313928c6007d46a7f3ee0e91dc883e022b02a0cde7377bebb893b83608",
+      "after_sha256": "abc321780075e009a7af2185a8ba1f824388f7c9c10b3ed3f88e4ba679cab83d"
+    },
+    "entities/mechanics/eternal-mind.md": {
+      "before_sha256": "b82461c205c7e6f4479777d0a643eff87de07c68f79c545203f42fc8aa6a057d",
+      "after_sha256": "fcac506648a492dbbc94daa84ef2ad2db79fc819d51213002d759148be9fa156"
+    },
+    "entities/mechanics/shadow-legion.md": {
+      "before_sha256": "9e2458ae036e27f8c1d3c6725016c2673dfaeba88c74cfff2b68ae6e2afff824",
+      "after_sha256": "b3649b22b308c5fb8b12a2cb0dda70ad11ad0f675e0b7a1d4063a64abef19c51"
+    },
+    "entities/mechanics/theron-abilities.md": {
+      "before_sha256": "448acf374999ddfbe65b79f0cf113944671be7a1f9f5f05ea282cd5afb63ba29",
+      "after_sha256": "d10cdf5934ef989eb834fdee4346b7c8dca04080fb2baa0da434f9951f6a2422"
+    },
+    "scripts/campaign_library.py": {
+      "before_sha256": "7a52c9d9cbf4e7129e4962d07844d7bd0673d11b2add9f716f8749fe6cfdf09b",
+      "after_sha256": "f0a1f93dc2683841be3ef142ecb296aab1d11857186f0cde9bd88b5be19b78e7"
+    },
+    "scripts/economy.py": {
+      "before_sha256": "c777d21a436353f0181ba2076701562efca42a426c0503341ff78aa6d59c76de",
+      "after_sha256": "373be20cfcdd3b5f3c72ef9709a1528e2e74f553067d906111007d07b5e84164"
+    },
+    "scripts/finance_v3.py": {
+      "before_sha256": "4652f75c013373ee2b6611b1c36872e815fc1d0118aef45eb8f0e56615d5399c",
+      "after_sha256": "6bd838e2dfd3a84972c70b5724dd4ff274939dfc8ad3318a5614c0b7c4f1e534"
+    },
+    "scripts/gm_dashboard.py": {
+      "before_sha256": "2e18b45a1a2352573af7223e57841dc6b32949fd17950110b5397132134d031f",
+      "after_sha256": "6c1cf9e114ba539ed1c1696ff6940f7c443b54663b4e71789864254827470c50"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "e44c1592d4c072bd6a676abef94a5e4e2050941d83eb0094066b091989beec1f",
+      "after_sha256": "5ab7f13bfa5ce5584a808558f76c8b5269d7b8bd7ff8c922ba4cbb85ee983586"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "fc57be137a381c6dc92f4e5b3302f51bd49ff1db473f14bee7942b6bed95f87f",
+      "after_sha256": "c5e27fb49aac148e3fa78d4363a25a325227c0a696ffe52b117f0171a14969f0"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "493f25379983111355b299f5544ba741794bed8113a7b0f395abc61204996637",
+      "after_sha256": "374da66ac51eb00ab47104dbb1ad107a3d5da0bf0686c259f0049678b0962752"
+    },
+    "state/checkpoint.json": {
+      "before_sha256": "dc8a3bd46fef5c0c38d86b40785de365591bc27cd9133dc6e8b4ef93047b8770",
+      "after_sha256": "c684bdb1ad7895e23c685e1c024199fd69a82f9b8d48863613a21c0a2b5b7edd"
+    },
+    "state/events/registry.json": {
+      "before_sha256": "1ac45d761454c2d669363b0e7fdfc0a0c48dc3d4c6aaba6da96ee8b7f9b9f99e",
+      "after_sha256": "77d5d75c9d9a54661c6fd7cb1c79fba38c94476c40493d25dc2c367610db2145"
+    },
+    "state/finance-ledger.json": {
+      "before_sha256": "b09ab18ab19b78fffcd417799e3c9ed74ed55c2c5bfbcce03e5a7271ea1b2ab6",
+      "after_sha256": "2bdbd85fd3203321a670f3b0c4dfccc0824258c30405bccde490b1fe80139fa4"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "f4a5bc7a23f5534f6f79a72048aefa831618fe97d35ef562fd233cca71177cc0",
+      "after_sha256": "309ede0f1ce06651ff4c902af6357d0b6ce95394a23ccfa4e80dcdca449f656d"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "967cf1b00000a190e7957fc845ac952fea5743ce869bf90ca20840d41a673fbb",
+      "after_sha256": "3521739381ed9b524db9761cd3c711813436512bfc2da19f57ee39737d34decd"
+    },
+    "state/theron-capabilities.json": {
+      "before_sha256": "2e1671b9425f6a00eb33ea9af9f85318442b003ac5fb83df70bdac2a0d5d16d5",
+      "after_sha256": "d17fb6add2a3af1aa3fa540ced24d6dd709660226bfce45cbdd2bf469ee4effe"
+    },
+    "state/world-map-handoff.md": {
+      "before_sha256": "edee970fa573e2993d045ff0192f7b9c18b9a26c8e5db2dea552796c3f163c67",
+      "after_sha256": "ddefe81e3e4f3fe814c5e1a96f3fd5cf82910b3da0e8f52bfc66799754ee8f0b"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "849c1f7e046b91d3c188b01f22cf769cd10d16802a923089844f4663faa972b8",
+      "after_sha256": "7cfa2ce91a6c76731a1a0a200d2e848dec40a3e0d37175d4a0a44b039eb2dce9"
+    },
+    "tests/test_advanced_magic.py": {
+      "before_sha256": "a8ad348864a18791ad29338e6c1ae4246e89c2ee3b078daf65cab8b09a8476da",
+      "after_sha256": "39a343751184b2a32c4dbe104e92a69883bfb02f0462a9f0ef05c6a516ac5cc3"
+    },
+    "tests/test_agency.py": {
+      "before_sha256": "cd575087c02136eaea2b9f6847edd991af7babc6553ed221bf8cee45272d11da",
+      "after_sha256": "66009403d4bc24309ac30e24eb81e776786e3adb16d80d0e71df711c7d56d135"
+    },
+    "tests/test_campaign_release.py": {
+      "before_sha256": "6b32cf594cd09b8a288fcda62662807ecaea2a0aee388fba151efb8347e98897",
+      "after_sha256": "a651a0b10e14775aab375032f325c920e1375ee2add9413868a4a6dfd9941638"
+    },
+    "tests/test_character_adoption.py": {
+      "before_sha256": "64cd19f1fce1219b69a686b48cbf37466966068bcd03bf39cc346fbf9b503cef",
+      "after_sha256": "2ba10ba944699af8e34f97e2c9a106982ba91a4a34747be3c180d7e923f57800"
+    },
+    "tests/test_character_completion.py": {
+      "before_sha256": "4ae47461728460f33ec506dfbd93cf7e70450210fdd0f126ff0e2081bdbf4f0b",
+      "after_sha256": "1dbe3d689bd35c636dd2a440dce63d37321205b40463b28990a6db7613a6c497"
+    },
+    "tests/test_character_population.py": {
+      "before_sha256": "a7521e43be65155b7978fb348b06a0cc570fc53035339443739d30d9ecdc260a",
+      "after_sha256": "7d1ec436eec8a15534cf57c83c6446d91d54a44eb08b76aa9c04942c8e00b97c"
+    },
+    "tests/test_cultural_profiles.py": {
+      "before_sha256": "b8b96b6eaad832ce8c679f15d1afc257d79b06e35e5ff745312aa44ef014db66",
+      "after_sha256": "8e777084f13f7aa1b57b9e8bbfe991bece9554f40020a49c7b56e108214a9758"
+    },
+    "tests/test_day137_finance.py": {
+      "before_sha256": "358fdb109cb20b829fbfe45b523f4c4c4ea42dbec8a8f64148d714ab3c2eec0d",
+      "after_sha256": "3d9a454336c64bc00ad6df355172028b436e52c36156f2b21859ae150665429f"
+    },
+    "tests/test_ecology.py": {
+      "before_sha256": "75a87a4b22a8a4943bd90952daa8768c2536c52fea011987f2bc77bd907de968",
+      "after_sha256": "34bd5642137ac0b7271f93ba9667d0885631182b5ead694d2590a57f11243e91"
+    },
+    "tests/test_eternal_legacy.py": {
+      "before_sha256": "e9bb6d73b7dd28aa4ce3591f23d20fe4a6c763f798693639fd385a571995bc66",
+      "after_sha256": "002ead95f968a8db683be4f1d1ee9db8bd31795aa379c3eda17c6c62a24fb450"
+    },
+    "tests/test_factions.py": {
+      "before_sha256": "e050441339896be8561ff182001c1e50bebf6c4ea06311ef213eff8421fba383",
+      "after_sha256": "6a5c0a04773218d4af1b402f7e23c19b465408469807d339469fa97a80f54383"
+    },
+    "tests/test_living_characters.py": {
+      "before_sha256": "19f1f5c763833fbe2b6ab58ae0e93a67a2596b2788b84615dea2759b618c77ae",
+      "after_sha256": "5402ef1697aa02ef504c0e61adc678595861521ec8b4b060dc0c944e8b24225e"
+    },
+    "tests/test_living_combat.py": {
+      "before_sha256": "824150e3a868d5f0eb99a764d6fe6718c44ff32b8e778c8eb37264d761ed5adc",
+      "after_sha256": "a8b73430eaae466615735592c81a29fef88941dbdbd6011d0b3d5767adeb9a28"
+    },
+    "tests/test_living_economy.py": {
+      "before_sha256": "e35b0b42d7c43f9c4bc28dcc683835e2d67a6b558398e49477691a78ff7da7b3",
+      "after_sha256": "558b3fe6a28981fc71cb85aea999592b6957fd9198e9ec2fdd8e0b71711b5242"
+    },
+    "tests/test_living_guilds.py": {
+      "before_sha256": "d40c587ea311a3135cce504f0dbf8babe1ee8673065097558909f5ea6b932d17",
+      "after_sha256": "71bc7f4326c5cc7e7aba1b97edfbfe36700641543a360ca4010374e17d2692c2"
+    },
+    "tests/test_living_inventory.py": {
+      "before_sha256": "151c00ac1d8e939861a4ef7e6ff97449607916d3c66d7871fe821cc414372b1d",
+      "after_sha256": "f2d1e09dd9fd5fe14f28a4b646bd48b2c9fc418b2151973607b5ac8d1d14cfea"
+    },
+    "tests/test_living_travel.py": {
+      "before_sha256": "d0fed3669779102132fb77dcbdfeef856fca89aab4d3f1a9204c415a52b66692",
+      "after_sha256": "cc91ddb22278aec7454c259c01b8936d1124b86ab9aab4bc7a2f6bb8f01ef249"
+    },
+    "tests/test_magic_education.py": {
+      "before_sha256": "1b8303b4d75e34f84f7a695c4d08f852407489e39baa302857b848e466de2c4c",
+      "after_sha256": "17f73a2c53eaecb13c2f33bcc9a95b2440503bc74816e37150d5ca7118623a1b"
+    },
+    "tests/test_magic_engineering.py": {
+      "before_sha256": "916eb8e9a23ad41568a4f1a270df4942b83bcc05b1cb95b5d54a065f1a7c9d73",
+      "after_sha256": "4f87aa86e474c3aaf09bf39141e612d93fe8d5e7c71801164b6d452000cbb2fb"
+    },
+    "tests/test_magic_progression.py": {
+      "before_sha256": "0f5617bff9dced539718c94cc2e929ea04b17bd7b9789cf0159860c22b291569",
+      "after_sha256": "382e592a49613b2e233bf5ff2f3f2ec66b2e4d54d2e8c0db7a6565fcff7aa957"
+    },
+    "tests/test_magic_taxonomy.py": {
+      "before_sha256": "f6c52556e755e8645734f64a1492ddfcd2c084504cdc04dd531e9bcd80548bfb",
+      "after_sha256": "5c411d89cf32971022fa242c3c198ac14a1eb627af1f8f793573fa58f666c3bd"
+    },
+    "tests/test_mind_behind_mask.py": {
+      "before_sha256": "8db5d586d370c01a176e786373f65561dff51c861ab272796c17681f828d1a9a",
+      "after_sha256": "f2fa55f117ef8836c5be77d99c4a47a38b5771dc57d41a7ec9c305d006ac58e4"
+    },
+    "tests/test_mythology.py": {
+      "before_sha256": "6f254a08b778af4ed201499c7e0a361efb01dddd15e904cb5025620d8bb46bff",
+      "after_sha256": "084f85e60fe403878610046943bd2af23a731b34b1c38961e9159b2ab9b72a06"
+    },
+    "tests/test_naming.py": {
+      "before_sha256": "35d11f7703e3b4cd4cbe41f5084e4474797d59a88d8d797785cb7404cf79bfce",
+      "after_sha256": "321d1148ac1e43c8451e81ab70d99101a7be2bae26f815b28ecb9df4bf565ac7"
+    },
+    "tests/test_north_return_house.py": {
+      "before_sha256": "d6de7fb92c7ae496481251c8a6cf74351de9034d2439932273deeb4cce9f2a52",
+      "after_sha256": "89a3f51066dfe01e48fb2289dbbac5c785a86bae25e944a3ce660091295d0ae6"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "2303d85fbfc590f80fdee8222d6376ecab65b081e9f966a9e995dbfd8ce5e0e2",
+      "after_sha256": "e8af37d75602fcfa2019f09d449383ffb3079fb56b125ea659056e8aaacfa61f"
+    },
+    "tests/test_quests.py": {
+      "before_sha256": "4cf104f1c3288211660008ee5ad1abf4030d1e6c71d92cc10002f210aff3de10",
+      "after_sha256": "9eb32d5493dbe867aea4be3c6890f52d26f00bc51af10a77615a2c7fdecd705d"
+    },
+    "tests/test_religion.py": {
+      "before_sha256": "27351ff23791dc84558406bfd4a172963cb85257993194a8d84b94ebd366e8a4",
+      "after_sha256": "c6562d09aff2b91e50f8dcb7b858a31c61668cf19db96ab543ad0b1244bd44e4"
+    },
+    "tests/test_shared_events.py": {
+      "before_sha256": "13f76bb276eaa66fe706dbcf7bfad2f5b60348a001ffdeb64920ba00903ff066",
+      "after_sha256": "39b7622b445fc29917da33871a823d8c83875829cf443a876b92210f95b600c3"
+    },
+    "tests/test_spell_registry.py": {
+      "before_sha256": "9b24293a8a61483589cce8bda89b2d0d7c0ba7bd73efc850b71145f25519517e",
+      "after_sha256": "ca17fbe909752365e7856d55b853a92c2c0647b2391633e3df48cceef876754e"
+    },
+    "tests/test_underworld.py": {
+      "before_sha256": "a53dfedd1d90e9f606f429d1fd7a8939563f33f1c91e8945dedaa0229df3bd30",
+      "after_sha256": "301c32f49f6aa238119935496e36387e6e68b6527013f5e10805c3aeee68c83d"
+    },
+    "tests/test_validate.py": {
+      "before_sha256": "f202af075f0c90f9a8bece9e065464e74e34b58254b517b30a1d1685c6a8efc1",
+      "after_sha256": "ffc5ad88ef7c160adc82b5b9f7968533ac94ae97431681a15e702ed4564d9958"
+    },
+    "tools/atlas-viewer/campaign-smoke.mjs": {
+      "before_sha256": "410bbf7e2793b99ef256bd8b487d0e1dc30ca2d39b80232f7442362e9081eb07",
+      "after_sha256": "91085c6ec17d1977eab8a488988a631c63ee84c750e33015bb769694b321268a"
+    },
+    "tools/atlas-viewer/campaign.js": {
+      "before_sha256": "afe30bc1dc3a3f14123dd64b1c1002c0ecd0e6105987d3d2bbc10605719d07fc",
+      "after_sha256": "70aa6f2b656b9be797d32df90369098eab9f88dabb52fc6b726f80c501ec0149"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "554097384f6ec6858aff879b53ff9583769c1c1323767819bcde28441c26b301",
+      "after_sha256": "08fbe161265916cba2f80cb316e1e4dbb21c694768292ce1cad7e90d4048c845"
+    }
+  }
+}

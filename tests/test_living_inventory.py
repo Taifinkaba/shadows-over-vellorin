@@ -144,8 +144,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("whisperfang", str(venom))
         npc = build_context(ROOT, "venom", ("inventory",), observer="shopkeeper", inventory_panels=panels)
         self.assertEqual(npc["inventory"], {})
-        self.assertEqual(venom["scene"], {"date": "Year 862 Day 117", "time": "21:00",
-                        "location": "Hollow Exchange, Caelthorne", "status": "ENDED"})
+        self.assertEqual(venom["scene"], {"date": "Year 862 Day 241", "time": "22:30",
+                        "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "status": "ENDED"})
 
 
     def test_shared_event_verifies_owner_batch_and_historical_replay(self):
@@ -160,7 +160,7 @@ class InventoryTests(unittest.TestCase):
             for path in ("index.json", "state/checkpoint.json", "state/events/schema.json",
                          "state/relationships/registry.json", "state/characters/access.json", RULE):
                 (root / path).parent.mkdir(exist_ok=True, parents=True)
-                copyfile(ROOT / path, root / path)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if path == "state/checkpoint.json" else path), root / path)
             (root / owner_path).write_bytes(closing)
             previous = {"schema_version": 1, "events": []}
 

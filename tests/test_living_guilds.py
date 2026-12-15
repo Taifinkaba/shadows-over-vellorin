@@ -303,7 +303,7 @@ class GuildTests(unittest.TestCase):
         for kind in ("credential", "registration", "promotion"):
             change = dict(owner_path=owner, domain="guild", claim_id=g.claim(kind, WAY, "record"),
                           before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(
+            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
                 event_id="fixture-event", event_type="guild-activity", originating_system="guild",
                 actor_ids=["duskiel"], affected_entity_ids=[WAY], faction_refs=[WAY], public_persona_id="duskiel",
                 visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

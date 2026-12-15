@@ -75,7 +75,7 @@ class CharacterAdoptionTests(unittest.TestCase):
     def test_checkpoint_and_existing_pools(self):
         checkpoint = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 117", "21:00", "Hollow Exchange, Caelthorne", "ENDED"))
+                         ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED"))
         sheet = read_sheet(ROOT / self.index["theron-ashvale"]["path"])
         self.assertEqual(sheet["physical_details"]["weight_lb"], 400)
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"], checkpoint["resources"])

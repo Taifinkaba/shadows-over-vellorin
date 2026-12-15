@@ -72,6 +72,7 @@ class Library:
         if self.gm:
             self._owners(indexed)
             self._references(indexed)
+            self._thornbridge()
         for ident, p in self.people.items():
             if self.gm and ident in self.rows:
                 continue
@@ -109,6 +110,44 @@ class Library:
                               facets={k: labels(v) for k, v in fields.items() if labels(v)})
         if payload is not None:
             self.payloads[key] = payload
+
+    def _thornbridge(self):
+        """Index handoff observations separately from established identities."""
+        path = "state/session3.json"
+        data = read_json(self.root / path)
+
+        def entry(key, title, groups, value, aliases=()):
+            self.add("s3:"+key, title, groups.split(), path, "Reported", value,
+                     aliases=aliases, period="year862-day241")
+
+        for key, title, groups in [
+            ("contract", "Beneath Thornbridge", "quests party"),
+            ("salvage", "Irrigation salvage", "inventory"),
+            ("transport", "Roadhouse Mk II and fleets", "vehicles travel"),
+            ("appointment", "Dinner at The Thorned Stag", "relationships"),
+            ("affiliations", "Black Banner", "organizations operations"),
+            ("legion", "Shadow Legion recruitment", "operations"),
+            ("research", "Eternal Mind cycle", "research magic"),
+            ("company", "Crossroads Company corrections", "party"),
+            ("atlas", "Thornbridge", "locations"),
+            ("pending", "Session 4 pending activities", "operations"),
+            ("events", "Session 3 evidence index", "history")]:
+            aliases = {"affiliations": ["Black Company", "Rhazek", "Ordelain Estate"],
+                       "legion": data["legion"]["recruits"] + data["legion"]["exploration"],
+                       "transport": list(data["transport"]["Duskiel"]["vehicles"])}
+            entry(key, title, groups, data[key], aliases.get(key, []))
+        for number, point in enumerate(data["atlas"]["points"]):
+            title, _, contact = point.rstrip(".").partition(" — ")
+            entry(f"site-{number}", title, "locations" + (" businesses" if number < 8 else ""),
+                  dict(settlement="Thornbridge", contact=contact or None, reference=point), [contact])
+        for key, title in [("encore", "Sovereign Encore Mk I"), ("links", "Guardian Links VI")]:
+            entry(key, title, "inventory research", data["construction"][key])
+        for name in ("Luna", "Ragnar", "drake"):
+            entry(name.lower(), name if name != "drake" else "Rescued drake", "animals companions creatures",
+                  dict(report=data["companions"][name], cure_confirmed=False))
+        entry("liora", "Liora Fernwhisper", "characters relationships", data["relationships"]["liora"])
+        entry("kaelen", "Kaelen (Thornbridge)", "characters",
+              dict(outcome="Rescued alive", identity="No surname confirmed"))
 
     def _atlas(self):
         self.atlas = {}

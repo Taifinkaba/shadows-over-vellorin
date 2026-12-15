@@ -103,7 +103,7 @@ class ProgressionTests(unittest.TestCase):
             for ref in ("index.json", "state/checkpoint.json", "state/events/schema.json",
                         "state/relationships/registry.json", "state/characters/access.json"):
                 (root / ref).parent.mkdir(exist_ok=True, parents=True)
-                copyfile(ROOT / ref, root / ref)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if ref == "state/checkpoint.json" else ref), root / ref)
             (root / path).parent.mkdir(parents=True)
             opening, closing = b"original evidence", b"simulated approved result"
             (root / path).write_bytes(closing)

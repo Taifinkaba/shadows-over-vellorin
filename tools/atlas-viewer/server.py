@@ -135,6 +135,7 @@ class Handler(BaseHTTPRequestHandler):
                                 "Eastern woodland track outside Silverbrook",
                                 "Chandler's House, Caelthorne",
                                 "Hollow Exchange, Caelthorne",
+                                "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

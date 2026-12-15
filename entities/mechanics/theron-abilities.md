@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -468,3 +469,7 @@ Preserve established Life Steal, assimilation, celestial physiology, transformat
 ## Year 862 Day 117 adoption
 
 Start with the [capability retrieval layer](/entities/mechanics/theron-capability-registry.md) for current practical, theoretical and persona constraints. The existing specialist tables remain authoritative.
+
+## Year 862 Day 241
+
+Mental acceleration now certified at 24× for the measured cycle only. Maximum regeneration 54 MP/s. Internal Mana Armor II would raise reported equipped DEF 90 to 108. Do not activate it on closure. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)

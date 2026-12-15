@@ -21,6 +21,7 @@ class NorthReturnHouseTests(unittest.TestCase):
         for name in ('entities', 'archive', 'state', 'changes', 'docs', 'governance'):
             shutil.copytree(ROOT/name, self.root/name)
         shutil.copy2(ROOT/'index.json', self.root/'index.json')
+        shutil.copy2(ROOT / "tests/fixtures/day117-events.json", self.root / "state/events/registry.json")
         shutil.copy2(ROOT/'archive/checkpoints/year848-day124-0145.json', self.root/'state/checkpoint.json')
         historical = json.loads((ROOT/'archive/checkpoints/year848-day124-entity-values.json').read_text())
         for ident, values in historical.items():

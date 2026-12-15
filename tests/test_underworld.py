@@ -131,7 +131,7 @@ class UnderworldTests(unittest.TestCase):
         old = b"synthetic disagreement"
         change = dict(owner_path=owner, domain="faction", claim_id="peaceful-settlement",
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
             event_id="fixture-talks", event_type="faction-operation", originating_system="faction",
             actor_ids=["venom"], affected_entity_ids=["crossroads-company"], faction_refs=["crossroads-company"],
             public_persona_id="venom", visibility="gm-restricted", reconciliation_status="staged",
@@ -161,7 +161,7 @@ class UnderworldTests(unittest.TestCase):
             "entities/mechanics/venom-persona.md": ["Direct personal spellcasting", "Resonant Veil I",
                                                   "Whisperfang I", "Never carries Last Encore"],
             "entities/mechanics/shady-salvage.md": ["Day 61", "contested ownership"],
-            "state/checkpoint.json": ["Duskiel, E Rank", '"venom_public_rank": null', "Day 118 evening"],
+            "archive/checkpoints/year862-day117.json": ["Duskiel, E Rank", '"venom_public_rank": null', "Day 118 evening"],
             "changes/chronicles/year862-days062-117-mind-behind-the-mask.md":
                 ["Current roster89", "Freight Wagon I outstanding rental receivable10GP", "entirely his"],
             "entities/quests/year860-continuing-investigations.md": ["remain unresolved"],

@@ -210,6 +210,7 @@ class LivingTravel(unittest.TestCase):
         self.assertIn("&lt;sample&gt;", panel)
         self.assertEqual(panel.count("</details>"), 1)
         self.assertNotIn("Hollow Exchange", panel)
+        self.assertNotIn("Thornbridge", panel)
         self.assertFalse(ui.context(ROOT, "venom", section="pin", subject="secret"))
     def test_shared_owner_and_replay(self):
         quest = "travel-routes"
@@ -217,7 +218,7 @@ class LivingTravel(unittest.TestCase):
         old = b"synthetic earlier snapshot"
         change = dict(owner_path=owner, domain="travel", claim_id=t.claim("travel", "segment"),
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
             event_id="fixture-progress", event_type="travel-encounter", originating_system="travel",
             actor_ids=["duskiel"], affected_entity_ids=[quest], quest_refs=[], public_persona_id="duskiel",
             visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

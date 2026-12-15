@@ -64,7 +64,7 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 ## Current checkpoint
 
-The campaign ended at **Year 862 Day 117, 9:00 PM** at the Hollow Exchange, Caelthorne. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year862-days062-117-mind-behind-the-mask.md).
+Session 3 ended at **Year 862 Day 241, 10:30 PM** in Roadhouse Mk II, Stonebridge Stables, Thornbridge. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year862-days117-241-thornbridge.md).
 
 ## Caveat
 This is a **curated entity extraction**, not a verified transcription of every historical chat message. The entity set covers major named people, creatures, places, items, quests, factions and core rules. Secondary locations and NPCs remain discoverable in the archived registry and can be promoted into entities on demand, with evidence.

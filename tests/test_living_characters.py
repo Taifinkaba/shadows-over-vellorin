@@ -10,7 +10,7 @@ from scripts.validate import ValidationError, read_json
 from scripts.validate_characters import validate_profile, validate_vlcs
 from scripts.campaign_context import permits_ability, read_capabilities
 
-STAMP = ("Year 862 Day 117", "21:00", "Hollow Exchange, Caelthorne", "ENDED")
+STAMP = ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED")
 
 
 class LivingCharacterTests(unittest.TestCase):

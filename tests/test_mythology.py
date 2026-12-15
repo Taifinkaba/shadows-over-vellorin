@@ -81,7 +81,7 @@ class MythologyTests(unittest.TestCase):
             for name in ("index.json","state/checkpoint.json","state/events/schema.json",
                          "state/relationships/registry.json","state/characters/access.json",OWNER):
                 (root/name).parent.mkdir(parents=True,exist_ok=True)
-                copyfile(ROOT/name,root/name)
+                copyfile(ROOT / ("archive/checkpoints/year862-day117.json" if name == "state/checkpoint.json" else name), root / name)
             change = dict(owner_path=OWNER,domain="discovery",claim_id=receipt.change_id,
                           before_sha256=sha256(b"previous fixture").hexdigest(),
                           after_sha256=sha256((root/OWNER).read_bytes()).hexdigest())

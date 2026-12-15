@@ -25,3 +25,7 @@ Use the [generated file index](../maps/generated/cartography/v1.0/asset-index.js
 ## Year 861 played travel
 
 [Wandering travel observations](/entities/mechanics/year-861-travel-observations.md) record played connections and observed times. The [current checkpoint](checkpoint.json) is on a local track outside Silverbrook. Visited locations are searchable in the geographic directory, with unsurveyed coordinates left unknown. Worldforge V2.1 and the Living Atlas retain their existing surveyed layers.
+
+## Thornbridge · Year 862 Day 241
+
+[Settlement and eleven sites](session3.json) under atlas. Roadhouse Mk II is at Stonebridge Stables. The Thorned Stag is the reserved dinner venue. The irrigation works are unresolved. The northern quarry is a possible destination. Eastern Road distances, coordinates, route geometry, Ordelain, Dunmarrow and underground connections need evidence before plotting.
