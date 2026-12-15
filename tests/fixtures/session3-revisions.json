@@ -229,6 +229,10 @@
       "before_sha256": "f202af075f0c90f9a8bece9e065464e74e34b58254b517b30a1d1685c6a8efc1",
       "after_sha256": "ffc5ad88ef7c160adc82b5b9f7968533ac94ae97431681a15e702ed4564d9958"
     },
+    "tests/test_worldforge_v2.py": {
+      "before_sha256": "0d9a6a7b10db5bf060aae69165b8d449fe8db68f8c5e3f787a922e443f3edb59",
+      "after_sha256": "392a272241899322de183813c0ad2cf12b84631b37bc382c6ff0b35a4588ddb9"
+    },
     "tools/atlas-viewer/campaign-smoke.mjs": {
       "before_sha256": "410bbf7e2793b99ef256bd8b487d0e1dc30ca2d39b80232f7442362e9081eb07",
       "after_sha256": "91085c6ec17d1977eab8a488988a631c63ee84c750e33015bb769694b321268a"
