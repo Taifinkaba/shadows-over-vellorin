@@ -15239,6 +15239,7 @@
       ],
       "historical_candidate_refs": [
         "changes/chronicles/year861-days001-078-wandering-bard.md",
+        "changes/chronicles/year862-days117-241-thornbridge.md",
         "archive/session-handoffs/year861-day102-user-handoff.txt"
       ],
       "conflicts": [],
@@ -17526,10 +17527,10 @@
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-day61-hidden-treasures.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "changes/chronicles/year862-days117-241-thornbridge.md",
         "archive/session-handoffs/year861-day102-user-handoff.txt",
         "archive/checkpoints/year861-day102-finance-ledger.json",
-        "archive/checkpoints/year861-day102-handoff.md",
-        "archive/checkpoints/year861-day102.json"
+        "archive/checkpoints/year861-day102-handoff.md"
       ],
       "conflicts": [],
       "missing": {
@@ -20858,6 +20859,7 @@
       "historical_candidate_refs": [
         "changes/chronicles/year861-days001-078-wandering-bard.md",
         "changes/chronicles/year862-day61-hidden-treasures.md",
+        "changes/chronicles/year862-days117-241-thornbridge.md",
         "archive/session-handoffs/year861-day102-user-handoff.txt"
       ],
       "conflicts": [],
@@ -23671,7 +23673,9 @@
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
-        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "archive/checkpoints/year862-day117-handoff.md",
+        "archive/checkpoints/year862-day117.json"
       ],
       "conflicts": [],
       "missing": {
