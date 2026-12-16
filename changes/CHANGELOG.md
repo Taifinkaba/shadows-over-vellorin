@@ -468,4 +468,4 @@ Recorded the Phase IV merge in #95. Added the [unified campaign journal, referen
 
 ## Year 862 Day 241 · Session 3 ended
 
-[Thornbridge handoff reconciliation](chronicles/year862-days117-241-thornbridge.md) preserves Day 117, separates reported balances from receipts and leaves transcript review open. Session 4 has not started.
+[Thornbridge handoff reconciliation](chronicles/year862-days117-241-thornbridge.md) preserves Day 117, separates reported balances from receipts and records transcript evidence and six unresolved purse differences. Session 4 has not started.
