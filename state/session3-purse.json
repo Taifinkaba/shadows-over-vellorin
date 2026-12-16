@@ -1,0 +1,800 @@
+{
+  "source": "Session 3 transcript, one-based lines",
+  "scope": "Comparisons against the displayed available purse only. No ownership transfer or posting inferred.",
+  "periods": [
+    {
+      "balance_line": 1513,
+      "through_line": 1513,
+      "reported_cp": 166647,
+      "evidence": [
+        {
+          "line": 1121,
+          "label": "Freight rental",
+          "cp": 1000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 2354,
+      "through_line": 2354,
+      "reported_cp": 171647,
+      "evidence": [
+        {
+          "line": 2353,
+          "label": "Commission advance",
+          "cp": 5000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 2892,
+      "through_line": 2892,
+      "reported_cp": 166647,
+      "evidence": [
+        {
+          "line": 2771,
+          "label": "Expedition advance",
+          "cp": -5000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 4830,
+      "through_line": 4830,
+      "reported_cp": 161567,
+      "evidence": [
+        {
+          "line": 4800,
+          "label": "Four final shares",
+          "cp": -5000
+        },
+        {
+          "line": 4827,
+          "label": "Breakfast",
+          "cp": -80
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 5232,
+      "through_line": 5232,
+      "reported_cp": 185567,
+      "evidence": [
+        {
+          "line": 5229,
+          "label": "Commission remainder with seal bonus",
+          "cp": 24000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 7225,
+      "through_line": 7226,
+      "reported_cp": 166767,
+      "evidence": [
+        {
+          "line": 7226,
+          "label": "Materials",
+          "cp": -18800
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 7526,
+      "through_line": 7526,
+      "reported_cp": 168027,
+      "evidence": [
+        {
+          "line": 7524,
+          "label": "Recovery",
+          "cp": 1260
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 7898,
+      "through_line": 7899,
+      "reported_cp": 168507,
+      "evidence": [
+        {
+          "line": 7899,
+          "label": "Recovery",
+          "cp": 480
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 8284,
+      "through_line": 8285,
+      "reported_cp": 171067,
+      "evidence": [
+        {
+          "line": 8285,
+          "label": "Recovery",
+          "cp": 2560
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 8574,
+      "through_line": 8575,
+      "reported_cp": 170867,
+      "evidence": [
+        {
+          "line": 8575,
+          "label": "Gift",
+          "cp": -200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 9426,
+      "through_line": 9426,
+      "reported_cp": 173097,
+      "evidence": [
+        {
+          "line": 9229,
+          "label": "Commission advance",
+          "cp": 12000
+        },
+        {
+          "line": 9293,
+          "label": "Wage advance",
+          "cp": -10500
+        },
+        {
+          "line": 9327,
+          "label": "Recovery",
+          "cp": 730
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 12297,
+      "through_line": 12299,
+      "reported_cp": 210597,
+      "evidence": [
+        {
+          "line": 12298,
+          "label": "Final payment",
+          "cp": 48000
+        },
+        {
+          "line": 12299,
+          "label": "Wages",
+          "cp": -10500
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 12671,
+      "through_line": 12672,
+      "reported_cp": 211777,
+      "evidence": [
+        {
+          "line": 12672,
+          "label": "Recovery",
+          "cp": 1180
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 13007,
+      "through_line": 13007,
+      "reported_cp": 211727,
+      "evidence": [
+        {
+          "line": 12818,
+          "label": "Lunch and drink",
+          "cp": -50
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 13413,
+      "through_line": 13414,
+      "reported_cp": 215942,
+      "evidence": [
+        {
+          "line": 13414,
+          "label": "Two performances and recovery",
+          "cp": 4215
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 13787,
+      "through_line": 13802,
+      "reported_cp": 371980,
+      "evidence": [
+        {
+          "line": 13788,
+          "label": "Commissions and bonus",
+          "cp": 155500
+        },
+        {
+          "line": 13802,
+          "label": "Performance",
+          "cp": 538
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 14179,
+      "through_line": 14180,
+      "reported_cp": 374438,
+      "evidence": [
+        {
+          "line": 14180,
+          "label": "Performance and recovery",
+          "cp": 2458
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 14475,
+      "through_line": 14476,
+      "reported_cp": 375260,
+      "evidence": [
+        {
+          "line": 14476,
+          "label": "Street performance",
+          "cp": 822
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 14824,
+      "through_line": 14825,
+      "reported_cp": 375733,
+      "evidence": [
+        {
+          "line": 14825,
+          "label": "Dungeon recovery",
+          "cp": 473
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 15035,
+      "through_line": 15037,
+      "reported_cp": 376693,
+      "evidence": [
+        {
+          "line": 15037,
+          "label": "Independent recovery",
+          "cp": 960
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 15394,
+      "through_line": 15395,
+      "reported_cp": 377383,
+      "evidence": [
+        {
+          "line": 15395,
+          "label": "Street performance",
+          "cp": 690
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 18693,
+      "through_line": 18694,
+      "reported_cp": 385383,
+      "evidence": [
+        {
+          "line": 18694,
+          "label": "Advance",
+          "cp": 8000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 19524,
+      "through_line": 19524,
+      "reported_cp": 382983,
+      "evidence": [
+        {
+          "line": 19348,
+          "label": "First rent and deposit",
+          "cp": -2400
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 19821,
+      "through_line": 19821,
+      "reported_cp": 353883,
+      "evidence": [
+        {
+          "line": 19603,
+          "label": "Fleet advance",
+          "cp": -27300
+        },
+        {
+          "line": 19753,
+          "label": "Second rent and deposit",
+          "cp": -1800
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 20714,
+      "through_line": 20714,
+      "reported_cp": 353803,
+      "evidence": [
+        {
+          "line": 20629,
+          "label": "Dinner",
+          "cp": -80
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 21087,
+      "through_line": 21087,
+      "reported_cp": 385803,
+      "evidence": [
+        {
+          "line": 20858,
+          "label": "Contract settlement",
+          "cp": 32000
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 22303,
+      "through_line": 22303,
+      "reported_cp": 374643,
+      "evidence": [
+        {
+          "line": 22085,
+          "label": "Order advance",
+          "cp": -12000
+        }
+      ],
+      "residual_cp": 840
+    },
+    {
+      "balance_line": 22884,
+      "through_line": 22884,
+      "reported_cp": 306495,
+      "evidence": [
+        {
+          "line": 22526,
+          "label": "Fleet final",
+          "cp": -55900
+        },
+        {
+          "line": 22562,
+          "label": "Order final",
+          "cp": -28000
+        },
+        {
+          "line": 22614,
+          "label": "Patrol share",
+          "cp": 1500
+        }
+      ],
+      "residual_cp": 14252
+    },
+    {
+      "balance_line": 23215,
+      "through_line": 23215,
+      "reported_cp": 209145,
+      "evidence": [
+        {
+          "line": 23148,
+          "label": "29 horses, tack, inspections and board",
+          "cp": -97350
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 23738,
+      "through_line": 23738,
+      "reported_cp": 203275,
+      "evidence": [
+        {
+          "line": 23317,
+          "label": "Half of four contractor fees",
+          "cp": -10500
+        },
+        {
+          "line": 23397,
+          "label": "Wedding and gratuity",
+          "cp": 1500
+        }
+      ],
+      "residual_cp": 3130
+    },
+    {
+      "balance_line": 26456,
+      "through_line": 26456,
+      "reported_cp": 180775,
+      "evidence": [
+        {
+          "line": 25203,
+          "label": "Compensation inferred from outstanding amount and matching drop",
+          "cp": -22500
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 27408,
+      "through_line": 27408,
+      "reported_cp": 183939,
+      "evidence": [
+        {
+          "line": 26649,
+          "label": "Performance",
+          "cp": 784
+        }
+      ],
+      "residual_cp": 2380
+    },
+    {
+      "balance_line": 30222,
+      "through_line": 30222,
+      "reported_cp": 185019,
+      "evidence": [
+        {
+          "line": 30178,
+          "label": "Meal and accommodation",
+          "cp": -60
+        }
+      ],
+      "residual_cp": 1140
+    },
+    {
+      "balance_line": 34449,
+      "through_line": 34449,
+      "reported_cp": 184939,
+      "evidence": [
+        {
+          "line": 34252,
+          "label": "Animal food",
+          "cp": -80
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 36807,
+      "through_line": 36807,
+      "reported_cp": 184539,
+      "evidence": [
+        {
+          "line": 36801,
+          "label": "Meat and provisions",
+          "cp": -400
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 58169,
+      "through_line": 58169,
+      "reported_cp": 183979,
+      "evidence": [
+        {
+          "line": 58165,
+          "label": "Meat",
+          "cp": -560
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 58364,
+      "through_line": 58364,
+      "reported_cp": 181805,
+      "evidence": [
+        {
+          "line": 58340,
+          "label": "Food, boarding, enclosure and care",
+          "cp": -1674
+        },
+        {
+          "line": 58356,
+          "label": "Ring-fenced animal reserve",
+          "cp": -500
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 67648,
+      "through_line": 67648,
+      "reported_cp": 180155,
+      "evidence": [
+        {
+          "line": 67648,
+          "label": "Workshop",
+          "cp": -1650
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 68101,
+      "through_line": 68104,
+      "reported_cp": 183355,
+      "evidence": [
+        {
+          "line": 68104,
+          "label": "Personal contract share",
+          "cp": 3200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 69347,
+      "through_line": 69359,
+      "reported_cp": 167405,
+      "evidence": [
+        {
+          "line": 69355,
+          "label": "Fleet",
+          "cp": -14250
+        },
+        {
+          "line": 69359,
+          "label": "Animal supplies",
+          "cp": -1700
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 70341,
+      "through_line": 70352,
+      "reported_cp": 166005,
+      "evidence": [
+        {
+          "line": 70352,
+          "label": "Workshop and fabrication",
+          "cp": -1400
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 71156,
+      "through_line": 71165,
+      "reported_cp": 163405,
+      "evidence": [
+        {
+          "line": 71165,
+          "label": "Food and workshop",
+          "cp": -2600
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 73064,
+      "through_line": 73064,
+      "reported_cp": 162205,
+      "evidence": [
+        {
+          "line": 73027,
+          "label": "300 lb meat",
+          "cp": -1200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 73549,
+      "through_line": 73549,
+      "reported_cp": 161005,
+      "evidence": [
+        {
+          "line": 73516,
+          "label": "300 lb meat",
+          "cp": -1200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 74183,
+      "through_line": 74183,
+      "reported_cp": 159805,
+      "evidence": [
+        {
+          "line": 74150,
+          "label": "300 lb meat",
+          "cp": -1200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 74975,
+      "through_line": 74975,
+      "reported_cp": 152905,
+      "evidence": [
+        {
+          "line": 74961,
+          "label": "Draft transfer handling",
+          "cp": -2400
+        },
+        {
+          "line": 74965,
+          "label": "Workshop",
+          "cp": -2100
+        },
+        {
+          "line": 74969,
+          "label": "Food",
+          "cp": -2400
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 76844,
+      "through_line": 76844,
+      "reported_cp": 143845,
+      "evidence": [
+        {
+          "line": 76843,
+          "label": "57 supply entries including rope",
+          "cp": -6660
+        }
+      ],
+      "residual_cp": -2400
+    },
+    {
+      "balance_line": 78610,
+      "through_line": 78610,
+      "reported_cp": 147123,
+      "evidence": [
+        {
+          "line": 78606,
+          "label": "Woodland currency",
+          "cp": 3278
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 80399,
+      "through_line": 80426,
+      "reported_cp": 154083,
+      "evidence": [
+        {
+          "line": 80410,
+          "label": "Sales",
+          "cp": 11200
+        },
+        {
+          "line": 80414,
+          "label": "Restoration",
+          "cp": -1200
+        },
+        {
+          "line": 80418,
+          "label": "Supplies",
+          "cp": -2200
+        },
+        {
+          "line": 80422,
+          "label": "Board",
+          "cp": -540
+        },
+        {
+          "line": 80426,
+          "label": "Examination",
+          "cp": -300
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 81113,
+      "through_line": 81113,
+      "reported_cp": 155613,
+      "evidence": [
+        {
+          "line": 80598,
+          "label": "Personal rescue reward",
+          "cp": 3000
+        },
+        {
+          "line": 80678,
+          "label": "Book and five botanical lots",
+          "cp": -1790
+        },
+        {
+          "line": 80740,
+          "label": "Dinner",
+          "cp": -180
+        },
+        {
+          "line": 80781,
+          "label": "Tips",
+          "cp": 500
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 81740,
+      "through_line": 81740,
+      "reported_cp": 155603,
+      "evidence": [
+        {
+          "line": 81538,
+          "label": "Drink for Torrick",
+          "cp": -10
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 82672,
+      "through_line": 82672,
+      "reported_cp": 155403,
+      "evidence": [
+        {
+          "line": 82511,
+          "label": "Examination",
+          "cp": -200
+        }
+      ],
+      "residual_cp": 0
+    },
+    {
+      "balance_line": 83283,
+      "through_line": 83283,
+      "reported_cp": 155743,
+      "evidence": [
+        {
+          "line": 83245,
+          "label": "Tips",
+          "cp": 460
+        },
+        {
+          "line": 83245,
+          "label": "Dinner and refreshments",
+          "cp": -120
+        }
+      ],
+      "residual_cp": 0
+    }
+  ]
+}

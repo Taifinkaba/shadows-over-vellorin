@@ -6138,8 +6138,11 @@
       "day241_reconciliation": {
         "opening_cp": 165647,
         "reported_cp": 155743,
-        "unexplained_cp": -9904,
-        "postings": []
+        "unexplained_cp": 19342,
+        "postings": [],
+        "net_change_cp": -9904,
+        "identified_change_cp": -29246,
+        "evidence_ref": "state/session3-purse.json"
       }
     },
     "independent-holdings": {
@@ -6202,7 +6205,7 @@
   },
   "session3_reports_cp": {
     "animal_allocation": 500,
-    "allocation_parent": null,
+    "allocation_parent": "earned-personal-purse",
     "golden_crown_currency": 2275500,
     "included_disposition": 371500,
     "appraisals": {
@@ -6225,6 +6228,9 @@
     "royalties": null,
     "deposits": null,
     "legion_recovery": null,
-    "businesses": null
+    "businesses": null,
+    "golden_crown_opening": 1904000,
+    "disposition_gross": 386000,
+    "disposition_expenses": 14500
   }
 }

@@ -11,7 +11,7 @@
     },
     "changes/CHANGELOG.md": {
       "before_sha256": "a320a42eda645480ac6fed299afe2bad57e264beb222e454b025f1ca6e270c01",
-      "after_sha256": "9064a79f92bd400c0fafd6e0c73179f1c7946ffc0287736fc43446bca7df64cb"
+      "after_sha256": "9877f0e098bada5f7dc05ea92aec4bf4205614392580c5cb9473b458d94ea8c1"
     },
     "entities/characters/theron-ashvale.md": {
       "before_sha256": "34374adbe516b351c38d6fb1be21adff88807239e76f2b26d81f4f99b332dc65",
@@ -39,7 +39,7 @@
     },
     "scripts/campaign_library.py": {
       "before_sha256": "7a52c9d9cbf4e7129e4962d07844d7bd0673d11b2add9f716f8749fe6cfdf09b",
-      "after_sha256": "f0a1f93dc2683841be3ef142ecb296aab1d11857186f0cde9bd88b5be19b78e7"
+      "after_sha256": "297d01c576d180c382665dca87f4baa1490f8859a0c9d625f41937991d3ef11b"
     },
     "scripts/economy.py": {
       "before_sha256": "c777d21a436353f0181ba2076701562efca42a426c0503341ff78aa6d59c76de",
@@ -79,15 +79,15 @@
     },
     "state/finance-ledger.json": {
       "before_sha256": "b09ab18ab19b78fffcd417799e3c9ed74ed55c2c5bfbcce03e5a7271ea1b2ab6",
-      "after_sha256": "2bdbd85fd3203321a670f3b0c4dfccc0824258c30405bccde490b1fe80139fa4"
+      "after_sha256": "3a1d1818decdc2e148926d5e3b041ad01a7b5e22a0611c785314b0371a66e9e1"
     },
     "state/next-chat-handoff.md": {
       "before_sha256": "f4a5bc7a23f5534f6f79a72048aefa831618fe97d35ef562fd233cca71177cc0",
-      "after_sha256": "309ede0f1ce06651ff4c902af6357d0b6ce95394a23ccfa4e80dcdca449f656d"
+      "after_sha256": "570c9fcaae169373c8ac82098c91600b385f2438211a3cb93b59be48c92771ae"
     },
     "state/open-verifications.md": {
       "before_sha256": "967cf1b00000a190e7957fc845ac952fea5743ce869bf90ca20840d41a673fbb",
-      "after_sha256": "3521739381ed9b524db9761cd3c711813436512bfc2da19f57ee39737d34decd"
+      "after_sha256": "9c9ad4c5e4a4567643fd743b55914f3cd94b279620ecf3af515e834ffb877ede"
     },
     "state/theron-capabilities.json": {
       "before_sha256": "2e1671b9425f6a00eb33ea9af9f85318442b003ac5fb83df70bdac2a0d5d16d5",

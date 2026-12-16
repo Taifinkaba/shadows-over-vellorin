@@ -130,12 +130,13 @@ class Library:
             ("research", "Eternal Mind cycle", "research magic"),
             ("company", "Crossroads Company corrections", "party"),
             ("atlas", "Thornbridge", "locations"),
+            ("harvest", "Grand Celestial Harvest", "inventory research"),
             ("pending", "Session 4 pending activities", "operations"),
             ("events", "Session 3 evidence index", "history")]:
             aliases = {"affiliations": ["Black Company", "Rhazek", "Ordelain Estate"],
                        "legion": data["legion"]["recruits"] + data["legion"]["exploration"],
                        "transport": list(data["transport"]["Duskiel"]["vehicles"])}
-            entry(key, title, groups, data[key], aliases.get(key, []))
+            entry(key, title, groups, data[key], aliases.get(key, []) + (list(data["legion"]["registry"].values()) if key == "legion" else []))
         for number, point in enumerate(data["atlas"]["points"]):
             title, _, contact = point.rstrip(".").partition(" — ")
             entry(f"site-{number}", title, "locations" + (" businesses" if number < 8 else ""),
@@ -145,9 +146,12 @@ class Library:
         for name in ("Luna", "Ragnar", "drake"):
             entry(name.lower(), name if name != "drake" else "Rescued drake", "animals companions creatures",
                   dict(report=data["companions"][name], cure_confirmed=False))
-        entry("liora", "Liora Fernwhisper", "characters relationships", data["relationships"]["liora"])
-        entry("kaelen", "Kaelen (Thornbridge)", "characters",
-              dict(outcome="Rescued alive", identity="No surname confirmed"))
+        entry("liora", "Liora Fernwhisper", "characters relationships", data["relationships"]["liora"] |
+              dict(registration=data["relationships"]["registration"]["Liora Fernwhisper"],
+                   fields=data["relationships"]["fields"]))
+        entry("kaelen", "Kaelen Ironbranch", "characters",
+              dict(outcome="Rescued alive", registration=data["relationships"]["registration"]["Kaelen Ironbranch"],
+                   fields=data["relationships"]["fields"]))
 
     def _atlas(self):
         self.atlas = {}

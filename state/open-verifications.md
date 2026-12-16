@@ -477,4 +477,4 @@ Four unresolved identity flags retain separate records in the [comparison report
 
 ## Session 3 · Year 862 Day 241
 
-[Issue-by-issue verification queue](/changes/chronicles/year862-days117-241-thornbridge.md#reconciliation-and-verification-queue). Obtain the full source before certifying scene order, transfers, rewrites or progression. Preserve the closing reports without synthetic receipts.
+[Issue-by-issue verification queue](/changes/chronicles/year862-days117-241-thornbridge.md#reconciliation-and-verification-queue). The transcript was indexed. Review six purse differences, historical persona attribution and collapsed reports lacking itemized amounts. Preserve the closing reports without synthetic receipts.

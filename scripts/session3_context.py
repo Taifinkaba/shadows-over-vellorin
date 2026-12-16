@@ -31,7 +31,7 @@ def package(root):
              and (r["id"] in owners or r["type"] in {"items", "properties", "quests"})}
     files.update(r for r in read_json(root / "state/relationships/registry.json")["records"]
                  if any(name in r for name in company | {"duskiel", "venom"}))
-    files.update(["AGENTS.md", "governance/precedence.md", "state/next-chat-handoff.md",
+    files.update(["state/session3-purse.json", "AGENTS.md", "governance/precedence.md", "state/next-chat-handoff.md",
                   "state/inventory/references.json", "state/open-verifications.md",
                   "docs/narration-format.md", checkpoint["source"]])
     return dict(scope="GM only. Never forward to observers. Earlier readings are historical where superseded.",
