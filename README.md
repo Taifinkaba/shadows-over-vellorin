@@ -129,3 +129,5 @@ Living Magic subphases, historical authority and scene availability checks.
 - [Living Religion System](docs/religion-system.md) — religious evidence, consent, services, institutions and rituals.
 
 - [Living Faction System](docs/faction-system.md) — faction authority, diplomacy, concurrent operations and resource ownership.
+
+[Living character progression](docs/character-progression.md) covers individual XP, training and pending Crossroads assessments.

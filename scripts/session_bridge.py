@@ -8,6 +8,7 @@ if __package__:
     from .relationship_context import build_relationship_context
     from .shared_events import CHANGE_FIELDS, LIVE, validate_ledger
     from .reconcile_events import verify_batch
+    from .character_progression import progression_view
     from .validate import read_json, require
 else:
     from agency import INTENSITY
@@ -15,6 +16,7 @@ else:
     from relationship_context import build_relationship_context
     from shared_events import CHANGE_FIELDS, LIVE, validate_ledger
     from reconcile_events import verify_batch
+    from character_progression import progression_view
     from validate import read_json, require
 
 URL = "https://github.com/Taifinkaba/shadows-over-vellorin"
@@ -45,6 +47,9 @@ def startup(root, *, scene=False, participants=()):
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
     if scene:
+        if participants:
+            info["progression"] = {key: change for key in participants
+                                   if (change := progression_view(root, key, gm=True))}
         date = re.fullmatch(r"Year (\d+) Day (\d+)", cp["date"])
         stamp = dict(year=int(date[1]), day=int(date[2]), time=cp["time"])
         info.update(resources=cp["resources"], capability_routes=policy["entries"],

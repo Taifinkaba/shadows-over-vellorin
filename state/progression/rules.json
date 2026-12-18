@@ -1,0 +1,12 @@
+{
+  "base": {
+    "practice": 5, "training": 10, "technical": 25, "professional": 50,
+    "combat": 50, "discovery": 100, "contract-E": 25, "contract-D": 60,
+    "contract-C": 120, "contract-B": 250, "contract-A": 500,
+    "contract-S": 1000, "contract-S+": 2000
+  },
+  "participation_percent": {"support": 50, "direct": 100},
+  "difficulty_percent": {"easy": 75, "standard": 100, "hard": 125},
+  "daily_repeats": 2,
+  "skill_thresholds": [0, 50, 150, 350, 700, 1250]
+}

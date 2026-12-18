@@ -1,0 +1,1511 @@
+[
+  {
+    "receipt_id": "review-garrun-flintbeard",
+    "character_id": "garrun-flintbeard",
+    "event_id": "session3-review-garrun-flintbeard",
+    "effective": {
+      "year": 862,
+      "days": [
+        70,
+        241
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": 54,
+      "hp_max": 54,
+      "mp": 35,
+      "mp_max": 35,
+      "defense": 17,
+      "equipped_defense": 26,
+      "skills": [
+        "Axe Combat 4/5",
+        "Armor 4/5",
+        "Blacksmithing 3/5",
+        "Defense 3/5",
+        "Dungeon Exploration 4/5"
+      ],
+      "abilities": [
+        "Reinforced Cleave: 10 MP. Adds 1d6 damage.",
+        "Stone Guard: 8 MP. Absorbs 10 frontal damage over 20 seconds."
+      ],
+      "attributes": [
+        17,
+        10,
+        17,
+        12,
+        13,
+        11
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": 54,
+      "hp_max": 78,
+      "mp": 35,
+      "mp_max": 56,
+      "defense": 17,
+      "equipped_defense": 26,
+      "skills": [
+        "Axe Combat 4/5",
+        "Armor 4/5",
+        "Blacksmithing 3/5",
+        "Defense 3/5",
+        "Dungeon Exploration 4/5"
+      ],
+      "abilities": [
+        "Reinforced Cleave: 10 MP. Adds 1d6 damage.",
+        "Stone Guard: 8 MP. Absorbs 10 frontal damage over 20 seconds."
+      ],
+      "attributes": [
+        19,
+        10,
+        19,
+        12,
+        14,
+        12
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/garrun-flintbeard.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T83176–83187",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "assessment": "Days 70–78 caravan command, 86–90 Hollow Iron Mines leadership and 113–117 Warden handling and maintenance authorization. Reported team drake engagement, T83176–83187. Review command decisions separately from team kills. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      2,
+      0,
+      2,
+      0,
+      1,
+      1
+    ],
+    "resources": {
+      "hp_max": 24,
+      "mp_max": 21
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Axe Combat": [
+        4,
+        5
+      ],
+      "Defense": [
+        3,
+        4
+      ]
+    },
+    "review": "leadership, logistics and tactics",
+    "techniques": [
+      {
+        "character_id": "garrun-flintbeard",
+        "name": "Commanding Presence",
+        "discipline": "Leadership",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/garrun-flintbeard.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "garrun-flintbeard",
+        "name": "Sweeping Cleave",
+        "discipline": "Axe Combat",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/garrun-flintbeard.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "garrun-flintbeard",
+        "name": "Rallying Guard",
+        "discipline": "Defense",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/garrun-flintbeard.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-veyla-thornroot",
+    "character_id": "veyla-thornroot",
+    "event_id": "session3-review-veyla-thornroot",
+    "effective": {
+      "year": 862,
+      "days": [
+        86,
+        241
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": 42,
+      "hp_max": 42,
+      "mp": 30,
+      "mp_max": 30,
+      "defense": 15,
+      "equipped_defense": 25,
+      "skills": [
+        "Swordsmanship 3/5",
+        "Shield Combat 3/5",
+        "Conditioning 4/5",
+        "Reinforcement 1/5",
+        "Dungeon Exploration 1/5"
+      ],
+      "abilities": [
+        "Braced Guard: 6 MP. Absorbs 8 frontal damage over 20 seconds.",
+        "Heavy Strike: 8 MP. Adds 1d4 damage."
+      ],
+      "attributes": [
+        16,
+        11,
+        16,
+        10,
+        12,
+        13
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": 42,
+      "hp_max": 66,
+      "mp": 30,
+      "mp_max": 48,
+      "defense": 15,
+      "equipped_defense": 25,
+      "skills": [
+        "Swordsmanship 3/5",
+        "Shield Combat 3/5",
+        "Conditioning 4/5",
+        "Reinforcement 1/5",
+        "Dungeon Exploration 1/5"
+      ],
+      "abilities": [
+        "Braced Guard: 6 MP. Absorbs 8 frontal damage over 20 seconds.",
+        "Heavy Strike: 8 MP. Adds 1d4 damage."
+      ],
+      "attributes": [
+        18,
+        12,
+        18,
+        10,
+        13,
+        13
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/veyla-thornroot.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T82235",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "Session III T77105, T77359"
+    ],
+    "assessment": "Days 86–90 led Greenhollow recovery. Day 239 sorted herbs and rejected an unsuitable preparation. This does not establish reinforcement mastery. Examined evacuated survivors with Elira, T82235. No solo diagnosis established. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      2,
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    "resources": {
+      "hp_max": 24,
+      "mp_max": 18
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Swordsmanship": [
+        3,
+        4
+      ],
+      "Shield Combat": [
+        3,
+        4
+      ],
+      "Reinforcement": [
+        1,
+        3
+      ]
+    },
+    "review": "agriculture, herbalism and merchant skills",
+    "techniques": [
+      {
+        "character_id": "veyla-thornroot",
+        "name": "Shield Counter",
+        "discipline": "Shield Combat",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/veyla-thornroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "veyla-thornroot",
+        "name": "Reinforced Body",
+        "discipline": "Reinforcement",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/veyla-thornroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "veyla-thornroot",
+        "name": "Guard Breaker",
+        "discipline": "Swordsmanship",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/veyla-thornroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-fenn-quickwhistle",
+    "character_id": "fenn-quickwhistle",
+    "event_id": "session3-review-fenn-quickwhistle",
+    "effective": {
+      "year": 862,
+      "days": [
+        25,
+        241
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 1,
+      "rank": "D",
+      "hp": 22,
+      "hp_max": 22,
+      "mp": 25,
+      "mp_max": 25,
+      "defense": 8,
+      "equipped_defense": 13,
+      "skills": [
+        "Stealth 3/5",
+        "Traps 3/5",
+        "Mechanisms 3/5",
+        "Archery 2/5",
+        "Tracking 1/5"
+      ],
+      "abilities": [
+        "Quiet Footfall: 5 MP. 30 seconds."
+      ],
+      "attributes": [
+        7,
+        17,
+        10,
+        14,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 4,
+      "rank": "D",
+      "hp": 22,
+      "hp_max": 37,
+      "mp": 25,
+      "mp_max": 49,
+      "defense": 8,
+      "equipped_defense": 13,
+      "skills": [
+        "Stealth 3/5",
+        "Traps 3/5",
+        "Mechanisms 3/5",
+        "Archery 2/5",
+        "Tracking 1/5"
+      ],
+      "abilities": [
+        "Quiet Footfall: 5 MP. 30 seconds."
+      ],
+      "attributes": [
+        7,
+        19,
+        11,
+        17,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/fenn-quickwhistle.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T83192",
+      "changes/chronicles/year862-day61-hidden-treasures.md",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "assessment": "Days 25–28 axle fault and Day 43 wagon fitting. Days 79–86 joint wagon development. Days 110–117 locksmith work and joint containment repair. Royalties do not prove separate work. Identified support reinforcement approach, T83192. Installation unverified. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      0,
+      2,
+      1,
+      3,
+      0,
+      0
+    ],
+    "resources": {
+      "hp_max": 15,
+      "mp_max": 24
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Mechanisms": [
+        3,
+        5
+      ],
+      "Traps": [
+        3,
+        4
+      ]
+    },
+    "review": "mechanical and structural engineering",
+    "techniques": [
+      {
+        "character_id": "fenn-quickwhistle",
+        "name": "Rapid Repair",
+        "discipline": "Mechanisms",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/fenn-quickwhistle.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "fenn-quickwhistle",
+        "name": "Mechanism Analysis",
+        "discipline": "Mechanisms",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/fenn-quickwhistle.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "fenn-quickwhistle",
+        "name": "Precision Disarm",
+        "discipline": "Traps",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/fenn-quickwhistle.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-iselle-moonbrook",
+    "character_id": "iselle-moonbrook",
+    "event_id": "session3-review-iselle-moonbrook",
+    "effective": {
+      "year": 862,
+      "days": [
+        113,
+        241
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 2,
+      "rank": "D",
+      "hp": 29,
+      "hp_max": 29,
+      "mp": 80,
+      "mp_max": 80,
+      "defense": 9,
+      "equipped_defense": 15,
+      "skills": [
+        "Hydromancy 4/5",
+        "Magical Control 3/5",
+        "Mana Efficiency 3/5",
+        "Concentration 3/5",
+        "Defensive Magic 1/5"
+      ],
+      "abilities": [
+        "Water Bolt: 7 MP. 2d6 damage; 40 ft.",
+        "Water Bind: 10 MP. Restraint up to 10 seconds.",
+        "Ripple Shield: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Water Purification: 8 MP. Water purification."
+      ],
+      "attributes": [
+        7,
+        12,
+        10,
+        18,
+        15,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "D",
+      "hp": 29,
+      "hp_max": 44,
+      "mp": 80,
+      "mp_max": 113,
+      "defense": 9,
+      "equipped_defense": 15,
+      "skills": [
+        "Hydromancy 4/5",
+        "Magical Control 3/5",
+        "Mana Efficiency 3/5",
+        "Concentration 3/5",
+        "Defensive Magic 1/5"
+      ],
+      "abilities": [
+        "Water Bolt: 7 MP. 2d6 damage; 40 ft.",
+        "Water Bind: 10 MP. Restraint up to 10 seconds.",
+        "Ripple Shield: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Water Purification: 8 MP. Water purification."
+      ],
+      "attributes": [
+        7,
+        12,
+        11,
+        21,
+        17,
+        14
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/iselle-moonbrook.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T83188–83190",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "assessment": "Days 113–117 shared Broken Spire containment repair. Distinguish joint results from hydraulic proficiency. Mapped tunnels under channel foundations, T83188–83190. No completed rebuild. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      0
+    ],
+    "resources": {
+      "hp_max": 15,
+      "mp_max": 33
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Hydromancy": [
+        4,
+        5
+      ],
+      "Magical Control": [
+        3,
+        4
+      ],
+      "Mana Efficiency": [
+        3,
+        4
+      ]
+    },
+    "review": "hydraulic engineering",
+    "techniques": [
+      {
+        "character_id": "iselle-moonbrook",
+        "name": "Pressurized Water Lance",
+        "discipline": "Hydromancy",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/iselle-moonbrook.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "iselle-moonbrook",
+        "name": "Flow Control",
+        "discipline": "Hydromancy",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/iselle-moonbrook.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "iselle-moonbrook",
+        "name": "Greater Ripple Shield",
+        "discipline": "Defensive Magic",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/iselle-moonbrook.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-elira-dawnpetal",
+    "character_id": "elira-dawnpetal",
+    "event_id": "session3-review-elira-dawnpetal",
+    "effective": {
+      "year": 862,
+      "days": [
+        79,
+        241
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 2,
+      "rank": "D",
+      "hp": 37,
+      "hp_max": 37,
+      "mp": 85,
+      "mp_max": 85,
+      "defense": 10,
+      "equipped_defense": 16,
+      "skills": [
+        "Restoration 3/5",
+        "Medicine 4/5",
+        "Herbalism 4/5",
+        "Protection 2/5",
+        "Concentration 3/5",
+        "Dungeon Exploration 2/5"
+      ],
+      "abilities": [
+        "Gentle Restoration: 10 MP. Touch, restores up to 11 HP.",
+        "Field Stabilization: 7 MP. Field stabilization.",
+        "Healing Weave: 18 MP. Restores up to 18 HP over 30 seconds.",
+        "Verdant Ward: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Herbal Diagnosis: 5 MP. Herbal diagnosis."
+      ],
+      "attributes": [
+        12,
+        10,
+        14,
+        15,
+        18,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "D",
+      "hp": 37,
+      "hp_max": 58,
+      "mp": 85,
+      "mp_max": 118,
+      "defense": 10,
+      "equipped_defense": 16,
+      "skills": [
+        "Restoration 3/5",
+        "Medicine 4/5",
+        "Herbalism 4/5",
+        "Protection 2/5",
+        "Concentration 3/5",
+        "Dungeon Exploration 2/5"
+      ],
+      "abilities": [
+        "Gentle Restoration: 10 MP. Touch, restores up to 11 HP.",
+        "Field Stabilization: 7 MP. Field stabilization.",
+        "Healing Weave: 18 MP. Restores up to 18 HP over 30 seconds.",
+        "Verdant Ward: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Herbal Diagnosis: 5 MP. Herbal diagnosis."
+      ],
+      "attributes": [
+        12,
+        10,
+        16,
+        16,
+        21,
+        14
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/elira-dawnpetal.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T82235",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+      "Session III T77359"
+    ],
+    "assessment": "Days 79–86 Gentle Bloom established. Ownership alone earns nothing. Day 239 stabilized injured merchant. Examined survivors with Veyla, T82235. Parasite diagnosis needs separate proof. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      0
+    ],
+    "resources": {
+      "hp_max": 21,
+      "mp_max": 33
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Restoration": [
+        3,
+        4
+      ],
+      "Medicine": [
+        4,
+        5
+      ],
+      "Herbalism": [
+        4,
+        5
+      ],
+      "Protection": [
+        2,
+        3
+      ]
+    },
+    "review": "emergency medicine and parasite diagnosis",
+    "techniques": [
+      {
+        "character_id": "elira-dawnpetal",
+        "name": "Greater Restoration",
+        "discipline": "Restoration",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/elira-dawnpetal.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "elira-dawnpetal",
+        "name": "Mass Stabilization",
+        "discipline": "Medicine",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/elira-dawnpetal.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "elira-dawnpetal",
+        "name": "Purifying Touch",
+        "discipline": "Restoration",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/elira-dawnpetal.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-rhovan-ashfang",
+    "character_id": "rhovan-ashfang",
+    "event_id": "session3-review-rhovan-ashfang",
+    "effective": {
+      "year": 862,
+      "days": [
+        165,
+        239
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 3,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 48,
+      "mp": null,
+      "mp_max": 38,
+      "defense": null,
+      "equipped_defense": 19,
+      "skills": [
+        "Tracking 4/5",
+        "Archery 4/5",
+        "Survival 4/5",
+        "Underground Tracking 1/5"
+      ],
+      "abilities": [
+        "Piercing Arrow: 8 MP. Adds 1d6 damage.",
+        "Hunter's Mark: 10 MP. Tracks for 5 minutes."
+      ],
+      "attributes": [
+        14,
+        19,
+        15,
+        12,
+        17,
+        10
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 62,
+      "mp": null,
+      "mp_max": 56,
+      "defense": null,
+      "equipped_defense": 19,
+      "skills": [
+        "Tracking 4/5",
+        "Archery 4/5",
+        "Survival 4/5",
+        "Underground Tracking 1/5"
+      ],
+      "abilities": [
+        "Piercing Arrow: 8 MP. Adds 1d6 damage.",
+        "Hunter's Mark: 10 MP. Tracks for 5 minutes."
+      ],
+      "attributes": [
+        14,
+        21,
+        16,
+        12,
+        18,
+        10
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/rhovan-ashfang.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T77656",
+      "Session III T32316, T37011"
+    ],
+    "assessment": "Day 165 followed horse tracks with Veyla. Day 166 found no identifiable tracks. Preserve both results. Protected injured Sylvara, T77656. No independent tracking test established. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      0,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "resources": {
+      "hp_max": 14,
+      "mp_max": 18
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Tracking": [
+        4,
+        5
+      ],
+      "Survival": [
+        4,
+        5
+      ],
+      "Underground Tracking": [
+        1,
+        2
+      ]
+    },
+    "review": "reconnaissance and rescue operations",
+    "techniques": [
+      {
+        "character_id": "rhovan-ashfang",
+        "name": "Silent Pursuit",
+        "discipline": "Tracking",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/rhovan-ashfang.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "rhovan-ashfang",
+        "name": "Multi-Shot",
+        "discipline": "Archery",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/rhovan-ashfang.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "rhovan-ashfang",
+        "name": "Advanced Hunter's Mark",
+        "discipline": "Tracking",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/rhovan-ashfang.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-morga-ironroot",
+    "character_id": "morga-ironroot",
+    "event_id": "session3-review-morga-ironroot",
+    "effective": {
+      "year": 862,
+      "days": [
+        168,
+        168
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 3,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 68,
+      "mp": null,
+      "mp_max": 32,
+      "defense": null,
+      "equipped_defense": 31,
+      "skills": [
+        "Shield Combat 4/5",
+        "Armor 4/5",
+        "Formation 4/5"
+      ],
+      "abilities": [
+        "Guardian Stand: 10 MP. Absorbs 15 damage over 20 seconds.",
+        "Shield Intercept: 8 MP"
+      ],
+      "attributes": [
+        19,
+        9,
+        20,
+        10,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 88,
+      "mp": null,
+      "mp_max": 44,
+      "defense": null,
+      "equipped_defense": 31,
+      "skills": [
+        "Shield Combat 4/5",
+        "Armor 4/5",
+        "Formation 4/5"
+      ],
+      "abilities": [
+        "Guardian Stand: 10 MP. Absorbs 15 damage over 20 seconds.",
+        "Shield Intercept: 8 MP"
+      ],
+      "attributes": [
+        21,
+        9,
+        22,
+        10,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/morga-ironroot.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T51806–51830",
+      "Session III T51381"
+    ],
+    "assessment": "Day 168 took a defensive position between roots and company. Assess formation and interception as related actions. Intercepted attack on Elira, T51806–51830. Review formation work separately. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      2,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "resources": {
+      "hp_max": 20,
+      "mp_max": 12
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Shield Combat": [
+        4,
+        5
+      ],
+      "Armor": [
+        4,
+        5
+      ],
+      "Formation": [
+        4,
+        5
+      ]
+    },
+    "review": "protective escort",
+    "techniques": [
+      {
+        "character_id": "morga-ironroot",
+        "name": "Bastion Stance",
+        "discipline": "Formation",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/morga-ironroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "morga-ironroot",
+        "name": "Guardian Interception",
+        "discipline": "Shield Combat",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/morga-ironroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "morga-ironroot",
+        "name": "Shield Advance",
+        "discipline": "Formation",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/morga-ironroot.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  },
+  {
+    "receipt_id": "review-sylvara-emberveil",
+    "character_id": "sylvara-emberveil",
+    "event_id": "session3-review-sylvara-emberveil",
+    "effective": {
+      "year": 862,
+      "days": [
+        113,
+        168
+      ]
+    },
+    "category": "retrospective",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 31,
+      "mp": null,
+      "mp_max": 120,
+      "defense": null,
+      "equipped_defense": 15,
+      "skills": [
+        "Pyromancy 4/5",
+        "Countermagic 4/5",
+        "Magical Control 3/5"
+      ],
+      "abilities": [
+        "Flame Lance: 12 MP. 3d6 damage.",
+        "Counterweave: 18 MP",
+        "Ember Ward: 14 MP. Absorbs 10 damage."
+      ],
+      "attributes": [
+        8,
+        12,
+        11,
+        20,
+        16,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 4,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 41,
+      "mp": null,
+      "mp_max": 146,
+      "defense": null,
+      "equipped_defense": 15,
+      "skills": [
+        "Pyromancy 4/5",
+        "Countermagic 4/5",
+        "Magical Control 3/5"
+      ],
+      "abilities": [
+        "Flame Lance: 12 MP. 3d6 damage.",
+        "Counterweave: 18 MP",
+        "Ember Ward: 14 MP. Absorbs 10 damage."
+      ],
+      "attributes": [
+        8,
+        12,
+        11,
+        23,
+        17,
+        14
+      ],
+      "xp": null
+    },
+    "xp": null,
+    "evidence": [
+      "entities/characters/sylvara-emberveil.md",
+      "changes/chronicles/year862-days117-241-thornbridge.md",
+      "Session III T53289",
+      "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    ],
+    "assessment": "Days 113–117 shared Broken Spire containment restoration with Fenn and Iselle. No individual counterweave certification inferred. Flame Lance against Rootheart, T53289. No containment assessment. Verify non-overlapping participation, XP balance, growth overrides and practical tests before award.",
+    "certification": null,
+    "allocation": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      0
+    ],
+    "resources": {
+      "hp_max": 10,
+      "mp_max": 26
+    },
+    "state": "pending",
+    "economic": null,
+    "inventory": null,
+    "visibility": "gm",
+    "supersedes": null,
+    "reverses": null,
+    "skill_targets": {
+      "Pyromancy": [
+        4,
+        5
+      ],
+      "Magical Control": [
+        3,
+        4
+      ]
+    },
+    "review": "countermagic development and magical containment",
+    "techniques": [
+      {
+        "character_id": "sylvara-emberveil",
+        "name": "Controlled Flame Burst",
+        "discipline": "Pyromancy",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/sylvara-emberveil.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "sylvara-emberveil",
+        "name": "Greater Counterweave",
+        "discipline": "Countermagic",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/sylvara-emberveil.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      },
+      {
+        "character_id": "sylvara-emberveil",
+        "name": "Focused Inferno",
+        "discipline": "Pyromancy",
+        "status": "proposed",
+        "sources": [
+          "entities/characters/sylvara-emberveil.md",
+          "Maintenance brief §10"
+        ],
+        "prerequisites": null,
+        "discovery": null,
+        "theory": null,
+        "training": null,
+        "demonstration": null,
+        "cost": null,
+        "effect": null,
+        "range": null,
+        "duration": null,
+        "restrictions": null,
+        "failure": null,
+        "certification": null,
+        "proficiency": null
+      }
+    ],
+    "roll_provenance": "unverified",
+    "outcome_status": "provisional",
+    "baseline_commit": "81a195b5afe5c83c9e5a9c6f817a6c6fba08ef9c"
+  }
+]
