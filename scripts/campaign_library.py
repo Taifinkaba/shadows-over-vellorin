@@ -10,6 +10,7 @@ if __package__:
     from .economy import load_payload
     from .economy_context import reference_value
     from .guild_context import history
+    from .character_progression import progression_view
     from .validate import read_json, repository_file, require
 else:
     from worldforge import ACTIVE_EDITION, load_atlas, player_export
@@ -19,6 +20,7 @@ else:
     from economy import load_payload
     from economy_context import reference_value
     from guild_context import history
+    from character_progression import progression_view
     from validate import read_json, repository_file, require
 
 # Navigation is a crosswalk, never an assertion of ownership or access.
@@ -332,6 +334,7 @@ class Library:
             path = repository_file(self.root, row["owner"], "campaign owner")
             if row["owner"].startswith(("entities/characters/", "entities/creatures/")):
                 content = local_context(self.root, key)
+                content["progression"] = progression_view(self.root, key, gm=True, audit=True)
                 content["source_record"] = path.read_text()
             else:
                 content = read_json(path) if path.suffix == ".json" else path.read_text()

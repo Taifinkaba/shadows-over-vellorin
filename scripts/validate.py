@@ -928,6 +928,12 @@ def validate(root):
     else:
         from session_bridge import release_check
     release_check(root)
+    if (root / "state/progression").exists():
+        if __package__:
+            from .character_progression import validate_progression
+        else:
+            from character_progression import validate_progression
+        validate_progression(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

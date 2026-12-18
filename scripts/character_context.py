@@ -80,7 +80,12 @@ MODES = {
 def read_sheet(path):
     if not path.is_file():
         return {}
-    match = re.search(r"\n## Character sheet\s*\n```yaml\n(.*?)\n```", path.read_text(), re.S)
+    return parse_sheet(path.read_text())
+
+
+def parse_sheet(text):
+    """Parse a current sheet or an immutable pre-event snapshot."""
+    match = re.search(r"\n## Character sheet\s*\n```yaml\n(.*?)\n```", text, re.S)
     return yaml.load(match[1], Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))["character_sheet"] if match else {}
 
 

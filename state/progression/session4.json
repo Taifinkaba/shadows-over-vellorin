@@ -1,0 +1,33 @@
+{
+  "state": "pending",
+  "paused": {
+    "year": 862,
+    "day": 272,
+    "time": "17:25"
+  },
+  "location": "Southern trade road approaching Ashwatch",
+  "contract": "The Ashen Mile",
+  "initiative": "Operation Rising Company",
+  "start": {
+    "year": 862,
+    "day": 272,
+    "time": "13:35"
+  },
+  "owner": "garrun-flintbeard",
+  "faction": "crossroads-company",
+  "priorities": "Garrun independently schedules and sets priorities. Members choose compatible goals.",
+  "options": [
+    "Physical conditioning",
+    "Weapon practice",
+    "Magical control",
+    "Professional specialization",
+    "Individual research",
+    "Formation exercises",
+    "Coordinated combat",
+    "Leadership development",
+    "Safe practical assessments"
+  ],
+  "coordination": null,
+  "completed": [],
+  "source": "Maintenance brief §§2,11"
+}

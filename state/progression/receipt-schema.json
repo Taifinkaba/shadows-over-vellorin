@@ -1,0 +1,332 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "receipt_id",
+    "character_id",
+    "event_id",
+    "effective",
+    "category",
+    "previous",
+    "proposed",
+    "xp",
+    "evidence",
+    "assessment",
+    "certification",
+    "allocation",
+    "resources",
+    "state",
+    "economic",
+    "inventory",
+    "visibility",
+    "supersedes",
+    "reverses"
+  ],
+  "properties": {
+    "receipt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective": {
+      "type": "object"
+    },
+    "previous": {
+      "type": "object",
+      "required": [
+        "level",
+        "xp",
+        "attributes",
+        "hp_max",
+        "mp_max",
+        "hp",
+        "mp"
+      ],
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "xp": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "proposed": {
+      "type": "object",
+      "required": [
+        "level",
+        "xp",
+        "attributes",
+        "hp_max",
+        "mp_max",
+        "hp",
+        "mp"
+      ],
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "xp": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "resources": {
+      "type": "object"
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reverses": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "certification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "economic": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "inventory": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "visibility": {
+      "const": "gm"
+    },
+    "allocation": {
+      "type": "array"
+    },
+    "xp": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "state": {
+      "enum": [
+        "pending",
+        "applied"
+      ]
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "stamp": {
+      "type": "object",
+      "required": [
+        "year",
+        "day",
+        "time"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 365
+        },
+        "time": {
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "category": {
+        "const": "retrospective"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "skill_targets",
+      "techniques",
+      "baseline_commit",
+      "roll_provenance",
+      "outcome_status",
+      "review"
+    ],
+    "properties": {
+      "allocation": {
+        "$ref": "#/$defs/vector"
+      },
+      "effective": {
+        "required": [
+          "year",
+          "days"
+        ],
+        "properties": {
+          "days": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "state": {
+        "const": "pending"
+      },
+      "xp": {
+        "type": "null"
+      },
+      "techniques": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "required": [
+            "character_id",
+            "name",
+            "discipline",
+            "prerequisites",
+            "discovery",
+            "theory",
+            "training",
+            "demonstration",
+            "cost",
+            "effect",
+            "range",
+            "duration",
+            "restrictions",
+            "failure",
+            "certification",
+            "proficiency",
+            "sources",
+            "status"
+          ]
+        }
+      }
+    }
+  },
+  "else": {
+    "required": [
+      "activity_id",
+      "contribution",
+      "repeat_key",
+      "participation",
+      "difficulty",
+      "faction"
+    ],
+    "properties": {
+      "xp": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "effective": {
+        "required": [
+          "start",
+          "end"
+        ],
+        "properties": {
+          "start": {
+            "$ref": "#/$defs/stamp"
+          },
+          "end": {
+            "$ref": "#/$defs/stamp"
+          }
+        }
+      },
+      "allocation": {
+        "items": {
+          "$ref": "#/$defs/vector"
+        }
+      },
+      "activity_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "contribution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "repeat_key": {
+        "type": "string",
+        "minLength": 1
+      },
+      "participation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "difficulty": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
