@@ -14,6 +14,8 @@
    requires its actual private receipts and temporary state. Restore a saved private
    [weather ledger](persistent-weather.md) where established. Startup checks the
    saved timestamp against the checkpoint before using a scoped weather view.
+   Restore [clothing and exposure](clothing-and-exposure.md) from the private
+   session save where established.
 4. Use `--gm --level 2` with relevant `--participant ID` options to check HP,
    MP, defense, restrictions, conditions, active equipment, companions actually
    present, directed relationships, party decisions, operations and appointments.
@@ -49,6 +51,7 @@ Exclude rejected drafts, superseded narration and imagined intervening events.
 |---|---|
 | Checkpoint and chronology | Last date, time, place, persona, session status, party actually present, resource totals and ordered shared-event IDs |
 | Weather | Active periods, ground state, observed or simulated transitions, and scoped forecasts at the final played instant |
+| Clothing | Owned outfit references, equipped items, garment condition and wetness, authorized repairs, and exposure evidence |
 | Actors | HP, MP by pool, injuries, creature outcomes, XP, level, attributes, mastery, actual certifications and pending choices |
 | Goods and money | Equipment condition, access, storage, quantities, provenance, ownership, custody, ledgers, reimbursement and outstanding obligations |
 | People and institutions | Directed changes, recognition, commitments, boundaries, company decisions, faction operations and independent assignments |

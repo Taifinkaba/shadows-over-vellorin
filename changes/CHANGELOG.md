@@ -1,3 +1,7 @@
+# Seasonal clothing, wardrobes and environmental exposure
+
+Adds fit and layering, reusable outfit references, and authorized wetness and exposure estimates using the existing weather, inventory, travel and health owners. [Clothing and exposure guide](../docs/clothing-and-exposure.md)
+
 # Persistent weather and environmental conditions
 
 Adds authorized persistent weather, climate and celestial inputs, scoped observations and forecasts, physical ground state, and read-only travel and session context. [Persistent weather guide](../docs/persistent-weather.md)
