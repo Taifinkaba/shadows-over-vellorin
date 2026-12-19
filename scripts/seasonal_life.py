@@ -127,7 +127,7 @@ def startup_seasonal(root, checkpoint, calendar, weather, *, persona, region=Non
     at = CampaignMoment.from_stamp(dict(year=calendar["year"], day=calendar["annual_day"], time=checkpoint["time"]))
     climate = ClimateRegistry.load(root) if region and (root / "state/climate/registry.json").is_file() else None
     local = local_season(at, location_id=location, region_id=region, climate=climate, weather=weather)
-    panels = seasonal_projection(root, local, persona=persona, scope=scope)
+    upcoming = communities(root, at, at.add(days=7), scope=scope, persona=persona, preparation=True)
     store = root / "state/agency/registry.json"
     commitments = tuple(
         {"id": row["activity_id"], "status": row["current_status"], "planned_start": row["planned_start"],
@@ -153,7 +153,7 @@ def startup_seasonal(root, checkpoint, calendar, weather, *, persona, region=Non
                               if location else (str(CATALOG),)),
         "local_records_status": "scope-provided" if location else "unresolved-location",
         "local_ecology_records": local_references,
-        "upcoming_events": tuple(asdict(event) for event in panels["upcoming_events"]),
+        "upcoming_events": tuple(asdict(event) for event in upcoming[:8]),
         "personal_commitments": tuple(asdict(event) for event in personal[:8]),
         "recorded_commitments": commitments, "festival_plan": festival,
         "business_commitments": current_business_commitments(root, checkpoint, persona=persona),

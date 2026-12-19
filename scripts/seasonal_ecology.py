@@ -36,15 +36,17 @@ class LocalSeason:
 def local_season(at, *, location_id=None, region_id=None, climate=None, weather=None):
     """Accept a matching persistent weather snapshot from a trusted caller."""
     climate_view = climate.query(region_id, at) if climate is not None and region_id else {}
-    profile = climate_view.get("profile")
     season = climate_view.get("season")
     moisture = climate_view.get("moisture_season")
+    modeled = season is not None or moisture is not None or any(
+        climate_view.get(key) is not None for key in ("temperature_c", "precipitation_mm_per_day")
+    )
     if weather is not None:
         if region_id is None or weather.get("region_id") != region_id or weather.get("time") != at.stamp():
             raise ValueError("weather snapshot must match the region and campaign instant")
     return LocalSeason(
         at, location_id, region_id, season.name if season else None, moisture.name if moisture else None,
-        "modeled" if profile is not None else "unresolved",
+        "modeled" if modeled else "unresolved",
         weather["status"] if weather is not None else "unestablished",
         environment_inputs(weather) if weather is not None else {},
         weather_inputs(weather) if weather is not None else {},

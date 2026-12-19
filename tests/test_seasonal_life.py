@@ -102,6 +102,7 @@ class EcologyTests(unittest.TestCase):
         snapshot = weather.snapshot(state, "valedorn", AT)
         conditions = local_season(AT, region_id="valedorn", climate=ClimateRegistry.load(ROOT), weather=snapshot)
         self.assertEqual(conditions.weather_status, "unresolved")
+        self.assertEqual(conditions.climate_status, "unresolved")
         self.assertEqual(conditions.environment["temperature_c"], snapshot["temperature_c"])
         stale = local_season(AT.add(hours=1), region_id="valedorn",
                              weather=weather.snapshot(state, "valedorn", AT.add(hours=1)))
