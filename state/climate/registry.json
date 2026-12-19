@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "geography_model": {
+    "latitude_c_per_degree": 0.45,
+    "elevation_c_per_km": 6.5,
+    "coastal_reach_km": 150,
+    "coastal_amplitude": 0.75,
+    "continental_amplitude": 1.25,
+    "landscape": {
+      "mountains": {
+        "temperature_c": 0,
+        "precipitation_multiplier": 1.15
+      },
+      "rain_shadow": {
+        "temperature_c": 0,
+        "precipitation_multiplier": 0.6
+      },
+      "forest": {
+        "temperature_c": -1,
+        "precipitation_multiplier": 1
+      },
+      "wetlands": {
+        "temperature_c": 0,
+        "precipitation_multiplier": 1
+      },
+      "major_river": {
+        "temperature_c": 0,
+        "precipitation_multiplier": 1
+      }
+    }
+  },
+  "profiles": [
+    {
+      "id": "climate-valedorn",
+      "region_id": "valedorn",
+      "classification": null,
+      "verification": "approved-design",
+      "scope": "Broad temperate lowlands and uplands, with rain-fed farmland. Oceanic versus continental influence remains unresolved.",
+      "geography": {
+        "latitude_degrees": null,
+        "latitude_band": null,
+        "hemisphere": null,
+        "elevation_m": null,
+        "elevation_band": null,
+        "distance_to_major_water_km": null,
+        "major_water_kind": null,
+        "terrain_refs": [
+          "entities/locations/valedorn.md"
+        ],
+        "biome_refs": [],
+        "continental_influence": null,
+        "mountains": null,
+        "rain_shadow": null,
+        "forest": true,
+        "wetlands": null,
+        "major_river": null,
+        "terrain": [
+          "temperate lowlands",
+          "cultivated river valleys",
+          "wooded uplands"
+        ]
+      },
+      "season_cycle": null,
+      "moisture_cycle": null,
+      "normals": {},
+      "normal_reference": null,
+      "tendencies": {
+        "humidity": null,
+        "prevailing_wind": null,
+        "snow": null,
+        "frost": null,
+        "transition": null,
+        "extremes": []
+      },
+      "source_refs": [
+        "entities/locations/valedorn.md",
+        "changes/chronicles/phase2-01-geography-approval.md"
+      ]
+    },
+    {
+      "id": "climate-elyndor",
+      "region_id": "elyndor",
+      "classification": null,
+      "verification": "approved-design",
+      "scope": "Temperate woodland. Wet hollows and shaded streams do not establish regional rainfall or humidity.",
+      "geography": {
+        "latitude_degrees": null,
+        "latitude_band": null,
+        "hemisphere": null,
+        "elevation_m": null,
+        "elevation_band": null,
+        "distance_to_major_water_km": null,
+        "major_water_kind": null,
+        "terrain_refs": [
+          "entities/locations/elyndor.md"
+        ],
+        "biome_refs": [],
+        "continental_influence": null,
+        "mountains": null,
+        "rain_shadow": null,
+        "forest": true,
+        "wetlands": null,
+        "major_river": null,
+        "terrain": [
+          "temperate woodland",
+          "shaded streams",
+          "wet hollows",
+          "forested ridges"
+        ]
+      },
+      "season_cycle": null,
+      "moisture_cycle": null,
+      "normals": {},
+      "normal_reference": null,
+      "tendencies": {
+        "humidity": null,
+        "prevailing_wind": null,
+        "snow": null,
+        "frost": null,
+        "transition": null,
+        "extremes": []
+      },
+      "source_refs": [
+        "entities/locations/elyndor.md",
+        "changes/chronicles/phase2-01-geography-approval.md"
+      ]
+    },
+    {
+      "id": "climate-ironhollow-holds",
+      "region_id": "ironhollow-holds",
+      "classification": "highland-alpine",
+      "verification": "approved-design",
+      "scope": "Highland classification applies to the sourced mountain terrain. The extent of strictly alpine conditions and conditions in individual valleys are unresolved.",
+      "geography": {
+        "latitude_degrees": null,
+        "latitude_band": null,
+        "hemisphere": null,
+        "elevation_m": null,
+        "elevation_band": null,
+        "distance_to_major_water_km": null,
+        "major_water_kind": null,
+        "terrain_refs": [
+          "entities/locations/ironhollow-holds.md"
+        ],
+        "biome_refs": [],
+        "continental_influence": null,
+        "mountains": true,
+        "rain_shadow": null,
+        "forest": null,
+        "wetlands": null,
+        "major_river": null,
+        "terrain": [
+          "cool mountain valleys",
+          "exposed ridges",
+          "snow-prone passes",
+          "rocky foothills"
+        ]
+      },
+      "season_cycle": null,
+      "moisture_cycle": null,
+      "normals": {},
+      "normal_reference": null,
+      "tendencies": {
+        "humidity": null,
+        "prevailing_wind": null,
+        "snow": "Snow-prone passes.",
+        "frost": null,
+        "transition": null,
+        "extremes": []
+      },
+      "source_refs": [
+        "entities/locations/ironhollow-holds.md",
+        "changes/chronicles/phase2-01-geography-approval.md"
+      ]
+    },
+    {
+      "id": "climate-rivermere-league",
+      "region_id": "rivermere-league",
+      "classification": null,
+      "verification": "approved-design",
+      "scope": "Temperate river and floodplain country. Timing and extent of flooding remain unresolved.",
+      "geography": {
+        "latitude_degrees": null,
+        "latitude_band": null,
+        "hemisphere": null,
+        "elevation_m": null,
+        "elevation_band": null,
+        "distance_to_major_water_km": null,
+        "major_water_kind": null,
+        "terrain_refs": [
+          "entities/locations/rivermere-league.md"
+        ],
+        "biome_refs": [],
+        "continental_influence": null,
+        "mountains": null,
+        "rain_shadow": null,
+        "forest": null,
+        "wetlands": true,
+        "major_river": null,
+        "terrain": [
+          "temperate floodplains",
+          "riverbanks",
+          "marsh margins",
+          "cultivated terraces"
+        ]
+      },
+      "season_cycle": null,
+      "moisture_cycle": null,
+      "normals": {},
+      "normal_reference": null,
+      "tendencies": {
+        "humidity": null,
+        "prevailing_wind": null,
+        "snow": null,
+        "frost": null,
+        "transition": null,
+        "extremes": []
+      },
+      "source_refs": [
+        "entities/locations/rivermere-league.md",
+        "changes/chronicles/phase2-01-geography-approval.md"
+      ]
+    },
+    {
+      "id": "climate-frostmarch",
+      "region_id": "frostmarch",
+      "classification": null,
+      "verification": "approved-design",
+      "scope": "Cold northern uplands and valleys. Northern frontier is a relative geographic description, without a verified hemisphere or a specific cold-climate class.",
+      "geography": {
+        "latitude_degrees": null,
+        "latitude_band": null,
+        "hemisphere": null,
+        "elevation_m": null,
+        "elevation_band": null,
+        "distance_to_major_water_km": null,
+        "major_water_kind": null,
+        "terrain_refs": [
+          "entities/locations/frostmarch.md"
+        ],
+        "biome_refs": [],
+        "continental_influence": null,
+        "mountains": null,
+        "rain_shadow": null,
+        "forest": true,
+        "wetlands": null,
+        "major_river": null,
+        "terrain": [
+          "cold uplands",
+          "frontier valleys",
+          "hardy woodland"
+        ]
+      },
+      "season_cycle": null,
+      "moisture_cycle": null,
+      "normals": {},
+      "normal_reference": null,
+      "tendencies": {
+        "humidity": null,
+        "prevailing_wind": null,
+        "snow": "Winter snow.",
+        "frost": null,
+        "transition": "Variable thaw and a short growing season.",
+        "extremes": []
+      },
+      "source_refs": [
+        "entities/locations/frostmarch.md",
+        "changes/chronicles/phase2-01-geography-approval.md"
+      ]
+    }
+  ]
+}

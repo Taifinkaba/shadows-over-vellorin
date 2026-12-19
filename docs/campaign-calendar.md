@@ -23,7 +23,7 @@ A year has 365 days, a week has seven days, and a day has 24 hours of 60 minutes
 
 No reviewed source established a weekday epoch. The new convention sets Year 1, Day 1 to Monday. The sequence is Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday. It continues across month and year boundaries. Computed weekdays on earlier dates are calendar projections.
 
-Historical labels retain their original meaning. For example, the old Year 848 Suncrest 61 label corresponds to normalized Annual Day 181, which the new month scheme formats as Suncrest 30. Follow the [legacy reconciliation](../changes/chronicles/calendar-365-day-reconciliation.md) for historical normalization. Regional season remains an independent future classification.
+Historical labels retain their original meaning. For example, the old Year 848 Suncrest 61 label corresponds to normalized Annual Day 181, which the new month scheme formats as Suncrest 30. Follow the [legacy reconciliation](../changes/chronicles/calendar-365-day-reconciliation.md) for historical normalization. See [regional climate and seasons](regional-climate.md) for the separate meteorological reference and verified regional inputs.
 
 ## Schema and date arithmetic
 
@@ -72,7 +72,7 @@ Session IV ended on Harvestfall 4, Year 862, Annual Day 277 at 4:30 PM on the so
 
 ## Interfaces for later stages
 
-- **Regional climate and seasons.** Consume the moment’s year and annual day with region data. Keep seasons with the regional climate owner.
+- **Regional climate and seasons.** Consume the moment’s year and annual day with region data through the [regional climate query](regional-climate.md).
 - **Solar and lunar cycles.** Consume the moment and established geographic inputs. Keep astronomical results derived.
 - **Persistent weather and exposure.** Compare elapsed minutes between evidenced timestamps. Keep observations and exposure records with their owners.
 - **Holidays and cultural calendars.** Supply culture-specific rules and status. Query occurrences within the period of interest.

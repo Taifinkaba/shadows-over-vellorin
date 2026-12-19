@@ -1,3 +1,7 @@
+# Regional climate and seasons
+
+Adds read-only regional climate profiles, meteorological season progression, and modeled temperature and precipitation queries. The Session IV checkpoint and historical labels stay intact. [Regional climate guide](../docs/regional-climate.md)
+
 # Living Calendar Foundation
 
 Adds the 365-day month and weekday projection, reusable date arithmetic and bounded recurrence queries. The campaign remains at Year 862 Day 277, 16:30. [Calendar guide](../docs/campaign-calendar.md)
