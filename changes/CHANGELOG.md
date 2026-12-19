@@ -1,3 +1,7 @@
+# Holidays, cultural calendars and personal events
+
+Adds a scoped holiday catalog and read-only personal scheduling on the Living Calendar. Preserves the Grand Festival records and the Session IV checkpoint. [Cultural calendar guide](../docs/cultural-calendars.md)
+
 # Living Calendar Foundation
 
 Adds the 365-day month and weekday projection, reusable date arithmetic and bounded recurrence queries. The campaign remains at Year 862 Day 277, 16:30. [Calendar guide](../docs/campaign-calendar.md)
