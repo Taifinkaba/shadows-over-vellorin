@@ -183,7 +183,7 @@
     },
     "state/theron-capabilities.json": {
       "before_sha256": "d17fb6add2a3af1aa3fa540ced24d6dd709660226bfce45cbdd2bf469ee4effe",
-      "after_sha256": "394d003ecc1ad72b6027088daafc8d2cf3c3c39f2f370ceac80631adede5ffa8"
+      "after_sha256": "765516bf327e25ee1dbea51fa421536ea8a9877fe8aac13e930edda5bab22e5f"
     },
     "tests/snapshot_helpers.py": {
       "before_sha256": "2d6c40cc971133eb52e5ebe4fe90dcbb722d2afb88a4d2152b30c91f2b86b7d7",
@@ -279,7 +279,7 @@
     },
     "tests/test_thornbridge.py": {
       "before_sha256": "533825816fad02a800ce2f8f2f3496d3e5139447ecb8a40a5ae6a9eb80c4f779",
-      "after_sha256": "d0442d8255187cd5a82d2ddd46e17e358277358265d3e7df26619234761c77bd"
+      "after_sha256": "daaae16e403a2a916069a7b4c43febce56cb7f2b50eca22524f9f290246041e1"
     },
     "tests/test_underworld.py": {
       "before_sha256": "301c32f49f6aa238119935496e36387e6e68b6527013f5e10805c3aeee68c83d",

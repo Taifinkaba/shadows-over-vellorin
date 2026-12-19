@@ -14,7 +14,11 @@ class Thornbridge(unittest.TestCase):
         cp = read_json(ROOT / "archive/checkpoints/year862-day241.json")
         validate_checkpoint(ROOT, cp)
         view = startup(ROOT, scene=True)
-        self.assertEqual(view["session4"], read_json(ROOT / "state/session4.json"))
+        register = read_json(ROOT / "state/session4.json")
+        compact = {key: register[key] for key in ("contract", "horses", "vehicles", "verification")}
+        compact["close"] = read_json(ROOT / "state/checkpoint.json")["provenance"]["session4"]
+        self.assertEqual(view["session4"], compact)
+        self.assertNotIn("Northern Veil", str(view["session4"]))
         self.assertEqual(view["persona"], "Duskiel")
         self.assertIn("public rank E", handoff(ROOT))
         self.assertIn("The Ashen Mile", handoff(ROOT))
