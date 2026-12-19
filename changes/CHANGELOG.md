@@ -2,6 +2,14 @@
 
 Adds read-only regional climate profiles, meteorological season progression, and modeled temperature and precipitation queries. The Session IV checkpoint and historical labels stay intact. [Regional climate guide](../docs/regional-climate.md)
 
+# Holidays, cultural calendars and personal events
+
+Adds a scoped holiday catalog and read-only personal scheduling on the Living Calendar. Preserves the Grand Festival records and the Session IV checkpoint. [Cultural calendar guide](../docs/cultural-calendars.md)
+
+# Solar, lunar and astronomical cycles
+
+Adds read-only sky projections, hemisphere-specific astronomical seasons, event scheduling and coastal inputs. Documents the simulation assumptions and unresolved geography and orbital evidence. [Celestial cycles guide](../docs/celestial-cycles.md)
+
 # Living Calendar Foundation
 
 Adds the 365-day month and weekday projection, reusable date arithmetic and bounded recurrence queries. The campaign remains at Year 862 Day 277, 16:30. [Calendar guide](../docs/campaign-calendar.md)

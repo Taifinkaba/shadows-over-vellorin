@@ -1,0 +1,21 @@
+{
+  "source_ref": "docs/cultural-calendars.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "7c105faaf39d350a5aefffc184cb660ec565778191cffb898e3145a303a587d8",
+      "after_sha256": "04ac2819da1fb7e84964bdef34ab5e892923273d75e0e73bcbdbbcef21f211d1"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "ac19d02cb325121f3703872ecec1d747117e22989ece85080f67a3d6ee9f0107",
+      "after_sha256": "14e87d6babe4d72df3e2019b10e164c68a533e93c9743277ed14f4c84100215b"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "f231d59ba3d1cf8fb86e392b8f946feb00064513061a60b685e343cc810fe960",
+      "after_sha256": "559b5eb381d2d8d6d46d67a89989d3917a8b07fe57ff21a47a3f5d31e34ffd38"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "e11a63903d18e5a0ecf9ead6210534befd195bb454668abfa22da10ddf5dc9b0",
+      "after_sha256": "0530653a38bacccdb4c0039110a482ee85016270b3f99964b803a0fc292b822f"
+    }
+  }
+}
