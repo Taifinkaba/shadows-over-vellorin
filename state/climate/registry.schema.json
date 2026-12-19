@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "geography_model", "profiles"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "geography_model": {"$ref": "#/$defs/geographyModel"},
+    "profiles": {"type": "array", "items": {"$ref": "#/$defs/profile"}}
+  },
+  "$defs": {
+    "classification": {
+      "enum": [
+        "temperate-oceanic", "temperate-continental", "humid-subtropical", "mediterranean",
+        "tropical-rainforest", "tropical-seasonal", "savanna", "semi-arid", "desert",
+        "boreal", "subarctic", "tundra", "polar", "highland-alpine"
+      ]
+    },
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"},
+    "text": {"type": "string", "minLength": 1},
+    "strings": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+    "nullableText": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/text"}]},
+    "nullableBoolean": {"type": ["null", "boolean"]},
+    "latitude": {"type": "number", "minimum": -90, "maximum": 90},
+    "latitudeBand": {
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/latitude"}
+    },
+    "numericRange": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}},
+    "precipitationRange": {
+      "allOf": [{"$ref": "#/$defs/numericRange"}, {"items": {"minimum": 0}}]
+    },
+    "geography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latitude_degrees", "latitude_band", "hemisphere", "elevation_m", "elevation_band",
+        "distance_to_major_water_km", "major_water_kind", "terrain", "terrain_refs", "biome_refs",
+        "continental_influence", "mountains", "rain_shadow", "forest", "wetlands", "major_river"
+      ],
+      "properties": {
+        "latitude_degrees": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/latitude"}]},
+        "latitude_band": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/latitudeBand"}]},
+        "hemisphere": {"enum": [null, "north", "south", "equatorial"]},
+        "elevation_m": {"type": ["null", "number"]},
+        "elevation_band": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/numericRange"}]},
+        "distance_to_major_water_km": {"type": ["null", "number"], "minimum": 0},
+        "major_water_kind": {"enum": [null, "ocean", "lake", "river", "other"]},
+        "terrain": {"$ref": "#/$defs/strings"},
+        "terrain_refs": {"$ref": "#/$defs/strings"},
+        "biome_refs": {"$ref": "#/$defs/strings"},
+        "continental_influence": {"enum": [null, "maritime", "transitional", "continental"]},
+        "mountains": {"$ref": "#/$defs/nullableBoolean"},
+        "rain_shadow": {"$ref": "#/$defs/nullableBoolean"},
+        "forest": {"$ref": "#/$defs/nullableBoolean"},
+        "wetlands": {"$ref": "#/$defs/nullableBoolean"},
+        "major_river": {"$ref": "#/$defs/nullableBoolean"}
+      }
+    },
+    "seasonName": {"enum": ["spring", "summer", "autumn", "winter", "wet", "dry"]},
+    "boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["season", "start_day"],
+      "properties": {
+        "season": {"$ref": "#/$defs/seasonName"},
+        "start_day": {"type": "integer", "minimum": 1, "maximum": 365}
+      }
+    },
+    "cycle": {"type": "array", "minItems": 2, "maxItems": 365, "items": {"$ref": "#/$defs/boundary"}},
+    "moistureCycle": {
+      "allOf": [
+        {"$ref": "#/$defs/cycle"},
+        {"items": {"properties": {"season": {"enum": ["wet", "dry"]}}}},
+        {"contains": {"properties": {"season": {"const": "wet"}}}},
+        {"contains": {"properties": {"season": {"const": "dry"}}}}
+      ]
+    },
+    "normals": {
+      "type": "object",
+      "propertyNames": {"anyOf": [{"$ref": "#/$defs/seasonName"}, {"const": "year-round"}]},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+          "temperature_c": {"$ref": "#/$defs/numericRange"},
+          "precipitation_mm_per_day": {"$ref": "#/$defs/precipitationRange"}
+        }
+      }
+    },
+    "normalReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["latitude_degrees", "elevation_m"],
+      "properties": {
+        "latitude_degrees": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/latitude"}]},
+        "elevation_m": {"type": ["null", "number"]}
+      }
+    },
+    "tendencies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["humidity", "prevailing_wind", "snow", "frost", "transition", "extremes"],
+      "properties": {
+        "humidity": {"$ref": "#/$defs/nullableText"},
+        "prevailing_wind": {"$ref": "#/$defs/nullableText"},
+        "snow": {"$ref": "#/$defs/nullableText"},
+        "frost": {"$ref": "#/$defs/nullableText"},
+        "transition": {"$ref": "#/$defs/nullableText"},
+        "extremes": {"$ref": "#/$defs/strings"}
+      }
+    },
+    "landscapeEffect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["temperature_c", "precipitation_multiplier"],
+      "properties": {
+        "temperature_c": {"type": "number"},
+        "precipitation_multiplier": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "geographyModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latitude_c_per_degree", "elevation_c_per_km", "coastal_reach_km",
+        "coastal_amplitude", "continental_amplitude", "landscape"
+      ],
+      "properties": {
+        "latitude_c_per_degree": {"type": "number", "minimum": 0},
+        "elevation_c_per_km": {"type": "number", "minimum": 0},
+        "coastal_reach_km": {"type": "number", "exclusiveMinimum": 0},
+        "coastal_amplitude": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+        "continental_amplitude": {"type": "number", "minimum": 1},
+        "landscape": {
+          "type": "object",
+          "required": ["mountains", "rain_shadow", "forest", "wetlands", "major_river"],
+          "additionalProperties": false,
+          "properties": {
+            "mountains": {"$ref": "#/$defs/landscapeEffect"},
+            "rain_shadow": {"$ref": "#/$defs/landscapeEffect"},
+            "forest": {"$ref": "#/$defs/landscapeEffect"},
+            "wetlands": {"$ref": "#/$defs/landscapeEffect"},
+            "major_river": {"$ref": "#/$defs/landscapeEffect"}
+          }
+        }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "region_id", "classification", "verification", "scope", "geography",
+        "season_cycle", "moisture_cycle", "normals", "normal_reference", "tendencies", "source_refs"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "region_id": {"$ref": "#/$defs/id"},
+        "classification": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/classification"}]},
+        "verification": {"enum": ["approved-design", "source-verified", "unresolved"]},
+        "scope": {"$ref": "#/$defs/text"},
+        "geography": {"$ref": "#/$defs/geography"},
+        "season_cycle": {"anyOf": [{"type": "null"}, {"enum": ["temperate", "moisture", "year-round"]}, {"$ref": "#/$defs/cycle"}]},
+        "moisture_cycle": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/moistureCycle"}]},
+        "normals": {"$ref": "#/$defs/normals"},
+        "normal_reference": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/normalReference"}]},
+        "tendencies": {"$ref": "#/$defs/tendencies"},
+        "source_refs": {"allOf": [{"$ref": "#/$defs/strings"}, {"minItems": 1}]}
+      }
+    }
+  }
+}

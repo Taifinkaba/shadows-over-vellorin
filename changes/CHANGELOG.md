@@ -1,3 +1,7 @@
+# Regional climate and seasons
+
+Adds read-only regional climate profiles, meteorological season progression, and modeled temperature and precipitation queries. The Session IV checkpoint and historical labels stay intact. [Regional climate guide](../docs/regional-climate.md)
+
 # Holidays, cultural calendars and personal events
 
 Adds a scoped holiday catalog and read-only personal scheduling on the Living Calendar. Preserves the Grand Festival records and the Session IV checkpoint. [Cultural calendar guide](../docs/cultural-calendars.md)
