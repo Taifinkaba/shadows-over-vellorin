@@ -513,9 +513,9 @@
       "level": 5,
       "rank": "D",
       "hp": 37,
-      "hp_max": 60,
+      "hp_max": 58,
       "mp": 85,
-      "mp_max": 119,
+      "mp_max": 121,
       "defense": 10,
       "equipped_defense": 16,
       "skills": [
@@ -545,8 +545,8 @@
     },
     "supersedes": "review-elira-dawnpetal",
     "resources": {
-      "hp_max": 23,
-      "mp_max": 34
+      "hp_max": 21,
+      "mp_max": 36
     },
     "allocation": [
       0,
@@ -588,6 +588,14 @@
     ],
     "allocation_order": null,
     "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "revision": {
+      "previous_maxima": [
+        60,
+        119
+      ],
+      "source": "docs/validation-modernization.md",
+      "reason": "Player-approved provisional correction for healing development."
+    },
     "receipt_id": "s4-migration-elira-dawnpetal",
     "event_id": "day277-administrative-migration",
     "effective": {

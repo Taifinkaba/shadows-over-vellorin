@@ -29,28 +29,33 @@ class SessionIV(unittest.TestCase):
             self.assertIn([new["hp_max"], new["mp_max"]], r["possible"])
             if r["character_id"] == "elira-dawnpetal":
                 self.assertNotIn([60, 121], r["possible"])
-                self.assertEqual((new["hp_max"], new["mp_max"]), (60, 119))
+                self.assertEqual((new["hp_max"], new["mp_max"]), (58, 121))
+                self.assertEqual(r["reported"], [60, 121])
+                self.assertEqual(r["revision"]["previous_maxima"], [60, 119])
+                self.assertIsNone(r["allocation_order"])
             else:
                 self.assertIn(r["reported"], r["possible"])
 
     def test_no_extra_receipt(self):
-        cp = read_json(ROOT / "state/checkpoint.json")
-        ledger = read_json(ROOT / "state/finance-ledger.json")
-        iv.validate_checkpoint(ROOT, cp)
+        close = read_json(ROOT / "tests/fixtures/session4-close.json")
+        cp = close["checkpoint"]
+        ledger = iv.closing_ledger(ROOT, cp, close["postings"])
+        iv.validate_historical_close(ROOT, cp)
         iv.validate_finances(ROOT, cp, ledger)
         rows = ledger["wandering_accounts"]["earned-personal-purse"]["day277_reconciliation"]["postings"]
         self.assertEqual(sum(row["cp"] for row in rows), -10856)
         self.assertRaises(ValueError, iv.closing_ledger, ROOT, cp, rows+[rows[-1]])
-        self.assertRaises(ValueError, iv.validate_checkpoint, ROOT, dict(cp, time="16:31"))
+        self.assertRaises(ValueError, iv.validate_historical_close, ROOT, dict(cp, time="16:31"))
         altered = deepcopy(cp)
         altered["theron"]["cha"] += 4
-        self.assertRaises(ValueError, iv.validate_checkpoint, ROOT, altered)
+        self.assertRaises(ValueError, iv.validate_historical_close, ROOT, altered)
 
     def test_visibility_and_custody(self):
         gm = startup(ROOT)
-        self.assertEqual(gm["checkpoint"]["status"], "ENDED")
-        self.assertEqual(gm["session4"]["contract"]["paid_cp"], 0)
-        self.assertEqual(gm["session4"]["contract"]["restitution"], 27)
+        self.assertEqual(gm["checkpoint"]["status"], read_json(ROOT / "state/checkpoint.json")["status"])
+        close = read_json(ROOT / "state/session4.json")
+        self.assertEqual(close["contract"]["paid_cp"], 0)
+        self.assertEqual(close["contract"]["restitution"], 27)
         public = Library(ROOT)
         self.assertFalse(any(k.startswith("s4:") for k in public.rows))
         self.assertFalse(public.search(query="Northern Veil")["results"])

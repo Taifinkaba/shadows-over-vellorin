@@ -18,7 +18,7 @@ PLACE = "Southern trade road, returning caravan"
 MIGRATION = STORE / "day277-migration.json"
 MAXIMA = {"garrun-flintbeard": (80, 56), "veyla-thornroot": (68, 48),
           "fenn-quickwhistle": (37, 51), "iselle-moonbrook": (44, 116),
-          "elira-dawnpetal": (60, 119), "rhovan-ashfang": (62, 56),
+          "elira-dawnpetal": (58, 121), "rhovan-ashfang": (62, 56),
           "morga-ironroot": (89, 44), "sylvara-emberveil": (41, 147)}
 
 
@@ -56,6 +56,12 @@ def migration(root, previous=()):
                          allocation=review["allocation"], reported=[60, 121] if key=="elira-dawnpetal" else [hp, mp],
                          possible=[list(x) for x in possible], allocation_order=None,
                          assessment="Provisional maxima. Individual level sequence unknown. No documented growth override."))
+        if key == "elira-dawnpetal":
+            rows[-1]["revision"] = {
+                "previous_maxima": [60, 119],
+                "source": "docs/validation-modernization.md",
+                "reason": "Player-approved provisional correction for healing development.",
+            }
     old = read_json(root / (OPEN+".json"))["theron"]
     old["attributes"] = [old[k] for k in "str dex con int wis cha".split()]
     rows.append(dict(character_id="theron-ashvale", previous=dict(old, xp=None),
@@ -72,7 +78,7 @@ def migration(root, previous=()):
     return rows
 
 
-def validate_checkpoint(root, state):
+def validate_historical_close(root, state):
     old = read_json(root / (OPEN+".json"))
     thornbridge.validate_checkpoint(root, old)
     p = state["provenance"]
@@ -92,18 +98,6 @@ def validate_checkpoint(root, state):
     rows = read_json(root / MIGRATION)
     schema = Draft202012Validator(read_json(root / STORE / "receipt-schema.json"))
     require(rows == migration(root) and all(schema.is_valid(r) for r in rows), "invalid migration")
-    for r in rows:
-        sheet = read_sheet(root / "entities/characters" / (r["character_id"]+".md"))
-        actual = snapshot(sheet)
-        require(r["receipt_id"] in sheet["progression_refs"], "missing migration reference")
-        claims = sheet.get("living_profile", {}).get("sections", {}).get("combat", {})
-        for key in ("str", "dex", "con", "int", "wis", "cha"):
-            if key in claims:
-                require(claims[key]["value"] == sheet[key], "profile disagrees with migration")
-        if r["character_id"] == "theron-ashvale":
-            require(sheet["cha"] == 25 and sheet["level"] == 16 and sheet["xp"] == 24000, "Theron correction")
-        else:
-            require(actual == r["proposed"], "migration drift "+r["character_id"])
     data = read_json(root / "state/session4.json")
     records = {r["id"]: r for r in data["register"]}
     require(len(records) == len(data["register"]) and records["the-ashen-mile"]["record"] == data["contract"]
@@ -117,6 +111,23 @@ def validate_checkpoint(root, state):
     require(data["contract"]["paid_cp"] == 0 and data["contract"]["pending_cp"] == 28000
             and data["contract"]["restitution"] == 27 and data["roll_provenance"] == "unverified"
             and len(data["horses"]) == 8 and len(data["vehicles"]) == 3, "Session IV custody")
+
+
+def validate_checkpoint(root, state):
+    validate_historical_close(root, state)
+    rows = read_json(root / MIGRATION)
+    for r in rows:
+        sheet = read_sheet(root / "entities/characters" / (r["character_id"]+".md"))
+        actual = snapshot(sheet)
+        require(r["receipt_id"] in sheet["progression_refs"], "missing migration reference")
+        claims = sheet.get("living_profile", {}).get("sections", {}).get("combat", {})
+        for key in ("str", "dex", "con", "int", "wis", "cha"):
+            if key in claims:
+                require(claims[key]["value"] == sheet[key], "profile disagrees with migration")
+        if r["character_id"] == "theron-ashvale":
+            require(sheet["cha"] == 25 and sheet["level"] == 16 and sheet["xp"] == 24000, "Theron correction")
+        else:
+            require(actual == r["proposed"], "migration drift "+r["character_id"])
 
 
 def closing_ledger(root, state, movements):

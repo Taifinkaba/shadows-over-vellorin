@@ -199,7 +199,9 @@ class Progression(unittest.TestCase):
         self.assertEqual(p.progression_view(p.ROOT, key, audit=True), {})
         self.assertNotIn("progression", Library(p.ROOT).dossier(key)["content"])
         view = Library(p.ROOT, gm=True).dossier(key)["content"]["progression"]
-        self.assertEqual(view["current_sheet"], view["migration"]["proposed"])
+        sheet = p.read_sheet(p.ROOT / "entities/characters" / (key + ".md"))
+        self.assertEqual(view["current_sheet"], p.snapshot(sheet))
+        self.assertIn(view["migration"]["receipt_id"], sheet["progression_refs"])
         self.assertEqual(view["proposed_training"]["completed"], [])
         scene = startup(p.ROOT, scene=True, participants=[key])
         self.assertEqual(scene["progression"], {key: {"pending_skills_and_techniques": "review-"+key, "recent": ["s4-migration-"+key]}})
@@ -248,7 +250,7 @@ class Progression(unittest.TestCase):
     def test_rules_and_checkpoint(self):
         self.assertEqual([p.RULES["base"]["contract-"+k] for k in ("E","D","C","B","A","S","S+")],
                          [25, 60, 120, 250, 500, 1000, 2000])
-        checkpoint = p.read_json(p.ROOT / "state/checkpoint.json")
+        checkpoint = p.read_json(p.ROOT / "tests/fixtures/session4-close.json")["checkpoint"]
         self.assertEqual((checkpoint["date"], checkpoint["time"]), ("Year 862 Day 277", "16:30"))
         self.assertEqual((checkpoint["theron"]["level"], checkpoint["theron"]["rank"]), (16, "S+"))
         self.assertEqual(p.read_json(p.ROOT / p.STORE / "session4.json")["paused"],

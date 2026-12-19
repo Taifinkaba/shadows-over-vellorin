@@ -57,7 +57,7 @@ class QuestTests(unittest.TestCase):
                           ("wg-sb-861-101-001", "unverified"), ("wg-ct-862-110-001", "completed-paid"),
                           ("bg-ct-862-105-001", "15,000 CP"), ("inc-wb-862-005-001", "Verdict")]:
             self.assertIn(term, (ROOT / routes[key]).read_text())
-        self.assertIn("Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved", (ROOT / "state/checkpoint.json").read_text())
+        self.assertIn("Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved", (ROOT / "tests/fixtures/session4-close.json").read_text())
         self.assertIn("criminal association alone", (ROOT / "entities/mechanics/shady-salvage.md").read_text())
 
     def test_private_record_boundaries(self):

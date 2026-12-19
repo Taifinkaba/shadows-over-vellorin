@@ -4,6 +4,7 @@ from pathlib import Path
 from shutil import copyfile
 from tempfile import TemporaryDirectory
 import unittest
+from snapshot_helpers import current_scene
 
 from scripts.advanced_magic import (CHECKS, Pool, Tariff, UseGrant, advanced_context, availability,
                                     preview_expenditure, reconcile_advanced, simultaneous_use, stage_advanced,
@@ -98,8 +99,7 @@ class AdvancedMagicTests(unittest.TestCase):
         view = build_context(ROOT,"duskiel",("advanced-magic",),observer="gm",
                              advanced_query={"subject":"aurelith","review":True})
         self.assertEqual(view["dragon_references"][0]["dragon_id"],"aurelith")
-        self.assertEqual(view["scene"],{"date":"Year 862 Day 277","time":"16:30",
-                                        "location":"Southern trade road, returning caravan","status":"ENDED"})
+        self.assertEqual(view["scene"],current_scene(ROOT))
 
     def test_shared_event_requires_actual_reconciled_resource_delta(self):
         receipt = self.stage()

@@ -2,6 +2,7 @@
 from collections import Counter
 from pathlib import Path
 import unittest
+from snapshot_helpers import current_scene
 from xml.etree import ElementTree as ET
 
 from shapely.geometry import shape
@@ -81,7 +82,9 @@ class WorldforgeV2Tests(unittest.TestCase):
         self.assertEqual(historical.pop("checkpoint")["featureId"], "ashvale-grand-arena")
         self.assertIsNone(estate.pop("checkpoint"))
         self.assertEqual(historical, estate)
-        self.assertEqual(self.draft["checkpoint"]["time"], "16:30")
-        self.assertEqual(self.draft["checkpoint"]["location"], "Southern trade road, returning caravan")
-        self.assertIsNone(self.draft["checkpoint"]["featureId"])
+        self.assertEqual(self.draft["checkpoint"]["time"], current_scene(wf.ROOT)["time"])
+        self.assertEqual(self.draft["checkpoint"]["location"], current_scene(wf.ROOT)["location"])
+        feature = self.draft["checkpoint"]["featureId"]
+        if feature is not None:
+            self.assertIn(feature, self.draft["features"])
         self.assertNotIn("unmaking-presence",{f["id"] for f in map_export(self.safe,"celestial-frontier")["features"]})

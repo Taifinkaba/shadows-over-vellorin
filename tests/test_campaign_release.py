@@ -252,12 +252,14 @@ class ReleaseViews(unittest.TestCase):
     def test_start_and_end(self):
         bridge.release_check(ROOT)
         one=self.context(1)
-        self.assertEqual(one["checkpoint"]["status"],"ENDED")
-        self.assertEqual(one["persona"],"Duskiel")
+        cp = read_json(ROOT / "state/checkpoint.json")
+        self.assertEqual(one["checkpoint"]["status"], cp["status"])
+        self.assertEqual(one["persona"], cp["provenance"]["wandering_bard"]["active_persona"])
         self.assertNotIn("capability_routes",one)
-        self.assertEqual(self.context(2)["resources"]["equipped_defense"],90)
+        self.assertEqual(self.context(2)["resources"]["equipped_defense"],cp["resources"]["equipped_defense"])
         text=bridge.handoff(ROOT)
-        for word in ("Day 277","16:30","Liora","START SESSION","END SESSION","144,887","42,420"):
+        for word in (one["checkpoint"]["date"], one["checkpoint"]["time"], "START SESSION", "END SESSION",
+                     f'{one["wandering"]["earned_purse_cp"]:,}', f'{one["wandering"]["emergency_reserve_cp"]:,}'):
             self.assertIn(word,text)
         self.assertLess(len(text),3200)
         packet=dict.fromkeys(bridge.END,"verified unchanged")

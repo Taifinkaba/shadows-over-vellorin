@@ -6,6 +6,7 @@ from shutil import copyfile
 from tempfile import TemporaryDirectory
 from pathlib import Path
 import unittest
+from snapshot_helpers import current_scene
 
 from scripts.campaign_context import build_context
 from scripts.economy import copper, display
@@ -102,16 +103,18 @@ class LivingEconomyTests(unittest.TestCase):
     def test_sources_privacy_and_checkpoint(self):
         validate_references(ROOT)
         refs = read_json(ROOT / "state/economy/references.json")["accounts"]
-        expected = [55818800, 144887, 42420, None, None, None, None]
+        ledger = read_json(ROOT / "state/finance-ledger.json")
+        accounts = ledger["wandering_accounts"]
+        expected = [ledger["endpoint"]["total_cp"], accounts["earned-personal-purse"]["balance_cp"],
+                    accounts["original-emergency-reserve"]["balance_cp"], None, None, None, None]
         self.assertEqual([reference_value(ROOT, row["authoritative_balance_ref"]) for row in refs], expected)
         accounts = [row["account_id"] for row in refs]
         for persona in ("venom", "blackscale", "theron-ashvale"):
             self.assertEqual(build_economy_context(ROOT, persona, observer="player", account_ids=accounts)["accounts"], [])
         self.assertEqual(build_economy_context(ROOT, "duskiel", observer="vendor", account_ids=accounts)["accounts"], [])
         view = build_context(ROOT, "duskiel", ("economy",), observer="player", economy_accounts=accounts, market="caelthorne")
-        self.assertEqual([a["reported_balance"] for a in view["accounts"]], [144887, 42420])
-        self.assertEqual((view["scene"]["date"], view["scene"]["time"], view["scene"]["status"]),
-                         ("Year 862 Day 277", "16:30", "ENDED"))
+        self.assertEqual([a["reported_balance"] for a in view["accounts"]], expected[1:3])
+        self.assertEqual(view["scene"], current_scene(ROOT))
 
     def test_synthetic_economic_sensitivity(self):
         fixtures = [

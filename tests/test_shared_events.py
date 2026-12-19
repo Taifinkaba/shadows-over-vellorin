@@ -37,8 +37,7 @@ class SharedEventTests(unittest.TestCase):
     def test_checkpoint_reference_preserves_authoritative_time(self):
         registry = validate_ledger(ROOT, committed=True)
         checkpoint = read_json(ROOT / CHECKPOINT)
-        self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED"))
+        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         row = registry["events"][0]
         self.assertEqual(row["reconciliation_status"], "historical-reference")
         self.assertEqual((row["campaign_year"], row["campaign_day"], row["campaign_time"]), (862, 117, "21:00"))

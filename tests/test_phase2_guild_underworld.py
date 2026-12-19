@@ -1,8 +1,6 @@
 from case_support import isolated_case, validate_scope
 """Guild and underworld designs must not create membership, covert truth or money."""
 import copy
-import hashlib
-from snapshot_helpers import MASK_REVISIONS, HIDDEN_TREASURES_REVISIONS, WANDERING_BARD_REVISIONS
 import json
 from pathlib import Path
 import re
@@ -158,10 +156,6 @@ class GuildUnderworldTests(unittest.TestCase):
             self.reject('illicit-commerce-design',lambda d:d['transaction_template'].pop('ownership_provenance_ref'),'incomplete agreement/decision/transaction')
         with self.subTest(case='test_history_independence_and_legacy_payloads_preserved'), isolated_case(self):
             f=json.loads((ROOT/'tests/fixtures/phase2-04-preservation.json').read_text())
-            pass  # Whole-file fingerprints are centralized in test_preservation.
-            for path,d in f['authorized_owner_revisions'].items():
-                allowed = (WANDERING_BARD_REVISIONS | HIDDEN_TREASURES_REVISIONS | MASK_REVISIONS).get(path, d)
-                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(), allowed['after_sha256'], path)
             for path,legacy in f['legacy_guild_payloads'].items():
                 now=json.loads(re.search(r'```json\n(.*?)\n```',(ROOT/path).read_text(),re.S)[1])
                 for field in ('approved_design_index','approved_charter','approved_professional_rules'):now.pop(field,None)

@@ -1,0 +1,241 @@
+{
+  "source_ref": "docs/validation-modernization.md",
+  "revisions": {
+    ".github/workflows/validate.yml": {
+      "before_sha256": "9d02d751b83868bea7ec0531fac3a765d2ee1d585236751ec17a2e7c1617c841",
+      "after_sha256": "86957647eeb4a9126ff9d5ea30ddd0425c705ef49d03aaa05945d834b26da9cc"
+    },
+    "README.md": {
+      "before_sha256": "0852051771bf5183c8edfaa8910c1145348e64c06fbfe8a318393862832935bf",
+      "after_sha256": "b8c8649a981df719cf4b8c9e50153d715ccefc2b8d58b0fb6f4be9666bd208f1"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "70ad226c4afe098b90ea45679452168a1bc5161a5c3881c288f2365e5d59ad05",
+      "after_sha256": "4735f224ab58751f3597674ff4dbe58df5c86f33dbf751aca46e315e18cd20b3"
+    },
+    "docs/character-progression.md": {
+      "before_sha256": "cc076f0052d42a285bb175f1e82be91d86609e6536cc83f7e94b118b1e75a321",
+      "after_sha256": "d0cea3dcc45f0b099d0d54ae8493eb3d2461e4825dbc4c0c223aaad99913fbcd"
+    },
+    "docs/validation.md": {
+      "before_sha256": "00c9e35cab8b500e0bdc4757af80e4dd0f039ee83705b17d8e82f697919a75c7",
+      "after_sha256": "0cfcd81fda96d02d7a608e22e3c753a13c2277836a2fdc366228f0826697d651"
+    },
+    "entities/characters/elira-dawnpetal.md": {
+      "before_sha256": "b3f4d48ee883db0ae64abe490ecc9ac946f869171d830b0fa53015264ec1fbdc",
+      "after_sha256": "515d6e020241f8198ddc2722d17e7352949f464dfbfd3a76e95dcc3f6c8ff020"
+    },
+    "scripts/magic_combat.py": {
+      "before_sha256": "e2e82819d4cbe691ce1488ecd13e8b22faddbff8575c6ce7502ca6b49e27fa40",
+      "after_sha256": "fd5d2858bd0300d1eb3b8a3cde7e280b7aa7e350c5a784d395edf949b5215c5c"
+    },
+    "scripts/session4.py": {
+      "before_sha256": "9193026a26317392b1dc7b1d2201042e4e786fff640b6d892363720d9cacb7ca",
+      "after_sha256": "93302b8af0c1e4e4a3b31982f39129ecc3afec60657fffc5ac334f6033fa92f4"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "0125d53a9267ae0f650af2ce2da071c1e6c78e1919e71cba70d3ddea21dd5b63",
+      "after_sha256": "3bf0c3f4255d6ed83389c9d5757aaa7d43d3c312cbc0ac84cc3c5bd1573531d0"
+    },
+    "state/progression/day277-migration.json": {
+      "before_sha256": "97e122022b46feb57fe41012b164a31e537bec79139d2d33861cddb505d2ab55",
+      "after_sha256": "890e18c11ca16932d485a4e862556c77ff6271bf5b9e1ace98930cacf6fde6be"
+    },
+    "tests/case_support.py": {
+      "before_sha256": "d2af78a7ac90b869364f06eddcf814f5800e9b9cac35fcdf1e108276c5140e7e",
+      "after_sha256": "ae277a6a7632813a28d1a4a5d54c664b4c1592e797a2cd99ce151fbb6dff7663"
+    },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "b6a98fdaa63bef61489f904e5a5450a0c9894b8b77af2b018ef79af03e32abbe",
+      "after_sha256": "42db669a28e4be7fa7fcddd7d1a3af9e0f95abe2016ff9e84b0b3de159f73cee"
+    },
+    "tests/test_advanced_magic.py": {
+      "before_sha256": "c8a124193e31558e89c3cc663030c263c8add4ed7a73f5054c6bc6cae8ed23ec",
+      "after_sha256": "2723d4eb4899abdbb88e47c1afe023299d37f391fa46d1b49f5f81a0c9e65b0d"
+    },
+    "tests/test_agency.py": {
+      "before_sha256": "2bcf5c895742f8f14256f4b75de068cb47d1b9a60caa0675f3db417c9c432891",
+      "after_sha256": "1c04136730a2f480103d07e45d0f10dc149719b56831f9db3482aa32d3d582ee"
+    },
+    "tests/test_beyond.py": {
+      "before_sha256": "0e04255f3702f40c538812fcd63313ae006d44e947d3d5552d869a35f420d099",
+      "after_sha256": "aa84586cf6739f654c07d1348830d0a263282fcf19ff9e8d9bbbb9708ba6b16b",
+      "moved_to": "tests/historical/test_beyond.py"
+    },
+    "tests/test_campaign_release.py": {
+      "before_sha256": "2c3a79ec85fead5c2b89c377fb5898e231dfc517397efaffbddff5b3d92cda1c",
+      "after_sha256": "b8747d885068e983a0651e327925eb590ccab34affdbc3a738a36ad6fed9a573"
+    },
+    "tests/test_case_support.py": {
+      "before_sha256": "2540d5643dec8b978cf0b496d42432e2bae0ff836b2a59299581d1a24c709a94",
+      "after_sha256": "4cbc25063a80f5b6363abe65b51e756fd4cc7f9447bf1fca88252273598e76a3"
+    },
+    "tests/test_character_adoption.py": {
+      "before_sha256": "60f6eab0ae5211eba486843f8ee70e741bce2b6a136c85137bb719250b8220e0",
+      "after_sha256": "b6531a3610d927dfa5e523af824c5eb9737893b22d5511a7aed84f1f764a9f84"
+    },
+    "tests/test_character_completion.py": {
+      "before_sha256": "bd32bd1f1c41d9a812b484dd87fcbc33660103a3e661481a528f39111bf478d5",
+      "after_sha256": "8d30533f3b40723e7827c42c92531bcb7f4b9102f77dbd87f8469a91fc2e1017"
+    },
+    "tests/test_character_population.py": {
+      "before_sha256": "66a69875489379f6a0ab96ec1c595c8a6e73df2a15d6b4d181fe1030b54336ce",
+      "after_sha256": "add538a84128b09a2c4e1581f25fef969722acfdd9d9590f8d264e47f8a40606"
+    },
+    "tests/test_character_progression.py": {
+      "before_sha256": "e84c6ed9997fb61339f67322377affea82354ec724f80aa4cb6b886c388d01eb",
+      "after_sha256": "a0392206f46db854aea0080df01844e45309a219714dee4de1aab50d32c1e477"
+    },
+    "tests/test_cultural_profiles.py": {
+      "before_sha256": "23ee76a961f89ece11f9b98344e17f5e915624ecd653be13b1018810b6c89ff4",
+      "after_sha256": "0c8647d14888b16bed4d1c60552dacade74778a6ba6aa0b2abda07708ddbb370"
+    },
+    "tests/test_day137_finance.py": {
+      "before_sha256": "3d9a454336c64bc00ad6df355172028b436e52c36156f2b21859ae150665429f",
+      "after_sha256": "dcac164c8501576016f72fe0e3b331c40f00f33910d0dd2a7ce7c87aacc9ba50",
+      "moved_to": "tests/historical/test_day137_finance.py"
+    },
+    "tests/test_day145.py": {
+      "before_sha256": "c4b7f4316fc7ba7d7aa22d6e43ef128aa43fded65782eab14d081ae81c30a628",
+      "after_sha256": "2f74c801880d3a7b3eeb715626cf72c16b11be0c908ba600c94d0f1768adc71b",
+      "moved_to": "tests/historical/test_day145.py"
+    },
+    "tests/test_day156.py": {
+      "before_sha256": "dd0c574070b87668b85626953476f359d0637ab5aa2fa556be9b18e4851e3e45",
+      "after_sha256": "7544c8372d0330ff0027d4a1955b201844725d5e02b5a45b1c21bfc29f92495e",
+      "moved_to": "tests/historical/test_day156.py"
+    },
+    "tests/test_day181.py": {
+      "before_sha256": "b237fa5382d99f2fb468011ff9828ea0265054d746d630cad341e52bfdc3ee13",
+      "after_sha256": "7676e64a0d5373a9f5bfb03967ea8562f1ad288ed5a168c7f1f99b3d6cae1ecf",
+      "moved_to": "tests/historical/test_day181.py"
+    },
+    "tests/test_day181_final.py": {
+      "before_sha256": "0c3d6b1fbf77c2288182cc264cc14babb80b364d99175992f6171f4e2c9d0635",
+      "after_sha256": "1b9fc3cc9eb89d725e6588c4b06ccf474adbdb26d9c5b15e73fad87d4dfacd2a",
+      "moved_to": "tests/historical/test_day181_final.py"
+    },
+    "tests/test_day196.py": {
+      "before_sha256": "8c3851ce5c0018a9a52ed04f68f4a14e1f50d480a8f006299c8e62cf67f40852",
+      "after_sha256": "ac561f0183b8dc4f60547a5f1037b578a0b375ecc19893479a1dbe720654f45c",
+      "moved_to": "tests/historical/test_day196.py"
+    },
+    "tests/test_eternal_legacy.py": {
+      "before_sha256": "070291c5a5676d6e82a87b0bdf2012670fcbf09e9d988902f7729c36ac4b19a1",
+      "after_sha256": "5b4d2ce48ade74a8e6e3fd4e12f58e40fcce0681b9e77d1516603b5565b7d9e0"
+    },
+    "tests/test_living_characters.py": {
+      "before_sha256": "5e78d6cca403dcff66fd34d8d90d509afef685263aeb7789b1611518c987bf42",
+      "after_sha256": "5bd990c4247c3bdd5814b67ace8d08c7828c7519a644d19ee4dfa3c0674d2c60"
+    },
+    "tests/test_living_combat.py": {
+      "before_sha256": "42d75d354841c3c5f0c3ab150fb7a658e59e9f3724199f22003c6b0fa3c12b84",
+      "after_sha256": "45c0014304a9aa671be4f0757cd25b1d8a7dc6600bea9c8c1340fe2dd4e987f5"
+    },
+    "tests/test_living_economy.py": {
+      "before_sha256": "1b5276a0da603801e8e5077cad0c58e0b940f3c98eb0b24a1873f63b30111556",
+      "after_sha256": "b1563beaa9d19404232c798c31a64582e093cc0552ea7a3b6d9b97c562b57af9"
+    },
+    "tests/test_living_guilds.py": {
+      "before_sha256": "a5be9a11c538b15fbba77edf23df71572cea1c97c3c28da17ce720251645c721",
+      "after_sha256": "953dbf40e050ae5b9af6269d447070b04e24d8cfc1e9f24eeacbeca0f0663168"
+    },
+    "tests/test_living_inventory.py": {
+      "before_sha256": "82974980784990884af50c1cf8d2fb0845ad2bb6b6033479e42666e9a40edc96",
+      "after_sha256": "eecdc8ba4bc2ce8db6cdd0f047cf2bed997c78241fb25c222e19b065a7ef8345"
+    },
+    "tests/test_magic_progression.py": {
+      "before_sha256": "469d51943e3fd870f951641ede561f4685891d718491a82760d0e91f0ce5cf19",
+      "after_sha256": "df4385aef2f064e248f6069ebb118fd097bb35f55a3d6850fb3a1453e603c41f"
+    },
+    "tests/test_magic_taxonomy.py": {
+      "before_sha256": "9dc535dd4d2d4ce2dccbfe09d03f4c2c8a67860e70e4656ed5774cb76c43bf3a",
+      "after_sha256": "9fa708fbed4d7cf1fa33a7bd47b638d447b76f81d584231a91618a817f99574b"
+    },
+    "tests/test_naming.py": {
+      "before_sha256": "183fed8f4e5065ba5a77783ac27b451e73440949c64bd8b2babdea1829806f55",
+      "after_sha256": "3023d71a65c2ea941cf78a5637d3917d542889b4bcaa929b431bfe96b72382c1"
+    },
+    "tests/test_north_return_house.py": {
+      "before_sha256": "89a3f51066dfe01e48fb2289dbbac5c785a86bae25e944a3ce660091295d0ae6",
+      "after_sha256": "b014273f89ecd6370721628920afe9479450530355fbbc51a5d3565ba7c9c5a5",
+      "moved_to": "tests/historical/test_north_return_house.py"
+    },
+    "tests/test_phase2_autonomy.py": {
+      "before_sha256": "23167d559c3c179476dffba5f5b4a26e89e3fb60c6595fcecbf92b053114995b",
+      "after_sha256": "cc6bcacf41329d59246d79444c879b5a3cbd9f4fb462c0bbb80be8bd7b54067b"
+    },
+    "tests/test_phase2_dungeons.py": {
+      "before_sha256": "19ef2a084e2fcdabb7500e0918c613e8f22f19b4fd95f4283a7c7858381195b0",
+      "after_sha256": "fe447f83e96544fcd64d839c24456712b62eb2dfe3c5297155cb2b63ca05dd87"
+    },
+    "tests/test_phase2_economy.py": {
+      "before_sha256": "231614b7e56a2c26a3349ed4c30851e6ab9c4e931e092ac1409ee61bf3d82785",
+      "after_sha256": "dce8913f11f31d221258dab1ca3f3060e8cb01535ef57252f5bef349c1789d7f"
+    },
+    "tests/test_phase2_geography.py": {
+      "before_sha256": "99ddb2c5e3c0ea8783d2eab03964250977482636ed3effb39ec579af2603a8a3",
+      "after_sha256": "243fa11491e40a22546db7f91b3afaa08fddbd81b6bc540749a3aef66ee2ed50"
+    },
+    "tests/test_phase2_governments.py": {
+      "before_sha256": "28c868c989a67d8b6c5362f6e428ecd03a6eb1102631817604215651e85ca57e",
+      "after_sha256": "3cb3c14b2ff6ee66db2e7c8c4d7c0987769cc366e79600f49d5733dc2aee43ec"
+    },
+    "tests/test_phase2_guild_underworld.py": {
+      "before_sha256": "8b7321bbb5e7ce02cc83a823957bd52a6f71176f59317ec5f0ba713b4396b473",
+      "after_sha256": "7f33eb2cb95c557de995a2a502ca047f0ba51222e82658bf09c8f4e4aa77bf48"
+    },
+    "tests/test_phase2_magic_combat.py": {
+      "before_sha256": "1635312e8eddc830f144e14d532a575b608670d2047f47c66ded95f8b2f1ab9d",
+      "after_sha256": "68878d454278b672f276376799153efc5286a4e5accb7e9569abc060e5d44e0a"
+    },
+    "tests/test_phase2_settlements.py": {
+      "before_sha256": "f9a56c42abd5463df74576f7aceb677edd879d892d8b0865ac3e3799b6f8bf09",
+      "after_sha256": "8b6dc5841ef8f0fa81a24777fbad846f63f09ce14bb92fdfa2c85605554dfcf4"
+    },
+    "tests/test_preservation.py": {
+      "before_sha256": "cf143d83d125fba83f26b03f5fc02ceed2bac5453e9d6acbd2e44f304094f216",
+      "after_sha256": "ac33a2b2d84f96c22677b3cb0a8ced5f61f8947cf8f1dfb1c4b98b2bed7acb73"
+    },
+    "tests/test_quests.py": {
+      "before_sha256": "1757d1cecc7af1f9ba7fcfc372e4070bd0ea9d8d1e856c3819c955e53349d7b8",
+      "after_sha256": "bf9bbfd3f0db4b3951405c7b8ca2d918cdce6fda19aaa5b34dfc8ecfa88a5591"
+    },
+    "tests/test_session4.py": {
+      "before_sha256": "30d0983f82e13083ef8ed5ac19d829384b429a33bf91d2343f9b97daec3a2e38",
+      "after_sha256": "cd26107a1e0211e892b8e67a564c6b6deb10b8476a7c9a44cea4be0039b33c67"
+    },
+    "tests/test_shared_events.py": {
+      "before_sha256": "4f44a13886aaf3d026a1c73895733efa46aad7f15ad0a39b30decc0f6a73968e",
+      "after_sha256": "f8c5cf9aa2d917d44adeeca3ab20769fc6fd270aa5e5ec18ef3b3e268a877172"
+    },
+    "tests/test_spell_registry.py": {
+      "before_sha256": "05c63de047b35b8483b2a1a87e452b06a94af3fb1aeee84a74d4d17aa5daa0fe",
+      "after_sha256": "968fbc39ea2632dd62c22e388bfe988d8d6baeffd4bf7be745f281db300ca9e7"
+    },
+    "tests/test_suncrest262.py": {
+      "before_sha256": "42f1bdb1fcc406adc0f836da534df74209546a5ab9a462e96ac07b266ef5f32f",
+      "after_sha256": "30412eb923adcefe0fee282d81efb85c2f01462e5ab5171f64758c0f0b9b22fc",
+      "moved_to": "tests/historical/test_suncrest262.py"
+    },
+    "tests/test_westbridge.py": {
+      "before_sha256": "4b495d53cf312198fc31a7d51c36dbc0fedc973ee73b205b07c66337882cbce1",
+      "after_sha256": "20399c2f3ea03c64400506c36137c9aee0d84a2a0627ea62c3cf48223b047112",
+      "moved_to": "tests/historical/test_westbridge.py"
+    },
+    "tests/test_worldforge_v2.py": {
+      "before_sha256": "be78177d7bcdbc2440f78303709ff9dddde80a278fb359ba4f57bffd95fb69aa",
+      "after_sha256": "56f52d1ba5495e4c7e881ad0f76c3926a5978fa6254cea75384d51d041da957f"
+    },
+    "tests/test_worldroot.py": {
+      "before_sha256": "4f6748351f9c88a6fe4a1f15e9b3cca0ba0afae7d44927fdddacb4dbcd7c070c",
+      "after_sha256": "db5dca21a5fb948d944fc9d2f456349a9b99517675109ce757ef27986c56c07d",
+      "moved_to": "tests/historical/test_worldroot.py"
+    },
+    "tests/test_year853.py": {
+      "before_sha256": "30221eed34fedc33f96f6d635ce3d479f5fee20c7c1c906e8a596086b6fbcd5d",
+      "after_sha256": "6a57a35b443ccce8e3c720ad28a3b91dd53bae78c82e9cb848b0d19bc947f4a3",
+      "moved_to": "tests/historical/test_year853.py"
+    }
+  }
+}

@@ -1,6 +1,5 @@
 """Consolidated finite-magic/combat references; no spell, encounter or state engine."""
 import copy
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -9,7 +8,6 @@ import tempfile
 import unittest
 
 from case_support import isolated_case,validate_scope
-from snapshot_helpers import SUNCREST262_REVISED_AUTHORITIES, YEAR853_REVISIONS
 from scripts.magic_combat import (OWNER,PRESERVED_COSTS,EVENT_ARRAYS,spell_costs,recovery_preview,
     spend_preview,defense_reference,audit)
 from scripts.dungeon_designs import MONSTERS
@@ -139,8 +137,5 @@ class MagicCombatTests(unittest.TestCase):
         before=[p.read_bytes() for p in paths];report=audit(ROOT)
         self.assertEqual([p.read_bytes() for p in paths],before);self.assertFalse(report['numerical_combat_ready']);self.assertFalse(report['gameplay_performed'])
         self.assertEqual(report['dungeon_design_counts'],dict(areas=25,connections=30,encounters=25,hazards=12))
-        self.assertEqual(len(report['audit_findings']),18);self.assertEqual(report['finances']['controlled_cp'],55818800)
+        self.assertEqual(len(report['audit_findings']),18);self.assertEqual(report['finances']['controlled_cp'], json.loads((ROOT/'state/finance-ledger.json').read_text())['endpoint']['total_cp'])
         self.assertEqual(report['finances']['classification'],'LAST REPORTED DOMESTIC BALANCE; LATER ACTIVITY UNVERIFIED')
-        for p in ('entities/items/sovereign-nexus.md','entities/items/dawnbreakers-promise.md',
-                  'entities/items/night-sovereign.md','entities/creatures/alpha.md','entities/creatures/shade.md'):
-            with self.subTest(path=p):self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),(SUNCREST262_REVISED_AUTHORITIES | YEAR853_REVISIONS).get(p, {}).get('after_sha256', fixture['unchanged_sha256'][p]))

@@ -1,3 +1,7 @@
+# Validation maintenance and Elira’s provisional maxima
+
+The player approved 58 maximum HP and 121 maximum MP for Elira. Her current pools and the Session IV checkpoint are unchanged. The [retirement report](../docs/validation-modernization.md) records the historical coverage and validation results.
+
 # Session IV · Year 862 Day 277
 
 [The Ashen Mile](chronicles/year862-days241-277-ashen-mile.md) closes the returning caravan scene at 16:30. Records the approved migration, reconciled purse, field custody and pending Guild closure.

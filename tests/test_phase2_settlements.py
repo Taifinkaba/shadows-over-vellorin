@@ -1,7 +1,6 @@
 from case_support import isolated_case, validate_scope
 """Approved settlement design must not create current conditions or gameplay."""
 import copy
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -9,7 +8,6 @@ import shutil
 import tempfile
 import unittest
 
-from snapshot_helpers import YEAR853_REVISIONS, YEAR852_CLOSE_REVISIONS, TWIN_SWORD_REVISIONS, DRAGON_REFERENCE_REVISIONS, YEAR852_REVISED_AUTHORITIES, YEAR851_REVISED_AUTHORITIES, SUNCREST262_REVISED_AUTHORITIES
 from scripts.validate import ValidationError, validate
 from scripts.settlement_expansion import POPULATIONS, validate_dispatch
 
@@ -113,10 +111,6 @@ class Phase2SettlementTests(unittest.TestCase):
             self.reject('service-price-references', lambda d:d['approved_references'][0].update(kind='current-verified-quote'), 'not a quote/charge')
         with self.subTest(case='test_legacy_payloads_and_unrelated_history_preserved'), isolated_case(self):
             f = json.loads((ROOT/'tests/fixtures/phase2-02-preservation.json').read_text())
-            pass  # Whole-file fingerprints are centralized in test_preservation.
-            for path, revision in f['authorized_owner_revisions'].items():
-                current = (SUNCREST262_REVISED_AUTHORITIES | YEAR851_REVISED_AUTHORITIES | YEAR852_REVISED_AUTHORITIES | DRAGON_REFERENCE_REVISIONS | TWIN_SWORD_REVISIONS | YEAR852_CLOSE_REVISIONS | YEAR853_REVISIONS).get(path, revision)
-                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(), current['after_sha256'], path)
             for path, legacy in f['legacy_settlement_payloads'].items():
                 current = json.loads(re.search(r'```json\n(.*?)\n```', (ROOT/path).read_text(), re.S)[1])
                 current.pop('approved_design', None)

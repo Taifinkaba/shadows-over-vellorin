@@ -8,7 +8,7 @@ from unittest.mock import patch
 from scripts import session_westbridge
 from scripts.validate import ValidationError, read_json, validate_state
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 ARCHIVE = ROOT / 'archive/checkpoints'
 
 

@@ -12,20 +12,21 @@ from scripts.finance_v3 import validate_finance_v3
 from scripts.gm_dashboard import build_dashboard
 from scripts.validate import validate_state
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class Day196Tests(unittest.TestCase):
-    def setUp(self):
+    @classmethod
+    def setUpClass(cls):
         temp = tempfile.TemporaryDirectory()
-        self.addCleanup(temp.cleanup)
-        self.root = Path(temp.name)
+        cls.addClassCleanup(temp.cleanup)
+        cls.root = Path(temp.name)
         for directory in ('archive', 'changes', 'docs', 'entities', 'governance', 'state'):
-            shutil.copytree(ROOT/directory, self.root/directory)
-        shutil.copy2(ROOT/'index.json', self.root/'index.json')
-        restore_day196(self.root)
-        self.state = json.loads((self.root / 'state/checkpoint.json').read_text())
-        self.ledger = json.loads((self.root / 'state/finance-ledger.json').read_text())
+            shutil.copytree(ROOT/directory, cls.root/directory)
+        shutil.copy2(ROOT/'index.json', cls.root/'index.json')
+        restore_day196(cls.root)
+        cls.state = json.loads((cls.root / 'state/checkpoint.json').read_text())
+        cls.ledger = json.loads((cls.root / 'state/finance-ledger.json').read_text())
 
     def test_closing_cash_and_separate_pools(self):
         result = validate_finance_v3(self.root, self.state, self.ledger)
@@ -60,6 +61,7 @@ class Day196Tests(unittest.TestCase):
                     validate_finance_v3(self.root, self.state, ledger)
 
     def test_refitted_wagon_charge_cannot_use_another_pool(self):
-        self.state['resources']['refitted_wagon_mana']['ashvale-wagon']['current'] = 120
+        state = copy.deepcopy(self.state)
+        state['resources']['refitted_wagon_mana']['ashvale-wagon']['current'] = 120
         with self.assertRaisesRegex(ValueError, 'independent reservoir'):
-            validate_state(self.state)
+            validate_state(state)
