@@ -90,6 +90,9 @@ class WeatherModel:
         Draft202012Validator.check_schema(schema)
         self._definitions = schema["$defs"]
         self._validate_shape("settings", settings)
+        for pattern, bounds in settings["duration_hours"].items():
+            if pattern not in rules.PATTERNS or bounds[0] > bounds[1]:
+                raise ValueError("unsupported weather duration rule")
         self._fallbacks = {row["id"]: row for row in self._settings["generic_profiles"]}
         self._regions = {row["region_id"]: row for row in self._settings["regions"]}
         if len(self._regions) != len(settings["regions"]) or len(self._fallbacks) != len(settings["generic_profiles"]):
@@ -487,8 +490,8 @@ class WeatherModel:
             raise ValueError("invalid observation validity")
         air = dict.fromkeys(rules.atmosphere("unestablished"))
         unknown = set(measurements) - air.keys() - {"temperature_c", "pattern"}
-        if unknown:
-            raise ValueError("unsupported weather measurement")
+        if unknown or not any(value is not None for value in measurements.values()):
+            raise ValueError("observation requires at least one supported measurement")
         result = deepcopy(state)
         air.update({key: value for key, value in measurements.items() if key in air})
         result["observations"].append(dict(

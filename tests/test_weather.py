@@ -140,6 +140,7 @@ class WeatherTests(TestCase):
         self.assertEqual(current["ground"], rules.UNKNOWN_GROUND)
         self.assertIn("temperature normals", current["uncertainty"])
         self.assertIn("missing longitude", current["uncertainty"])
+        self.assertIsNone(weather_inputs(current)["animal_care"]["water_requirements_review"])
 
     def test_generic_assumption_is_explicit_and_does_not_assign_classification(self):
         self.settings["generic_profiles"] = [dict(
@@ -210,6 +211,16 @@ class WeatherTests(TestCase):
         new = self.go(old, before.add(minutes=1), start=before)
         self.assertNotEqual(new["regions"]["north"]["condition"]["id"], first["id"])
         self.assertEqual(len(new["records"]), 2)
+
+    def test_pattern_duration_can_be_configured(self):
+        choices = rules.PATTERNS.keys()
+        self.settings["duration_hours"] = {pattern: [9, 9] for pattern in choices}
+        self.model = self.new_model()
+        condition = self.start()["regions"]["north"]["condition"]
+        self.assertEqual(condition["expected_end"] - condition["start"], 9 * rules.HOUR)
+        self.settings["duration_hours"]["clear"] = [10, 3]
+        with self.assertRaisesRegex(ValueError, "duration rule"):
+            self.new_model()
 
     def test_year_boundary_and_bounded_processing(self):
         start = CampaignMoment(7, 365, 22, 5)

@@ -114,7 +114,12 @@ def select_pattern(seed, region, moment, inputs, previous, settings):
             if inputs["terrain"] == "sand":
                 options.append("sandstorm")
     pattern = rng.choice(options) if options and rng.random() < settings["severe_probability"] else rng.choice(ordinary)
-    duration = rng.randint(*PATTERNS[pattern][5])
+    configured = settings.get("duration_hours", {}).get(pattern, PATTERNS[pattern][5])
+    duration = rng.randint(*configured)
+    phase = inputs["moisture_season"]
+    # Persistent wet and dry regimes modestly lengthen compatible periods.
+    if (wet and phase == "wet") or (not wet and phase == "dry"):
+        duration = min(configured[1], max(configured[0], round(duration * 1.15)))
     return pattern, duration
 
 

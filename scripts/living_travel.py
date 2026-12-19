@@ -106,7 +106,7 @@ def weather_inputs(projection):
                       ground_conditions=labels, available_shelter=None),
         animal_care=dict(temperature_c=temperature, wind_m_s=air["wind_m_s"], wetness=wetness,
                          traction=traction, endurance_review=bool(warnings) if temperature is not None else None,
-                         water_requirements_review=temperature is not None and temperature >= 30,
+                         water_requirements_review=None if temperature is None else temperature >= 30,
                          rest_requirements=None, shelter_availability=None),
     )
 

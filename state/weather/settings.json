@@ -8,5 +8,6 @@
   "max_forecast_hours": 168,
   "generic_profiles": [],
   "regions": [],
-  "links": []
+  "links": [],
+  "duration_hours": {}
 }

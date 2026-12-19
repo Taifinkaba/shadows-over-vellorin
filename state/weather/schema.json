@@ -87,6 +87,7 @@
       "required": [
         "schema_version",
         "severe_probability",
+        "duration_hours",
         "coastal_storm_reach_km",
         "unestablished_hours",
         "thermal_blend_hours",
@@ -98,6 +99,16 @@
       ],
       "properties": {
         "schema_version": {"const": 1},
+        "duration_hours": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {"type": "integer", "minimum": 1, "maximum": 168}
+          }
+        },
         "severe_probability": {"type": "number", "minimum": 0, "maximum": 0.1},
         "coastal_storm_reach_km": {"type": "number", "minimum": 0, "maximum": 500},
         "unestablished_hours": {"type": "integer", "minimum": 1, "maximum": 168},

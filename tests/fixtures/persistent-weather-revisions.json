@@ -27,7 +27,7 @@
     },
     "scripts/living_travel.py": {
       "before_sha256": "bc04336f26b0271167d346fae7641b0a7788eb6000b0850fa8d2f7228380f349",
-      "after_sha256": "1d07f65559a61e89dbda6385605365177f762ef849784533bd0b9ff2d4e0b4f8"
+      "after_sha256": "dcb7ecee846f61eb0f4cbb2f5233c4d0151c5ff03a68442e40ce91db53a9e213"
     },
     "scripts/session_bridge.py": {
       "before_sha256": "6b61ea31c9db0fa9de95fabf18bc526ce1936045843631a9496c76582c188d92",
