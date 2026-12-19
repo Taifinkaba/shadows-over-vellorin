@@ -29,7 +29,7 @@ END = ["chronology", "checkpoint", "events", "resources", "progression", "invent
        "indexes", "private_review", "uncertainties", "implementation_handoff", "next_session_handoff"]
 
 
-def startup(root, *, scene=False, participants=()):
+def startup(root, *, scene=False, participants=(), weather_path=None, weather_region=None):
     cp = read_json(root/START[2])
     bard, ctx = cp["provenance"]["wandering_bard"], cp["context"]
     actor = bard["active_persona"].casefold()
@@ -45,6 +45,11 @@ def startup(root, *, scene=False, participants=()):
                 settings=INTENSITY, party=ctx["party_roles"], wandering=bard,
                 permissions=policy.get(actor+"_policy"), equipment=build_inventory_context(
                     root, actor, observer="player", panels=["equipped-gear"])["inventory"])
+    if __package__:
+        from .weather import startup_weather
+    else:
+        from weather import startup_weather
+    info["weather"] = startup_weather(root, cp, info["calendar"], path=weather_path, region=weather_region)
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
@@ -65,14 +70,18 @@ def startup(root, *, scene=False, participants=()):
     return info
 
 
-def handoff(root):
-    s = startup(root)
+def handoff(root, *, weather_path=None, weather_region=None):
+    s = startup(root, weather_path=weather_path, weather_region=weather_region)
+    weather = s["weather"]
+    current = weather["current"]
+    weather_status = (current.get("pattern") or current["status"]) if current else weather["status"]
     b, p, c = s["wandering"], s["stats"], s["checkpoint"]
     policy = s["permissions"] or {}
     return "\n".join([
         f'GM only · {s["repository"]} · {s["branch"]}',
         f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
         s["situation"], s["next_scene"],
+        f"Weather · {weather_status}",
         f'Level {p["level"]} · HP {p["hp"]}/{p["hp_max"]} · personal MP {p["mp"]}/{p["mp_max"]} · '
         f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b["public_rank"] if s["persona"] == "Duskiel" else b.get("venom_public_rank") or "unverified"}',
         "Companions recorded here — " + (", ".join(s["companions"]) or "none listed"),

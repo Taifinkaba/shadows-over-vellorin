@@ -30,6 +30,8 @@ The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.
 
+[Persistent weather](docs/persistent-weather.md) documents authorized simulation, local observations, forecasts and travel inputs.
+
 ## Settlements and services
 
 [Settlement directory](docs/settlement-directory.md) routes historical locality/property records and the [ten approved Phase 2 settlement designs](docs/phase2-settlements-and-services.md), with parent-scoped business/service records. Unknown owners, prices and stock stay unknown; no automatic income, purchases or NPC assignments.

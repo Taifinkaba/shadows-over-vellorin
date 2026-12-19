@@ -47,9 +47,18 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "weather" in topics:
+        if __package__:
+            from .weather import checkpoint_weather
+        else:
+            from weather import checkpoint_weather
+        calendar = checkpoint_view(checkpoint)
+        return {"scene": scene, "calendar": calendar,
+                "weather": checkpoint_weather(root, checkpoint, calendar, actor,
+                                               region=weather_region, state=weather_state)}
     if "calendar" in topics:
         return {"scene": scene, "calendar": checkpoint_view(checkpoint)}
     if "travel" in topics:
@@ -246,6 +255,8 @@ def main():
     parser.add_argument("--myth", help="Filter mythology by exact record or claim ID")
     parser.add_argument("--religion", help="Filter religion context by exact reference or owner ID")
     parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
+    parser.add_argument("--weather-region", help="Established region ID for weather context or GM handoff")
+    parser.add_argument("--weather-state", type=Path, help="Private saved weather state for the GM handoff")
     parser.add_argument("--travel-section")
     parser.add_argument("--travel-subject")
     parser.add_argument("--quest-section")
@@ -256,6 +267,8 @@ def main():
     parser.add_argument("--underworld-subject")
     parser.add_argument("--underworld-kind")
     args = parser.parse_args()
+    if args.weather_state and not (args.gm and args.handoff):
+        parser.error("a private weather state requires --gm --handoff")
     if args.handoff:
         if not args.gm:
             parser.error("handoff requires explicit local --gm")
@@ -263,7 +276,7 @@ def main():
             from .session_bridge import handoff
         else:
             from session_bridge import handoff
-        print(handoff(ROOT))
+        print(handoff(ROOT, weather_path=args.weather_state, weather_region=args.weather_region))
         return
     if args.level:
         if args.actor:
@@ -275,6 +288,7 @@ def main():
     if not args.actor:
         parser.error("supply an actor or --level")
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
+                                   weather_region=args.weather_region,
                                    magic_query={"discipline": args.discipline},
                                    ecology_query={"subject": args.ecology_subject, "location": args.ecology_location,
                                                   "category": args.ecology_category},

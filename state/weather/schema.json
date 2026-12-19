@@ -1,0 +1,500 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Persistent weather settings and saved simulation state",
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"},
+    "pattern": {
+      "enum": [
+        "unestablished",
+        "clear",
+        "mostly-clear",
+        "partly-cloudy",
+        "mostly-cloudy",
+        "overcast",
+        "light-rain",
+        "moderate-rain",
+        "heavy-rain",
+        "drizzle",
+        "mist",
+        "fog",
+        "light-snow",
+        "moderate-snow",
+        "heavy-snow",
+        "sleet",
+        "freezing-rain",
+        "windy",
+        "thunderstorm",
+        "heat-wave",
+        "cold-snap",
+        "blizzard",
+        "hailstorm",
+        "severe-thunderstorm",
+        "dust-storm",
+        "sandstorm",
+        "prolonged-drought",
+        "tropical-storm",
+        "extreme-rainfall"
+      ]
+    },
+    "air": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "precipitation_type",
+        "precipitation_mm_h",
+        "cloud_percent",
+        "wind_m_s",
+        "gust_m_s",
+        "visibility_km",
+        "storm_severity",
+        "humidity_percent",
+        "wind_direction_degrees",
+        "pressure_hpa"
+      ],
+      "properties": {
+        "precipitation_type": {
+          "anyOf": [
+            {"type": "null"},
+            {"enum": ["none", "drizzle", "rain", "snow", "sleet", "freezing-rain", "hail"]}
+          ]
+        },
+        "precipitation_mm_h": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 120}]},
+        "cloud_percent": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 100}]},
+        "wind_m_s": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 100}]},
+        "gust_m_s": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 150}]},
+        "visibility_km": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 120}]},
+        "storm_severity": {"anyOf": [{"type": "null"}, {"enum": ["ordinary", "storm", "severe"]}]},
+        "humidity_percent": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 100}]},
+        "wind_direction_degrees": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "exclusiveMaximum": 360}]},
+        "pressure_hpa": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 300, "maximum": 1100}]}
+      }
+    },
+    "ground": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["moisture_mm", "standing_water_mm", "snow_mm", "ice_mm", "frozen_hours"],
+      "properties": {
+        "moisture_mm": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 22}]},
+        "standing_water_mm": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0}]},
+        "snow_mm": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0}]},
+        "ice_mm": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0}]},
+        "frozen_hours": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 72}]}
+      }
+    },
+    "settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "severe_probability",
+        "duration_hours",
+        "coastal_storm_reach_km",
+        "unestablished_hours",
+        "thermal_blend_hours",
+        "max_advance_hours",
+        "max_forecast_hours",
+        "generic_profiles",
+        "regions",
+        "links"
+      ],
+      "properties": {
+        "schema_version": {"const": 1},
+        "duration_hours": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {"type": "integer", "minimum": 1, "maximum": 168}
+          }
+        },
+        "severe_probability": {"type": "number", "minimum": 0, "maximum": 0.1},
+        "coastal_storm_reach_km": {"type": "number", "minimum": 0, "maximum": 500},
+        "unestablished_hours": {"type": "integer", "minimum": 1, "maximum": 168},
+        "thermal_blend_hours": {"type": "integer", "minimum": 1, "maximum": 12},
+        "max_advance_hours": {"type": "integer", "minimum": 24, "maximum": 744},
+        "max_forecast_hours": {"type": "integer", "minimum": 168, "maximum": 168},
+        "generic_profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "classification",
+              "verification",
+              "temperature_c",
+              "precipitation_mm_per_day",
+              "source_ref"
+            ],
+            "properties": {
+              "id": {"$ref": "#/$defs/id"},
+              "classification": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+              "verification": {"const": "approved-simulation"},
+              "temperature_c": {
+                "anyOf": [
+                  {"type": "null"},
+                  {
+                    "type": "array",
+                    "items": {"type": "number", "minimum": -100, "maximum": 75},
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "precipitation_mm_per_day": {
+                "anyOf": [
+                  {"type": "null"},
+                  {
+                    "type": "array",
+                    "items": {"type": "number", "minimum": 0, "maximum": 500},
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "source_ref": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "region_id",
+              "coverage",
+              "longitude_degrees",
+              "terrain",
+              "drainage_mm_h",
+              "generic_profile",
+              "source_ref"
+            ],
+            "properties": {
+              "region_id": {"$ref": "#/$defs/id"},
+              "coverage": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+              "longitude_degrees": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": -180, "maximum": 180}]},
+              "terrain": {
+                "anyOf": [
+                  {"type": "null"},
+                  {"enum": ["dirt", "clay", "loam", "wetland", "sand", "stone", "paved"]}
+                ]
+              },
+              "drainage_mm_h": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 25}]},
+              "generic_profile": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+              "source_ref": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["regions", "source_ref"],
+            "properties": {
+              "regions": {"type": "array", "items": {"$ref": "#/$defs/id"}, "minItems": 2, "maxItems": 2},
+              "source_ref": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "region_id",
+        "coverage",
+        "start",
+        "expected_end",
+        "last_updated",
+        "pattern",
+        "air",
+        "previous_pattern",
+        "blend_minutes",
+        "system_id",
+        "observation_status",
+        "forecast_confidence",
+        "verification",
+        "provenance"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "region_id": {"$ref": "#/$defs/id"},
+        "coverage": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "start": {"type": "integer", "minimum": 0},
+        "expected_end": {"type": "integer", "minimum": 0},
+        "last_updated": {"type": "integer", "minimum": 0},
+        "pattern": {"$ref": "#/$defs/pattern"},
+        "air": {"$ref": "#/$defs/air"},
+        "previous_pattern": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/pattern"}]},
+        "blend_minutes": {"type": "integer", "minimum": 60, "maximum": 720},
+        "system_id": {"$ref": "#/$defs/id"},
+        "observation_status": {"const": "unobserved"},
+        "forecast_confidence": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "verification": {"enum": ["unresolved", "modeled"]},
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "algorithm",
+            "climate_id",
+            "generic_profile",
+            "assumption_ref",
+            "assumed_fields",
+            "link_ref",
+            "authorization_ref"
+          ],
+          "properties": {
+            "algorithm": {"const": "weather-v1"},
+            "climate_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+            "generic_profile": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+            "assumption_ref": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+            "assumed_fields": {
+              "type": "array",
+              "items": {"enum": ["temperature_c", "precipitation_mm_per_day"]},
+              "uniqueItems": true
+            },
+            "link_ref": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+            "authorization_ref": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
+    "currentProjection": {
+      "type": "object",
+      "required": ["region_id", "time", "status", "temperature_c", "air", "ground", "ground_conditions", "warnings"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "region_id": {"$ref": "#/$defs/id"},
+        "time": {
+          "type": "object",
+          "required": ["year", "day", "time"],
+          "properties": {
+            "year": {"type": "integer", "minimum": 1},
+            "day": {"type": "integer", "minimum": 1, "maximum": 365},
+            "time": {"type": "string", "pattern": "^[0-2][0-9]:[0-5][0-9]$"}
+          }
+        },
+        "status": {"enum": ["unestablished", "unresolved", "modeled"]},
+        "temperature_c": {"type": ["null", "number"], "minimum": -100, "maximum": 75},
+        "apparent_temperature_c": {"type": ["null", "number"]},
+        "air": {"$ref": "#/$defs/air"},
+        "ground": {"$ref": "#/$defs/ground"},
+        "ground_conditions": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+        "warnings": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+        "forecast_confidence": {"type": ["null", "number"], "minimum": 0, "maximum": 1}
+      }
+    },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "origin_region",
+        "affected_regions",
+        "start",
+        "end",
+        "pattern",
+        "movement_tendency",
+        "intensity",
+        "forecast_uncertainty"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "origin_region": {"$ref": "#/$defs/id"},
+        "affected_regions": {"type": "array", "items": {"$ref": "#/$defs/id"}, "minItems": 1, "uniqueItems": true},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0},
+        "pattern": {"$ref": "#/$defs/pattern"},
+        "movement_tendency": {"anyOf": [{"type": "null"}, {"enum": ["shared-regional-front"]}]},
+        "intensity": {"anyOf": [{"type": "null"}, {"enum": ["ordinary", "storm", "severe"]}]},
+        "forecast_uncertainty": {"type": "string", "minLength": 1}
+      }
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "at",
+        "region_id",
+        "valid_until",
+        "air",
+        "temperature_c",
+        "pattern",
+        "observer",
+        "recipients",
+        "source_ref",
+        "verification",
+        "kind"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "at": {"type": "integer", "minimum": 0},
+        "region_id": {"$ref": "#/$defs/id"},
+        "valid_until": {"type": "integer", "minimum": 0},
+        "air": {"$ref": "#/$defs/air"},
+        "temperature_c": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": -100, "maximum": 75}]},
+        "pattern": {
+          "anyOf": [
+            {"type": "null"},
+            {
+              "enum": [
+                "clear",
+                "mostly-clear",
+                "partly-cloudy",
+                "mostly-cloudy",
+                "overcast",
+                "light-rain",
+                "moderate-rain",
+                "heavy-rain",
+                "drizzle",
+                "mist",
+                "fog",
+                "light-snow",
+                "moderate-snow",
+                "heavy-snow",
+                "sleet",
+                "freezing-rain",
+                "windy",
+                "thunderstorm",
+                "heat-wave",
+                "cold-snap",
+                "blizzard",
+                "hailstorm",
+                "severe-thunderstorm",
+                "dust-storm",
+                "sandstorm",
+                "prolonged-drought",
+                "tropical-storm",
+                "extreme-rainfall"
+              ]
+            }
+          ]
+        },
+        "observer": {"type": "string", "minLength": 1},
+        "recipients": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "source_ref": {"type": "string", "minLength": 1},
+        "verification": {"enum": ["reported", "verified"]},
+        "kind": {"const": "observation"}
+      }
+    },
+    "forecast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "at",
+        "region_id",
+        "kind",
+        "valid_until",
+        "temperature_c",
+        "precipitation_probability",
+        "storm_probability",
+        "wind_m_s",
+        "expected_conditions",
+        "transition_tendency",
+        "confidence",
+        "uncertainty",
+        "recipient",
+        "method",
+        "source_ref"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "at": {"type": "integer", "minimum": 0},
+        "region_id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "forecast"},
+        "valid_until": {"type": "integer", "minimum": 0},
+        "temperature_c": {
+          "anyOf": [
+            {"type": "null"},
+            {
+              "type": "array",
+              "items": {"type": "number", "minimum": -100, "maximum": 75},
+              "minItems": 2,
+              "maxItems": 2
+            }
+          ]
+        },
+        "precipitation_probability": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "storm_probability": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "wind_m_s": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 100}]},
+        "expected_conditions": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/pattern"}]},
+        "transition_tendency": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "confidence": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "uncertainty": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "recipient": {"type": "string", "minLength": 1},
+        "method": {"enum": ["local-observation", "specialist", "established-ability"]},
+        "source_ref": {"type": "string", "minLength": 1}
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "at", "region_id", "pattern", "system_id", "condition", "ground"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "at": {"type": "integer", "minimum": 0},
+        "region_id": {"$ref": "#/$defs/id"},
+        "pattern": {"$ref": "#/$defs/pattern"},
+        "system_id": {"$ref": "#/$defs/id"},
+        "condition": {"$ref": "#/$defs/condition"},
+        "ground": {"$ref": "#/$defs/ground"}
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "seed",
+        "through",
+        "regions",
+        "systems",
+        "observations",
+        "forecasts",
+        "records",
+        "historical_evidence"
+      ],
+      "properties": {
+        "schema_version": {"const": 1},
+        "seed": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "through": {"anyOf": [{"type": "null"}, {"type": "integer", "minimum": 0}]},
+        "regions": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["since", "condition", "ground"],
+            "properties": {
+              "since": {"type": "integer", "minimum": 0},
+              "condition": {"$ref": "#/$defs/condition"},
+              "ground": {"$ref": "#/$defs/ground"}
+            }
+          }
+        },
+        "systems": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {"$ref": "#/$defs/system"}
+        },
+        "observations": {"type": "array", "items": {"$ref": "#/$defs/observation"}},
+        "forecasts": {"type": "array", "items": {"$ref": "#/$defs/forecast"}},
+        "records": {"type": "array", "items": {"$ref": "#/$defs/transition"}},
+        "historical_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true}
+      }
+    }
+  }
+}

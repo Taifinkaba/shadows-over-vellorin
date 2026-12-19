@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "severe_probability": 0.025,
+  "coastal_storm_reach_km": 150,
+  "unestablished_hours": 12,
+  "thermal_blend_hours": 3,
+  "max_advance_hours": 744,
+  "max_forecast_hours": 168,
+  "generic_profiles": [],
+  "regions": [],
+  "links": [],
+  "duration_hours": {}
+}

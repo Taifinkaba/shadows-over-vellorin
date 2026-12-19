@@ -1,0 +1,41 @@
+{
+  "source_ref": "docs/persistent-weather.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "04ac2819da1fb7e84964bdef34ab5e892923273d75e0e73bcbdbbcef21f211d1",
+      "after_sha256": "a0b547b69f7af9972804e9521c09c4b68e3cc0805654d3b5a1bf35541b87321b"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "d3593053fb47d20fa08a4e27fd58495c1fa81a34c6e526e50bcc9c0b24daf195",
+      "after_sha256": "ee3589f7acbf7970d5573c80a3ef34f8ed1384f60bb0ca12a451c0d878bf045a"
+    },
+    "docs/living-world-sessions.md": {
+      "before_sha256": "e298113db7d769efd4305f8ad1936ca5e89074a1a1b26c55548be81543f96d75",
+      "after_sha256": "6f6d6fe7ce6c47d9783c41a2bc7b969acf8670123ec06bb1798b1efaa24687e6"
+    },
+    "docs/travel-system.md": {
+      "before_sha256": "61eb00c00cdf7c863d19f60015582228157de3a673448f8d59b12fa7a52cdf48",
+      "after_sha256": "b5bf2cbb6181e9a29cab9e21fd3a9b44f8e499f613f0a82f33770a0b7ec41e91"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "a5c49722eaa6455d606ef173161c1a4c22dc60e50b525f60c0239ea730fe8c9b",
+      "after_sha256": "a4034f1db4aece2fce012d4b77b3d3b0b37310f667472087deda4923dc9a8255"
+    },
+    "scripts/celestial_cycles.py": {
+      "before_sha256": "35cc341f642aeaba6b2499d0a4c20dac3ea731c5656fcb58473f8ae3cd295e88",
+      "after_sha256": "d880489bc46db775ab7d877e4d9a5c576c715f906cec2a8cb5924491a86b5162"
+    },
+    "scripts/living_travel.py": {
+      "before_sha256": "bc04336f26b0271167d346fae7641b0a7788eb6000b0850fa8d2f7228380f349",
+      "after_sha256": "dcb7ecee846f61eb0f4cbb2f5233c4d0151c5ff03a68442e40ce91db53a9e213"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "6b61ea31c9db0fa9de95fabf18bc526ce1936045843631a9496c76582c188d92",
+      "after_sha256": "124564c420862a29d1437a535edba9d340135bca782f367ab86b712f2b8b18fb"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "82b3bf81805247d99324a2ca78a93b350bf1397767ffe01e648b5e15cf3fa730",
+      "after_sha256": "77ef10eb5ed2edf3bd6cd7fb2c7761c3f91e1d507d7f92820ce21ec052815418"
+    }
+  }
+}
