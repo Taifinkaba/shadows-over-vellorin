@@ -11,21 +11,25 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class Thornbridge(unittest.TestCase):
     def test_closing_context(self):
-        cp = read_json(ROOT / "state/checkpoint.json")
+        cp = read_json(ROOT / "archive/checkpoints/year862-day241.json")
         validate_checkpoint(ROOT, cp)
         view = startup(ROOT, scene=True)
-        self.assertEqual(view["session3"], read_json(ROOT / "state/session3.json"))
+        register = read_json(ROOT / "state/session4.json")
+        compact = {key: register[key] for key in ("contract", "horses", "vehicles", "verification")}
+        compact["close"] = read_json(ROOT / "state/checkpoint.json")["provenance"]["session4"]
+        self.assertEqual(view["session4"], compact)
+        self.assertNotIn("Northern Veil", str(view["session4"]))
         self.assertEqual(view["persona"], "Duskiel")
         self.assertIn("public rank E", handoff(ROOT))
-        self.assertIn("Day 242 evening", handoff(ROOT))
-        self.assertEqual(view["session3"]["research"]["mental"]["subjective_minutes"], 24*10)
+        self.assertIn("The Ashen Mile", handoff(ROOT))
+        self.assertEqual(read_json(ROOT / "state/session3.json")["research"]["mental"]["subjective_minutes"], 24*10)
         cp["time"] = "22:31"
         with self.assertRaises(ValidationError):
             validate_checkpoint(ROOT, cp)
 
     def test_cash_isolation(self):
-        cp = read_json(ROOT / "state/checkpoint.json")
-        ledger = read_json(ROOT / "state/finance-ledger.json")
+        cp = read_json(ROOT / "archive/checkpoints/year862-day241.json")
+        ledger = read_json(ROOT / "archive/checkpoints/year862-day241-finance-ledger.json")
         validate_finances(ROOT, cp, ledger)
         for key, value in [("golden_crown_currency", 2275500+371500), ("distribution", 18100),
                            ("unearned", 0), ("allocation_parent", None)]:

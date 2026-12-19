@@ -478,3 +478,7 @@ Four unresolved identity flags retain separate records in the [comparison report
 ## Session 3 · Year 862 Day 241
 
 [Issue-by-issue verification queue](/changes/chronicles/year862-days117-241-thornbridge.md#reconciliation-and-verification-queue). The transcript was indexed. Review six purse differences, historical persona attribution and collapsed reports lacking itemized amounts. Preserve the closing reports without synthetic receipts.
+
+## Session IV · Day 277
+
+Use the [issue register](session4.json) and [migration receipts](progression/day277-migration.json). Obtain the original scene record before assigning dates within Days 242–269, station casualties, custody transfers, document identities, supplier names or replies, courier charges, individual animal histories, egg treatments, botanical sample IDs or new song titles. Verify the Day 242 distribution and Day 275 box split without reposting. Compare 174 cycles with 696 subjective hours, actual recovery and concurrent time. Check the 24-member net Legion change against unique roster entries. Check contracts, royalties, treatment, training, parking, progression overrides and excluded post-migration XP individually. No unresolved item authorizes an action.

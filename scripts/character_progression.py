@@ -56,7 +56,7 @@ def progression_view(root, key, *, gm=False, audit=False, recent=()):
     if changes:
         result["recent"] = changes if audit else [r["receipt_id"] for r in changes[-3:]]
     if row:
-        result["pending_review_only"] = row["receipt_id"]
+        result["pending_skills_and_techniques"] = row["receipt_id"]
     path = root / "entities/characters" / (key + ".md")
     if not path.is_file():
         path = root / "entities/creatures" / (key + ".md")
@@ -64,6 +64,9 @@ def progression_view(root, key, *, gm=False, audit=False, recent=()):
     if sheet.get("progression_refs") and not changes:
         result["recent"] = sheet["progression_refs"][-3:]
     if audit:
+        if (store / "day277-migration.json").exists():
+            result["migration"] = next((r for r in read_json(store / "day277-migration.json")
+                                        if r["character_id"] == key), None)
         sections = sheet.get("living_profile", {}).get("sections", {})
         abilities = sections.get("magic", {}).get("abilities", {}).get("value")
         result["ability_records"] = abilities
@@ -124,7 +127,7 @@ def validate_progression(root):
     live = read_json(store / "session4.json")
     require(live["owner"] == "garrun-flintbeard" and live["faction"] == "crossroads-company"
             and live["contract"] == "The Ashen Mile" and len(set(live["options"])) == 9
-            and live["state"] == "pending" and live["paused"] == dict(year=862, day=272, time="17:25")
+            and live["state"] == "registered" and live["paused"] == dict(year=862, day=272, time="17:25")
             and live["start"] == dict(year=862, day=272, time="13:35")
             and not live["completed"] and live["coordination"] is None, "maintenance cannot simulate play")
     rolls = read_json(store / "roll-review.json")

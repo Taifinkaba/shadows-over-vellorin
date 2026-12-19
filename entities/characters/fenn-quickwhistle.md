@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -47,6 +48,10 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 Current equipped DEF 13. Bow 1d6+2, spent 3,500 CP. Earlier equipment remains individually owned; closing personal cash unverified.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-fenn-quickwhistle. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
@@ -59,20 +64,22 @@ character_sheet:
   ancestry: Goblin
   assessment: Played reference. Unassessed fields remain unknown.
   cha: 12
-  con: 10
+  con: 11
   defense: 8
-  dex: 17
+  dex: 19
   equipment:
   - Shortbow 1d6+2
   equipped_defense: 13
   hp: 22
-  hp_max: 22
+  hp_max: 37
   id: fenn-quickwhistle
-  int: 14
-  level: 1
+  int: 17
+  xp: 1200
+  progression_refs: [s4-migration-fenn-quickwhistle]
+  level: 4
   mount: null
   mp: 25
-  mp_max: 25
+  mp_max: 51
   name: Fenn Quickwhistle
   personal_cash: null
   rank: D

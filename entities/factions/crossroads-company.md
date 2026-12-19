@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -68,3 +69,7 @@ Day 117: no active expedition. All nine permanent participants received 4,300 CP
 ## Year 862 Day 241
 
 Garrun retains command of nine. Rhovan is a ranger and archer. Sylvara has equipped DEF 15. Beneath Thornbridge remains open. Company receipts total 18,100 CP with personal settlement pending. No distribution formula inferred from the six-person record. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)
+
+## Year 862 Day 277
+
+Garrun independently commands nine members. Operation Rising Company is registered from Day 272 at 13:35. Members choose training. No schedule grants advancement. The Ashen Mile awaits closure. Adopt the [administrative migration](/state/progression/day277-migration.json) over earlier statistics. Company treasury remains separate from the Day 267 personal distribution. See the [Session IV register](/state/session4.json).

@@ -108,19 +108,29 @@ class Progression(unittest.TestCase):
                       "state/characters/access.json", source):
                 (root / f).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy(p.ROOT / f, root / f)
-            cp = json.dumps(dict(date="Year 862 Day 2", time="10:30")).encode()
+            cp = json.dumps(dict(date="Year 862 Day 278", time="10:30")).encode()
             (root / "state/checkpoint.json").write_bytes(cp)
             (root / path).parent.mkdir(parents=True)
-            old = (p.ROOT / path).read_bytes().replace(b"  level: 2", b"  level: 2\n  xp: 200")
-            new = old.replace(b"xp: 200", b"xp: 210")
+            old = (p.ROOT / path).read_bytes()
+            new = old.replace(b"xp: 2000", b"xp: 2010")
             (root / path).write_bytes(old)
             sheets = {actor: p.snapshot(p.read_sheet(root / path))}
             (root / path).write_bytes(new)
             e, r = work(0, actor)
             e["evidence"] = [source]
-            rows = batch((e, r), profiles={actor: PROFILE}, sheets=sheets)
+            args = dict(profiles={actor: PROFILE}, sheets=sheets, cutoff=dict(STAMP, day=278))
+            self.assertRaises(ValueError, batch, (e, r), **args)
+            args["history"] = p.read_json(p.ROOT / p.STORE / "day277-migration.json")
+            self.assertRaises(ValueError, batch, (e, r), **args)
+            for activity in e["activity"]:
+                activity["actual_start"]["day"] = 278
+            e["activity"][1]["actual_end"]["day"] = 278
+            e["absorbed_in_migration"] = True
+            self.assertRaises(ValueError, batch, (e, r), **args)
+            e["absorbed_in_migration"] = False
+            rows = batch((e, r), **args)
             event = historical_event(e["event_id"], "faction-operation", "agency", source,
-                                     year=862, day=2, time="10:30")
+                                     year=862, day=278, time="10:30")
             event.update(affected_entity_ids=[actor], reconciliation_status="reconciled",
                          chronological_sequence=1, session_id="session-fixture",
                          state_changes=[dict(domain="character", owner_path=path, claim_id=r["receipt_id"],
@@ -189,10 +199,10 @@ class Progression(unittest.TestCase):
         self.assertEqual(p.progression_view(p.ROOT, key, audit=True), {})
         self.assertNotIn("progression", Library(p.ROOT).dossier(key)["content"])
         view = Library(p.ROOT, gm=True).dossier(key)["content"]["progression"]
-        self.assertEqual(view["current_sheet"], view["assessment"]["previous"])
+        self.assertEqual(view["current_sheet"], view["migration"]["proposed"])
         self.assertEqual(view["proposed_training"]["completed"], [])
         scene = startup(p.ROOT, scene=True, participants=[key])
-        self.assertEqual(scene["progression"], {key: {"pending_review_only": "review-"+key}})
+        self.assertEqual(scene["progression"], {key: {"pending_skills_and_techniques": "review-"+key, "recent": ["s4-migration-"+key]}})
 
     def test_same_event_separate_workers(self):
         first, second = work(0), work(0, "apprentice")
@@ -239,7 +249,7 @@ class Progression(unittest.TestCase):
         self.assertEqual([p.RULES["base"]["contract-"+k] for k in ("E","D","C","B","A","S","S+")],
                          [25, 60, 120, 250, 500, 1000, 2000])
         checkpoint = p.read_json(p.ROOT / "state/checkpoint.json")
-        self.assertEqual((checkpoint["date"], checkpoint["time"]), ("Year 862 Day 241", "22:30"))
+        self.assertEqual((checkpoint["date"], checkpoint["time"]), ("Year 862 Day 277", "16:30"))
         self.assertEqual((checkpoint["theron"]["level"], checkpoint["theron"]["rank"]), (16, "S+"))
         self.assertEqual(p.read_json(p.ROOT / p.STORE / "session4.json")["paused"],
                          dict(year=862, day=272, time="17:25"))

@@ -214,7 +214,7 @@ def build_dashboard(root):
                 'Unitemized comparison of earlier provisional ordinary cash and later working funds')
         elif wandering:
             if ledger['schema_version'] in (16, 17, 18):
-                key = "day241_reconciliation" if ledger["schema_version"] == 18 else "day117_reconciliation" if ledger['schema_version'] == 17 else 'year862_reconciliation'
+                key = 'day277_reconciliation' if 'day277_reconciliation' in ledger['wandering_accounts']['earned-personal-purse'] else "day241_reconciliation" if ledger["schema_version"] == 18 else "day117_reconciliation" if ledger['schema_version'] == 17 else 'year862_reconciliation'
                 finances['earned_personal_purse_reconciliation'] = value(
                     ledger['wandering_accounts']['earned-personal-purse'][key],
                     ledgerref+'#/wandering_accounts/earned-personal-purse/'+key, date)

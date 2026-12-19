@@ -16835,6 +16835,7 @@
       ],
       "historical_candidate_refs": [
         "changes/chronicles/year861-days001-078-wandering-bard.md",
+        "changes/chronicles/year862-days241-277-ashen-mile.md",
         "archive/session-handoffs/year861-day102-user-handoff.txt"
       ],
       "conflicts": [],
@@ -20860,7 +20861,10 @@
         "changes/chronicles/year861-days001-078-wandering-bard.md",
         "changes/chronicles/year862-day61-hidden-treasures.md",
         "changes/chronicles/year862-days117-241-thornbridge.md",
-        "archive/session-handoffs/year861-day102-user-handoff.txt"
+        "changes/chronicles/year862-days241-277-ashen-mile.md",
+        "archive/session-handoffs/year861-day102-user-handoff.txt",
+        "archive/checkpoints/year862-day241-finance-ledger.json",
+        "archive/checkpoints/year862-day241-handoff.md"
       ],
       "conflicts": [],
       "missing": {

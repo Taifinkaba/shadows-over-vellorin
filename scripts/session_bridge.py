@@ -46,6 +46,11 @@ def startup(root, *, scene=False, participants=()):
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
+    if cp["provenance"].get("session") == 4:
+        register = read_json(root / "state/session4.json")
+        info["session4"] = {k: register[k] for k in ("contract", "horses", "vehicles", "verification")}
+        info["session4"]["close"] = cp["provenance"]["session4"]
+        info["sources"].extend(["state/session4.json", "state/progression/day277-migration.json"])
     if scene:
         if participants:
             info["progression"] = {key: change for key in participants

@@ -180,7 +180,7 @@ independent spirits separately.
 |---|---|
 | Finances | Original transfers and period details for unitemized bridges, AC conversion and outstanding rentals. Do not post synthetic differences. |
 | Identity and species | Resolve aliases, horse title and veterinary evidence, incomplete lineage, individual dragon leads and missing observations against the original owner. |
-| Advancement | Level 13 and 16 reward decisions, original spell tariffs and missing candidate mechanics, scoped prototype and certification evidence. |
+| Advancement | Level 13 and 16 HP and MP decisions, original spell tariffs and missing candidate mechanics, scoped prototype and certification evidence. |
 | Investigations | Keep Forgotten Custodian distinct from Gilded Triad. Preserve Original Wardens, Return Custodian Seven, Expedition 47-B, Crown Black Ledger and Crescent Concord as separate leads. No inferred culprit or conclusion. |
 | Travel | Underhill, route distances, reverse access, historical wagon charge and unsupported seasonal details remain unverified. |
 | Relationships | Check exact observer, persona, consent and private boundaries outside the public checkout. No automatic adjustment from shared activity. |

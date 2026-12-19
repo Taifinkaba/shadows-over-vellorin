@@ -1,3 +1,7 @@
+# Session IV · Year 862 Day 277
+
+[The Ashen Mile](chronicles/year862-days241-277-ashen-mile.md) closes the returning caravan scene at 16:30. Records the approved migration, reconciled purse, field custody and pending Guild closure.
+
 # VLCS Phase VI character artwork
 
 Adds individually reviewed fantasy illustration candidates and a consolidated review gallery. [Artwork production chronicle](/changes/chronicles/vlcs-character-artwork.md).

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
 
@@ -113,3 +114,7 @@ Company performs upgraded equipment training.
 
 Independent recovery12.6GP, net sales27.4GP, refreshments1.4GP.
 Day105 purse1317.32GP.
+
+## Year 862 Day 277
+
+Rhazek Ordelain letter dispatched Day 275. No reply or new heist. Last cash 22,755 GP and appraisals 3,470 GP remain separate. Festival contribution proposed only. Vespara relationship remains persona-specific. See the [Session IV register](/state/session4.json).

@@ -332,7 +332,7 @@ def financial_report(root):
                 'unpaid_commitments_cp': m['expansion_outstanding_cp'], 'other_liabilities_cp': None}}
         if ledger['schema_version'] in (16, 17, 18):
             result['earned_personal_purse_activity'] = {
-                'reconciliation': ledger['wandering_accounts']['earned-personal-purse']['day241_reconciliation' if ledger['schema_version'] == 18 else 'day117_reconciliation' if ledger['schema_version'] == 17 else 'year862_reconciliation'],
+                'reconciliation': ledger['wandering_accounts']['earned-personal-purse']['day277_reconciliation' if 'day277_reconciliation' in ledger['wandering_accounts']['earned-personal-purse'] else 'day241_reconciliation' if ledger['schema_version'] == 18 else 'day117_reconciliation' if ledger['schema_version'] == 17 else 'year862_reconciliation'],
                 'transactions': personal_postings,
             }
         result['unclassified_cash_movements'] = unclassified

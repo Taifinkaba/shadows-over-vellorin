@@ -188,3 +188,7 @@ Use genuine random dice for uncertain actions. Show rolls, modifiers, DCs and co
 Give the protagonist natural routine speech. Theron is analytical, confident, reserved and sometimes sarcastic. Duskiel is playful, witty, sociable and affectionate. Venom is serious, intimidating and economical. Leave major choices, declarations, commitments and sensitive disclosures to the player. Preserve independent memories, objectives, disagreement and consequences. Never grant persona knowledge by association. Maintain Venom’s direct magic restrictions.
 
 During authorized play, automatically pursue compatible unfinished research and eligible mental training alongside other operations on one physical clock. Raze analyzes and Aegis monitors and protects within consciousness. Theron validates practical work. Actual qualified personnel handle physical tasks. Simulation cannot supply unknown external facts. Respect finite communication, recovery and travel. Closure performs no work.
+
+### Session IV continuation
+
+Use compact collapsed categories, changed values and one consolidated tool-backed dice table per operation. Report qualifying XP immediately and announce each level. Check the Day 277 migration and exclude absorbed activities. Garrun commands independently. Never deploy the Legion for personal or company missions without explicit authorization.

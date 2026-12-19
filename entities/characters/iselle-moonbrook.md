@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -50,6 +51,10 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 Current equipped DEF 15. +1 compatible hydromancy checks, spent 3,700 CP. Earlier equipment remains individually owned; closing personal cash unverified.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-iselle-moonbrook. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
@@ -65,19 +70,21 @@ character_sheet:
   ancestry: High elf
   assessment: Played reference. Unassessed fields remain unknown.
   cha: 14
-  con: 10
+  con: 11
   defense: 9
   dex: 12
   equipment: []
   equipped_defense: 15
   hp: 29
-  hp_max: 29
+  hp_max: 44
   id: iselle-moonbrook
-  int: 18
-  level: 2
+  int: 21
+  xp: 2000
+  progression_refs: [s4-migration-iselle-moonbrook]
+  level: 5
   mount: null
   mp: 80
-  mp_max: 80
+  mp_max: 116
   name: Iselle Moonbrook
   personal_cash: null
   rank: D
@@ -98,7 +105,7 @@ character_sheet:
   - changes/chronicles/vlcs-population-enrichment.md
   str: 7
   unspent_attributes: null
-  wis: 15
+  wis: 17
   character_design_profile:
     appearance: High elf female, 41. 5'2", 113 lb, slender, small bust.
     wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.

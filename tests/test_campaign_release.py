@@ -235,8 +235,8 @@ class ReleaseViews(unittest.TestCase):
         self.assertEqual(len(library.GUIDES),27)
         for group, name in library.GUIDES.items():
             self.assertIn("docs/"+name+".md", self.context(3,section=group)["guidance"]["owner"])
-        self.assertEqual(self.context(5,section="businesses")["total"],38)
-        self.assertEqual(self.context(5,section="properties")["total"],11)
+        self.assertEqual(self.context(5,section="businesses")["total"],46)
+        self.assertEqual(self.context(5,section="properties")["total"],12)
         self.assertEqual(self.context(4,subject="brackenford:willow-lantern")["content"]["service"]["operator_id"],
                          "mara-fenwick")
         self.assertEqual(self.context(5,section="characters",filters={"organization":"crossroads-company"})["total"],9)
@@ -257,7 +257,7 @@ class ReleaseViews(unittest.TestCase):
         self.assertNotIn("capability_routes",one)
         self.assertEqual(self.context(2)["resources"]["equipped_defense"],90)
         text=bridge.handoff(ROOT)
-        for word in ("Day 241","22:30","Liora","START SESSION","END SESSION","155,743","42,420"):
+        for word in ("Day 277","16:30","Liora","START SESSION","END SESSION","144,887","42,420"):
             self.assertIn(word,text)
         self.assertLess(len(text),3200)
         packet=dict.fromkeys(bridge.END,"verified unchanged")

@@ -94,7 +94,7 @@ function dashboard() {
       const c = s.checkpoint, b = s.wandering, p = s.stats;
       el("div",hero,[c.date,c.time,c.status].join("  ·  "),"kicker");
       el("h1",hero,c.location);
-      el("p",hero,s.persona + " · " + (b.next_chapter ?? "Awaiting Session 4"));
+      el("p",hero,s.persona + " · " + (b.next_chapter ?? "Awaiting Session 5"));
       el("p",hero,s.situation);
       const grid = el("div",content,null,"grid");
       for (const [title,value] of [["Health",p.hp+" / "+p.hp_max],["Personal mana",p.mp+" / "+p.mp_max],
@@ -109,6 +109,12 @@ function dashboard() {
         contract:b.active_contract,legion_total:b.legion_total,assignment_owner:"entities/mechanics/shadow-legion.md"});
       disclosure(content,"Equipment & permissions",{equipment:s.equipment,policy:s.permissions});
       disclosure(content,"Personal balances",{earned_cp:b.earned_purse_cp,reserve_cp:b.emergency_reserve_cp});
+      if (s.session4) {
+        disclosure(content,"The Ashen Mile",s.session4.contract);
+        disclosure(content,"Returning caravan",{horses:s.session4.horses,vehicles:s.session4.vehicles});
+        disclosure(content,"Progression",{summary:s.verification,...s.session4.close});
+        disclosure(content,"Open evidence",s.session4.verification);
+      }
       if (s.session3) for (const key of ["contract","appointment","construction","salvage","companions","transport","atlas","research","pending"]) disclosure(content,key,s.session3[key]);
       disclosure(content,"World settings",s.settings);
     } else {

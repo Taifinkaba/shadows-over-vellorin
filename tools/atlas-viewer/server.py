@@ -136,6 +136,7 @@ class Handler(BaseHTTPRequestHandler):
                                 "Chandler's House, Caelthorne",
                                 "Hollow Exchange, Caelthorne",
                                 "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
+                                "Southern trade road, returning caravan",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

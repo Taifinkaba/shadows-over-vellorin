@@ -135,7 +135,7 @@ outstanding receipts and nonmonetary obligations are resolved.
 Use check_effects against original authorized awards. Count a combat or
 discovery XP basis once per recipient through the original progression owner.
 Do not award levels, mastery, qualifications or outstanding Level 13 and 16
-rewards. Access to a lesson or a book grants no expertise. Use [VLILS](inventory-system.md)
+HP or MP benefits automatically. Both attribute awards were settled on Day 277. Access to a lesson or a book grants no expertise. Use [VLILS](inventory-system.md)
 and [Day 61 salvage](../entities/mechanics/shady-salvage.md) to establish
 custody and separate title. Preserve lawful salvage rights. Check contract
 returns, employer and third-party claims, disputed property, abandoned goods,

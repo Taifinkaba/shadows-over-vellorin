@@ -79,8 +79,8 @@ class MagicTaxonomyTests(unittest.TestCase):
         self.assertTrue(reviewed["review_references"])
         self.assertNotIn("review_references", build_magic_context(ROOT, "venom", observer="merchant",
                         character="theron-ashvale", certification="certified"))
-        self.assertEqual(public["scene"], {"date": "Year 862 Day 241", "time": "22:30",
-                         "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "status": "ENDED"})
+        self.assertEqual(public["scene"], {"date": "Year 862 Day 277", "time": "16:30",
+                         "location": "Southern trade road, returning caravan", "status": "ENDED"})
 
     def test_dragon_research_and_spell_intake_remain_distinct(self):
         dragons = build_magic_context(ROOT, "duskiel", observer="gm", species="true-dragon")

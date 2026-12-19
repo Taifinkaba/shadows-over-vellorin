@@ -102,16 +102,16 @@ class LivingEconomyTests(unittest.TestCase):
     def test_sources_privacy_and_checkpoint(self):
         validate_references(ROOT)
         refs = read_json(ROOT / "state/economy/references.json")["accounts"]
-        expected = [55818800, 155743, 42420, None, None, None, None]
+        expected = [55818800, 144887, 42420, None, None, None, None]
         self.assertEqual([reference_value(ROOT, row["authoritative_balance_ref"]) for row in refs], expected)
         accounts = [row["account_id"] for row in refs]
         for persona in ("venom", "blackscale", "theron-ashvale"):
             self.assertEqual(build_economy_context(ROOT, persona, observer="player", account_ids=accounts)["accounts"], [])
         self.assertEqual(build_economy_context(ROOT, "duskiel", observer="vendor", account_ids=accounts)["accounts"], [])
         view = build_context(ROOT, "duskiel", ("economy",), observer="player", economy_accounts=accounts, market="caelthorne")
-        self.assertEqual([a["reported_balance"] for a in view["accounts"]], [155743, 42420])
+        self.assertEqual([a["reported_balance"] for a in view["accounts"]], [144887, 42420])
         self.assertEqual((view["scene"]["date"], view["scene"]["time"], view["scene"]["status"]),
-                         ("Year 862 Day 241", "22:30", "ENDED"))
+                         ("Year 862 Day 277", "16:30", "ENDED"))
 
     def test_synthetic_economic_sensitivity(self):
         fixtures = [

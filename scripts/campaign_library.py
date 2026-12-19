@@ -75,6 +75,11 @@ class Library:
             self._owners(indexed)
             self._references(indexed)
             self._thornbridge()
+            path = "state/session4.json"
+            if (root / path).is_file():
+                for record in read_json(root / path)["register"]:
+                    self.add("s4:"+record["id"], record["name"], record["sections"], path,
+                             "Session IV", record, period="year862-day277")
         for ident, p in self.people.items():
             if self.gm and ident in self.rows:
                 continue

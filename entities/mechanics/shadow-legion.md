@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -113,3 +114,7 @@ Closing 89 members: 87 extracted and two mana-born. SS084, SS085, SS086 and SS08
 ## Year 862 Day 241
 
 2,595 reported members, including 2,573 protected and 22 under experimental preservation. Seven imprints await personal assessment and remain excluded. Earlier limits and objectives do not establish simultaneous manifestation capacity. See the Session 3 roster supplement for three named recruits and current exploration. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)
+
+## Year 862 Day 277
+
+Last confirmed 2,619 across fourteen professional divisions. Net change +24 requires roster reconciliation. Keep the 4 eligible, 4 inconclusive and 22 older candidates pending. Operation Thousand Trades continues. Northern Veil permits independent reconnaissance only. No automatic mission support. See the [Session IV register](/state/session4.json).

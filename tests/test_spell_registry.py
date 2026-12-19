@@ -86,5 +86,5 @@ class SpellRegistryTests(unittest.TestCase):
         scene = build_context(ROOT, "venom", ("spell-registry",), observer="gm",
                               spell_query={"review": True, "book": "Field Triage of the Salt Roads"})
         self.assertEqual(len(scene["candidate_references"]), 5)
-        self.assertEqual(scene["scene"], {"date":"Year 862 Day 241","time":"22:30",
-                        "location":"Roadhouse Mk II, Stonebridge Stables, Thornbridge","status":"ENDED"})
+        self.assertEqual(scene["scene"], {"date":"Year 862 Day 277","time":"16:30",
+                        "location":"Southern trade road, returning caravan","status":"ENDED"})

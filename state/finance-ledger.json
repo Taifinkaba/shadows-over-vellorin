@@ -1,14 +1,14 @@
 {
   "schema_version": 18,
   "as_of": {
-    "date": "Year 862 Day 241",
-    "time": "22:30",
-    "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
-    "annual_day": 241,
+    "date": "Year 862 Day 277",
+    "time": "16:30",
+    "location": "Southern trade road, returning caravan",
+    "annual_day": 277,
     "season": null,
     "session_status": "ENDED"
   },
-  "source": "changes/chronicles/year862-days117-241-thornbridge.md",
+  "source": "changes/chronicles/year862-days241-277-ashen-mile.md",
   "qualification": "Historical domestic report and separate earned purse. Unitemized milestone residuals are comparisons, not postings.",
   "currency": {
     "unit": "cp",
@@ -18,15 +18,15 @@
   "historical_day156_ref": "archive/checkpoints/year848-day156-finance-ledger.json",
   "endpoint": {
     "as_of": {
-      "date": "Year 862 Day 241",
-      "time": "22:30",
-      "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
-      "annual_day": 241,
+      "date": "Year 862 Day 277",
+      "time": "16:30",
+      "location": "Southern trade road, returning caravan",
+      "annual_day": 277,
       "season": null,
       "session_status": "ENDED"
     },
     "total_cp": 55818800,
-    "source_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
+    "source_ref": "changes/chronicles/year862-days241-277-ashen-mile.md",
     "classification": "LAST REPORTED DOMESTIC BALANCE; LATER ACTIVITY UNVERIFIED"
   },
   "bridge": {
@@ -5543,7 +5543,7 @@
       "outstanding_cp": 0
     }
   ],
-  "previous_ledger_ref": "archive/checkpoints/year862-day117-finance-ledger.json",
+  "previous_ledger_ref": "archive/checkpoints/year862-day241-finance-ledger.json",
   "estate_operating_reports": [
     {
       "day": 70,
@@ -5783,7 +5783,7 @@
       }
     },
     "earned-personal-purse": {
-      "balance_cp": 155743,
+      "balance_cp": 144887,
       "period_end_anchors_cp": {
         "15/16": 651,
         "36": 2981,
@@ -6143,6 +6143,105 @@
         "net_change_cp": -9904,
         "identified_change_cp": -29246,
         "evidence_ref": "state/session3-purse.json"
+      },
+      "day277_reconciliation": {
+        "opening_cp": 155743,
+        "reported_cp": 144887,
+        "net_change_cp": -10856,
+        "postings": [
+          {
+            "id": "s4-purse-01",
+            "day": 242,
+            "description": "Net recorded increase",
+            "cp": 1300
+          },
+          {
+            "id": "s4-purse-02",
+            "day": 243,
+            "description": "Books and components",
+            "cp": -30940
+          },
+          {
+            "id": "s4-purse-03",
+            "day": 245,
+            "description": "Recorded expense",
+            "cp": -60
+          },
+          {
+            "id": "s4-purse-04",
+            "day": 246,
+            "description": "Botanical purchases",
+            "cp": -2840
+          },
+          {
+            "id": "s4-purse-05",
+            "day": 246,
+            "description": "Date expenses",
+            "cp": -360
+          },
+          {
+            "id": "s4-purse-06",
+            "day": 247,
+            "description": "Supplier correspondence",
+            "cp": -560
+          },
+          {
+            "id": "s4-purse-07",
+            "day": 247,
+            "description": "Incubator",
+            "cp": -3500
+          },
+          {
+            "id": "s4-purse-08",
+            "day": 247,
+            "description": "Tavern earnings",
+            "cp": 30
+          },
+          {
+            "id": "s4-purse-09",
+            "day": 248,
+            "description": "Date expenses",
+            "cp": -120
+          },
+          {
+            "id": "s4-purse-10",
+            "day": 251,
+            "description": "Guide harness",
+            "cp": -2200
+          },
+          {
+            "id": "s4-purse-11",
+            "day": 262,
+            "description": "Collar",
+            "cp": -80
+          },
+          {
+            "id": "s4-purse-12",
+            "day": 267,
+            "description": "Company distribution",
+            "cp": 4000
+          },
+          {
+            "id": "s4-purse-13",
+            "day": 274,
+            "description": "Cleared guard purses",
+            "cp": 3864
+          },
+          {
+            "id": "s4-purse-14",
+            "day": 275,
+            "description": "Cleared administrative funds",
+            "cp": 21210
+          },
+          {
+            "id": "s4-purse-15",
+            "day": 276,
+            "description": "Temporary drivers",
+            "cp": -600
+          }
+        ],
+        "day242": "Reported 1600 CP distribution within net +1300. Difference -300 CP unitemized.",
+        "day275": "21210 CP clearance once. Cashbox and strongbox split unknown."
       }
     },
     "independent-holdings": {

@@ -107,6 +107,7 @@
       "uniqueItems": true
     },
     "pending_rewards": {
+      "description": "Only unresolved HP and MP benefits. Attribute claims were settled in the Day 277 administrative migration.",
       "type": "array",
       "items": {
         "type": "integer"

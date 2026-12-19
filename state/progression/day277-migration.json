@@ -1,0 +1,1024 @@
+[
+  {
+    "character_id": "garrun-flintbeard",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": 54,
+      "hp_max": 54,
+      "mp": 35,
+      "mp_max": 35,
+      "defense": 17,
+      "equipped_defense": 26,
+      "skills": [
+        "Axe Combat 4/5",
+        "Armor 4/5",
+        "Blacksmithing 3/5",
+        "Defense 3/5",
+        "Dungeon Exploration 4/5"
+      ],
+      "abilities": [
+        "Reinforced Cleave: 10 MP. Adds 1d6 damage.",
+        "Stone Guard: 8 MP. Absorbs 10 frontal damage over 20 seconds."
+      ],
+      "attributes": [
+        17,
+        10,
+        17,
+        12,
+        13,
+        11
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": 54,
+      "hp_max": 80,
+      "mp": 35,
+      "mp_max": 56,
+      "defense": 17,
+      "equipped_defense": 26,
+      "skills": [
+        "Axe Combat 4/5",
+        "Armor 4/5",
+        "Blacksmithing 3/5",
+        "Defense 3/5",
+        "Dungeon Exploration 4/5"
+      ],
+      "abilities": [
+        "Reinforced Cleave: 10 MP. Adds 1d6 damage.",
+        "Stone Guard: 8 MP. Absorbs 10 frontal damage over 20 seconds."
+      ],
+      "attributes": [
+        19,
+        10,
+        19,
+        12,
+        14,
+        12
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-garrun-flintbeard",
+    "resources": {
+      "hp_max": 26,
+      "mp_max": 21
+    },
+    "allocation": [
+      2,
+      0,
+      2,
+      0,
+      1,
+      1
+    ],
+    "reported": [
+      80,
+      56
+    ],
+    "possible": [
+      [
+        78,
+        57
+      ],
+      [
+        78,
+        58
+      ],
+      [
+        79,
+        56
+      ],
+      [
+        79,
+        57
+      ],
+      [
+        79,
+        58
+      ],
+      [
+        80,
+        56
+      ],
+      [
+        80,
+        57
+      ],
+      [
+        80,
+        58
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-garrun-flintbeard",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "veyla-thornroot",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": 42,
+      "hp_max": 42,
+      "mp": 30,
+      "mp_max": 30,
+      "defense": 15,
+      "equipped_defense": 25,
+      "skills": [
+        "Swordsmanship 3/5",
+        "Shield Combat 3/5",
+        "Conditioning 4/5",
+        "Reinforcement 1/5",
+        "Dungeon Exploration 1/5"
+      ],
+      "abilities": [
+        "Braced Guard: 6 MP. Absorbs 8 frontal damage over 20 seconds.",
+        "Heavy Strike: 8 MP. Adds 1d4 damage."
+      ],
+      "attributes": [
+        16,
+        11,
+        16,
+        10,
+        12,
+        13
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": 42,
+      "hp_max": 68,
+      "mp": 30,
+      "mp_max": 48,
+      "defense": 15,
+      "equipped_defense": 25,
+      "skills": [
+        "Swordsmanship 3/5",
+        "Shield Combat 3/5",
+        "Conditioning 4/5",
+        "Reinforcement 1/5",
+        "Dungeon Exploration 1/5"
+      ],
+      "abilities": [
+        "Braced Guard: 6 MP. Absorbs 8 frontal damage over 20 seconds.",
+        "Heavy Strike: 8 MP. Adds 1d4 damage."
+      ],
+      "attributes": [
+        18,
+        12,
+        18,
+        10,
+        13,
+        13
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-veyla-thornroot",
+    "resources": {
+      "hp_max": 26,
+      "mp_max": 18
+    },
+    "allocation": [
+      2,
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    "reported": [
+      68,
+      48
+    ],
+    "possible": [
+      [
+        66,
+        48
+      ],
+      [
+        67,
+        48
+      ],
+      [
+        68,
+        48
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-veyla-thornroot",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "fenn-quickwhistle",
+    "previous": {
+      "level": 1,
+      "rank": "D",
+      "hp": 22,
+      "hp_max": 22,
+      "mp": 25,
+      "mp_max": 25,
+      "defense": 8,
+      "equipped_defense": 13,
+      "skills": [
+        "Stealth 3/5",
+        "Traps 3/5",
+        "Mechanisms 3/5",
+        "Archery 2/5",
+        "Tracking 1/5"
+      ],
+      "abilities": [
+        "Quiet Footfall: 5 MP. 30 seconds."
+      ],
+      "attributes": [
+        7,
+        17,
+        10,
+        14,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 4,
+      "rank": "D",
+      "hp": 22,
+      "hp_max": 37,
+      "mp": 25,
+      "mp_max": 51,
+      "defense": 8,
+      "equipped_defense": 13,
+      "skills": [
+        "Stealth 3/5",
+        "Traps 3/5",
+        "Mechanisms 3/5",
+        "Archery 2/5",
+        "Tracking 1/5"
+      ],
+      "abilities": [
+        "Quiet Footfall: 5 MP. 30 seconds."
+      ],
+      "attributes": [
+        7,
+        19,
+        11,
+        17,
+        13,
+        12
+      ],
+      "xp": 1200
+    },
+    "supersedes": "review-fenn-quickwhistle",
+    "resources": {
+      "hp_max": 15,
+      "mp_max": 26
+    },
+    "allocation": [
+      0,
+      2,
+      1,
+      3,
+      0,
+      0
+    ],
+    "reported": [
+      37,
+      51
+    ],
+    "possible": [
+      [
+        37,
+        49
+      ],
+      [
+        37,
+        50
+      ],
+      [
+        37,
+        51
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-fenn-quickwhistle",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "iselle-moonbrook",
+    "previous": {
+      "level": 2,
+      "rank": "D",
+      "hp": 29,
+      "hp_max": 29,
+      "mp": 80,
+      "mp_max": 80,
+      "defense": 9,
+      "equipped_defense": 15,
+      "skills": [
+        "Hydromancy 4/5",
+        "Magical Control 3/5",
+        "Mana Efficiency 3/5",
+        "Concentration 3/5",
+        "Defensive Magic 1/5"
+      ],
+      "abilities": [
+        "Water Bolt: 7 MP. 2d6 damage; 40 ft.",
+        "Water Bind: 10 MP. Restraint up to 10 seconds.",
+        "Ripple Shield: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Water Purification: 8 MP. Water purification."
+      ],
+      "attributes": [
+        7,
+        12,
+        10,
+        18,
+        15,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "D",
+      "hp": 29,
+      "hp_max": 44,
+      "mp": 80,
+      "mp_max": 116,
+      "defense": 9,
+      "equipped_defense": 15,
+      "skills": [
+        "Hydromancy 4/5",
+        "Magical Control 3/5",
+        "Mana Efficiency 3/5",
+        "Concentration 3/5",
+        "Defensive Magic 1/5"
+      ],
+      "abilities": [
+        "Water Bolt: 7 MP. 2d6 damage; 40 ft.",
+        "Water Bind: 10 MP. Restraint up to 10 seconds.",
+        "Ripple Shield: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Water Purification: 8 MP. Water purification."
+      ],
+      "attributes": [
+        7,
+        12,
+        11,
+        21,
+        17,
+        14
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-iselle-moonbrook",
+    "resources": {
+      "hp_max": 15,
+      "mp_max": 36
+    },
+    "allocation": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      0
+    ],
+    "reported": [
+      44,
+      116
+    ],
+    "possible": [
+      [
+        44,
+        114
+      ],
+      [
+        44,
+        115
+      ],
+      [
+        44,
+        116
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-iselle-moonbrook",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "elira-dawnpetal",
+    "previous": {
+      "level": 2,
+      "rank": "D",
+      "hp": 37,
+      "hp_max": 37,
+      "mp": 85,
+      "mp_max": 85,
+      "defense": 10,
+      "equipped_defense": 16,
+      "skills": [
+        "Restoration 3/5",
+        "Medicine 4/5",
+        "Herbalism 4/5",
+        "Protection 2/5",
+        "Concentration 3/5",
+        "Dungeon Exploration 2/5"
+      ],
+      "abilities": [
+        "Gentle Restoration: 10 MP. Touch, restores up to 11 HP.",
+        "Field Stabilization: 7 MP. Field stabilization.",
+        "Healing Weave: 18 MP. Restores up to 18 HP over 30 seconds.",
+        "Verdant Ward: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Herbal Diagnosis: 5 MP. Herbal diagnosis."
+      ],
+      "attributes": [
+        12,
+        10,
+        14,
+        15,
+        18,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "D",
+      "hp": 37,
+      "hp_max": 60,
+      "mp": 85,
+      "mp_max": 119,
+      "defense": 10,
+      "equipped_defense": 16,
+      "skills": [
+        "Restoration 3/5",
+        "Medicine 4/5",
+        "Herbalism 4/5",
+        "Protection 2/5",
+        "Concentration 3/5",
+        "Dungeon Exploration 2/5"
+      ],
+      "abilities": [
+        "Gentle Restoration: 10 MP. Touch, restores up to 11 HP.",
+        "Field Stabilization: 7 MP. Field stabilization.",
+        "Healing Weave: 18 MP. Restores up to 18 HP over 30 seconds.",
+        "Verdant Ward: 12 MP. Absorbs 10 damage over 30 seconds.",
+        "Herbal Diagnosis: 5 MP. Herbal diagnosis."
+      ],
+      "attributes": [
+        12,
+        10,
+        16,
+        16,
+        21,
+        14
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-elira-dawnpetal",
+    "resources": {
+      "hp_max": 23,
+      "mp_max": 34
+    },
+    "allocation": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      0
+    ],
+    "reported": [
+      60,
+      121
+    ],
+    "possible": [
+      [
+        58,
+        119
+      ],
+      [
+        58,
+        120
+      ],
+      [
+        58,
+        121
+      ],
+      [
+        59,
+        119
+      ],
+      [
+        59,
+        120
+      ],
+      [
+        60,
+        119
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-elira-dawnpetal",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "rhovan-ashfang",
+    "previous": {
+      "level": 3,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 48,
+      "mp": null,
+      "mp_max": 38,
+      "defense": null,
+      "equipped_defense": 19,
+      "skills": [
+        "Tracking 4/5",
+        "Archery 4/5",
+        "Survival 4/5",
+        "Underground Tracking 1/5"
+      ],
+      "abilities": [
+        "Piercing Arrow: 8 MP. Adds 1d6 damage.",
+        "Hunter's Mark: 10 MP. Tracks for 5 minutes."
+      ],
+      "attributes": [
+        14,
+        19,
+        15,
+        12,
+        17,
+        10
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 62,
+      "mp": null,
+      "mp_max": 56,
+      "defense": null,
+      "equipped_defense": 19,
+      "skills": [
+        "Tracking 4/5",
+        "Archery 4/5",
+        "Survival 4/5",
+        "Underground Tracking 1/5"
+      ],
+      "abilities": [
+        "Piercing Arrow: 8 MP. Adds 1d6 damage.",
+        "Hunter's Mark: 10 MP. Tracks for 5 minutes."
+      ],
+      "attributes": [
+        14,
+        21,
+        16,
+        12,
+        18,
+        10
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-rhovan-ashfang",
+    "resources": {
+      "hp_max": 14,
+      "mp_max": 18
+    },
+    "allocation": [
+      0,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "reported": [
+      62,
+      56
+    ],
+    "possible": [
+      [
+        62,
+        56
+      ],
+      [
+        62,
+        57
+      ],
+      [
+        63,
+        56
+      ],
+      [
+        63,
+        57
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-rhovan-ashfang",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "morga-ironroot",
+    "previous": {
+      "level": 3,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 68,
+      "mp": null,
+      "mp_max": 32,
+      "defense": null,
+      "equipped_defense": 31,
+      "skills": [
+        "Shield Combat 4/5",
+        "Armor 4/5",
+        "Formation 4/5"
+      ],
+      "abilities": [
+        "Guardian Stand: 10 MP. Absorbs 15 damage over 20 seconds.",
+        "Shield Intercept: 8 MP"
+      ],
+      "attributes": [
+        19,
+        9,
+        20,
+        10,
+        13,
+        12
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 5,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 89,
+      "mp": null,
+      "mp_max": 44,
+      "defense": null,
+      "equipped_defense": 31,
+      "skills": [
+        "Shield Combat 4/5",
+        "Armor 4/5",
+        "Formation 4/5"
+      ],
+      "abilities": [
+        "Guardian Stand: 10 MP. Absorbs 15 damage over 20 seconds.",
+        "Shield Intercept: 8 MP"
+      ],
+      "attributes": [
+        21,
+        9,
+        22,
+        10,
+        13,
+        12
+      ],
+      "xp": 2000
+    },
+    "supersedes": "review-morga-ironroot",
+    "resources": {
+      "hp_max": 21,
+      "mp_max": 12
+    },
+    "allocation": [
+      2,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "reported": [
+      89,
+      44
+    ],
+    "possible": [
+      [
+        88,
+        44
+      ],
+      [
+        89,
+        44
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-morga-ironroot",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "sylvara-emberveil",
+    "previous": {
+      "level": 2,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 31,
+      "mp": null,
+      "mp_max": 120,
+      "defense": null,
+      "equipped_defense": 15,
+      "skills": [
+        "Pyromancy 4/5",
+        "Countermagic 4/5",
+        "Magical Control 3/5"
+      ],
+      "abilities": [
+        "Flame Lance: 12 MP. 3d6 damage.",
+        "Counterweave: 18 MP",
+        "Ember Ward: 14 MP. Absorbs 10 damage."
+      ],
+      "attributes": [
+        8,
+        12,
+        11,
+        20,
+        16,
+        14
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "level": 4,
+      "rank": "C",
+      "hp": null,
+      "hp_max": 41,
+      "mp": null,
+      "mp_max": 147,
+      "defense": null,
+      "equipped_defense": 15,
+      "skills": [
+        "Pyromancy 4/5",
+        "Countermagic 4/5",
+        "Magical Control 3/5"
+      ],
+      "abilities": [
+        "Flame Lance: 12 MP. 3d6 damage.",
+        "Counterweave: 18 MP",
+        "Ember Ward: 14 MP. Absorbs 10 damage."
+      ],
+      "attributes": [
+        8,
+        12,
+        11,
+        23,
+        17,
+        14
+      ],
+      "xp": 1200
+    },
+    "supersedes": "review-sylvara-emberveil",
+    "resources": {
+      "hp_max": 10,
+      "mp_max": 27
+    },
+    "allocation": [
+      0,
+      0,
+      0,
+      3,
+      1,
+      0
+    ],
+    "reported": [
+      41,
+      147
+    ],
+    "possible": [
+      [
+        41,
+        146
+      ],
+      [
+        41,
+        147
+      ]
+    ],
+    "allocation_order": null,
+    "assessment": "Provisional maxima. Individual level sequence unknown. No documented growth override.",
+    "receipt_id": "s4-migration-sylvara-emberveil",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  },
+  {
+    "character_id": "theron-ashvale",
+    "previous": {
+      "hp": 5451,
+      "hp_max": 5451,
+      "mp": 7180,
+      "mp_max": 7180,
+      "defense": 72,
+      "rank": "S+",
+      "level": 16,
+      "str": 33,
+      "dex": 33,
+      "con": 38,
+      "int": 33,
+      "wis": 30,
+      "cha": 21,
+      "unspent_attributes": 0,
+      "attributes": [
+        33,
+        33,
+        38,
+        33,
+        30,
+        21
+      ],
+      "xp": null
+    },
+    "proposed": {
+      "hp": 5451,
+      "hp_max": 5451,
+      "mp": 7180,
+      "mp_max": 7180,
+      "defense": 72,
+      "rank": "S+",
+      "level": 16,
+      "str": 33,
+      "dex": 33,
+      "con": 38,
+      "int": 33,
+      "wis": 30,
+      "cha": 25,
+      "unspent_attributes": 0,
+      "attributes": [
+        33,
+        33,
+        38,
+        33,
+        30,
+        25
+      ],
+      "xp": 24000
+    },
+    "allocation": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "resources": {
+      "hp_max": 0,
+      "mp_max": 0
+    },
+    "supersedes": null,
+    "settled": {
+      "13": 2,
+      "16": 2
+    },
+    "assessment": "Player correction to CHA only. HP and MP claims unresolved.",
+    "receipt_id": "s4-migration-theron-ashvale",
+    "event_id": "day277-administrative-migration",
+    "effective": {
+      "year": 862,
+      "day": 277
+    },
+    "category": "administrative-migration",
+    "xp": null,
+    "evidence": [
+      "changes/chronicles/year862-days241-277-ashen-mile.md"
+    ],
+    "visibility": "gm",
+    "state": "applied",
+    "certification": null,
+    "reverses": null,
+    "economic": [],
+    "inventory": []
+  }
+]

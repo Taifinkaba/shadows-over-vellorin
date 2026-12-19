@@ -42,3 +42,7 @@ The GM scene route returns only participating characters' review and recent rece
     python scripts/character_progression.py
     python -m unittest discover -s tests -p test_character_progression.py
     python scripts/validate.py
+
+## Session IV resolution
+
+The [Day 277 administrative migration](../state/progression/day277-migration.json) supersedes the level and attribute previews above. Use current sheets for maxima. Elira's player-selected provisional pair is 60/119. Keep the other reported feasible pairs provisional until actual allocation order and overrides are verified. The historical assessment rows remain unchanged for audit. Pass the migration receipts with private history to stage_batch. Require independent evidence for subsequent work and explicitly exclude any work absorbed into the baseline. Route earlier unresolved work through separate evidence review.
