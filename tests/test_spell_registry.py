@@ -3,6 +3,7 @@ from collections import Counter
 from dataclasses import replace
 from pathlib import Path
 import unittest
+from snapshot_helpers import current_scene
 
 from scripts.campaign_context import build_context
 from scripts.spell_registry import (VerifiedUse, candidate_cost, load_catalog, quoted_costs,
@@ -86,5 +87,4 @@ class SpellRegistryTests(unittest.TestCase):
         scene = build_context(ROOT, "venom", ("spell-registry",), observer="gm",
                               spell_query={"review": True, "book": "Field Triage of the Salt Roads"})
         self.assertEqual(len(scene["candidate_references"]), 5)
-        self.assertEqual(scene["scene"], {"date":"Year 862 Day 277","time":"16:30",
-                        "location":"Southern trade road, returning caravan","status":"ENDED"})
+        self.assertEqual(scene["scene"], current_scene(ROOT))

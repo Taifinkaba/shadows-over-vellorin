@@ -1,0 +1,6 @@
+{
+  "source_ref": "docs/validation-modernization.md",
+  "protected_sha256": {
+    "tests/fixtures/session4-close.json": "6cc1dfb5dc665f869844d34836a57d1da1faf3fba9eb735481530e77381b6f88"
+  }
+}

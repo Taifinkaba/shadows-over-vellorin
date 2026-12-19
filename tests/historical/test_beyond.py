@@ -5,7 +5,7 @@ from pathlib import Path
 from scripts import session_beyond
 from scripts.validate import ValidationError, read_json
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class BeyondTheVeilTests(unittest.TestCase):

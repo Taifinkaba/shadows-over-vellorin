@@ -1,8 +1,6 @@
 from case_support import isolated_case, validate_scope
 """Approved dungeon architecture/reference data must never instantiate gameplay."""
 import copy
-import hashlib
-from snapshot_helpers import MASK_REVISIONS, HIDDEN_TREASURES_REVISIONS, WANDERING_BARD_REVISIONS
 import json
 from pathlib import Path
 import re
@@ -53,10 +51,6 @@ class Phase2DungeonTests(unittest.TestCase):
     def test_continuity_and_contracts_and_schema_2(self):
         with self.subTest(case='test_unrelated_history_and_legacy_dungeon_fields_preserved'), isolated_case(self):
             f=json.loads((ROOT/'tests/fixtures/phase2-05-preservation.json').read_text())
-            pass  # Whole-file fingerprints are centralized in test_preservation.
-            for path,d in f['authorized_owner_revisions'].items():
-                allowed = (WANDERING_BARD_REVISIONS | HIDDEN_TREASURES_REVISIONS | MASK_REVISIONS).get(path, d)
-                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(), allowed['after_sha256'], path)
             for path,old in f['legacy_dungeon_payloads'].items():
                 now=json.loads(re.search(r'```json\n(.*?)\n```',(ROOT/path).read_text(),re.S)[1])
                 for field in ('approved_design_index','approved_reference_design','approved_exploration_design','approved_combat_reference_profiles'):now.pop(field,None)

@@ -11,7 +11,7 @@ Garrun commands nine. Ashen Mile fieldwork complete, Guild closure and 280 GP pe
 
 <details><summary>Independent plans</summary>
 
-Festival targets are Days 359 and 361. Verify suppliers before commitments. Check municipal testing, royalties, business approvals and animal care. No automatic agreement. Use each companion's approved sheet. Choose goals independently. Report qualifying XP immediately and announce level changes.
+Festival targets are Days 359 and 361. Verify suppliers before commitments. Check municipal testing, royalties, business approvals and animal care. No automatic agreement. Elira’s corrected provisional maxima are 58 HP and 121 MP. Use each companion's approved sheet. Choose goals independently. Report qualifying XP immediately and announce level changes.
 </details>
 
 <details><summary>Restricted GM review</summary>

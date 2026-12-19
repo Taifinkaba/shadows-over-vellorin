@@ -167,33 +167,14 @@ def audit(root):
     if manifest.is_file():
         expected = json.loads(manifest.read_text())['unchanged_sha256']
         revised = set()
-        for filename in ('day196-authority-revisions.json', 'suncrest262-authority-revisions.json',
-                         'character-sheet-authority-revisions.json', 'year851-day160-authority-revisions.json',
-                         'year852-day1-authority-revisions.json', 'dragon-humanoid-reference-revisions.json',
-                         'twin-sword-authority-revisions.json', 'year852-day365-authority-revisions.json',
-                         'year853-authority-revisions.json', 'year853-day52-authority-revisions.json',
-                         'year853-day52-cleanup-revisions.json',
-                         'historical-reference-links-revisions.json',
-                         'character-sheet-enrichment-revisions.json',
-                         'complete-character-design-revisions.json',
-                         'year853-day145-authority-revisions.json',
-                         'year857-day173-authority-revisions.json',
-                         'year859-day74-authority-revisions.json',
-                         'year860-day60-authority-revisions.json', 'dragon-registry-overhaul-revisions.json',
-                         'year860-day365-authority-revisions.json',
-                         'year861-day102-authority-revisions.json',
-                         'year862-day61-authority-revisions.json', 'vlrs-authority-revisions.json', 'year862-day117-authority-revisions.json', 'vlcs-authority-revisions.json', 'vlcs-population-authority-revisions.json',
-                         'vlcs-completion-authority-revisions.json', 'vlcs-adoption-authority-revisions.json',
-                         'vlcs-population-completion-authority-revisions.json', 'vlcs-artwork-authority-revisions.json',
-                         'vlcs-finalization-authority-revisions.json', 'living-world-event-foundation-revisions.json',
-                         'living-world-naming-revisions.json', 'living-world-culture-revisions.json',
-                         'living-world-agency-revisions.json', 'living-world-combat-revisions.json', 'living-world-economy-revisions.json',
-                         'living-world-inventory-revisions.json', 'living-world-magic-taxonomy-revisions.json', 'living-world-spell-registry-revisions.json', 'living-world-magic-progression-revisions.json', 'living-world-magic-education-revisions.json', 'living-world-magic-engineering-revisions.json', 'living-world-advanced-magic-revisions.json', 'living-world-ecology-revisions.json', 'living-world-mythology-revisions.json', 'living-world-religion-revisions.json', 'living-world-factions-revisions.json', 'living-world-underworld-revisions.json', 'living-world-guild-revisions.json', 'living-world-quest-revisions.json', 'living-world-travel-revisions.json', 'living-world-release-revisions.json', 'session3-revisions.json', 'character-progression-revisions.json', 'session4-revisions.json'):
+        for filename in json.loads(manifest.with_name("revision-order.json").read_text()):
             session_manifest = manifest.with_name(filename)
             revisions = json.loads(session_manifest.read_text())['revisions'] if session_manifest.is_file() else {}
             for path in set(expected) & set(revisions):
                 need(expected[path] == revisions[path]['before_sha256'], 'session revision baseline differs: '+path)
-                expected[path] = revisions[path]['after_sha256']
+                destination = revisions[path].get("moved_to", path)
+                del expected[path]
+                expected[destination] = revisions[path]['after_sha256']
                 revised.add(path)
         mismatches = [path for path, digest in expected.items() if hashlib.sha256((root/path).read_bytes()).hexdigest() != digest]
         need(not mismatches, 'untouched or approved source mismatch: '+str(mismatches))

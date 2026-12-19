@@ -11,21 +11,22 @@ from scripts.economy import financial_report
 from scripts.finance_endpoint import validate_endpoint
 from scripts.gm_dashboard import build_dashboard
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class Suncrest262Tests(unittest.TestCase):
-    def setUp(self):
+    @classmethod
+    def setUpClass(cls):
         temp = TemporaryDirectory()
-        self.addCleanup(temp.cleanup)
-        self.root = Path(temp.name)
+        cls.addClassCleanup(temp.cleanup)
+        cls.root = Path(temp.name)
         for directory in ('state', 'entities', 'archive', 'changes', 'docs', 'governance'):
-            shutil.copytree(ROOT / directory, self.root / directory)
-        shutil.copy2(ROOT / 'index.json', self.root / 'index.json')
+            shutil.copytree(ROOT / directory, cls.root / directory)
+        shutil.copy2(ROOT / 'index.json', cls.root / 'index.json')
         for name, suffix in [('checkpoint', ''), ('finance-ledger', '-finance-ledger')]:
             shutil.copy2(ROOT / f'archive/checkpoints/year848-suncrest262{suffix}.json',
-                         self.root / f'state/{name}.json')
-        restore_checkpoint_owner_values(self.root)
+                         cls.root / f'state/{name}.json')
+        restore_checkpoint_owner_values(cls.root)
 
     def test_read_only_views_keep_commitments_unknown(self):
         report = financial_report(self.root)

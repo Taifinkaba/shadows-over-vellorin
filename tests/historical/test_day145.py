@@ -9,7 +9,7 @@ from scripts import session_day145
 from scripts.validate import ValidationError, read_json, validate, validate_state, UniqueLoader
 import yaml
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 session_day145_archive = 'archive/checkpoints/year853-day145'
 
 
@@ -76,14 +76,7 @@ class Day145Tests(unittest.TestCase):
         self.assertEqual(set(self.state['resources']['refitted_wagon_mana']), {'vanguard-wagon','ashvale-wagon'})
         self.assertEqual(self.state['resources']['wagon_mp_max'], 60)
 
-    def test_mira_and_six_dragon_slayer_placements(self):
-        text = (ROOT / 'entities/characters/mira-thorne.md').read_text()
-        match = re.search(r'## Character sheet\n\n```yaml\n(.*?)\n```', text, re.S)
-        mira = yaml.load(match[1], Loader=UniqueLoader)['character_sheet']
-        for key in ('rank','level','hp','hp_max','mp','mp_max','defense'):
-            self.assertIsNone(mira[key])
-        self.assertNotIn('dragon_slayer', mira)
-        self.assertNotIn('unassessed_stat_proposal', mira['character_design_profile'])
+    def test_archived_dragon_slayer_placements(self):
         registry = self.registries['disciples']
         self.assertEqual(len(registry), 6)
         self.assertTrue(all(row['rank'] == 'F' and 1 <= row['level'] <= 5 for row in registry.values()))

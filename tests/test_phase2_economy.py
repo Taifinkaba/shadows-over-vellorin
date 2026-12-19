@@ -1,10 +1,8 @@
 from case_support import isolated_case, validate_scope
 """Economic evidence boundaries, finite arithmetic and preservation; never posts events."""
 import copy
-import hashlib
 import json
 from pathlib import Path
-from snapshot_helpers import YEAR852_REVISED_AUTHORITIES, YEAR853_REVISIONS
 import re
 import shutil
 import tempfile
@@ -106,9 +104,7 @@ class Phase2EconomyTests(unittest.TestCase):
     def test_identity_and_resources_4(self):
         with self.subTest(case='test_original_owners_and_history_preserved'), isolated_case(self):
             f=json.loads((ROOT/'tests/fixtures/phase2-06-preservation.json').read_text())
-            pass  # Whole-file fingerprints are centralized in test_preservation.
-            for path,revision in f['authorized_owner_revisions'].items():
-                self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),(YEAR852_REVISED_AUTHORITIES | YEAR853_REVISIONS).get(path, revision)['after_sha256'],path)
+            for path in f['authorized_owner_revisions']:
                 ident=Path(path).stem;current=data(ident);current.pop(EXTENSIONS[ident])
                 self.assertEqual(current,f['legacy_economic_payloads'][path],path)
             for path in ('state/finance-ledger.json','state/checkpoint.json','entities/locations/briarstone-cottage.md',

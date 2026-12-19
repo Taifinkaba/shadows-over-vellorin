@@ -6,6 +6,7 @@ from shutil import copyfile
 from tempfile import TemporaryDirectory
 from pathlib import Path
 import unittest
+from snapshot_helpers import current_scene
 
 from scripts.campaign_context import build_context
 from scripts.inventory import Change, Container, Inventory, Item, apply, contents_load, item_index, stage
@@ -144,8 +145,7 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("whisperfang", str(venom))
         npc = build_context(ROOT, "venom", ("inventory",), observer="shopkeeper", inventory_panels=panels)
         self.assertEqual(npc["inventory"], {})
-        self.assertEqual(venom["scene"], {"date": "Year 862 Day 277", "time": "16:30",
-                        "location": "Southern trade road, returning caravan", "status": "ENDED"})
+        self.assertEqual(venom["scene"], current_scene(ROOT))
 
 
     def test_shared_event_verifies_owner_batch_and_historical_replay(self):

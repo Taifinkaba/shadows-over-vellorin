@@ -82,7 +82,7 @@ character_sheet:
   equipment: []
   equipped_defense: 16
   hp: 37
-  hp_max: 60
+  hp_max: 58
   id: elira-dawnpetal
   int: 16
   xp: 2000
@@ -91,7 +91,7 @@ character_sheet:
   level: 5
   mount: null
   mp: 85
-  mp_max: 119
+  mp_max: 121
   name: Elira Dawnpetal
   personal_cash: null
   rank: D

@@ -10,7 +10,6 @@ from scripts.validate import ValidationError, read_json
 from scripts.validate_characters import validate_profile, validate_vlcs
 from scripts.campaign_context import permits_ability, read_capabilities
 
-STAMP = ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED")
 
 
 class LivingCharacterTests(unittest.TestCase):
@@ -37,16 +36,15 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertIn("Exclusive owner",self.people["elira-dawnpetal"]["sections"]["economics"][0])
 
     def test_adopted_profiles_keep_unverified_stats_unknown(self):
-        expected = {"rhovan-ashfang": 14, "morga-ironroot": 21, "sylvara-emberveil": 8}
-        for ident, strength in expected.items():
-            s = self.sheet(ident)
-            self.assertIsNone(s["defense"])
-            self.assertIsNone(s["hp"])
-            self.assertIsNone(s["mp"])
-            self.assertEqual(s["str"], strength)
-            claims = s["living_profile"]["sections"]
-            self.assertEqual(claims["combat"]["str"]["evidence"], "established-played")
-            self.assertTrue(all(ability["certification"] == "played" for ability in claims["magic"]["abilities"]["value"]))
+        reviews = read_json(ROOT / STORE / "phase-v-combat-review.json")["owners"]
+        receipts = read_json(ROOT / "state/progression/day277-migration.json")
+        for ident in ("rhovan-ashfang", "morga-ironroot", "sylvara-emberveil"):
+            row = next(r for r in receipts if r["character_id"] == ident)
+            for field in ("hp", "mp", "defense"):
+                self.assertIn(field, reviews[ident]["remaining_unsupported_current_fields"])
+                self.assertIsNone(row["proposed"][field])
+            self.assertEqual(row["proposed"]["attributes"][0],
+                             row["previous"]["attributes"][0] + row["allocation"][0])
 
     def test_historical_and_estimated_combat_gates(self):
         temp = self.people["tazari-moonstep"]["sections"]
@@ -153,10 +151,9 @@ class LivingCharacterTests(unittest.TestCase):
 
     def test_checkpoint_control_and_equipment_rules(self):
         state=read_json(ROOT/"state/checkpoint.json")
-        self.assertEqual(tuple(state[k] for k in ("date","time","location","status")),STAMP)
         context=local_context(ROOT,"theron-ashvale","combat")
-        self.assertEqual(context["combat"]["mp"],7180)
-        self.assertNotEqual(context["separate_resources"]["staff_mp"],7180)
+        self.assertEqual(context["combat"]["mp"],state["theron"]["mp"])
+        self.assertEqual(context["separate_resources"]["staff_mp"],state["resources"]["staff_mp"])
         data,_=read_capabilities(ROOT)
         self.assertTrue(permits_ability(data["venom_policy"],"whisperfang-i"))
         self.assertFalse(permits_ability(data["venom_policy"],"direct-personal-spellcasting"))

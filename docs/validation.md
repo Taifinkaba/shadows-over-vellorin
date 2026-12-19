@@ -1,6 +1,6 @@
 # Validation and structured snapshot facts
 
-Use the pinned `requirements-dev.txt` dependency (PyYAML6.0.3), then run CI checks:
+Install the pinned dependencies in `requirements-dev.txt` and `requirements-worldforge.txt`, then run the core checks:
 
 ```sh
 python scripts/validate.py
@@ -9,6 +9,8 @@ python -O scripts/validate.py
 ```
 
 Python3.12 is used in CI. Tests mutate disposable copies only. The validator is read-only, fails with exit1 and explicit messages, supports `--root PATH`, and does not rely on Python assertions.
+
+Run the historical replay audit with `PYTHONPATH=tests python -m unittest discover -s tests/historical -v`. See the [retirement report](validation-modernization.md) for the retained cases and baseline measurements.
 
 ## Entity schema and routing
 

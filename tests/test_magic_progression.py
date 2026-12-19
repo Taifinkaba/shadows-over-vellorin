@@ -89,7 +89,7 @@ class ProgressionTests(unittest.TestCase):
                            progression_subject="independent-dual-mind")
         self.assertEqual(gm["progression_references"][0]["denominator"], 3)
         self.assertEqual(gm["progression_references"][0]["unambiguous_source_level"], 3)
-        state = read_json(ROOT / "state/checkpoint.json")
+        state = read_json(ROOT / "tests/fixtures/session4-close.json")["checkpoint"]
         self.assertEqual(state["theron"]["level"], 16)
         self.assertIn("Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved", str(state["context"]))
 

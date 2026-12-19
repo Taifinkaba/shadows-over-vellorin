@@ -5,7 +5,7 @@ import unittest
 from scripts import session_worldroot
 from scripts.validate import ValidationError, read_json
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 class WorldrootTests(unittest.TestCase):

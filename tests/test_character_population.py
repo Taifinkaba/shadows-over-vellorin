@@ -79,6 +79,5 @@ class CharacterPopulationTests(unittest.TestCase):
         self.assertTrue(all((ROOT / row["file"]).is_file() for row in art if row["file"]))
         self.assertIn("Borin Stringwright", local_context(ROOT, "borin-stringwright", "artwork")["image_prompt"])
         checkpoint = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED"))
+        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"], checkpoint["resources"])

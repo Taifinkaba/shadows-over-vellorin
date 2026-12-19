@@ -1,4 +1,5 @@
 import unittest
+from snapshot_helpers import current_scene
 from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
@@ -166,7 +167,7 @@ class CombatTests(unittest.TestCase):
         self.assertIsNone(public_combat_view(resolved, grant, observer="observer", persona="venom")["active_encounter"])
         for persona in ("duskiel", "venom"):
             self.assertEqual(build_context(ROOT, persona, topics=("combat-scene",))["scene"],
-                {"date": "Year 862 Day 277", "time": "16:30", "location": "Southern trade road, returning caravan", "status": "ENDED"})
+                current_scene(ROOT))
 
     def test_restricted_shared_event_and_history_isolation(self):
         registry = read_json(ROOT / "state/events/registry.json")

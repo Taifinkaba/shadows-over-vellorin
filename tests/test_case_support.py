@@ -27,3 +27,19 @@ class IsolationTests(unittest.TestCase):
     def test_real_checkout_cannot_be_used_as_disposable_fixture(self):
         with self.assertRaisesRegex(ValueError,'disposable'):
             with isolated_case(SimpleNamespace(root=Path(__file__).resolve().parents[1])):pass
+
+    def test_directory_replaced_by_external_link_and_empty_directory_restored(self):
+        with tempfile.TemporaryDirectory() as tmp, tempfile.TemporaryDirectory() as external:
+            root = Path(tmp)
+            folder = root / "folder"
+            folder.mkdir()
+            (folder / "item").write_text("inside")
+            (folder / "empty").mkdir()
+            with isolated_case(SimpleNamespace(root=root)):
+                (folder / "item").unlink()
+                (folder / "empty").rmdir()
+                folder.rmdir()
+                folder.symlink_to(external)
+            self.assertEqual((folder / "item").read_text(), "inside")
+            self.assertTrue((folder / "empty").is_dir())
+            self.assertEqual(list(Path(external).iterdir()), [])

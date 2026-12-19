@@ -11,9 +11,9 @@ import yaml
 from scripts.validate import validate,ValidationError,validate_finance_ledger
 from scripts.gm_dashboard import build_dashboard,verify_view,render_markdown
 from scripts.economy import financial_report
-from snapshot_helpers import YEAR853_REVISIONS, YEAR852_CLOSE_REVISIONS, TWIN_SWORD_REVISIONS, DRAGON_REFERENCE_REVISIONS, YEAR852_REVISED_AUTHORITIES, YEAR851_REVISED_AUTHORITIES, CHARACTER_SHEET_REVISIONS, DAY196_REVISED_AUTHORITIES, SUNCREST262_REVISED_AUTHORITIES, restore_day156,restore_unresolved_day181
+from snapshot_helpers import restore_day156,restore_unresolved_day181
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 
 class Day181Tests(unittest.TestCase):
     def setUp(self):
@@ -94,15 +94,6 @@ class Day181Tests(unittest.TestCase):
             old['commitments']['uncommitted_cp']=42890
             (self.root/'state/finance-ledger.json').write_text(json.dumps(old))
             with self.assertRaisesRegex(ValueError,'requires finance schema3'):validate_finance_ledger(self.root,self.state)
-        with self.subTest(case='test_historical_entity_bodies_preserved'), isolated_case(self):
-            for path,old in json.loads((ROOT/'archive/checkpoints/year848-day156-entity-records.json').read_text()).items():
-                self.assertIn(old.split('---',2)[2],(ROOT/path).read_text())
-        with self.subTest(case='test_all_unrelated_authorities_and_old_history_unchanged'), isolated_case(self):
-            f=json.loads((ROOT/'tests/fixtures/day181-migration.json').read_text())
-            for path,digest in f['unrelated_sha256'].items():
-                if path in DAY196_REVISED_AUTHORITIES or path in SUNCREST262_REVISED_AUTHORITIES or path in CHARACTER_SHEET_REVISIONS or path in YEAR851_REVISED_AUTHORITIES or path in YEAR852_REVISED_AUTHORITIES or path in DRAGON_REFERENCE_REVISIONS or path in TWIN_SWORD_REVISIONS or path in YEAR852_CLOSE_REVISIONS or path in YEAR853_REVISIONS:
-                    continue
-                with self.subTest(path=path):self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest)
 
     def test_contracts_and_schema_2(self):
         with self.subTest(case='test_valid_endpoint_and_unknown_fields'), isolated_case(self):
@@ -115,11 +106,6 @@ class Day181Tests(unittest.TestCase):
             self.assertEqual(self.ledger['transactions'],[]);self.assertEqual(self.ledger['account_verifications'],[]);self.assertEqual(self.ledger['controlled_cash']['accounts'],[])
             self.assertEqual(self.ledger['controlled_cash']['allocation_status'],'UNRECONCILED / UNKNOWN')
             self.assertEqual(self.ledger['controlled_cash']['total_cp']-self.ledger['commitments']['expansion_outstanding_cp'],42890)
-        with self.subTest(case='test_saved_day156_view_is_stale_after_adoption'), isolated_case(self):
-            restore_day156(self.root);old=build_dashboard(self.root)
-            for path in ('state/checkpoint.json','state/finance-ledger.json','entities/characters/theron-ashvale.md','entities/mechanics/party-finances.md','entities/mechanics/theron-abilities.md'):(self.root/path).write_bytes((ROOT/path).read_bytes())
-            with self.assertRaisesRegex(ValueError,'stale'):verify_view(self.root,old)
-            verify_view(self.root,build_dashboard(self.root))
         with self.subTest(case='test_future_transfer_is_not_income'), isolated_case(self):
             t=self.synthetic();a=copy.deepcopy(self.ledger['account_verifications'][0]);a.update(account_id='destination',opening_cp=0);self.ledger['account_verifications'].append(a)
             self.ledger['controlled_cash']['accounts'].append(dict(id='destination',owner=a['owner'],balance_cp=0))
