@@ -5,9 +5,11 @@ from pathlib import Path
 import re
 
 if __package__:
+    from .campaign_calendar import checkpoint_view
     from .relationship_context import build_relationship_context
     from .validate import read_json, repository_file, require
 else:
+    from campaign_calendar import checkpoint_view
     from relationship_context import build_relationship_context
     from validate import read_json, repository_file, require
 
@@ -48,6 +50,8 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "calendar" in topics:
+        return {"scene": scene, "calendar": checkpoint_view(checkpoint)}
     if "travel" in topics:
         if __package__:
             from .travel_context import context
@@ -184,7 +188,7 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
         actors = [row["id"] for row in character_profiles if row["id"] != "duskiel"]
         return {"public_persona": public_persona,
                 "agency": [agency_context(root, ident, persona=public_persona) for ident in actors]}
-    result = dict(scene=scene, actor=actor, capabilities=entries, owners=owners, character_profiles=character_profiles,
+    result = dict(scene=scene, calendar=checkpoint_view(checkpoint), actor=actor, capabilities=entries, owners=owners, character_profiles=character_profiles,
                 stats={"true_character": checkpoint["theron"], "equipped_defense": checkpoint["resources"]["equipped_defense"]}
                 if actor in {"duskiel", "venom", "theron-ashvale"} else None,
                 persona_policy=data["venom_policy"] if actor == "venom" else None,

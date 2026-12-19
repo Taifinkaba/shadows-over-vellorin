@@ -32,6 +32,7 @@ try {
   await page.goto("about:blank");
   await page.goto(base+"/campaign#"+token);
   await page.getByText("Open GPT handoff").waitFor();
+  await page.locator(".hero .kicker").filter({hasText:/Annual Day [0-9]+/}).waitFor();
   assert.equal(new URL(page.url()).hash,"");
   await page.waitForFunction(()=>document.querySelector(".portraits img")?.naturalWidth>0);
   assert.ok(await page.locator(".portraits img").first().getAttribute("alt"));

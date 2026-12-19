@@ -18,6 +18,10 @@ The [validation retirement report](docs/validation-modernization.md) lists the r
 ## Data model
 Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibility`, `source_refs`. `index.json` is the machine-readable routing directory. `archive/legacy-modules` preserves original split files **as evidence, not current instructions**. Earlier source material was not rewritten or discarded. Optional `checkpoint_values` expose established snapshot facts for comparison with the checkpoint; they do not advance the campaign. See `docs/validation.md` for the schema, test commands and limits, and `archive/README.md` for source-path resolution.
 
+## Calendar
+
+The [Living Calendar guide](docs/campaign-calendar.md) explains how to derive month, weekday and recurring date rules from the authoritative campaign clock.
+
 ## Geography and travel
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.

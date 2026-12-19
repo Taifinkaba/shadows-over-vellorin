@@ -82,10 +82,12 @@ def build_dashboard(root):
     """Validate then derive a restricted source-qualified projection, without writes."""
     if __package__:
         from .validate import validate,repository_file,require,frontmatter
+        from .campaign_calendar import checkpoint_view
         from .dungeons import read_section_state
         from .quest_framework import readiness_report
     else:
         from validate import validate,repository_file,require,frontmatter
+        from campaign_calendar import checkpoint_view
         from dungeons import read_section_state
         from quest_framework import readiness_report
     validate(root)
@@ -114,6 +116,9 @@ def build_dashboard(root):
         item = {k: c['calendar'][k] for k in ('year', 'season', 'day_of_season', 'annual_day', 'latest_numbered_day', 'part_of_day', 'historical_label')
                 if k in c['calendar']} if field == 'calendar' else c[field]
         scene[field]=value(item,checkpoint+'#/'+field,date)
+    derived = checkpoint_view(c)
+    if derived is not None:
+        scene['derived_calendar'] = value(derived, checkpoint, date, 'Computed from normalized checkpoint date and time')
     present=c['context']['companions_present']
     for ident in present:owner(ident)
     scene['explicitly_present_ids']=value(present,checkpoint+'#/context/companions_present',date,'Only checkpoint-listed presence; no inferred recall')
