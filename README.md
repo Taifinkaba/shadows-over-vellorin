@@ -22,6 +22,8 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 The [Living Calendar guide](docs/campaign-calendar.md) explains how to derive month, weekday and recurring date rules from the authoritative campaign clock.
 
+The [celestial cycles guide](docs/celestial-cycles.md) covers solar, lunar and astronomical projections from the same clock.
+
 The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and gives scheduling and participation rules for local celebrations and personal commitments.
 
 ## Geography and travel
