@@ -11,7 +11,9 @@
 3. Generate the compact GM page locally with
    `python scripts/campaign_context.py --gm --handoff`. Keep it private.
    The startup reader expects an ended snapshot. An interrupted live session
-   requires its actual private receipts and temporary state.
+   requires its actual private receipts and temporary state. Restore a saved private
+   [weather ledger](persistent-weather.md) where established. Startup checks the
+   saved timestamp against the checkpoint before using a scoped weather view.
 4. Use `--gm --level 2` with relevant `--participant ID` options to check HP,
    MP, defense, restrictions, conditions, active equipment, companions actually
    present, directed relationships, party decisions, operations and appointments.
@@ -46,6 +48,7 @@ Exclude rejected drafts, superseded narration and imagined intervening events.
 | Review | Record |
 |---|---|
 | Checkpoint and chronology | Last date, time, place, persona, session status, party actually present, resource totals and ordered shared-event IDs |
+| Weather | Active periods, ground state, observed or simulated transitions, and scoped forecasts at the final played instant |
 | Actors | HP, MP by pool, injuries, creature outcomes, XP, level, attributes, mastery, actual certifications and pending choices |
 | Goods and money | Equipment condition, access, storage, quantities, provenance, ownership, custody, ledgers, reimbursement and outstanding obligations |
 | People and institutions | Directed changes, recognition, commitments, boundaries, company decisions, faction operations and independent assignments |

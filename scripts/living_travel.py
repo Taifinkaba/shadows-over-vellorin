@@ -73,6 +73,44 @@ def conditions(**observations):
     return tuple(sorted(observations.items()))
 
 
+def weather_inputs(projection):
+    """Adapt an authorized weather snapshot to VLTS condition sources and planning inputs."""
+    labels = tuple(projection["ground_conditions"])
+    air = projection["air"]
+    light = projection.get("illumination") or {}
+    condition_id = projection.get("id")
+    source = f"weather:{condition_id}" if condition_id else None
+    details = {}
+    if source:
+        if projection["status"] == "modeled":
+            details["weather"] = (projection["pattern"], source)
+        if labels:
+            details["road"] = (", ".join(labels), source)
+        if light.get("astronomical_light"):
+            details["daylight"] = (light["astronomical_light"], source)
+    warnings = projection["warnings"]
+    low_traction = {"mud", "ice", "standing-water", "packed-snow"}.intersection(labels)
+    traction = "at risk" if low_traction else "check locally" if labels else None
+    navigation = light.get("modeled_unlit_visibility_km")
+    wetness = air["precipitation_type"]
+    temperature = projection["temperature_c"]
+    return dict(
+        conditions=conditions(**details), road_conditions=labels, wagon_traction=traction,
+        atmospheric_visibility_km=air["visibility_km"], unlit_visibility_km=navigation,
+        travel_speed_review=bool(low_traction or warnings) if labels or warnings else None,
+        navigation_difficulty="at risk" if navigation is not None and navigation <= 1 else None,
+        river_crossing_review="check flood conditions" if "flood-risk" in warnings else None,
+        campsite_review="check drainage and shelter" if wetness not in (None, "none") or low_traction else None,
+        shelter_availability=None, water_availability=None,
+        exposure=dict(temperature_c=temperature, wind_m_s=air["wind_m_s"], wetness=wetness,
+                      ground_conditions=labels, available_shelter=None),
+        animal_care=dict(temperature_c=temperature, wind_m_s=air["wind_m_s"], wetness=wetness,
+                         traction=traction, endurance_review=bool(warnings) if temperature is not None else None,
+                         water_requirements_review=temperature is not None and temperature >= 30,
+                         rest_requirements=None, shelter_availability=None),
+    )
+
+
 ACTIVE = {"Traveling", "Temporarily stopped", "Resting", "Camping", "Delayed", "Interrupted",
           "Rerouted", "Returning", "Unresolved"}
 EDGES = {"Proposed": {"Planning", "Cancelled"}, "Planning": {"Ready", "Cancelled"},

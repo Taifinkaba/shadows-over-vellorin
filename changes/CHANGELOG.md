@@ -1,3 +1,7 @@
+# Persistent weather and environmental conditions
+
+Adds authorized persistent weather, climate and celestial inputs, scoped observations and forecasts, physical ground state, and read-only travel and session context. [Persistent weather guide](../docs/persistent-weather.md)
+
 # Regional climate and seasons
 
 Adds read-only regional climate profiles, meteorological season progression, and modeled temperature and precipitation queries. The Session IV checkpoint and historical labels stay intact. [Regional climate guide](../docs/regional-climate.md)

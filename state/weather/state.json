@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "seed": null,
+  "through": null,
+  "regions": {},
+  "systems": {},
+  "observations": [],
+  "forecasts": [],
+  "records": [],
+  "historical_evidence": []
+}

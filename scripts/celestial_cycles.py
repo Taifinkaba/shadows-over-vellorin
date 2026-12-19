@@ -3,7 +3,10 @@ from bisect import bisect_right
 from dataclasses import dataclass
 from math import acos, asin, atan2, cos, degrees, hypot, isfinite, radians, sin, tau
 
-from .campaign_calendar import CampaignMoment, DAYS_PER_YEAR, MINUTES_PER_DAY, annual_day
+if __package__:
+    from .campaign_calendar import CampaignMoment, DAYS_PER_YEAR, MINUTES_PER_DAY, annual_day
+else:
+    from campaign_calendar import CampaignMoment, DAYS_PER_YEAR, MINUTES_PER_DAY, annual_day
 
 AXIAL_TILT = radians(23.44)
 SUN_HORIZON = -0.833

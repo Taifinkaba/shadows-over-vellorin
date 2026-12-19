@@ -85,6 +85,12 @@ a ford or require shelter. Require evidence for conditions and consequences.
 No external weather feed, universal multiplier, automatic damage or annual
 season boundaries. Use regional VLES evidence for migration and habitat.
 
+The [weather adapter](persistent-weather.md) supplies one set of environmental
+inputs for a verified region, including visibility, road surface and animal
+care context. Apply applicable weather effects once through the normal travel
+resolution. Verify shelters, water access, animal tolerances and route
+obstructions with their own sources.
+
 Keep deadlines in the original VLQS terms. A crossed deadline prompts review,
 including valid extensions and employer expectations. An evening appointment
 has no invented exact minute. Regional access follows VLFS jurisdiction,
