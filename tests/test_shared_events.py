@@ -22,7 +22,7 @@ def ledger(*events):
 
 
 def event(ident="example", **overrides):
-    row = historical_event(ident, "quest-progression", "quest", SOURCE, year=862, day=241, time="22:30")
+    row = historical_event(ident, "quest-progression", "quest", SOURCE, year=862, day=277, time="16:30")
     row.update(visibility="public", **overrides)
     return row
 
@@ -38,7 +38,7 @@ class SharedEventTests(unittest.TestCase):
         registry = validate_ledger(ROOT, committed=True)
         checkpoint = read_json(ROOT / CHECKPOINT)
         self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED"))
+                         ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED"))
         row = registry["events"][0]
         self.assertEqual(row["reconciliation_status"], "historical-reference")
         self.assertEqual((row["campaign_year"], row["campaign_day"], row["campaign_time"]), (862, 117, "21:00"))
@@ -57,7 +57,7 @@ class SharedEventTests(unittest.TestCase):
         self.assertEqual(validate_ledger(ROOT, ledger(*rows))["events"], rows)
         rows[1]["campaign_time"] = None
         self.assertIsNone(validate_ledger(ROOT, ledger(*rows))["events"][1]["campaign_time"])
-        rows[1]["campaign_time"] = "20:00"
+        rows[1]["campaign_time"] = "15:00"
         with self.assertRaisesRegex(ValueError, "backward"):
             validate_ledger(ROOT, ledger(*rows))
         rows[1]["chronological_sequence"] = 1
@@ -73,7 +73,7 @@ class SharedEventTests(unittest.TestCase):
         corrected = event("correction", event_type="administrative-correction",
                           correction_of="original", correction_note="Clarified the recorded reference.")
         validate_ledger(ROOT, ledger(original, corrected))
-        corrected["campaign_time"] = "22:31"
+        corrected["campaign_time"] = "16:31"
         with self.assertRaisesRegex(ValueError, "correction"):
             validate_ledger(ROOT, ledger(original, corrected))
 
@@ -152,11 +152,11 @@ class SharedEventTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "immutable"):
             verify_batch(ledger(row), ledger(second), base.get, complete.get)
         snapshot = json.loads(checkpoint)
-        snapshot["time"] = "22:31"
+        snapshot["time"] = "16:31"
         complete[CHECKPOINT] = json.dumps(snapshot).encode()
         with self.assertRaisesRegex(ValueError, "unauthorized"):
             verify_batch(ledger(), ledger(row), base.get, complete.get)
         future = live("future", "forward")
-        future["campaign_time"] = "22:31"
+        future["campaign_time"] = "16:31"
         with self.assertRaisesRegex(ValueError, "later than"):
             validate_ledger(ROOT, ledger(future))

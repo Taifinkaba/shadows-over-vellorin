@@ -6,6 +6,7 @@ from .agency import actual_span, schedule_conflicts, tick, transition
 from .character_context import parse_sheet, read_sheet
 from .character_progression import ROOT, STORE, RULES, growth, snapshot, threshold
 from .reconcile_events import verify_batch
+from .session4 import MAXIMA
 from .shared_events import timestamp, validate_ledger
 from .validate import read_json, require
 
@@ -127,6 +128,11 @@ def stage_batch(sheets, profiles, requests, *, verified, cutoff, authorized_play
                 and (event["character_id"], event["event_id"]) == (actor, source)
                 and event["contribution"] and event["evidence"], "separate authority or unsupported work")
         effective = check_activity(event, actor, cutoff, duties)
+        migrated = any(r["character_id"] == actor and r["category"] == "administrative-migration" for r in ledger)
+        require(actor not in MAXIMA or migrated, "include the approved migration in private history")
+        if migrated:
+            require(tick(effective["start"]) >= tick(dict(year=862, day=277, time="16:30"))
+                    and event.get("absorbed_in_migration") is False, "activity overlaps migration")
         require(event.get("faction") is None or event["faction"] in profile.get("factions", ()),
                 "unsupported faction activity")
         personal = [r for r in ledger if r["character_id"] == actor and "contribution" in r]

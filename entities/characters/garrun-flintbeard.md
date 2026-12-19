@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -46,6 +47,10 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 Current equipped DEF 26. Axe 1d8+4, spent 3,200 CP. Earlier equipment remains individually owned; closing personal cash unverified.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-garrun-flintbeard. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
@@ -58,21 +63,24 @@ character_sheet:
   aliases: []
   ancestry: Dwarf
   assessment: Played reference. Unassessed fields remain unknown.
-  cha: 11
-  con: 17
+  cha: 12
+  con: 19
   defense: 17
   dex: 10
   equipment:
   - Battleaxe 1d8+4
   equipped_defense: 26
   hp: 54
-  hp_max: 54
+  hp_max: 80
   id: garrun-flintbeard
   int: 12
-  level: 2
+  xp: 2000
+  training_goals: ["Independent scheduling of Operation Rising Company"]
+  progression_refs: [s4-migration-garrun-flintbeard]
+  level: 5
   mount: null
   mp: 35
-  mp_max: 35
+  mp_max: 56
   name: Garrun Flintbeard
   personal_cash: null
   rank: C
@@ -91,9 +99,9 @@ character_sheet:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
   - changes/chronicles/vlcs-population-enrichment.md
-  str: 17
+  str: 19
   unspent_attributes: null
-  wis: 13
+  wis: 14
   character_design_profile:
     appearance: Dwarf male, 62. 4'5", 183 lb, stocky. Chest/waist/hips 46/40/42 inches. Shoulders 19,
       inseam 23, hand 6.9. Ruddy skin, bald head, dark red beard, brown eyes, bass voice.

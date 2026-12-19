@@ -4,9 +4,9 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 241"
-  time: "22:30"
-  location: "Roadhouse Mk II, Stonebridge Stables, Thornbridge"
+  date: "Year 862 Day 277"
+  time: "16:30"
+  location: "Southern trade road, returning caravan"
   status: "ENDED"
   theron.hp: 5451
   theron.hp_max: 5451
@@ -20,7 +20,7 @@ checkpoint_values:
   theron.con: 38
   theron.int: 33
   theron.wis: 30
-  theron.cha: 21
+  theron.cha: 25
   theron.unspent_attributes: 0
   resources.equipped_defense: 90
   resources.bracers_defense_bonus: null
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -606,6 +607,10 @@ Current natural and ordinary worn DEF 72, conditional 90 with Internal Mana Armo
 
 Active persona [Venom](/entities/mechanics/venom-persona.md). HP 5,451/5,451 and personal MP 7,180/7,180. Natural DEF 72; equipped Venom DEF 78. See the [capability registry](/entities/mechanics/theron-capability-registry.md).
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-theron-ashvale. Earlier readings remain historical. Player correction to CHA only. HP and MP claims unresolved.
+
 ## Character sheet
 
 ```yaml
@@ -624,6 +629,8 @@ character_sheet:
   age: 25
   role: Battlemage, advanced runecrafter and Eighth Witness
   rank: S+
+  xp: 24000
+  progression_refs: [s4-migration-theron-ashvale]
   level: 16
   hp: 5451
   hp_max: 5451
@@ -636,7 +643,7 @@ character_sheet:
   con: 38
   int: 33
   wis: 30
-  cha: 21
+  cha: 25
   unspent_attributes: 0
   skills:
     Masterwork Runic Engineering: 5/5
@@ -674,7 +681,7 @@ character_sheet:
     mother: therons-mother
   assessment: General level 16. Level 13 historical and level 16 numerical rewards
     remain open.
-  recorded_context: Year 862 Day 241 at 22:30. Roadhouse Mk II, Stonebridge Stables, Thornbridge. Session ended.
+  recorded_context: Year 862 Day 277 at 16:30. Southern trade road, returning caravan. Session ended.
     Verify active effects. Ashvale equipment reservoirs are last-recorded charges.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null

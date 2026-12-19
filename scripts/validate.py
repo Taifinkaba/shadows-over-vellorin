@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+IV_SOURCE = "changes/chronicles/year862-days241-277-ashen-mile.md"
 THORN_SOURCE = "changes/chronicles/year862-days117-241-thornbridge.md"
 MASK_SOURCE = "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
 HIDDEN_TREASURES_SOURCE = "changes/chronicles/year862-day61-hidden-treasures.md"
@@ -157,9 +158,9 @@ def validate_state(state):
     v6 = type(version) is int and version == 6
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE}
-    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE}
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE}
+    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -330,6 +331,10 @@ def validate_state(state):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
+    if state["source"] == IV_SOURCE:
+        if __package__: from .session4 import validate_finances
+        else: from session4 import validate_finances
+        return validate_finances(root, state, ledger)
     if state["source"] == THORN_SOURCE:
         if __package__: from .thornbridge import validate_finances
         else: from thornbridge import validate_finances

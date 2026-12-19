@@ -131,7 +131,7 @@ class UnderworldTests(unittest.TestCase):
         old = b"synthetic disagreement"
         change = dict(owner_path=owner, domain="faction", claim_id="peaceful-settlement",
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=277, campaign_time="16:30",
             event_id="fixture-talks", event_type="faction-operation", originating_system="faction",
             actor_ids=["venom"], affected_entity_ids=["crossroads-company"], faction_refs=["crossroads-company"],
             public_persona_id="venom", visibility="gm-restricted", reconciliation_status="staged",

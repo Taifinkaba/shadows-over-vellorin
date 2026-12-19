@@ -83,7 +83,7 @@ class CharacterCompletionTests(unittest.TestCase):
                          {"value": 65, "unit": "in"})
         checkpoint = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["location"], checkpoint["status"]),
-                         ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED"))
+                         ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED"))
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"],
                          checkpoint["resources"])
 

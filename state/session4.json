@@ -1,0 +1,825 @@
+{
+  "source": "changes/chronicles/year862-days241-277-ashen-mile.md",
+  "scope": "GM reference. Enforce persona and discovery boundaries.",
+  "roll_provenance": "unverified",
+  "outcomes": "provisional where dice lack evidence. No rerolls or XP inference.",
+  "contract": {
+    "rank": "C",
+    "captain": "garrun-flintbeard",
+    "fieldwork": "complete",
+    "closure": "pending Guild",
+    "paid_cp": 0,
+    "pending_cp": 28000,
+    "stations": 3,
+    "rescued": 22,
+    "monastery_captors_alive": 13,
+    "escaped": 1,
+    "earlier_station_casualties": null,
+    "earlier_prisoners": null,
+    "restitution": 27,
+    "restitution_owner": "Merchants. Return against verified claims. Delivery unverified.",
+    "sites": [
+      "Old Flint Gate",
+      "Hollow Crossing",
+      "Ashwatch",
+      "Fallen Monastery",
+      "Merchant's Rest"
+    ],
+    "contacts": [
+      "Caldris Mosswick",
+      "Neritha Stonebrook",
+      "Jorven Varnell",
+      "Berren Fallowmere",
+      "Tallow Mosswick",
+      "Edwin",
+      "Oswin",
+      "The Prior",
+      "Unnamed purchasing intermediary"
+    ],
+    "inventory": [
+      "Eight horses.",
+      "Three wagons.",
+      "28 weapons and armor pieces.",
+      "16 iron ingots.",
+      "Eight copper ingots.",
+      "12 hides.",
+      "60 parchment sheets.",
+      "Two provision crates.",
+      "Wagon fittings and general supplies.",
+      "Four historical books.",
+      "Two mineral crates.",
+      "48 reported documents, reconcile exact document identities.",
+      "Three silver rings.",
+      "Two uncut garnets."
+    ],
+    "documents_reported": 48,
+    "document_ids": null,
+    "disposition": "Segregate evidence, criminal property and merchant goods. No sale or blanket personal title. Vehicles and horses counted once in the reported fleet. Cash clearance stays in the purse ledger."
+  },
+  "horses": {
+    "H14": "black draft stallion.",
+    "H15": "chestnut draft gelding.",
+    "H16": "bay draft mare.",
+    "H17": "gray draft gelding.",
+    "H18": "dark bay draft mare, fatigue monitoring.",
+    "H19": "dapple gray draft gelding, recovering hoof injury.",
+    "H20": "black riding gelding.",
+    "H21": "chestnut riding mare."
+  },
+  "vehicles": {
+    "V05": "heavy covered freight wagon, estimated 3,500 lb payload.",
+    "V06": "covered merchant wagon, estimated 2,500 lb payload.",
+    "V07": "open utility wagon, estimated 1,500 lb payload."
+  },
+  "register": [
+    {
+      "id": "the-ashen-mile",
+      "name": "The Ashen Mile",
+      "sections": [
+        "quests",
+        "party",
+        "inventory"
+      ],
+      "record": {
+        "rank": "C",
+        "captain": "garrun-flintbeard",
+        "fieldwork": "complete",
+        "closure": "pending Guild",
+        "paid_cp": 0,
+        "pending_cp": 28000,
+        "stations": 3,
+        "rescued": 22,
+        "monastery_captors_alive": 13,
+        "escaped": 1,
+        "earlier_station_casualties": null,
+        "earlier_prisoners": null,
+        "restitution": 27,
+        "restitution_owner": "Merchants. Return against verified claims. Delivery unverified.",
+        "sites": [
+          "Old Flint Gate",
+          "Hollow Crossing",
+          "Ashwatch",
+          "Fallen Monastery",
+          "Merchant's Rest"
+        ],
+        "contacts": [
+          "Caldris Mosswick",
+          "Neritha Stonebrook",
+          "Jorven Varnell",
+          "Berren Fallowmere",
+          "Tallow Mosswick",
+          "Edwin",
+          "Oswin",
+          "The Prior",
+          "Unnamed purchasing intermediary"
+        ],
+        "inventory": [
+          "Eight horses.",
+          "Three wagons.",
+          "28 weapons and armor pieces.",
+          "16 iron ingots.",
+          "Eight copper ingots.",
+          "12 hides.",
+          "60 parchment sheets.",
+          "Two provision crates.",
+          "Wagon fittings and general supplies.",
+          "Four historical books.",
+          "Two mineral crates.",
+          "48 reported documents, reconcile exact document identities.",
+          "Three silver rings.",
+          "Two uncut garnets."
+        ],
+        "documents_reported": 48,
+        "document_ids": null,
+        "disposition": "Segregate evidence, criminal property and merchant goods. No sale or blanket personal title. Vehicles and horses counted once in the reported fleet. Cash clearance stays in the purse ledger."
+      }
+    },
+    {
+      "id": "old-flint-gate",
+      "name": "Old Flint Gate",
+      "sections": [
+        "locations",
+        "travel"
+      ],
+      "record": "Investigated during The Ashen Mile, Days 270–276. Coordinates and travel distances unverified."
+    },
+    {
+      "id": "hollow-crossing",
+      "name": "Hollow Crossing",
+      "sections": [
+        "locations",
+        "travel"
+      ],
+      "record": "Investigated during The Ashen Mile, Days 270–276. Coordinates and travel distances unverified."
+    },
+    {
+      "id": "ashwatch",
+      "name": "Ashwatch",
+      "sections": [
+        "locations",
+        "travel"
+      ],
+      "record": "Investigated during The Ashen Mile, Days 270–276. Coordinates and travel distances unverified."
+    },
+    {
+      "id": "fallen-monastery",
+      "name": "Fallen Monastery",
+      "sections": [
+        "locations",
+        "travel"
+      ],
+      "record": "Investigated during The Ashen Mile, Days 270–276. Coordinates and travel distances unverified."
+    },
+    {
+      "id": "merchant-s-rest",
+      "name": "Merchant's Rest",
+      "sections": [
+        "locations",
+        "travel"
+      ],
+      "record": "Investigated during The Ashen Mile, Days 270–276. Coordinates and travel distances unverified."
+    },
+    {
+      "id": "caldris-mosswick",
+      "name": "Caldris Mosswick",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "neritha-stonebrook",
+      "name": "Neritha Stonebrook",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "jorven-varnell",
+      "name": "Jorven Varnell",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "berren-fallowmere",
+      "name": "Berren Fallowmere",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "tallow-mosswick",
+      "name": "Tallow Mosswick",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "edwin",
+      "name": "Edwin",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "Ashen Mile contact. Individual role and custody require scene evidence."
+    },
+    {
+      "id": "the-prior",
+      "name": "The Prior",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "See restricted Northern Veil report. No confrontation authorized."
+    },
+    {
+      "id": "unnamed-purchasing-intermediary",
+      "name": "Unnamed purchasing intermediary",
+      "sections": [
+        "characters",
+        "quests"
+      ],
+      "record": "See restricted Northern Veil report. No confrontation authorized."
+    },
+    {
+      "id": "northwick-exchange",
+      "name": "Northwick Exchange",
+      "sections": [
+        "locations"
+      ],
+      "record": "Commercial settlement. Position and distances unknown. Restricted reconnaissance source."
+    },
+    {
+      "id": "oswin-senior-wagon-driver",
+      "name": "Oswin · senior wagon driver",
+      "sections": [
+        "characters",
+        "businesses",
+        "travel"
+      ],
+      "record": [
+        "Senior wagon driver.",
+        "Employer: Duskiel Freight Operations.",
+        "Experience: 23 years, self-reported.",
+        "Employment start: Day 281.",
+        "Wage: 8 SP per working day.",
+        "Thirty working days: 24 GP.",
+        "Meals and accommodation provided.",
+        "Reporting location: Chandler's House, 14 Tallow Lane, Caelthorne.",
+        "Currently traveling with caravan.",
+        "Permanent residence before employment unestablished."
+      ],
+      "aliases": [
+        "Oswin"
+      ],
+      "identity": "Separate from Year 861 Willowbrook contact pending proof.",
+      "pay_cp_per_workday": 80,
+      "start_day": 281,
+      "paid_cp": 0,
+      "employer": "Duskiel Freight Operations"
+    },
+    {
+      "id": "wayfarer-s-cottage-mk-i",
+      "name": "Wayfarer's Cottage Mk I",
+      "sections": [
+        "properties",
+        "research"
+      ],
+      "record": [
+        "Sole owner: Duskiel.",
+        "Authorized resident: Oswin.",
+        "Not a gift.",
+        "Not a joint partnership asset.",
+        "Residential permission during employment.",
+        "Personal belongings remain Oswin's.",
+        "Duskiel retains structural maintenance responsibility.",
+        "Dimensions: 12 × 6 ft.",
+        "Interior height: 6 ft 6 in.",
+        "One permanent resident.",
+        "Estimated empty weight: 900–1,200 lb.",
+        "Preliminary construction estimate: 110 GP.",
+        "Status: unbuilt blueprint.",
+        "Bed and clothing storage.",
+        "Folding dining table.",
+        "Compact kitchen.",
+        "Drinking water tank.",
+        "Wash closet.",
+        "Lockable windows.",
+        "Insulation and ventilation.",
+        "Concealed heating, lighting and temperature regulation.",
+        "Modular detachable hitch.",
+        "Independent brakes.",
+        "Emergency disconnect.",
+        "Stabilizing legs and wheel locks.",
+        "Oswin requested a bookshelf."
+      ],
+      "owner": "Duskiel",
+      "resident": "Oswin during employment",
+      "status": "Unbuilt. Structural and theoretical rune work advanced. Load distribution and towing unresolved.",
+      "parking": "Chandler’s House has a 600 sq ft enclosed courtyard with well, storage and Salvage Cart I. Gate clearance, usable footprint, access and parking unverified.",
+      "spent_cp": 0
+    },
+    {
+      "id": "returning-caravan",
+      "name": "Returning caravan",
+      "sections": [
+        "travel",
+        "inventory"
+      ],
+      "record": {
+        "opening": "13 horses and four vehicles in state/session3.json. Six heavy draft and six woodland reported. Match Barrow before assigning the remaining identity.",
+        "reported_horses": 21,
+        "reported_vehicles": 7,
+        "ashwatch_horse": "Temporary, title unresolved. Exclude from totals.",
+        "handling": "Monitor H18 fatigue and H19 hoof recovery. Other handling grades unknown.",
+        "horses": {
+          "H14": "black draft stallion.",
+          "H15": "chestnut draft gelding.",
+          "H16": "bay draft mare.",
+          "H17": "gray draft gelding.",
+          "H18": "dark bay draft mare, fatigue monitoring.",
+          "H19": "dapple gray draft gelding, recovering hoof injury.",
+          "H20": "black riding gelding.",
+          "H21": "chestnut riding mare."
+        },
+        "vehicles": {
+          "V05": "heavy covered freight wagon, estimated 3,500 lb payload.",
+          "V06": "covered merchant wagon, estimated 2,500 lb payload.",
+          "V07": "open utility wagon, estimated 1,500 lb payload."
+        }
+      }
+    },
+    {
+      "id": "unified-fleet-project",
+      "name": "Unified Fleet project",
+      "sections": [
+        "research",
+        "travel"
+      ],
+      "record": [
+        "Modular hitch.",
+        "Standardized wheel and axle fittings.",
+        "Interchangeable harnesses.",
+        "Cargo mounting.",
+        "Emergency towing.",
+        "Collapsible lifting mechanism.",
+        "Preliminary fleet conversion estimate: 158 GP.",
+        "No full conversion authorized.",
+        "Recovered-material prototypes authorized."
+      ]
+    },
+    {
+      "id": "sovereign-majesty-mk-i",
+      "name": "Sovereign Majesty Mk I",
+      "sections": [
+        "research",
+        "travel"
+      ],
+      "record": [
+        "Luxury royal protection caravan.",
+        "Six horses, optional eight.",
+        "Approximately 26 × 8.5 × 7.5 ft.",
+        "Concealed protective runes.",
+        "Modular residential, medical, workshop and escort functions.",
+        "Target 100,000 MP reserve.",
+        "Unbuilt and uncertified."
+      ]
+    },
+    {
+      "id": "duskiel-and-fenn-workshop-partnership",
+      "name": "Duskiel and Fenn workshop partnership",
+      "sections": [
+        "businesses",
+        "party"
+      ],
+      "record": [
+        "Ownership: 50/50.",
+        "Net profit reinvestment: 30%.",
+        "Remaining profit: 35% each.",
+        "Initial target: two apprentices.",
+        "Location undecided.",
+        "No property purchase or startup expenditure authorized."
+      ]
+    },
+    {
+      "id": "veyla-independent-goals",
+      "name": "Veyla · independent goals",
+      "sections": [
+        "businesses",
+        "party"
+      ],
+      "record": [
+        "Independent herb business.",
+        "Interested in dependable suppliers and eventual shop.",
+        "Requests specialized herb storage.",
+        "Removable drying trays and humidity-controlled compartments proposed.",
+        "Potential wholesale relationship with Elira.",
+        "No automatic ownership transfer or commercial agreement."
+      ]
+    },
+    {
+      "id": "elira-independent-goals",
+      "name": "Elira · independent goals",
+      "sections": [
+        "businesses",
+        "party"
+      ],
+      "record": [
+        "Retains ownership of Gentle Bloom.",
+        "Wants advanced restoration instruction.",
+        "Interested in studying internal injuries and mana exhaustion.",
+        "Does not intend to permanently leave the company."
+      ]
+    },
+    {
+      "id": "duskiel-freight-operations",
+      "name": "Duskiel Freight Operations",
+      "sections": [
+        "businesses",
+        "party"
+      ],
+      "record": [
+        "Formation-stage business.",
+        "Oswin hired.",
+        "No confirmed new freight contracts."
+      ]
+    },
+    {
+      "id": "grand-festival",
+      "name": "Grand Festival",
+      "sections": [
+        "businesses",
+        "finances"
+      ],
+      "record": {
+        "target_days": [
+          359,
+          361
+        ],
+        "days_remaining": [
+          82,
+          84
+        ],
+        "confirmed": false,
+        "staff": 95,
+        "staffing": "Paid cooks, bakers, beverage servers, sales, stock, transportation, cleaning, security and supervisors. Party attendance voluntary. Legitimate Black Company work requires authorization and identity separation.",
+        "budget": [
+          "Base operating expenditure: 7,580 GP.",
+          "Contingency: 920 GP.",
+          "Maximum budget: 8,500 GP.",
+          "Duskiel proposed contribution: 1,000 GP.",
+          "Venom proposed contribution: 7,500 GP.",
+          "Proposed investment ratio: 11.7647% / 88.2353%.",
+          "Final ratio must use actual contributions."
+        ],
+        "forecast": [
+          "Gross revenue: 13,680 GP.",
+          "Commission assumption: 22%.",
+          "Net at full sales: 3,090.4 GP.",
+          "Net at 90% sales: 2,023.36 GP.",
+          "Break-even approximately 71.04% of forecast sales."
+        ],
+        "actual_transfers_cp": 0,
+        "correspondence": "Supplier letters sent. Day 247 expense 560 CP. Recipient list, replies, fees, plot and deliveries unconfirmed."
+      }
+    },
+    {
+      "id": "operation-thousand-trades",
+      "name": "Operation Thousand Trades",
+      "sections": [
+        "organizations"
+      ],
+      "record": {
+        "last_confirmed": 2619,
+        "opening": 2595,
+        "net_difference": 24,
+        "individual_roster": null,
+        "divisions": 14,
+        "continuing": [
+          "Operation Thousand Trades.",
+          "Professional training.",
+          "Independent resource recovery.",
+          "Authorized recruitment.",
+          "Previously assigned reconnaissance."
+        ],
+        "queue": [
+          "Four eligible unresolved candidates.",
+          "Four inconclusive candidates.",
+          "Twenty-two older potential candidates."
+        ],
+        "limits": "No automatic recruitment or party mission support. Raze analyzes and Aegis monitors within consciousness."
+      }
+    },
+    {
+      "id": "operation-northern-veil",
+      "name": "Operation Northern Veil",
+      "sections": [
+        "organizations",
+        "research"
+      ],
+      "record": [
+        "Northwick Exchange, newly established commercial settlement.",
+        "Geographical placement and travel distance unresolved.",
+        "Purchasing intermediary: human male approximately 45, missing left ring finger.",
+        "Intermediary associated with local merchant office.",
+        "Prior is a senior regional coordinator.",
+        "At least two additional branches.",
+        "Financial settlement scheduled Day 280.",
+        "Prior's attendance unconfirmed."
+      ],
+      "authorization": "Independent reconnaissance on the Prior network only. No confrontation, follow-up operation or transfer to party knowledge.",
+      "scope": "restricted"
+    },
+    {
+      "id": "rhazek-ordelain-correspondence",
+      "name": "Rhazek Ordelain correspondence",
+      "sections": [
+        "organizations"
+      ],
+      "record": [
+        "Personnel report.",
+        "Training progress.",
+        "Financial accounts.",
+        "Equipment and transport status.",
+        "Next operation status.",
+        "Festival workforce availability."
+      ],
+      "scope": "Venom only",
+      "prepared": 274,
+      "dispatched": 275,
+      "reply": null,
+      "new_heist": false
+    },
+    {
+      "id": "hidden-ascension",
+      "name": "Hidden Ascension",
+      "sections": [
+        "research",
+        "magic"
+      ],
+      "record": [
+        "Concurrent mana regeneration: controlled successes.",
+        "Independent Ward Sense processing: demonstrated.",
+        "Environmental and vitality awareness improved.",
+        "Distributed consciousness: experimental.",
+        "Autonomous allocation: controlled trials.",
+        "Living spatial transfer: experimental.",
+        "Nonliving transfer: twelve controlled trials, 24 ft reported.",
+        "Remote Arise: uncertified.",
+        "Autonomous shadow recruitment: uncertified.",
+        "Shadow relay, gateways and distributed casting: experimental or proposed.",
+        "Guardian Links VII: simulated vital monitoring, healing and emergency cancellation.",
+        "Living integration unverified.",
+        "Self-recharging systems experimental.",
+        "Crescendo isolation improved.",
+        "Advanced harmonic discharge and distribution unresolved."
+      ],
+      "cycles": 174,
+      "subjective_hours": 696,
+      "implied_minutes_per_cycle": 240,
+      "certified_multiplier": 24,
+      "experimental_multiplier": 48,
+      "limits": "48× controlled activation and emergency cancellation demonstrated. Mobile and sustained use experimental. Cycle logs, duplicate reports, concurrent time and recovery unresolved. Retain all eleven Shadow Sovereignty branches. Chronos Eye 5/5 inactive. Earlier lock descriptions historical."
+    },
+    {
+      "id": "ragnar",
+      "name": "Ragnar",
+      "sections": [
+        "creatures",
+        "research"
+      ],
+      "record": [
+        "Male charcoal wolf.",
+        "Convoy protection: 4/5.",
+        "Connected guidance: 5/5 unloaded.",
+        "Loaded guidance and emergency halt require further testing."
+      ]
+    },
+    {
+      "id": "luna",
+      "name": "Luna",
+      "sections": [
+        "creatures",
+        "research"
+      ],
+      "record": [
+        "Female ash-gray wolf.",
+        "Confidence: 5/5.",
+        "Independent protection: 2/5.",
+        "Noise tolerance: 1/5.",
+        "Other advanced commands pending."
+      ]
+    },
+    {
+      "id": "adult-stoneback-drake",
+      "name": "Adult Stoneback Drake",
+      "sections": [
+        "creatures",
+        "research"
+      ],
+      "record": [
+        "Parasite removal demonstrated.",
+        "Residual tissue monitoring continues.",
+        "No recurrence confirmed.",
+        "Flight and advanced training unverified."
+      ]
+    },
+    {
+      "id": "stoneborn-mk-i",
+      "name": "Stoneborn Mk I",
+      "sections": [
+        "creatures",
+        "research"
+      ],
+      "record": [
+        "Cost 35 GP.",
+        "Four-cell concept.",
+        "Mechanical enclosure, shock protection and ventilation advanced.",
+        "Thermal, vitality and rune systems incomplete.",
+        "Not certified safe for eggs."
+      ]
+    },
+    {
+      "id": "drake-treatment",
+      "name": "Drake treatment",
+      "sections": [
+        "inventory",
+        "research"
+      ],
+      "record": {
+        "eggs": [
+          {
+            "slot": 1,
+            "treatment": null
+          },
+          {
+            "slot": 2,
+            "treatment": null
+          },
+          {
+            "slot": 3,
+            "treatment": null
+          },
+          {
+            "slot": 4,
+            "treatment": null
+          }
+        ],
+        "limits": "Four separate eggs. Treatment per egg unknown. No incubator placement inferred.",
+        "stock": {
+          "Frostvein Root": {
+            "bought": 6,
+            "remaining": 5,
+            "inferred_use": 1
+          },
+          "Marshbind Extract": {
+            "bought": 4,
+            "remaining": 3,
+            "inferred_use": 1
+          },
+          "Silvermoss": {
+            "bought": 10,
+            "remaining": 9,
+            "inferred_use": 1
+          },
+          "Moonpetal": {
+            "bought": 12,
+            "remaining": 10,
+            "inferred_use": 2
+          },
+          "preserved parasite specimens": {
+            "bought": 3,
+            "remaining": 2,
+            "inferred_use": 1
+          },
+          "preparation kit": {
+            "bought": 1,
+            "remaining": 1,
+            "inferred_use": 0
+          }
+        },
+        "sample_ids": null
+      }
+    },
+    {
+      "id": "kaelen-ironbranch-session-iv",
+      "name": "Kaelen Ironbranch · Session IV",
+      "sections": [
+        "relationships",
+        "characters"
+      ],
+      "record": "Rescue work completed.",
+      "persona": "Duskiel",
+      "limits": "No automatic exclusivity, knowledge transfer or identity disclosure."
+    },
+    {
+      "id": "liora-fernwhisper-session-iv",
+      "name": "Liora Fernwhisper · Session IV",
+      "sections": [
+        "relationships",
+        "characters"
+      ],
+      "record": "Already met Ragnar. Dinner, rose, compliments, music, visits, farewell and sent correspondence.",
+      "persona": "Duskiel",
+      "limits": "No automatic exclusivity, knowledge transfer or identity disclosure."
+    },
+    {
+      "id": "veyla-thornroot-session-iv",
+      "name": "Veyla Thornroot · Session IV",
+      "sections": [
+        "relationships",
+        "characters"
+      ],
+      "record": "Day 276 dinner. Herb business goals. Family visit after festival.",
+      "persona": "Duskiel",
+      "limits": "No automatic exclusivity, knowledge transfer or identity disclosure."
+    },
+    {
+      "id": "elira-dawnpetal-session-iv",
+      "name": "Elira Dawnpetal · Session IV",
+      "sections": [
+        "relationships",
+        "characters"
+      ],
+      "record": "Ongoing relationship. Restoration education goals.",
+      "persona": "Duskiel",
+      "limits": "No automatic exclusivity, knowledge transfer or identity disclosure."
+    },
+    {
+      "id": "lady-vespara-session-iv",
+      "name": "Lady Vespara · Session IV",
+      "sections": [
+        "relationships",
+        "characters"
+      ],
+      "record": "Ongoing Venom relationship only.",
+      "persona": "Venom",
+      "limits": "No automatic exclusivity, knowledge transfer or identity disclosure."
+    },
+    {
+      "id": "clearstream-irrigation",
+      "name": "Clearstream irrigation",
+      "sections": [
+        "research",
+        "businesses"
+      ],
+      "record": "Developed with Fenn. Thornbridge irrigation and rescue work complete. Municipal testing payment of 6000 CP conditional. Quarry acquisition canceled. Mineral and parasite investigation continues."
+    },
+    {
+      "id": "operation-merchant-s-journey",
+      "name": "Operation Merchant’s Journey",
+      "sections": [
+        "travel",
+        "businesses"
+      ],
+      "record": "Day 277 morning. Freight business forming. No confirmed new contracts or construction spending."
+    },
+    {
+      "id": "performance-record",
+      "name": "Performance record",
+      "sections": [
+        "history"
+      ],
+      "record": "Music during Liora courtship and Day 247 tavern income. Original titles, lyrics and individual performance matches unavailable. Preserve existing catalog and mastery."
+    }
+  ],
+  "verification": [
+    "Exact Days 242–269 chronology.",
+    "Day 242 financial breakdown.",
+    "Full Ashen Mile casualty and custody ledger.",
+    "Merchant restitution.",
+    "All 48 reported documents.",
+    "Horse and wagon ownership.",
+    "Companion resource growth.",
+    "Historical XP not absorbed into migration.",
+    "Advanced skill certification.",
+    "Research duration and recovery.",
+    "Legion roster changes.",
+    "Property yard and parking.",
+    "Supplier correspondence.",
+    "Courier fees.",
+    "Festival expenditures.",
+    "Outstanding business royalties."
+  ],
+  "accounts": {
+    "venom_cash_cp": 2275500,
+    "venom_appraisal_cp": 347000,
+    "estate_last_report_cp": 55818800,
+    "reserve_cp": 42420,
+    "company_distribution_day267_cp": 4000,
+    "company_balance": null,
+    "royalties": null,
+    "student_funds": "separate",
+    "DSI": "separate"
+  }
+}

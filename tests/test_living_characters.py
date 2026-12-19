@@ -10,7 +10,7 @@ from scripts.validate import ValidationError, read_json
 from scripts.validate_characters import validate_profile, validate_vlcs
 from scripts.campaign_context import permits_ability, read_capabilities
 
-STAMP = ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED")
+STAMP = ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED")
 
 
 class LivingCharacterTests(unittest.TestCase):
@@ -37,7 +37,7 @@ class LivingCharacterTests(unittest.TestCase):
         self.assertIn("Exclusive owner",self.people["elira-dawnpetal"]["sections"]["economics"][0])
 
     def test_adopted_profiles_keep_unverified_stats_unknown(self):
-        expected = {"rhovan-ashfang": 14, "morga-ironroot": 19, "sylvara-emberveil": 8}
+        expected = {"rhovan-ashfang": 14, "morga-ironroot": 21, "sylvara-emberveil": 8}
         for ident, strength in expected.items():
             s = self.sheet(ident)
             self.assertIsNone(s["defense"])

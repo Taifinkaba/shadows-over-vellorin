@@ -57,7 +57,7 @@ class QuestTests(unittest.TestCase):
                           ("wg-sb-861-101-001", "unverified"), ("wg-ct-862-110-001", "completed-paid"),
                           ("bg-ct-862-105-001", "15,000 CP"), ("inc-wb-862-005-001", "Verdict")]:
             self.assertIn(term, (ROOT / routes[key]).read_text())
-        self.assertIn("Level 13 and 16 rewards remain unresolved", (ROOT / "state/checkpoint.json").read_text())
+        self.assertIn("Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved", (ROOT / "state/checkpoint.json").read_text())
         self.assertIn("criminal association alone", (ROOT / "entities/mechanics/shady-salvage.md").read_text())
 
     def test_private_record_boundaries(self):
@@ -301,7 +301,7 @@ class QuestTests(unittest.TestCase):
         old = b"synthetic earlier snapshot"
         change = dict(owner_path=owner, domain="quest", claim_id=money.claim(quest, "objective", "task"),
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=241, campaign_time="22:30",
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=277, campaign_time="16:30",
             event_id="fixture-progress", event_type="quest-progression", originating_system="quest",
             actor_ids=["duskiel"], affected_entity_ids=[quest], quest_refs=[quest], public_persona_id="duskiel",
             visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

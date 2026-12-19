@@ -91,7 +91,7 @@ class ProgressionTests(unittest.TestCase):
         self.assertEqual(gm["progression_references"][0]["unambiguous_source_level"], 3)
         state = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual(state["theron"]["level"], 16)
-        self.assertIn("Level 13 and 16 rewards remain unresolved", str(state["context"]))
+        self.assertIn("Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved", str(state["context"]))
 
 
     def test_reconcile_matches_owner_and_rejects_stale_track(self):

@@ -6,11 +6,11 @@ import os
 
 if __package__:
     from .session_bridge import startup, handoff, release_check
-    from .thornbridge import validate_checkpoint, validate_finances
+    from .session4 import validate_checkpoint, validate_finances
     from .validate import read_json, require
 else:
     from session_bridge import startup, handoff, release_check
-    from thornbridge import validate_checkpoint, validate_finances
+    from session4 import validate_checkpoint, validate_finances
     from validate import read_json, require
 
 
@@ -31,11 +31,11 @@ def package(root):
              and (r["id"] in owners or r["type"] in {"items", "properties", "quests"})}
     files.update(r for r in read_json(root / "state/relationships/registry.json")["records"]
                  if any(name in r for name in company | {"duskiel", "venom"}))
-    files.update(["state/session3-purse.json", "AGENTS.md", "governance/precedence.md", "state/next-chat-handoff.md",
+    files.update(["state/session4.json", "state/progression/day277-migration.json", "AGENTS.md", "governance/precedence.md", "state/next-chat-handoff.md",
                   "state/inventory/references.json", "state/open-verifications.md",
                   "docs/narration-format.md", checkpoint["source"]])
     return dict(scope="GM only. Never forward to observers. Earlier readings are historical where superseded.",
-                handoff=handoff(root), scene=scene, checkpoint=checkpoint, accounts=ledger["session3_reports_cp"],
+                handoff=handoff(root), scene=scene, checkpoint=checkpoint, accounts=ledger["wandering_accounts"],
                 references={path: (root/path).read_text() for path in sorted(files)}, index=entries)
 
 

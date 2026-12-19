@@ -98,8 +98,8 @@ class AdvancedMagicTests(unittest.TestCase):
         view = build_context(ROOT,"duskiel",("advanced-magic",),observer="gm",
                              advanced_query={"subject":"aurelith","review":True})
         self.assertEqual(view["dragon_references"][0]["dragon_id"],"aurelith")
-        self.assertEqual(view["scene"],{"date":"Year 862 Day 241","time":"22:30",
-                                        "location":"Roadhouse Mk II, Stonebridge Stables, Thornbridge","status":"ENDED"})
+        self.assertEqual(view["scene"],{"date":"Year 862 Day 277","time":"16:30",
+                                        "location":"Southern trade road, returning caravan","status":"ENDED"})
 
     def test_shared_event_requires_actual_reconciled_resource_delta(self):
         receipt = self.stage()

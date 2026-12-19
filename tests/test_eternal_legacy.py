@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class EternalLegacyTests(unittest.TestCase):
     def test_wandering_dashboard_projects_current_pools_and_cash(self):
         sections = build_dashboard(ROOT)['sections']
-        self.assertEqual(sections['current_scene']['time']['value'], '22:30')
+        self.assertEqual(sections['current_scene']['time']['value'], '16:30')
         hero = sections['theron']
         self.assertEqual(hero['mp']['value'], 7180)
         self.assertEqual(hero['staff_mp']['value'], 100_000)
@@ -29,7 +29,7 @@ class EternalLegacyTests(unittest.TestCase):
         self.assertEqual(cash['controlled']['amount_cp'], 55_818_800)
         self.assertEqual(cash['committed_unpaid']['amount_cp'], 2_000_000)
         self.assertIsNone(cash['uncommitted']['amount_cp'])
-        self.assertEqual(cash['earned-personal-purse']['amount_cp'], 155_743)
+        self.assertEqual(cash['earned-personal-purse']['amount_cp'], 144_887)
         self.assertEqual(cash['original-emergency-reserve']['amount_cp'], 42_420)
 
     def test_year860_close_still_validates_on_its_own_evidence(self):

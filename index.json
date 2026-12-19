@@ -14,7 +14,9 @@
         "player",
         "magic",
         "checkpoint",
-        "day137"
+        "day137",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -643,7 +645,8 @@
       "tags": [
         "theron",
         "skills",
-        "progression"
+        "progression",
+        "session-iv"
       ]
     },
     {
@@ -2159,7 +2162,11 @@
       "tags": [
         "guilds",
         "contracts",
-        "chunk5"
+        "chunk5",
+        "session-iv",
+        "the-ashen-mile",
+        "ashwatch",
+        "merchant-restitution"
       ]
     },
     {
@@ -6142,7 +6149,9 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -6154,7 +6163,9 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -6166,7 +6177,9 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -6178,7 +6191,9 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -6190,7 +6205,9 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -6430,7 +6447,10 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv",
+        "operation-rising-company",
+        "clearstream"
       ]
     },
     {
@@ -6682,7 +6702,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv"
       ]
     },
     {
@@ -7342,7 +7363,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "session-iv"
       ]
     },
     {
@@ -7864,7 +7886,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day61"
+        "year862-day61",
+        "session-iv"
       ]
     },
     {
@@ -7875,7 +7898,11 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day61"
+        "year862-day61",
+        "session-iv",
+        "oswin-driver",
+        "duskiel-freight",
+        "wayfarers-cottage"
       ]
     },
     {
@@ -8938,7 +8965,9 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -8949,7 +8978,9 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -8960,7 +8991,9 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "session-iv",
+        "day277-migration"
       ]
     },
     {
@@ -9235,7 +9268,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "session-iv"
       ]
     },
     {
@@ -9246,7 +9280,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "session-iv"
       ]
     },
     {

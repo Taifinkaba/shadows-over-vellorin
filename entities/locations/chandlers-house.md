@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
@@ -27,3 +28,7 @@ Restored conditions were foundation 90, walls 91, roof 96, upper floor 93, works
 ## Year 862 Day 117 adoption
 
 Paid 730 CP for 150 sq ft physical cellar partition. Approximately 300 sq ft remains for laboratory. Existing anchor retained. No dimensional warehouse or other property acquisition.
+
+## Year 862 Day 277
+
+Oswin reports here Day 281. The existing 600 sq ft courtyard contains a well, covered storage and Salvage Cart I. Verify footprint, entrance and parking clearance before any new placement. No purchase or build. See the [Session IV register](/state/session4.json).

@@ -275,57 +275,85 @@
     }
   },
   "else": {
-    "required": [
-      "activity_id",
-      "contribution",
-      "repeat_key",
-      "participation",
-      "difficulty",
-      "faction"
-    ],
-    "properties": {
-      "xp": {
-        "type": "integer",
-        "minimum": 1
-      },
-      "effective": {
-        "required": [
-          "start",
-          "end"
-        ],
-        "properties": {
-          "start": {
-            "$ref": "#/$defs/stamp"
-          },
-          "end": {
-            "$ref": "#/$defs/stamp"
+    "if": {
+      "properties": {
+        "category": {
+          "const": "administrative-migration"
+        }
+      }
+    },
+    "then": {
+      "properties": {
+        "xp": {
+          "type": "null"
+        },
+        "allocation": {
+          "$ref": "#/$defs/vector"
+        },
+        "state": {
+          "const": "applied"
+        },
+        "effective": {
+          "const": {
+            "year": 862,
+            "day": 277
           }
         }
-      },
-      "allocation": {
-        "items": {
-          "$ref": "#/$defs/vector"
+      }
+    },
+    "else": {
+      "required": [
+        "activity_id",
+        "contribution",
+        "repeat_key",
+        "participation",
+        "difficulty",
+        "faction"
+      ],
+      "properties": {
+        "xp": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "effective": {
+          "required": [
+            "start",
+            "end"
+          ],
+          "properties": {
+            "start": {
+              "$ref": "#/$defs/stamp"
+            },
+            "end": {
+              "$ref": "#/$defs/stamp"
+            }
+          }
+        },
+        "allocation": {
+          "items": {
+            "$ref": "#/$defs/vector"
+          }
+        },
+        "activity_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repeat_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "participation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difficulty": {
+          "type": "string",
+          "minLength": 1
         }
-      },
-      "activity_id": {
-        "type": "string",
-        "minLength": 1
-      },
-      "contribution": {
-        "type": "string",
-        "minLength": 1
-      },
-      "repeat_key": {
-        "type": "string",
-        "minLength": 1
-      },
-      "participation": {
-        "type": "string",
-        "minLength": 1
-      },
-      "difficulty": {
-        "type": "string",
-        "minLength": 1
       }
     }
   }

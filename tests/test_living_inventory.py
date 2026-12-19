@@ -144,8 +144,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("whisperfang", str(venom))
         npc = build_context(ROOT, "venom", ("inventory",), observer="shopkeeper", inventory_panels=panels)
         self.assertEqual(npc["inventory"], {})
-        self.assertEqual(venom["scene"], {"date": "Year 862 Day 241", "time": "22:30",
-                        "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "status": "ENDED"})
+        self.assertEqual(venom["scene"], {"date": "Year 862 Day 277", "time": "16:30",
+                        "location": "Southern trade road, returning caravan", "status": "ENDED"})
 
 
     def test_shared_event_verifies_owner_batch_and_historical_replay(self):

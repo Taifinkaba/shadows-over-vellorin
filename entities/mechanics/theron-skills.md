@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -333,3 +334,7 @@ No unsupported claim of unlimited ocean-depth pressure tolerance for other chara
 ## Year 862 Day 117 adoption
 
 Start with the [capability retrieval layer](/entities/mechanics/theron-capability-registry.md) for current practical, theoretical and persona constraints. The existing specialist tables remain authoritative.
+
+## Year 862 Day 277
+
+Chronos Eye 5/5 inactive supersedes older lock descriptions. See Theron abilities and the Aevythera mentorship. Preserve all eleven Shadow Sovereignty development branches. The Level 13 and 16 attribute claims are settled in CHA. No new magical certification. See the [Session IV register](/state/session4.json).

@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -258,3 +259,7 @@ Caelthorne settlements: [Textile escort](/entities/quests/wg-ct-862-025-001.md),
 ## Year 862 Day 241
 
 C rank Beneath Thornbridge remains with Crossroads. Two adventurers rescued alive and two smaller drakes defeated. The escaped drake, adult threat, irrigation repairs, foundations, prevention and mineralized remains still require attention. No main payment. [Session 3](/changes/chronicles/year862-days117-241-thornbridge.md) · [Supplement](/state/session3.json)
+
+## Year 862 Day 277
+
+Beneath Thornbridge irrigation and rescue fieldwork complete. Clearstream municipal testing 60 GP conditional. The Ashen Mile, C rank, fieldwork complete with 22 reported rescues. Guild closure and 280 GP pending. Keep evidence and 27 merchant containers out of personal proceeds. See the [Session IV register](/state/session4.json).

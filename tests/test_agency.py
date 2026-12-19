@@ -169,6 +169,6 @@ class AgencyTests(unittest.TestCase):
         self.assertEqual(INTENSITY["NPC independence"], 5)
         cp = read_json(ROOT / "state/checkpoint.json")
         self.assertEqual((cp["date"], cp["time"], cp["location"], cp["status"]),
-                         ("Year 862 Day 241", "22:30", "Roadhouse Mk II, Stonebridge Stables, Thornbridge", "ENDED"))
-        self.assertEqual(len(validate_ledger(ROOT, committed=True)["events"]), 2)
+                         ("Year 862 Day 277", "16:30", "Southern trade road, returning caravan", "ENDED"))
+        self.assertEqual(len(validate_ledger(ROOT, committed=True)["events"]), 3)
         self.assertEqual(read_json(ROOT / "state/finance-ledger.json")["endpoint"]["total_cp"], 55818800)

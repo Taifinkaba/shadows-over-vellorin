@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -55,6 +56,10 @@ The Day 53 outing and dinner strengthened affection, familiarity and trust. No n
 
 Current equipped DEF 16. +1 compatible restoration checks, spent 4,600 CP. Owns The Gentle Bloom outright. Earlier equipment remains individually owned; closing personal cash unverified.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-elira-dawnpetal. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
@@ -71,19 +76,22 @@ character_sheet:
   ancestry: Firbolg
   assessment: Played reference. Unassessed fields remain unknown.
   cha: 14
-  con: 14
+  con: 16
   defense: 10
   dex: 10
   equipment: []
   equipped_defense: 16
   hp: 37
-  hp_max: 37
+  hp_max: 60
   id: elira-dawnpetal
-  int: 15
-  level: 2
+  int: 16
+  xp: 2000
+  training_goals: ["Advanced restoration instruction, internal injuries and mana exhaustion"]
+  progression_refs: [s4-migration-elira-dawnpetal]
+  level: 5
   mount: null
   mp: 85
-  mp_max: 85
+  mp_max: 119
   name: Elira Dawnpetal
   personal_cash: null
   rank: D
@@ -105,7 +113,7 @@ character_sheet:
   - changes/chronicles/vlcs-population-enrichment.md
   str: 12
   unspent_attributes: null
-  wis: 18
+  wis: 21
   character_design_profile:
     appearance: Firbolg female, 34. 7'0", 263 lb, tall soft pear-shaped body.
     wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.

@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
 
@@ -11,21 +12,27 @@ source_refs:
 
 Permanent Crossroads member. C3. Mace; +1 existing mace damage on current equipment.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-morga-ironroot. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
 character_sheet:
   age: 35
-  level: 3
+  xp: 2000
+  progression_refs: [s4-migration-morga-ironroot]
+  level: 5
   hp: null
-  hp_max: 68
+  hp_max: 89
   mp: null
-  mp_max: 32
+  mp_max: 44
   defense: null
   equipped_defense: 31
-  str: 19
+  str: 21
   dex: 9
-  con: 20
+  con: 22
   int: 10
   wis: 13
   cha: 12
@@ -245,9 +252,10 @@ character_sheet:
           visibility: player_known
       combat:
         str:
-          value: 19
+          value: 21
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -256,14 +264,16 @@ character_sheet:
           value: 9
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         con:
-          value: 20
+          value: 22
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -272,6 +282,7 @@ character_sheet:
           value: 10
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -280,6 +291,7 @@ character_sheet:
           value: 13
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -288,6 +300,7 @@ character_sheet:
           value: 12
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference

@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
 
@@ -11,23 +12,29 @@ source_refs:
 
 Permanent Crossroads member. C3. Longbow; +1 existing longbow damage on current equipment.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-rhovan-ashfang. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
 character_sheet:
   age: 32
-  level: 3
+  xp: 2000
+  progression_refs: [s4-migration-rhovan-ashfang]
+  level: 5
   hp: null
-  hp_max: 48
+  hp_max: 62
   mp: null
-  mp_max: 38
+  mp_max: 56
   defense: null
   equipped_defense: 19
   str: 14
-  dex: 19
-  con: 15
+  dex: 21
+  con: 16
   int: 12
-  wis: 17
+  wis: 18
   cha: 10
   unspent_attributes: null
   id: rhovan-ashfang
@@ -230,22 +237,25 @@ character_sheet:
           value: 14
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         dex:
-          value: 19
+          value: 21
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         con:
-          value: 15
+          value: 16
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -254,14 +264,16 @@ character_sheet:
           value: 12
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         wis:
-          value: 17
+          value: 18
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -270,6 +282,7 @@ character_sheet:
           value: 10
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference

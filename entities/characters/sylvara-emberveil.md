@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
 
@@ -11,23 +12,29 @@ source_refs:
 
 Permanent Crossroads member. C2. +1 compatible pyromancy checks; assisted containment restoration.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-sylvara-emberveil. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
 character_sheet:
   age: 28
-  level: 2
+  xp: 1200
+  progression_refs: [s4-migration-sylvara-emberveil]
+  level: 4
   hp: null
-  hp_max: 31
+  hp_max: 41
   mp: null
-  mp_max: 120
+  mp_max: 147
   defense: null
   equipped_defense: 15
   str: 8
   dex: 12
   con: 11
-  int: 20
-  wis: 16
+  int: 23
+  wis: 17
   cha: 14
   unspent_attributes: null
   id: sylvara-emberveil
@@ -249,6 +256,7 @@ character_sheet:
           value: 8
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -257,6 +265,7 @@ character_sheet:
           value: 12
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -265,22 +274,25 @@ character_sheet:
           value: 11
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         int:
-          value: 20
+          value: 23
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
           visibility: player_known
         wis:
-          value: 16
+          value: 17
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference
@@ -289,6 +301,7 @@ character_sheet:
           value: 14
           evidence: established-played
           source_refs:
+          - changes/chronicles/year862-days241-277-ashen-mile.md
           - changes/chronicles/vellorin-living-character-system.md
           - changes/chronicles/vlcs-population-enrichment.md
           scope: reference

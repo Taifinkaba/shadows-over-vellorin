@@ -4,6 +4,7 @@ type: mechanics
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 ---
 
@@ -121,3 +122,7 @@ Leave the noise of distant cities,
 Leave the silver bells behind,
 There are sweeter things than riches,
 For a wandering heart to find.
+
+## Year 862 Day 277
+
+Liora courtship included music. Day 247 tavern income was 30 CP. New composition titles and individual performances require verification. No additional mastery. See the [Session IV register](/state/session4.json).

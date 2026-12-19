@@ -1,5 +1,5 @@
 {
-  "state": "pending",
+  "state": "registered",
   "paused": {
     "year": 862,
     "day": 272,
@@ -29,5 +29,6 @@
   ],
   "coordination": null,
   "completed": [],
-  "source": "Maintenance brief §§2,11"
+  "source": "changes/chronicles/year862-days241-277-ashen-mile.md",
+  "reconciled_through": 277
 }

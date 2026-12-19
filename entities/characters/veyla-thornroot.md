@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
@@ -46,6 +47,10 @@ Public rank and recovered readiness are the played closing readings. Date and pr
 
 Current equipped DEF 25. Sword 1d8+3, spent 4,400 CP. Earlier equipment remains individually owned; closing personal cash unverified.
 
+## Day 277 migration
+
+See [administrative receipt](/state/progression/day277-migration.json) s4-migration-veyla-thornroot. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
 ## Character sheet
 
 ```yaml
@@ -59,20 +64,23 @@ character_sheet:
   ancestry: Half-orc
   assessment: Played reference. Unassessed fields remain unknown.
   cha: 13
-  con: 16
+  con: 18
   defense: 15
-  dex: 11
+  dex: 12
   equipment:
   - Longsword 1d8+3
   equipped_defense: 25
   hp: 42
-  hp_max: 42
+  hp_max: 68
   id: veyla-thornroot
   int: 10
-  level: 2
+  xp: 2000
+  training_goals: ["Herb storage, drying and humidity control"]
+  progression_refs: [s4-migration-veyla-thornroot]
+  level: 5
   mount: null
   mp: 30
-  mp_max: 30
+  mp_max: 48
   name: Veyla Thornroot
   personal_cash: null
   rank: C
@@ -91,9 +99,9 @@ character_sheet:
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md
   - changes/chronicles/vlcs-population-enrichment.md
-  str: 16
+  str: 18
   unspent_attributes: null
-  wis: 12
+  wis: 13
   character_design_profile:
     appearance: Half-orc female, 27. 6'1", 209 lb, broad muscular build.
     wardrobe_and_props: Use only play-established gear from the character record. Exact clothing unverified.

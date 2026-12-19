@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 241",
-  "time": "22:30",
-  "location": "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
+  "date": "Year 862 Day 277",
+  "time": "16:30",
+  "location": "Southern trade road, returning caravan",
   "theron": {
     "hp": 5451,
     "hp_max": 5451,
@@ -16,7 +16,7 @@
     "con": 38,
     "int": 33,
     "wis": 30,
-    "cha": 21,
+    "cha": 25,
     "unspent_attributes": 0
   },
   "money": {
@@ -32,18 +32,18 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days117-241-thornbridge.md",
+  "source": "changes/chronicles/year862-days241-277-ashen-mile.md",
   "context": {
-    "safety": "Session 3 ended. Irrigation work incomplete. Company settlement pending.",
+    "safety": "Session IV ended with the returning caravan. No further movement.",
     "companions_present": [],
     "party_roles": {
       "garrun-flintbeard": "Independent captain",
       "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
     },
     "projects": {
-      "next_playable": "Await Session 4 authorization at the same instant.",
+      "next_playable": "Await explicit START SESSION at the same instant.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
-      "advancement": "General Level 16. Level 13 and 16 rewards remain unresolved."
+      "advancement": "Level 16, migration baseline 24000 XP. Next 27200. Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -53,8 +53,10 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Day 242 evening, Liora Fernwhisper at The Thorned Stag",
-      "Garrun intends to resume Day 242. No reward yet.",
+      "The Ashen Mile fieldwork complete. Guild closure and 280 GP pending.",
+      "Oswin reports Day 281. Verify parking before towing.",
+      "Liora farewell and correspondence recorded. Supplier replies unresolved.",
+      "Festival delivery target Day 359, opening Day 361.",
       "Seven imprints await personal assessment.",
       "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
       "Gilded Triad inscriptions retained; associated site and origins unverified."
@@ -109,7 +111,7 @@
   },
   "calendar": {
     "season": null,
-    "annual_day": 241,
+    "annual_day": 277,
     "historical_label": "Played endpoint. Season unverified."
   },
   "custody": {
@@ -123,16 +125,16 @@
   },
   "provenance": {
     "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day117.json",
+    "adoption_source_ref": "changes/chronicles/year862-days241-277-ashen-mile.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day241.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Duskiel at Stonebridge Stables. Others unverified.",
-      "evidence_ref": "changes/chronicles/year862-days117-241-thornbridge.md"
+      "status": "Duskiel and Oswin traveling with the caravan.",
+      "evidence_ref": "changes/chronicles/year862-days241-277-ashen-mile.md"
     },
     "current_equipment": {
       "status": "Reported equipped DEF 90. Verify worn pieces. Independent charges are last reports.",
-      "evidence_ref": "changes/chronicles/year862-days117-241-thornbridge.md",
+      "evidence_ref": "changes/chronicles/year862-days241-277-ashen-mile.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
@@ -207,16 +209,16 @@
     "wandering_bard": {
       "public_identity": "Duskiel",
       "public_rank": "E",
-      "active_contract": "Beneath Thornbridge",
+      "active_contract": "The Ashen Mile",
       "captain_id": "garrun-flintbeard",
       "party_id": "crossroads-company",
       "combat_started": false,
       "mana_suppression_active": true,
       "ashvale_equipment_equipped": false,
       "residence_id": "chandlers-house",
-      "earned_purse_cp": 155743,
+      "earned_purse_cp": 144887,
       "emergency_reserve_cp": 42420,
-      "legion_total": 2595,
+      "legion_total": 2619,
       "harvest_vitality": 30,
       "harvest_threshold": 40,
       "innate_physical_resistance_percent": 16,
@@ -235,9 +237,22 @@
       "venom_public_rank": null,
       "venom_criminal_reputation": 18,
       "next_chapter": null,
-      "next_meeting": "Day 242 evening, Liora Fernwhisper at The Thorned Stag"
+      "next_meeting": null
     },
-    "session": 3,
-    "chapter": "IV"
+    "session": 4,
+    "chapter": "IV",
+    "session4": {
+      "migration_xp": 24000,
+      "next_level_xp": 27200,
+      "cha_modifier": 7,
+      "regen_mp_per_second": 54,
+      "fleet_report": {
+        "vehicles": 7,
+        "horses": 21
+      },
+      "permanent_members": 9,
+      "progression_ref": "state/progression/day277-migration.json",
+      "register_ref": "state/session4.json"
+    }
   }
 }
