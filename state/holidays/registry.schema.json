@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "holidays"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "holidays": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/holiday"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "texts": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "sources": {"$ref": "#/$defs/texts", "minItems": 1},
+    "selectors": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "enum": ["worldwide", "continent", "kingdom", "region", "settlement", "religion", "culture", "species", "guild", "profession", "family", "person", "business"]
+      },
+      "additionalProperties": {
+        "type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}
+      }
+    },
+    "adoption": {
+      "type": "object",
+      "required": ["selectors", "source_refs"],
+      "additionalProperties": false,
+      "properties": {
+        "selectors": {"$ref": "#/$defs/selectors"},
+        "source_refs": {"$ref": "#/$defs/sources"}
+      }
+    },
+    "date_rule": {
+      "type": "object",
+      "required": ["kind", "first_year", "month"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["annual", "annual-nth-weekday"]},
+        "first_year": {"type": "integer", "minimum": 1},
+        "month": {"enum": ["Frostdeep", "Snowwane", "Thawrise", "Rainbloom", "Greenwake", "Suncrest", "Highsun", "Emberwane", "Goldleaf", "Harvestfall", "Mistfall", "Winterveil"]},
+        "day": {"type": "integer", "minimum": 1, "maximum": 31},
+        "weekday": {"enum": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]},
+        "ordinal": {"enum": [-1, 1, 2, 3, 4]},
+        "duration_days": {"type": "integer", "minimum": 1},
+        "preparation_days": {"type": "integer", "minimum": 0}
+      },
+      "if": {"properties": {"kind": {"const": "annual"}}},
+      "then": {"required": ["day"], "not": {"anyOf": [{"required": ["weekday"]}, {"required": ["ordinal"]}]}},
+      "else": {"required": ["weekday", "ordinal"], "not": {"required": ["day"]}}
+    },
+    "holiday": {
+      "type": "object",
+      "required": ["id", "name", "description", "date_rule", "visibility", "attendance_optional", "canon_status", "verification_status", "source_refs", "adoption"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"$ref": "#/$defs/text"},
+        "description": {"$ref": "#/$defs/text"},
+        "date_rule": {"$ref": "#/$defs/date_rule"},
+        "visibility": {"const": "public"},
+        "attendance_optional": {"const": true},
+        "canon_status": {"enum": ["established", "approved-design"]},
+        "verification_status": {"enum": ["documented-tradition", "approved-definition"]},
+        "source_refs": {"$ref": "#/$defs/sources"},
+        "adoption": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/adoption"}},
+        "traditions": {"$ref": "#/$defs/texts"},
+        "food_and_drinks": {"$ref": "#/$defs/texts"},
+        "clothing": {"$ref": "#/$defs/texts"},
+        "gift_customs": {"$ref": "#/$defs/texts"},
+        "community_activities": {"$ref": "#/$defs/texts"},
+        "business_implications": {"$ref": "#/$defs/texts"},
+        "travel_implications": {"$ref": "#/$defs/texts"}
+      }
+    }
+  }
+}

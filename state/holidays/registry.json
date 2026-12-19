@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "holidays": [
+    {
+      "id": "dawn-of-renewal",
+      "name": "Dawn of Renewal",
+      "description": "New beginnings.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Frostdeep",
+        "day": 1
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Seasonal decorations"
+      ],
+      "community_activities": [
+        "Community gatherings"
+      ]
+    },
+    {
+      "id": "festival-of-hearts",
+      "name": "Festival of Hearts",
+      "description": "Love and companionship.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Snowwane",
+        "day": 14
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Dancing",
+        "Music"
+      ],
+      "community_activities": [
+        "Community meals"
+      ]
+    },
+    {
+      "id": "spring-awakening",
+      "name": "Spring Awakening",
+      "description": "Renewal and growth.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Thawrise",
+        "day": 20
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Seasonal decorations"
+      ],
+      "community_activities": [
+        "Community planting"
+      ]
+    },
+    {
+      "id": "worldroot-day",
+      "name": "Worldroot Day",
+      "description": "Nature and stewardship.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Rainbloom",
+        "day": 22
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [],
+      "community_activities": [
+        "Community stewardship work"
+      ]
+    },
+    {
+      "id": "remembrance-of-the-fallen",
+      "name": "Remembrance of the Fallen",
+      "description": "Remembrance of the fallen.",
+      "date_rule": {
+        "kind": "annual-nth-weekday",
+        "first_year": 862,
+        "month": "Greenwake",
+        "weekday": "Monday",
+        "ordinal": -1
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [],
+      "community_activities": [
+        "Memorial services"
+      ]
+    },
+    {
+      "id": "festival-of-the-long-sun",
+      "name": "Festival of the Long Sun",
+      "description": "A summer celebration on a fixed cultural date.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Suncrest",
+        "day": 21
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Music",
+        "Dancing"
+      ],
+      "community_activities": [
+        "Outdoor gatherings"
+      ]
+    },
+    {
+      "id": "day-of-free-kingdoms",
+      "name": "Day of Free Kingdoms",
+      "description": "Freedom and civic celebration where locally adopted. Each kingdom retains its own political history.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Highsun",
+        "day": 4
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [],
+      "community_activities": [
+        "Parades",
+        "Public performances"
+      ]
+    },
+    {
+      "id": "day-of-the-artisan",
+      "name": "Day of the Artisan",
+      "description": "Labor and craftsmanship.",
+      "date_rule": {
+        "kind": "annual-nth-weekday",
+        "first_year": 862,
+        "month": "Goldleaf",
+        "weekday": "Monday",
+        "ordinal": 1
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [],
+      "community_activities": [
+        "Markets",
+        "Craft exhibitions"
+      ]
+    },
+    {
+      "id": "night-of-spirits",
+      "name": "Night of Spirits",
+      "description": "Spirits, costumes and folklore.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Harvestfall",
+        "day": 31
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Folklore storytelling"
+      ],
+      "community_activities": [
+        "Public performances"
+      ],
+      "clothing": [
+        "Optional costumes"
+      ]
+    },
+    {
+      "id": "feast-of-gratitude",
+      "name": "Feast of Gratitude",
+      "description": "Harvest and gratitude.",
+      "date_rule": {
+        "kind": "annual-nth-weekday",
+        "first_year": 862,
+        "month": "Mistfall",
+        "weekday": "Thursday",
+        "ordinal": 4
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Family meals"
+      ],
+      "community_activities": [
+        "Community feasts"
+      ]
+    },
+    {
+      "id": "festival-of-the-long-night",
+      "name": "Festival of the Long Night",
+      "description": "A winter celebration on a fixed cultural date.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Winterveil",
+        "day": 21
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Seasonal decorations",
+        "Music"
+      ],
+      "community_activities": []
+    },
+    {
+      "id": "festival-of-giving",
+      "name": "Festival of Giving",
+      "description": "Generosity and gifts.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Winterveil",
+        "day": 25
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [],
+      "community_activities": [
+        "Charity"
+      ],
+      "gift_customs": [
+        "Optional gift exchanges"
+      ]
+    },
+    {
+      "id": "grand-festival-of-dragons",
+      "name": "Grand Festival of Dragons",
+      "description": "Five days of theatre, jousting, and adventurer and dragon exhibitions.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Winterveil",
+        "day": 27,
+        "duration_days": 5
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "established",
+      "verification_status": "documented-tradition",
+      "source_refs": [
+        "docs/cultural-calendars.md",
+        "entities/mechanics/grand-festival-of-dragons-year860.md",
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "adoption": [
+        {
+          "selectors": {
+            "business": [
+              "therons-commercial-estate"
+            ]
+          },
+          "source_refs": [
+            "entities/locations/therons-commercial-estate.md"
+          ]
+        }
+      ],
+      "traditions": [
+        "Theatre",
+        "Exhibitions"
+      ],
+      "community_activities": [
+        "Jousting",
+        "Competitions"
+      ],
+      "business_implications": [
+        "Possible vendor markets and exhibit demand."
+      ],
+      "travel_implications": [
+        "Check local access and visitor accommodation with the host."
+      ]
+    },
+    {
+      "id": "last-lantern",
+      "name": "Last Lantern",
+      "description": "A year-end celebration that can coincide with the Grand Festival of Dragons.",
+      "date_rule": {
+        "kind": "annual",
+        "first_year": 862,
+        "month": "Winterveil",
+        "day": 31
+      },
+      "visibility": "public",
+      "attendance_optional": true,
+      "canon_status": "approved-design",
+      "verification_status": "approved-definition",
+      "source_refs": [
+        "docs/cultural-calendars.md"
+      ],
+      "adoption": [],
+      "traditions": [
+        "Seasonal decorations"
+      ],
+      "community_activities": []
+    }
+  ]
+}

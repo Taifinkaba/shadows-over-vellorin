@@ -1,3 +1,7 @@
+# Holidays, cultural calendars and personal events
+
+Adds a scoped holiday catalog and read-only personal scheduling on the Living Calendar. Preserves the Grand Festival records and the Session IV checkpoint. [Cultural calendar guide](../docs/cultural-calendars.md)
+
 # Solar, lunar and astronomical cycles
 
 Adds read-only sky projections, hemisphere-specific astronomical seasons, event scheduling and coastal inputs. Documents the simulation assumptions and unresolved geography and orbital evidence. [Celestial cycles guide](../docs/celestial-cycles.md)

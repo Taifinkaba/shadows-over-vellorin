@@ -939,6 +939,15 @@ def validate(root):
         else:
             from character_progression import validate_progression
         validate_progression(root)
+    if (root / "state/holidays").exists():
+        if __package__:
+            from .holiday_registry import load_holidays
+        else:
+            from holiday_registry import load_holidays
+        try:
+            load_holidays(root)
+        except ValueError as exc:
+            raise ValidationError(str(exc)) from exc
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note
