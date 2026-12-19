@@ -111,6 +111,15 @@ def weather_inputs(projection):
     )
 
 
+def clothing_inputs(assessment):
+    """Use one exposure assessment alongside route evidence, without applying a modifier."""
+    if __package__:
+        from .environmental_exposure import gameplay_inputs
+    else:
+        from environmental_exposure import gameplay_inputs
+    return gameplay_inputs(assessment)
+
+
 ACTIVE = {"Traveling", "Temporarily stopped", "Resting", "Camping", "Delayed", "Interrupted",
           "Rerouted", "Returning", "Unresolved"}
 EDGES = {"Proposed": {"Planning", "Cancelled"}, "Planning": {"Ready", "Cancelled"},

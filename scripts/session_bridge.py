@@ -29,8 +29,10 @@ END = ["chronology", "checkpoint", "events", "resources", "progression", "invent
        "indexes", "private_review", "uncertainties", "implementation_handoff", "next_session_handoff"]
 
 
-def startup(root, *, scene=False, participants=(), weather_path=None, weather_region=None,
-            seasonal_location=None, seasonal_scope=None, personal_appointments=()):
+def startup(root, *, scene=False, participants=(),
+            weather_path=None, weather_region=None,
+            seasonal_location=None, seasonal_scope=None,
+            personal_appointments=(), clothing_path=None):
     cp = read_json(root/START[2])
     bard, ctx = cp["provenance"]["wandering_bard"], cp["context"]
     actor = bard["active_persona"].casefold()
@@ -62,6 +64,11 @@ def startup(root, *, scene=False, participants=(), weather_path=None, weather_re
     )
     if seasonal is not None:
         info["seasonal_life"] = seasonal
+    if __package__:
+        from .environmental_exposure import startup_clothing
+    else:
+        from environmental_exposure import startup_clothing
+    info["clothing"] = startup_clothing(root, info["calendar"], cp["time"], path=clothing_path)
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
@@ -82,18 +89,30 @@ def startup(root, *, scene=False, participants=(), weather_path=None, weather_re
     return info
 
 
-def handoff(root, *, weather_path=None, weather_region=None):
-    s = startup(root, weather_path=weather_path, weather_region=weather_region)
+def handoff(root, *, scene=False, participants=(), weather_path=None, weather_region=None,
+            seasonal_location=None, seasonal_scope=None, personal_appointments=(), clothing_path=None):
+    s = startup(root, scene=scene, participants=participants, weather_path=weather_path,
+                weather_region=weather_region, seasonal_location=seasonal_location,
+                seasonal_scope=seasonal_scope, personal_appointments=personal_appointments,
+                clothing_path=clothing_path)
     weather = s["weather"]
     current = weather["current"]
     weather_status = (current.get("pattern") or current["status"]) if current else weather["status"]
+    seasonal = s.get("seasonal_life")
+    seasonal_line = []
+    if seasonal is not None:
+        season = seasonal["season"] or "unresolved season"
+        local = seasonal["local_records_status"]
+        commitments = len(seasonal["personal_commitments"])
+        seasonal_line.append(f"Seasonal life · {season} · {local} · personal commitments {commitments}")
     b, p, c = s["wandering"], s["stats"], s["checkpoint"]
     policy = s["permissions"] or {}
     return "\n".join([
         f'GM only · {s["repository"]} · {s["branch"]}',
         f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
         s["situation"], s["next_scene"],
-        f"Weather · {weather_status}",
+        *seasonal_line,
+        f"Weather · {weather_status} · clothing and exposure · {s['clothing']['status']}",
         f'Level {p["level"]} · HP {p["hp"]}/{p["hp_max"]} · personal MP {p["mp"]}/{p["mp_max"]} · '
         f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b["public_rank"] if s["persona"] == "Duskiel" else b.get("venom_public_rank") or "unverified"}',
         "Companions recorded here — " + (", ".join(s["companions"]) or "none listed"),

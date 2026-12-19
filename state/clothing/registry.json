@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "garments": [],
+  "tailoring": [
+    {
+      "region_id": "caelthorne",
+      "source_ref": "entities/locations/caelthorne.md",
+      "services": ["commissioned-tailoring", "embroidery"]
+    }
+  ]
+}

@@ -25,3 +25,5 @@ Entity records, dated chronicles and the checkpoint remain authoritative. The [i
 ## Balancing and review
 
 The [synthetic comparisons](../state/inventory/balancing-report.json) model eleven unrelated loads. A test cart can be within its 450 kg input limit yet exceed its 12 cubic metre input limit. A fixture with unknown magical limits remains unresolved. Recommend checking sourced weight, volume, fit, handling, equipment and animals independently. Use actual exposure, loading time and separate resource readings where available. Numerical encumbrance, coin weight, generic spoilage, durability and handling rates remain unapproved. PR 8 can consume equipment, certification and pool references after this PR is reviewed.
+
+Use [clothing and exposure](clothing-and-exposure.md) for fit, layers, wetness and outfit references. Resolve equipment and completed services through the existing inventory receipts.

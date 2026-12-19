@@ -1,0 +1,589 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clothing definitions and private exposure state",
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"},
+    "garment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "definition_id",
+        "name",
+        "description",
+        "category",
+        "slot",
+        "coverage",
+        "layer",
+        "materials",
+        "color",
+        "style",
+        "size_label",
+        "size_system",
+        "measurements_cm",
+        "species",
+        "required_features",
+        "blocked_features",
+        "properties",
+        "enchantments",
+        "repair_requirements",
+        "source_ref",
+        "verification"
+      ],
+      "properties": {
+        "definition_id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string", "minLength": 1},
+        "description": {"type": "string", "minLength": 1},
+        "category": {
+          "enum": [
+            "shirt",
+            "tunic",
+            "trousers",
+            "skirt",
+            "dress",
+            "robe",
+            "vest",
+            "jacket",
+            "coat",
+            "cloak",
+            "undergarments",
+            "socks",
+            "stockings",
+            "footwear",
+            "summer-lightweight",
+            "breathable",
+            "spring-rainwear",
+            "autumn-layers",
+            "winter-coat",
+            "insulated",
+            "waterproof-outerwear",
+            "wind-resistant",
+            "fur-lined",
+            "travel",
+            "riding",
+            "workwear",
+            "blacksmith",
+            "agricultural",
+            "merchant",
+            "medical",
+            "cooking",
+            "hunting",
+            "formal",
+            "ceremonial",
+            "religious",
+            "festival",
+            "nightwear",
+            "protective",
+            "magical"
+          ]
+        },
+        "slot": {"$ref": "#/$defs/id"},
+        "coverage": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+          "minProperties": 1
+        },
+        "layer": {"enum": ["base", "everyday", "insulating", "outer", "specialized"]},
+        "materials": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "color": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "style": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "size_label": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "size_system": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "measurements_cm": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "height",
+              "chest",
+              "bust",
+              "underbust",
+              "waist",
+              "hips",
+              "shoulder_width",
+              "arm_length",
+              "leg_length",
+              "foot_length",
+              "foot_width",
+              "neck"
+            ]
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {"type": "number", "minimum": 1, "maximum": 2000},
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "species": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "required_features": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "blocked_features": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "properties": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "insulation_clo",
+            "breathability",
+            "water_resistance",
+            "wind_resistance",
+            "moisture_absorption",
+            "drying_rate",
+            "mobility"
+          ],
+          "properties": {
+            "insulation_clo": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 12}]},
+            "breathability": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+            "water_resistance": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+            "wind_resistance": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+            "moisture_absorption": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+            "drying_rate": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 4}]},
+            "mobility": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]}
+          }
+        },
+        "enchantments": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "repair_requirements": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "source_ref": {"type": "string", "minLength": 1},
+        "verification": {"enum": ["verified", "approved-design"]}
+      }
+    },
+    "outfit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "owner_id",
+        "name",
+        "category",
+        "item_ids",
+        "authorization_ref",
+        "seasons",
+        "occasions",
+        "preferred"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "owner_id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string", "minLength": 1},
+        "category": {
+          "enum": [
+            "everyday",
+            "travel",
+            "summer",
+            "winter",
+            "rain",
+            "combat",
+            "work",
+            "formal",
+            "festival",
+            "religious",
+            "sleep",
+            "private",
+            "custom"
+          ]
+        },
+        "item_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true, "minItems": 1},
+        "authorization_ref": {"type": "string", "minLength": 1},
+        "seasons": {
+          "type": "array",
+          "items": {"enum": ["spring", "summer", "autumn", "winter", "wet", "dry"]},
+          "uniqueItems": true
+        },
+        "occasions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "everyday",
+              "travel",
+              "summer",
+              "winter",
+              "rain",
+              "combat",
+              "work",
+              "formal",
+              "festival",
+              "religious",
+              "sleep",
+              "private",
+              "custom"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "preferred": {"anyOf": [{"type": "null"}, {"type": "boolean"}]}
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "species",
+        "features",
+        "regions",
+        "measurements_cm",
+        "mass_kg",
+        "proportions",
+        "source_ref"
+      ],
+      "properties": {
+        "species": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+        "features": {
+          "anyOf": [
+            {"type": "null"},
+            {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true}
+          ]
+        },
+        "regions": {
+          "anyOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "propertyNames": {"$ref": "#/$defs/id"},
+              "additionalProperties": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+              "minProperties": 1
+            }
+          ]
+        },
+        "measurements_cm": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "height",
+              "chest",
+              "bust",
+              "underbust",
+              "waist",
+              "hips",
+              "shoulder_width",
+              "arm_length",
+              "leg_length",
+              "foot_length",
+              "foot_width",
+              "neck"
+            ]
+          },
+          "additionalProperties": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 1, "maximum": 2000}]}
+        },
+        "mass_kg": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0.1, "maximum": 100000}]},
+        "proportions": {"anyOf": [{"type": "null"}, {"type": "string", "minLength": 1}]},
+        "source_ref": {"type": "string", "minLength": 1}
+      }
+    },
+    "physiology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "comfort_low_c",
+        "comfort_high_c",
+        "health_offset_c",
+        "heat_resistance_c",
+        "cold_resistance_c",
+        "native_insulation_clo",
+        "stress_degree_hours",
+        "danger_degree_hours",
+        "recovery_degree_hours_per_hour",
+        "source_ref",
+        "status"
+      ],
+      "properties": {
+        "comfort_low_c": {"type": "number", "minimum": -100, "maximum": 75},
+        "comfort_high_c": {"type": "number", "minimum": -100, "maximum": 75},
+        "health_offset_c": {"type": "number", "minimum": -15, "maximum": 15},
+        "heat_resistance_c": {"type": "number", "minimum": 0, "maximum": 30},
+        "cold_resistance_c": {"type": "number", "minimum": 0, "maximum": 30},
+        "native_insulation_clo": {"type": "number", "minimum": 0, "maximum": 12},
+        "stress_degree_hours": {"type": "number", "minimum": 1, "maximum": 500},
+        "danger_degree_hours": {"type": "number", "minimum": 2, "maximum": 1000},
+        "recovery_degree_hours_per_hour": {"type": "number", "minimum": 0, "maximum": 35},
+        "source_ref": {"type": "string", "minLength": 1},
+        "status": {"enum": ["verified", "approved-simulation"]}
+      }
+    },
+    "shelter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "rain_block",
+        "wind_block",
+        "shade",
+        "temperature_offset_c",
+        "ventilation",
+        "source_ref"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "outdoors",
+            "building",
+            "inn",
+            "house",
+            "tent",
+            "wagon",
+            "caravan",
+            "cave",
+            "forest-cover",
+            "campfire",
+            "heating",
+            "ventilation",
+            "magical-barrier"
+          ]
+        },
+        "rain_block": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "wind_block": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "shade": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "measured_temperature_c": {"type": ["number", "null"], "minimum": -100, "maximum": 75},
+        "temperature_offset_c": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": -30, "maximum": 45}]},
+        "ventilation": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+        "source_ref": {"type": "string", "minLength": 1}
+      }
+    },
+    "magic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "item_id",
+        "actor_id",
+        "start",
+        "end",
+        "enchantment",
+        "category",
+        "source_ref",
+        "effects"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "item_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+        "actor_id": {"$ref": "#/$defs/id"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0},
+        "enchantment": {"$ref": "#/$defs/id"},
+        "category": {
+          "enum": [
+            "thermal-regulation",
+            "insulation",
+            "waterproofing",
+            "wind-resistance",
+            "ventilation",
+            "moisture-removal",
+            "self-drying",
+            "environmental-monitoring",
+            "temperature-stabilization",
+            "environmental-barrier"
+          ]
+        },
+        "source_ref": {"type": "string", "minLength": 1},
+        "effects": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "thermal_c": {"type": "number", "minimum": -18, "maximum": 18},
+            "insulation_clo": {"type": "number", "minimum": 0, "maximum": 6},
+            "rain_block": {"type": "number", "minimum": 0, "maximum": 1},
+            "wind_block": {"type": "number", "minimum": 0, "maximum": 1},
+            "ventilation": {"type": "number", "minimum": 0, "maximum": 1},
+            "drying": {"type": "number", "minimum": 0, "maximum": 6}
+          },
+          "maxProperties": 6
+        }
+      }
+    },
+    "wetness": {"anyOf": [{"type": "null"}, {"type": "number", "minimum": 0, "maximum": 1}]},
+    "fitReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fit", "source_ref"],
+      "properties": {
+        "fit": {
+          "enum": [
+            "custom-fitted",
+            "comfortable",
+            "loose",
+            "tight",
+            "restrictive",
+            "incompatible",
+            "unknown"
+          ]
+        },
+        "source_ref": {"type": "string", "minLength": 1}
+      }
+    },
+    "occupied": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slot", "layer", "coverage"],
+      "properties": {
+        "slot": {"$ref": "#/$defs/id"},
+        "layer": {"enum": ["base", "everyday", "insulating", "outer", "specialized"]},
+        "source_ref": {"type": "string", "minLength": 1},
+        "thermal": {
+          "type": ["object", "null"],
+          "required": ["properties", "condition", "wetness"],
+          "properties": {
+            "properties": {
+              "type": "object",
+              "required": ["insulation_clo", "wind_resistance", "water_resistance", "breathability", "mobility"],
+              "properties": {
+                "insulation_clo": {"type": ["number", "null"], "minimum": 0, "maximum": 12},
+                "wind_resistance": {"$ref": "#/$defs/wetness"},
+                "water_resistance": {"$ref": "#/$defs/wetness"},
+                "breathability": {"$ref": "#/$defs/wetness"},
+                "mobility": {"$ref": "#/$defs/wetness"}
+              }
+            },
+            "condition": {"type": ["string", "null"]},
+            "wetness": {"$ref": "#/$defs/wetness"}
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+          "minProperties": 1
+        }
+      }
+    },
+    "registry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "garments", "tailoring"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "garments": {"type": "array", "items": {"$ref": "#/$defs/garment"}},
+        "tailoring": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["region_id", "source_ref", "services"],
+            "properties": {
+              "region_id": {"$ref": "#/$defs/id"},
+              "source_ref": {"type": "string", "minLength": 1},
+              "services": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1},
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "outfits", "garments", "actors", "records"],
+      "properties": {
+        "schema_version": {"const": 1},
+        "outfits": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {"$ref": "#/$defs/outfit"}
+        },
+        "garments": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["wetness", "last_at", "source_ref"],
+            "properties": {
+              "wetness": {"$ref": "#/$defs/wetness"},
+              "last_at": {"type": "integer", "minimum": 0},
+              "source_ref": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "actors": {
+          "type": "object",
+          "propertyNames": {"$ref": "#/$defs/id"},
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "last_at",
+              "cold_degree_hours",
+              "heat_degree_hours",
+              "uncertain_minutes",
+              "severity"
+            ],
+            "properties": {
+              "last_at": {"type": "integer", "minimum": 0},
+              "cold_degree_hours": {"type": "number", "minimum": 0},
+              "heat_degree_hours": {"type": "number", "minimum": 0},
+              "uncertain_minutes": {"type": "integer", "minimum": 0},
+              "severity": {
+                "enum": [
+                  "comfortable",
+                  "slightly-warm",
+                  "slightly-cool",
+                  "uncomfortably-warm",
+                  "uncomfortably-cold",
+                  "significant-heat-stress",
+                  "significant-cold-stress",
+                  "dangerous-exposure",
+                  "uncertain"
+                ]
+              }
+            }
+          }
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "actor_id",
+              "start",
+              "end",
+              "severity",
+              "evidence",
+              "weather_id",
+              "risks",
+              "uncertainty",
+              "qualified_physio"
+            ],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "actor_id": {"$ref": "#/$defs/id"},
+              "start": {"type": "integer", "minimum": 0},
+              "end": {"type": "integer", "minimum": 0},
+              "severity": {
+                "enum": [
+                  "comfortable",
+                  "slightly-warm",
+                  "slightly-cool",
+                  "uncomfortably-warm",
+                  "uncomfortably-cold",
+                  "significant-heat-stress",
+                  "significant-cold-stress",
+                  "dangerous-exposure",
+                  "uncertain"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1},
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "weather_id": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/id"}]},
+              "risks": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1},
+                "uniqueItems": true
+              },
+              "uncertainty": {
+                "type": "array",
+                "items": {"type": "string", "minLength": 1},
+                "uniqueItems": true
+              },
+              "qualified_physio": {"anyOf": [{"type": "null"}, {"enum": ["verified", "approved-simulation"]}]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

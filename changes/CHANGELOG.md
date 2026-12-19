@@ -1,3 +1,7 @@
+# Seasonal clothing, wardrobes and environmental exposure
+
+Adds fit and layering, reusable outfit references, and authorized wetness and exposure estimates using the existing weather, inventory, travel and health owners. [Clothing and exposure guide](../docs/clothing-and-exposure.md)
+
 # Seasonal economy, ecology and everyday life
 
 Adds sourced seasonal planning, local commerce, independent schedules and authorized downtime review. [Seasonal life guide](../docs/seasonal-life.md)

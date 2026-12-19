@@ -47,9 +47,15 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None, wardrobe_query=None):
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    if "clothing" in topics or "exposure" in topics:
+        if __package__:
+            from .clothing import wardrobe_context
+        else:
+            from clothing import wardrobe_context
+        return {"scene": scene, "clothing": wardrobe_context(root, actor, **(wardrobe_query or {}))}
     if "weather" in topics:
         if __package__:
             from .weather import checkpoint_weather
@@ -266,9 +272,10 @@ def main():
     parser.add_argument("--guild-kind")
     parser.add_argument("--underworld-subject")
     parser.add_argument("--underworld-kind")
+    parser.add_argument("--clothing-state", type=Path, help="Private clothing and exposure state for the GM handoff")
     args = parser.parse_args()
-    if args.weather_state and not (args.gm and args.handoff):
-        parser.error("a private weather state requires --gm --handoff")
+    if (args.weather_state or args.clothing_state) and not (args.gm and args.handoff):
+        parser.error("private weather and clothing state require --gm --handoff")
     if args.handoff:
         if not args.gm:
             parser.error("handoff requires explicit local --gm")
@@ -276,7 +283,8 @@ def main():
             from .session_bridge import handoff
         else:
             from session_bridge import handoff
-        print(handoff(ROOT, weather_path=args.weather_state, weather_region=args.weather_region))
+        print(handoff(ROOT, weather_path=args.weather_state, weather_region=args.weather_region,
+                      clothing_path=args.clothing_state))
         return
     if args.level:
         if args.actor:
