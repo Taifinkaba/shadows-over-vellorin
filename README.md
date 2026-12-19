@@ -22,6 +22,8 @@ Each entity Markdown file has YAML frontmatter: `id`, `type`, `status`, `visibil
 
 The [Living Calendar guide](docs/campaign-calendar.md) explains how to derive month, weekday and recurring date rules from the authoritative campaign clock.
 
+The [celestial cycles guide](docs/celestial-cycles.md) covers solar, lunar and astronomical projections from the same clock.
+
 ## Geography and travel
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.

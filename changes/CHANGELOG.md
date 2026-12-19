@@ -1,3 +1,7 @@
+# Solar, lunar and astronomical cycles
+
+Adds read-only sky projections, hemisphere-specific astronomical seasons, event scheduling and coastal inputs. Documents the simulation assumptions and unresolved geography and orbital evidence. [Celestial cycles guide](../docs/celestial-cycles.md)
+
 # Living Calendar Foundation
 
 Adds the 365-day month and weekday projection, reusable date arithmetic and bounded recurrence queries. The campaign remains at Year 862 Day 277, 16:30. [Calendar guide](../docs/campaign-calendar.md)
