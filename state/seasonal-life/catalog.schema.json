@@ -1,0 +1,357 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {"const": 1},
+    "crops": {"type": "array", "items": {"$ref": "#/$defs/crop"}, "minItems": 1, "uniqueItems": true},
+    "botanical": {"type": "array", "items": {"$ref": "#/$defs/botanical"}, "minItems": 1, "uniqueItems": true},
+    "wildlife": {"type": "array", "items": {"$ref": "#/$defs/wildlife"}, "minItems": 1, "uniqueItems": true},
+    "activities": {"type": "array", "items": {"$ref": "#/$defs/activity"}, "minItems": 1, "uniqueItems": true}
+  },
+  "required": ["schema_version", "crops", "botanical", "wildlife", "activities"],
+  "additionalProperties": false,
+  "$defs": {
+    "window": {
+      "minProperties": 1,
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "array",
+          "items": {"type": "integer", "minimum": 1, "maximum": 365},
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "seasons": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "crop": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "source_refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visibility": {"enum": ["public", "reviewed-reference"]},
+        "owner_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "verification_status": {"enum": ["documented-reference", "approved-design"]},
+        "locations": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "storage": {"type": "string", "pattern": "\\S"},
+        "requirements": {
+          "type": "object",
+          "properties": {
+            "temperature_c": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "elevation_m": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2},
+            "rainfall_mm": {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 2},
+            "sunlight_hours": {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 2},
+            "growing_days": {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 2},
+            "soil": {
+              "type": "array",
+              "items": {"type": "string", "pattern": "\\S"},
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "water_supply": {"type": "boolean"},
+            "irrigation": {"type": "boolean"},
+            "frost_tolerance": {"type": "boolean"},
+            "drought_tolerance": {"type": "boolean"}
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "stage_windows": {
+          "type": "object",
+          "properties": {
+            "soil-preparation": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "planting": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "germination": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "growth": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "flowering": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "pollination": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "fruiting": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "harvest": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "preservation": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "storage": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "dormancy": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true}
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "growing_duration_days": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "expected_yield_range": {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 2},
+        "yield_unit": {"type": "string", "pattern": "\\S"},
+        "spoilage": {"type": "string", "pattern": "\\S"},
+        "uses": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "preservation": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": ["id", "source_refs", "visibility", "owner_id", "verification_status"],
+      "additionalProperties": false
+    },
+    "botanical": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "source_refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visibility": {"enum": ["public", "reviewed-reference"]},
+        "owner_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "verification_status": {"enum": ["documented-reference", "approved-design"]},
+        "locations": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "storage": {"type": "string", "pattern": "\\S"},
+        "habitats": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "parts": {
+          "type": "object",
+          "propertyNames": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "additionalProperties": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true}
+        },
+        "weather_conditions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regrowth": {"type": "string", "pattern": "\\S"},
+        "conservation": {"type": "string", "pattern": "\\S"},
+        "preservation": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "medicinal_uses": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "magical_uses": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": ["id", "source_refs", "visibility", "owner_id", "verification_status"],
+      "additionalProperties": false
+    },
+    "wildlife": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "source_refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visibility": {"enum": ["public", "reviewed-reference"]},
+        "owner_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "verification_status": {"enum": ["documented-reference", "approved-design"]},
+        "locations": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "storage": {"type": "string", "pattern": "\\S"},
+        "habitats": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "tendencies": {
+          "type": "object",
+          "properties": {
+            "activity": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "migration": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "breeding": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "nesting": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "hibernation": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+            "dormancy": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true}
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "active_hours": {
+          "type": "array",
+          "items": {"type": "integer", "minimum": 0, "maximum": 24},
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "behaviors": {
+          "type": "array",
+          "items": {"enum": ["peaceful", "neutral", "curious", "defensive", "territorial"]},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "feeding": {"type": "string", "pattern": "\\S"},
+        "water": {"type": "string", "pattern": "\\S"},
+        "tolerance": {"type": "string", "pattern": "\\S"},
+        "predators": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "prey": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "population_ref": {"type": "string", "pattern": "\\S"}
+      },
+      "required": ["id", "source_refs", "visibility", "owner_id", "verification_status"],
+      "additionalProperties": false
+    },
+    "activity": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "source_refs": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "visibility": {"const": "public"},
+        "category": {"enum": ["domestic", "social", "recreation", "development", "rest", "work", "community"]},
+        "description": {"type": "string", "pattern": "\\S"},
+        "duration_minutes": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 2, "maxItems": 2},
+        "locations": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "regions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "windows": {"type": "array", "items": {"$ref": "#/$defs/window"}, "minItems": 0, "uniqueItems": true},
+        "avoid_weather": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "hours": {
+          "type": "array",
+          "items": {"type": "integer", "minimum": 0, "maximum": 24},
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "skills": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "permissions": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "resources": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "optional_resources": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "expected_cost_cp": {"type": "integer", "minimum": 0},
+        "potential_outcomes": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "\\S"},
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": ["id", "source_refs", "visibility", "category", "description"],
+      "additionalProperties": false
+    }
+  }
+}

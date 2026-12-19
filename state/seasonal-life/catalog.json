@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "crops": [
+    {
+      "id": "emberpear-cultivation",
+      "owner_id": "century-bloom-emberpears",
+      "source_refs": ["entities/items/century-bloom-emberpears.md"],
+      "verification_status": "documented-reference",
+      "visibility": "reviewed-reference",
+      "locations": ["therons-commercial-estate"],
+      "uses": ["Culinary fruit"],
+      "storage": "Preserved stock is documented. Its preservation method and shelf life are unverified.",
+      "notes": ["Natural first maturation is approximately one hundred years. Cultivation details are distinct from the historical inventory and trial price."]
+    }
+  ],
+  "botanical": [
+    {
+      "id": "riverglass-reed-reference",
+      "owner_id": "traveling-botanical-collection",
+      "source_refs": ["entities/mechanics/traveling-botanical-collection.md"],
+      "verification_status": "documented-reference",
+      "visibility": "reviewed-reference",
+      "parts": {"cutting": []},
+      "storage": "Living collection stock requires physical cultivation, water, appropriate substrate and transport.",
+      "notes": ["Documented collected material establishes neither current wild availability nor seasonal maturity."]
+    },
+    {
+      "id": "frostmint-reference",
+      "owner_id": "traveling-botanical-collection",
+      "source_refs": ["entities/mechanics/traveling-botanical-collection.md"],
+      "verification_status": "documented-reference",
+      "visibility": "reviewed-reference",
+      "notes": ["Earlier material was entrusted to Sera. Current wild distribution and harvesting windows are unresolved."]
+    }
+  ],
+  "wildlife": [
+    {
+      "id": "brambleback-habitat-reference",
+      "owner_id": "brambleback-forager",
+      "source_refs": ["entities/creatures/brambleback-forager.md", "state/ecology/habitats.json"],
+      "verification_status": "documented-reference",
+      "visibility": "reviewed-reference",
+      "locations": ["silverbrook-outlying-hive-gardens"],
+      "habitats": ["cultivated-hives"],
+      "notes": ["Historical habitat reference. Current presence, demeanor and population remain unverified."]
+    }
+  ],
+  "activities": [
+    {
+      "id": "prepare-a-meal", "category": "domestic", "description": "Cook or bake with verified provisions and a suitable workspace.",
+      "resources": ["provisions", "cooking-space"], "permissions": ["use-of-space"],
+      "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "meet-for-leisure", "category": "social", "description": "Invite someone to a visit, meal, dance or conversation.",
+      "permissions": ["participant-consent"], "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "take-a-scenic-walk", "category": "recreation", "description": "Explore a known route or enjoy nearby scenery.",
+      "avoid_weather": ["flood-risk", "lightning", "severe-storm", "dangerous-wind"],
+      "permissions": ["site-access"], "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "practice-an-existing-skill", "category": "development", "description": "Practice a known skill at an appropriate place.",
+      "permissions": ["practice-access"], "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "take-quiet-downtime", "category": "rest", "description": "Read, sleep, relax or take an approved day off.",
+      "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "take-an-ordinary-shift", "category": "work", "description": "Consider an available work shift or apprenticeship session.",
+      "permissions": ["existing-agreement"], "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    },
+    {
+      "id": "help-with-a-local-gathering", "category": "community", "description": "Offer to help with an established local gathering.",
+      "permissions": ["organizer-consent"], "source_refs": ["docs/seasonal-life.md"], "visibility": "public"
+    }
+  ]
+}

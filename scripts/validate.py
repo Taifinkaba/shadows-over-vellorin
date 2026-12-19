@@ -948,6 +948,15 @@ def validate(root):
             load_holidays(root)
         except ValueError as exc:
             raise ValidationError(str(exc)) from exc
+    if (root / "state/seasonal-life").exists():
+        if __package__:
+            from .seasonal_life import load_catalog
+        else:
+            from seasonal_life import load_catalog
+        try:
+            load_catalog(root)
+        except ValueError as exc:
+            raise ValidationError(str(exc)) from exc
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

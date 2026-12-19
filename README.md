@@ -26,6 +26,8 @@ The [celestial cycles guide](docs/celestial-cycles.md) covers solar, lunar and a
 
 The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and gives scheduling and participation rules for local celebrations and personal commitments.
 
+[Seasonal life](docs/seasonal-life.md) routes agriculture, ecology, commerce, NPC schedules and ordinary activities through the existing campaign authorities.
+
 ## Geography and travel
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.

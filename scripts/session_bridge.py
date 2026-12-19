@@ -29,7 +29,8 @@ END = ["chronology", "checkpoint", "events", "resources", "progression", "invent
        "indexes", "private_review", "uncertainties", "implementation_handoff", "next_session_handoff"]
 
 
-def startup(root, *, scene=False, participants=(), weather_path=None, weather_region=None):
+def startup(root, *, scene=False, participants=(), weather_path=None, weather_region=None,
+            seasonal_location=None, seasonal_scope=None, personal_appointments=()):
     cp = read_json(root/START[2])
     bard, ctx = cp["provenance"]["wandering_bard"], cp["context"]
     actor = bard["active_persona"].casefold()
@@ -50,6 +51,17 @@ def startup(root, *, scene=False, participants=(), weather_path=None, weather_re
     else:
         from weather import startup_weather
     info["weather"] = startup_weather(root, cp, info["calendar"], path=weather_path, region=weather_region)
+    if __package__:
+        from .seasonal_life import startup_seasonal
+    else:
+        from seasonal_life import startup_seasonal
+    seasonal = startup_seasonal(
+        root, cp, info["calendar"], info["weather"]["current"], persona=actor,
+        region=weather_region, location=seasonal_location, scope=seasonal_scope,
+        appointments=personal_appointments,
+    )
+    if seasonal is not None:
+        info["seasonal_life"] = seasonal
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
