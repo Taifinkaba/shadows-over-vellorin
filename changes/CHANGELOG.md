@@ -1,3 +1,7 @@
+# Seasonal economy, ecology and everyday life
+
+Adds sourced seasonal planning, local commerce, independent schedules and authorized downtime review. [Seasonal life guide](../docs/seasonal-life.md)
+
 # Persistent weather and environmental conditions
 
 Adds authorized persistent weather, climate and celestial inputs, scoped observations and forecasts, physical ground state, and read-only travel and session context. [Persistent weather guide](../docs/persistent-weather.md)
