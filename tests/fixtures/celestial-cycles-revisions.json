@@ -1,0 +1,17 @@
+{
+  "source_ref": "docs/celestial-cycles.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "a57876ad4f28c112d6f1d4c5abdff2f37d4f84aad2494cff4a27464bac1f916c",
+      "after_sha256": "7c105faaf39d350a5aefffc184cb660ec565778191cffb898e3145a303a587d8"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "7e09031243d15149019fd229637bc65caeb80ecd3ea8bb82ee689db3bb0b10ce",
+      "after_sha256": "ac19d02cb325121f3703872ecec1d747117e22989ece85080f67a3d6ee9f0107"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "e791c52b07cbd2a127f89715c0e8f711d5891b7e879b48f00aaae18d4b11b784",
+      "after_sha256": "e11a63903d18e5a0ecf9ead6210534befd195bb454668abfa22da10ddf5dc9b0"
+    }
+  }
+}
