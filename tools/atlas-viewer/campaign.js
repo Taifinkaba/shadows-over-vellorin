@@ -92,7 +92,10 @@ function dashboard() {
     const hero = el("div",content,null,"hero");
     if (data.gm) {
       const c = s.checkpoint, b = s.wandering, p = s.stats;
-      el("div",hero,[c.date,c.time,c.status].join("  ·  "),"kicker");
+      const calendar = s.calendar;
+      const date = calendar ? `${calendar.date_label} · ${calendar.weekday}` : c.date;
+      const timing = calendar ? `Annual Day ${calendar.annual_day} · ${calendar.time_label}` : c.time;
+      el("div",hero,[date,timing,c.status].join("  ·  "),"kicker");
       el("h1",hero,c.location);
       el("p",hero,s.persona + " · " + (b.next_chapter ?? "Awaiting Session 5"));
       el("p",hero,s.situation);

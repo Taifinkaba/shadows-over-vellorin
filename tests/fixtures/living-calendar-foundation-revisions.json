@@ -1,0 +1,49 @@
+{
+  "source_ref": "docs/campaign-calendar.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "b8c8649a981df719cf4b8c9e50153d715ccefc2b8d58b0fb6f4be9666bd208f1",
+      "after_sha256": "a57876ad4f28c112d6f1d4c5abdff2f37d4f84aad2494cff4a27464bac1f916c"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "4735f224ab58751f3597674ff4dbe58df5c86f33dbf751aca46e315e18cd20b3",
+      "after_sha256": "7e09031243d15149019fd229637bc65caeb80ecd3ea8bb82ee689db3bb0b10ce"
+    },
+    "docs/campaign-calendar.md": {
+      "before_sha256": "3ee1e154b7a9f15dff8d7ba48a1f1b9d1b6e3c9ec688f00eaee076fb3198b633",
+      "after_sha256": "c020a00aeeebd211c99ad0462d761bd8d0157cf71e29a56058fa9de08ae4f9ae"
+    },
+    "scripts/agency.py": {
+      "before_sha256": "40e9718a0059739e4f57ba9987ea6df6b2f8054e567e3771e7879e58736f265f",
+      "after_sha256": "c94a29b8f0a3e3b5efe85a3b039c80689dad03d7383053033b5f23e793ced8ea"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "32cae7a00888f9a8c2b103215f72f182a59990d916f5ec57329231e8445e721c",
+      "after_sha256": "a5c49722eaa6455d606ef173161c1a4c22dc60e50b525f60c0239ea730fe8c9b"
+    },
+    "scripts/gm_dashboard.py": {
+      "before_sha256": "d1efbdb8941d80e9e8661364b6544fa4d6b863c6ffe8bccfa716180c3f098ee1",
+      "after_sha256": "dafec11b0803af705c1b1a8cc5830f1687814a4edd6f604ffccfe913f8cc08ce"
+    },
+    "scripts/living_travel.py": {
+      "before_sha256": "39e71e843454b1077319660d8adfd1efa3c51136f4d6ed5d7d4a0d49b69dec13",
+      "after_sha256": "bc04336f26b0271167d346fae7641b0a7788eb6000b0850fa8d2f7228380f349"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "4e04a09dec19f210dcb3662bdf15f6463c0dc0095aaccf596fcb23737bcd92db",
+      "after_sha256": "6b61ea31c9db0fa9de95fabf18bc526ce1936045843631a9496c76582c188d92"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "4a6bed01dc26245a13a37c7079fa84a071f1089e7b0502511e775dbf7fb20d74",
+      "after_sha256": "e791c52b07cbd2a127f89715c0e8f711d5891b7e879b48f00aaae18d4b11b784"
+    },
+    "tools/atlas-viewer/campaign-smoke.mjs": {
+      "before_sha256": "efc245c8ecbb7cbba1389d37ac1f0376762956fe208002eaeeb51df9856d3a6f",
+      "after_sha256": "e790418bc92fbdf00d0aac0de071b32212aa4bf9ac37bde92a250d757ae1cb71"
+    },
+    "tools/atlas-viewer/campaign.js": {
+      "before_sha256": "7ce7534cbeeab1574d0ae293beb4aeff62c6a06c2fddec1a154fec41098ab9a6",
+      "after_sha256": "9edbe10e2c685feff8e3d5dd7f954482aba7518ae1baa5f5fc0a9a1942f9ad9e"
+    }
+  }
+}

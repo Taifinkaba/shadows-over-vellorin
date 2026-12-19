@@ -7,9 +7,11 @@ from jsonschema import Draft202012Validator
 
 if __package__:
     from .autonomy import evidence
+    from .campaign_calendar import CampaignMoment
     from .validate import read_json, repository_file, require
 else:
     from autonomy import evidence
+    from campaign_calendar import CampaignMoment
     from validate import read_json, repository_file, require
 
 STORE = Path("state/agency")
@@ -37,12 +39,10 @@ def tick(stamp):
     """Exact campaign minute for validated stamps. Unverified minutes stay unknown."""
     if not stamp or stamp["time"] is None:
         return None
-    require(type(stamp["year"]) is int and stamp["year"] > 0
-            and type(stamp["day"]) is int and 1 <= stamp["day"] <= 365
-            and re.fullmatch(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]", stamp["time"]),
-            "invalid campaign timestamp")
-    hour, minute = map(int, stamp["time"].split(":"))
-    return ((stamp["year"] - 1) * 365 + stamp["day"] - 1) * 1440 + 60 * hour + minute
+    try:
+        return CampaignMoment.from_stamp(stamp).absolute_minute
+    except ValueError:
+        require(False, "invalid campaign timestamp")
 
 
 def actual_span(row):

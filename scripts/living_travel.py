@@ -6,11 +6,13 @@ from hashlib import sha256
 
 if __package__:
     from .agency import commitments, tick
+    from .campaign_calendar import CampaignMoment
     from .validate import read_json, require
     from .reconcile_events import verify_batch
     from .shared_events import validate_ledger
 else:
     from agency import commitments, tick
+    from campaign_calendar import CampaignMoment
     from validate import read_json, require
     from reconcile_events import verify_batch
     from shared_events import validate_ledger
@@ -50,9 +52,7 @@ def atlas(origin, destination, mode):
 
 def stamp(minutes):
     require(type(minutes) is int and minutes >= 0, "invalid minute")
-    days, minute = divmod(minutes, 1440)
-    year, day = divmod(days, 365)
-    return dict(year=year+1, day=day+1, time=f"{minute//60:02}:{minute%60:02}")
+    return CampaignMoment.from_minutes(minutes).stamp()
 
 
 def estimate(start, parts):

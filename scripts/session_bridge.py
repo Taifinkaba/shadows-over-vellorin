@@ -4,6 +4,7 @@ import re
 
 if __package__:
     from .agency import INTENSITY
+    from .campaign_calendar import checkpoint_view
     from .inventory_context import build_inventory_context
     from .relationship_context import build_relationship_context
     from .shared_events import CHANGE_FIELDS, LIVE, validate_ledger
@@ -12,6 +13,7 @@ if __package__:
     from .validate import read_json, require
 else:
     from agency import INTENSITY
+    from campaign_calendar import checkpoint_view
     from inventory_context import build_inventory_context
     from relationship_context import build_relationship_context
     from shared_events import CHANGE_FIELDS, LIVE, validate_ledger
@@ -35,7 +37,7 @@ def startup(root, *, scene=False, participants=()):
     policy = read_json(root/"state/theron-capabilities.json")
     info = dict(scope="GM only", branch="main", repository=URL,
                 checkpoint={k: cp[k] for k in ("date", "time", "location", "status")},
-                persona=bard["active_persona"], next_scene=ctx["projects"]["next_playable"],
+                calendar=checkpoint_view(cp), persona=bard["active_persona"], next_scene=ctx["projects"]["next_playable"],
                 situation=ctx["safety"], companions=ctx["companions_present"], stats=cp["theron"],
                 equipped_defense=cp["resources"]["equipped_defense"], objectives=ctx["outstanding_clues"],
                 verification=ctx["projects"]["advancement"], sources=START + [cp["source"], "state/theron-capabilities.json",

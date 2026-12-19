@@ -1,3 +1,7 @@
+# Living Calendar Foundation
+
+Adds the 365-day month and weekday projection, reusable date arithmetic and bounded recurrence queries. The campaign remains at Year 862 Day 277, 16:30. [Calendar guide](../docs/campaign-calendar.md)
+
 # Validation maintenance and Elira’s provisional maxima
 
 The player approved 58 maximum HP and 121 maximum MP for Elira. Her current pools and the Session IV checkpoint are unchanged. The [retirement report](../docs/validation-modernization.md) records the historical coverage and validation results.
