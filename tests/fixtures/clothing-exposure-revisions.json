@@ -2,20 +2,20 @@
   "source_ref": "docs/clothing-and-exposure.md",
   "revisions": {
     "README.md": {
-      "before_sha256": "a0b547b69f7af9972804e9521c09c4b68e3cc0805654d3b5a1bf35541b87321b",
-      "after_sha256": "e37957f0b81d4efabace77a3e83c24d9041b4cf2d64471d4060d6c3e7dfa6ca9"
+      "before_sha256": "b7a715f1d53f09d8112959ed3aa51879dbdde537f77242faf60f3fb3c61a1185",
+      "after_sha256": "21cc061badbbfe52827a91fb2c462f9e4b07791ba720df5fa0a122958b768b07"
     },
     "changes/CHANGELOG.md": {
-      "before_sha256": "ee3589f7acbf7970d5573c80a3ef34f8ed1384f60bb0ca12a451c0d878bf045a",
-      "after_sha256": "664f824e835eb79bf25448f73446c1cc07160e2ddac47ff2afd7ca37245e547c"
+      "before_sha256": "fc501fc0cfb407adc6ca4ac80ac390e429e6ebffb05d8cc31f8ab402125a84f4",
+      "after_sha256": "8edd973deae46cf2138fa83c7a93a3a9d8a292f55a26763de220a21d8b04261c"
     },
     "docs/inventory-system.md": {
       "before_sha256": "ebd3f6e3b8c0771406ca3cb187cc7a7c230b2b7423ed024f6ff7fee6d7c30a82",
       "after_sha256": "44f175796a81c091039fafddaa36f52fa65409df6fd0255ff83ae840d5efaf1d"
     },
     "docs/living-world-sessions.md": {
-      "before_sha256": "6f6d6fe7ce6c47d9783c41a2bc7b969acf8670123ec06bb1798b1efaa24687e6",
-      "after_sha256": "30ede89895b04868853f17e2a63189a00dee4c5027ed0fdb0be83b8912826680"
+      "before_sha256": "333cbc8db658037365ce7cb8c89d75a000f67807645e3eee2ce861bfe1147a34",
+      "after_sha256": "b4ecd36873f5ec1da84c21712322b041dbe747b3b58d0f99a28b73b370d2a92e"
     },
     "scripts/campaign_context.py": {
       "before_sha256": "a4034f1db4aece2fce012d4b77b3d3b0b37310f667472087deda4923dc9a8255",
@@ -26,12 +26,12 @@
       "after_sha256": "c9de94aceb3fa93e2682f5043a71cb008414140be0244ce262e86573bebb8fee"
     },
     "scripts/session_bridge.py": {
-      "before_sha256": "124564c420862a29d1437a535edba9d340135bca782f367ab86b712f2b8b18fb",
-      "after_sha256": "443b503f0d6f08c372bdd0af20c5158a759b32c301de69547d3b8720fbe88760"
+      "before_sha256": "bec024c3458ba6fadabe382ffb572724801d3b6d539b751d7e1f4386099e166a",
+      "after_sha256": "e734be8a8ff846ab8fb2f61acec48219920fd652a07f79886a2afcc3f1d1c290"
     },
     "tests/fixtures/revision-order.json": {
-      "before_sha256": "77ef10eb5ed2edf3bd6cd7fb2c7761c3f91e1d507d7f92820ce21ec052815418",
-      "after_sha256": "54ec88d719c444ff4cbc62bc5bd40e9eafeed88cf3372f7670a8bc28ac919757"
+      "before_sha256": "a15f4b31c833178b9fe9a765a57d4313c31c9825551a1f71bd804d0b89376280",
+      "after_sha256": "824f0e124a0e98bd08cd3463726583e30a247494faf36b3a7a039f15cf99fefd"
     }
   }
 }

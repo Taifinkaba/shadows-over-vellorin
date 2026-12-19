@@ -15,7 +15,9 @@
    [weather ledger](persistent-weather.md) where established. Startup checks the
    saved timestamp against the checkpoint before using a scoped weather view.
    Restore [clothing and exposure](clothing-and-exposure.md) from the private
-   session save where established.
+   session save where established. Retrieve [seasonal life](seasonal-life.md)
+   for the established region, location and persona. These reads preserve the
+   saved state and the campaign clock.
 4. Use `--gm --level 2` with relevant `--participant ID` options to check HP,
    MP, defense, restrictions, conditions, active equipment, companions actually
    present, directed relationships, party decisions, operations and appointments.
@@ -52,6 +54,7 @@ Exclude rejected drafts, superseded narration and imagined intervening events.
 | Checkpoint and chronology | Last date, time, place, persona, session status, party actually present, resource totals and ordered shared-event IDs |
 | Weather | Active periods, ground state, observed or simulated transitions, and scoped forecasts at the final played instant |
 | Clothing | Owned outfit references, equipped items, garment condition and wetness, authorized repairs, and exposure evidence |
+| Seasonal life | Actual activity, commerce, ecology, and schedule outcomes supported by the final played interval |
 | Actors | HP, MP by pool, injuries, creature outcomes, XP, level, attributes, mastery, actual certifications and pending choices |
 | Goods and money | Equipment condition, access, storage, quantities, provenance, ownership, custody, ledgers, reimbursement and outstanding obligations |
 | People and institutions | Directed changes, recognition, commitments, boundaries, company decisions, faction operations and independent assignments |
@@ -91,3 +94,7 @@ returns two separately prepared texts. It does not infer events. Produce the
 5. Open a PR with evidence, tests, unresolved items and a preservation report.
    Do not merge without player approval. Independently verify merged main,
    rerun checks and regenerate the GM handoff before using the updated state.
+
+## Seasonal life
+
+START SESSION can load the [seasonal life](seasonal-life.md) context for an established region, location and persona. Check known personal and business commitments, available local records and unresolved conditions before offering activities. At END SESSION, use the activity close review and send only actual evidenced outcomes to the existing owners and shared event workflow. Preserve the final played instant.
