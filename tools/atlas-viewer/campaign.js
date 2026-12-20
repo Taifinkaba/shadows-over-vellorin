@@ -162,9 +162,11 @@ function dashboard() {
         el("dt",box,title);
         el("dd",box,value);
       }
-      const reference = environment.meteorological_season?.name || environment.reference_season || "Unknown";
+      const regional = environment.meteorological_season?.name;
+      const seasonLabel = regional ? "Local season" : "Reference season";
+      const season = regional || environment.reference_season || "Unknown";
       const temperature = environment.temperature_c == null ? "Unknown" : format(environment.temperature_c) + " °C";
-      el("p",hero,`Reference season · ${label(reference)} | Weather · ${label(environment.current_conditions || environment.weather_status)} | Temperature · ${temperature}`,"environment-line");
+      el("p",hero,`${seasonLabel} · ${label(season)} | Weather · ${label(environment.current_conditions || environment.weather_status)} | Temperature · ${temperature}`,"environment-line");
       for (const warning of environment.environmental_warnings || []) el("p",hero,label(warning),"warning");
       for (const item of s.equipment || []) {
         if (item.status && item.reference_id) el("small",hero,label(item.reference_id) + " · " + (item.qualification || label(item.status)),"gear-line");

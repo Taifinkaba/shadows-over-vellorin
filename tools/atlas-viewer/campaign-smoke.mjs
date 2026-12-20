@@ -101,10 +101,12 @@ try {
     data.summary.persona = "Synthetic display with a deliberately long campaign identity";
     data.summary.character.mp = 999999999999;
     data.summary.environment.environmental_warnings = ["Synthetic travel warning"];
+    data.summary.environment.meteorological_season = {name:"winter"};
     await route.fulfill({response, json:data});
   });
   await page.locator("#home").click();
   await page.getByText("Synthetic travel warning").waitFor();
+  assert.match(await page.locator(".environment-line").innerText(),/Local season · Winter/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.unrouteAll();
   for(const link of ["/","/people"]) assert.equal((await page.request.get(base+link)).status(),200);
