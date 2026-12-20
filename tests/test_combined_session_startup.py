@@ -129,4 +129,8 @@ class CombinedStartupTests(TestCase):
                 self.assertIn("clothing-and-exposure.md", source)
                 self.assertIn("seasonal-life.md", source)
         order = json.loads((ROOT / "tests/fixtures/revision-order.json").read_text(encoding="utf-8"))
-        self.assertEqual(order[-2:], ["seasonal-life-revisions.json", "clothing-exposure-revisions.json"])
+        seasonal = order.index("seasonal-life-revisions.json")
+        self.assertEqual(order[seasonal:seasonal + 3], [
+            "seasonal-life-revisions.json", "clothing-exposure-revisions.json",
+            "living-world-final-integration-revisions.json",
+        ])

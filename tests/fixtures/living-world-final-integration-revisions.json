@@ -44,6 +44,10 @@
     "tools/atlas-viewer/server.py": {
       "before_sha256": "f3bcc846f6da76cba45e21ec1ee496dad85e72028dab4c856c9eeb4ae5810afb",
       "after_sha256": "d430c91f6336d1b6edb44a0b0b5ffd7f4358f683a28ce19b3f19107a8578fe57"
+    },
+    "tests/test_combined_session_startup.py": {
+      "before_sha256": "1ca29b5e5b2f84c1a32c7705f8d661266ba5a479a792f12cd7d2f6b5ab04bb19",
+      "after_sha256": "e440b1c8ba83aa0aeb98d936164816c54fa22e5f255fea0c6d9f68d2198b3714"
     }
   }
 }
