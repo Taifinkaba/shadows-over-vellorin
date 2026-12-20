@@ -1,3 +1,7 @@
+# Final Living World integration
+
+Adds a compact scope-aware campaign dashboard, gameplay interval integration, distinct session handoffs and preservation coverage. [Final integration and readiness](../docs/living-world-integration.md)
+
 # Seasonal clothing, wardrobes and environmental exposure
 
 Adds fit and layering, reusable outfit references, and authorized wetness and exposure estimates using the existing weather, inventory, travel and health owners. [Clothing and exposure guide](../docs/clothing-and-exposure.md)

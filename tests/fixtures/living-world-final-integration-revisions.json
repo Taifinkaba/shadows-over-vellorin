@@ -1,0 +1,53 @@
+{
+  "source_ref": "docs/living-world-integration.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "21cc061badbbfe52827a91fb2c462f9e4b07791ba720df5fa0a122958b768b07",
+      "after_sha256": "ea14ab69918d17a14c6f8e8734993e7baf29ac51ef4057e473d7f37832b50cca"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "8edd973deae46cf2138fa83c7a93a3a9d8a292f55a26763de220a21d8b04261c",
+      "after_sha256": "cbe50199b0a6c3a107c6749af2eadf3d89d27ace8f4454983afd977054216c03"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "39af947b5cd45eb24326d68ca447015cc5a4411eaa8e292434c98330f07b3d45",
+      "after_sha256": "386b59a41fd20260707e42320675f4f3e59a45b58d1c84dc797a3f5e58581f39"
+    },
+    "docs/living-world-sessions.md": {
+      "before_sha256": "b4ecd36873f5ec1da84c21712322b041dbe747b3b58d0f99a28b73b370d2a92e",
+      "after_sha256": "1d60a1c6d56ff4f6447e53ee841b7e12f7e6877df9fb78f80085a729548828ff"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "2441f4733bd840c745923625a0fc4c5ee15b7d1b61b0fd73550d402b63a46590",
+      "after_sha256": "0a47fbf77f42305388248c7ab1d2d6c17bb6ee9efbd65107ee91d4a6ac1c8017"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "e734be8a8ff846ab8fb2f61acec48219920fd652a07f79886a2afcc3f1d1c290",
+      "after_sha256": "99b9db884694640e55acd25615912f9bf5bd9fb0dda729e28bc9520e5ed92241"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "824f0e124a0e98bd08cd3463726583e30a247494faf36b3a7a039f15cf99fefd",
+      "after_sha256": "5c7863d4005fb3a5ae2f8dbcdf00c228cab71e6ebd6045eb0248867626cd01ae"
+    },
+    "tools/atlas-viewer/campaign-smoke.mjs": {
+      "before_sha256": "e790418bc92fbdf00d0aac0de071b32212aa4bf9ac37bde92a250d757ae1cb71",
+      "after_sha256": "52ac78fd6f7a7cf660febb974402fe7ab2a3c5282779f8b7dd0096555f1f2dd6"
+    },
+    "tools/atlas-viewer/campaign.css": {
+      "before_sha256": "727f041bd7129b997ae9f1ca8cc2e62488803fdbb8c3bf77af6abfc1ce633646",
+      "after_sha256": "81b4d88a9573ab1cf295e89e460dc41cf708df477c039d39f9ea08a8f25e076c"
+    },
+    "tools/atlas-viewer/campaign.js": {
+      "before_sha256": "9edbe10e2c685feff8e3d5dd7f954482aba7518ae1baa5f5fc0a9a1942f9ad9e",
+      "after_sha256": "9c3caf39004ba5d134bba14bf303edbfc26c5bb73b297916a8e7e2356927c775"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "f3bcc846f6da76cba45e21ec1ee496dad85e72028dab4c856c9eeb4ae5810afb",
+      "after_sha256": "d430c91f6336d1b6edb44a0b0b5ffd7f4358f683a28ce19b3f19107a8578fe57"
+    },
+    "tests/test_combined_session_startup.py": {
+      "before_sha256": "1ca29b5e5b2f84c1a32c7705f8d661266ba5a479a792f12cd7d2f6b5ab04bb19",
+      "after_sha256": "e440b1c8ba83aa0aeb98d936164816c54fa22e5f255fea0c6d9f68d2198b3714"
+    }
+  }
+}

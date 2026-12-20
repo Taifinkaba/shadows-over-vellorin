@@ -76,6 +76,63 @@ function browse(section) {
   $("section").value = section;
   search();
 }
+const number = new Intl.NumberFormat("en-US");
+const format = value => value == null ? "Unknown" : number.format(value);
+
+function sectionDisclosure(parent, key, title, checkpoint) {
+  const panel = el("details", parent, null, "record campaign-section");
+  panel.dataset.panel = key;
+  el("summary", panel, title);
+  const body = el("div", panel);
+  body.setAttribute("aria-live", "polite");
+  let status = "idle";
+  panel.addEventListener("toggle", async () => {
+    if (!panel.open || status !== "idle") return;
+    status = "loading";
+    body.replaceChildren();
+    el("small", body, "Loading section…");
+    try {
+      const query = new URLSearchParams({action:"panel", section:key, checkpoint});
+      const response = await fetch("/api/campaign?" + query, {headers:auth, cache:"no-store"});
+      if (!response.ok) throw Error();
+      const result = await response.json();
+      body.replaceChildren();
+      show(body, result.value);
+      status = "loaded";
+    } catch {
+      body.replaceChildren();
+      el("small", body, "Section unavailable. Refresh the dashboard to check the checkpoint.");
+      status = "idle";
+    }
+  });
+}
+
+function draftChoices(parent, choices) {
+  if (!choices.length) return;
+  const area = el("section", parent, null, "action-draft");
+  el("h2", area, "Draft an action");
+  const buttons = el("div", area, null, "choice-list");
+  const draft = el("textarea", area);
+  draft.id = "action-draft";
+  draft.setAttribute("aria-label", "Draft action");
+  draft.placeholder = "Enter an action in your own words";
+  for (const choice of choices) {
+    action(buttons, choice.letter + ". " + choice.label, () => {
+      draft.value = choice.id === "custom" ? "" : choice.label + ". ";
+      draft.focus();
+    });
+  }
+  action(area, "Copy action", async () => {
+    if (!draft.value.trim()) {
+      draft.focus();
+      return;
+    }
+    draft.select();
+    try { await navigator.clipboard.writeText(draft.value); $("notice").textContent = "Action copied"; }
+    catch { $("notice").textContent = "Action selected. Use your keyboard to copy."; }
+  });
+}
+
 function dashboard() {
   load({action:"home"}, data => {
     if (!home) {
@@ -91,39 +148,38 @@ function dashboard() {
     const s = data.summary;
     const hero = el("div",content,null,"hero");
     if (data.gm) {
-      const c = s.checkpoint, b = s.wandering, p = s.stats;
+      const c = s.scene, p = s.character, environment = s.environment;
       const calendar = s.calendar;
       const date = calendar ? `${calendar.date_label} · ${calendar.weekday}` : c.date;
       const timing = calendar ? `Annual Day ${calendar.annual_day} · ${calendar.time_label}` : c.time;
-      el("div",hero,[date,timing,c.status].join("  ·  "),"kicker");
+      el("div",hero,[date,timing,c.status].join(" · "),"kicker");
       el("h1",hero,c.location);
-      el("p",hero,s.persona + " · " + (b.next_chapter ?? "Awaiting Session 5"));
-      el("p",hero,s.situation);
-      const grid = el("div",content,null,"grid");
-      for (const [title,value] of [["Health",p.hp+" / "+p.hp_max],["Personal mana",p.mp+" / "+p.mp_max],
-          ["Level",p.level],["Public rank",s.persona === "Duskiel" ? b.public_rank : b.venom_public_rank ?? "Unverified"]]) {
-        const box = el("div",grid,null,"panel");
-        el("small",box,title);
-        el("strong",box,value);
+      el("p",hero,s.persona + " · Level " + format(p.level) + " · Public Rank " + (p.public_rank ?? "Unverified"),"identity");
+      const grid = el("dl",hero,null,"stats");
+      for (const [title,value] of [["HP",format(p.hp)+" / "+format(p.hp_max)],
+          ["MP",format(p.mp)+" / "+format(p.mp_max)],["DEF",format(p.equipped_defense)]]) {
+        const box = el("div",grid);
+        el("dt",box,title);
+        el("dd",box,value);
       }
+      const regional = environment.meteorological_season?.name;
+      const seasonLabel = regional ? "Local season" : "Reference season";
+      const season = regional || environment.reference_season || "Unknown";
+      const temperature = environment.temperature_c == null ? "Unknown" : format(environment.temperature_c) + " °C";
+      el("p",hero,`${seasonLabel} · ${label(season)} | Weather · ${label(environment.current_conditions || environment.weather_status)} | Temperature · ${temperature}`,"environment-line");
+      for (const warning of environment.environmental_warnings || []) el("p",hero,label(warning),"warning");
+      for (const item of s.equipment || []) {
+        if (item.status && item.reference_id) el("small",hero,label(item.reference_id) + " · " + (item.qualification || label(item.status)),"gear-line");
+      }
+      el("p",hero,c.situation);
       action(content,"Open GPT handoff",handoff,"primary");
-      disclosure(content,"Objectives & commitments",[...s.objectives,b.next_meeting,s.verification]);
-      disclosure(content,"Party & independent assignments",{party:s.party, present:s.companions,
-        contract:b.active_contract,legion_total:b.legion_total,assignment_owner:"entities/mechanics/shadow-legion.md"});
-      disclosure(content,"Equipment & permissions",{equipment:s.equipment,policy:s.permissions});
-      disclosure(content,"Personal balances",{earned_cp:b.earned_purse_cp,reserve_cp:b.emergency_reserve_cp});
-      if (s.session4) {
-        disclosure(content,"The Ashen Mile",s.session4.contract);
-        disclosure(content,"Returning caravan",{horses:s.session4.horses,vehicles:s.session4.vehicles});
-        disclosure(content,"Progression",{summary:s.verification,...s.session4.close});
-        disclosure(content,"Open evidence",s.session4.verification);
-      }
-      if (s.session3) for (const key of ["contract","appointment","construction","salvage","companions","transport","atlas","research","pending"]) disclosure(content,key,s.session3[key]);
-      disclosure(content,"World settings",s.settings);
+      const list = el("div",content,null,"campaign-sections");
+      for (const [key,title] of Object.entries(s.sections)) sectionDisclosure(list,key,title,s.checkpoint_id);
+      draftChoices(content,s.choices);
     } else {
-      el("div",hero,"Living world  ·  Field journal","kicker");
+      el("div",hero,"Living world · Field journal","kicker");
       el("h1",hero,"People of Vellorin");
-      el("p",hero,"Explore known faces, affiliations and companions. Search by name or choose a directory.");
+      el("p",hero,"Search by name or browse the journal.");
     }
     el("h2",content,"Crossroads Company");
     const cards = el("div",content,null,"portraits");
@@ -132,9 +188,6 @@ function dashboard() {
       picture(item,r,150);
       el("span", item,r.title);
     }
-    el("h2",content,"Browse the journal");
-    const menu = el("div",content,null,"grid");
-    for (const key of data.sections) action(menu,label(key),()=>browse(key));
   });
 }
 function handoff() {

@@ -26,3 +26,7 @@ Phase IV is complete through PR #95. Phase V is awaiting player review and indep
 | 15 | IV · VLQS, [Living Quest System](quest-system.md) | Merged in #94 | 04, 12, 14 | State transitions, clue gates and reward replays | Conditions for branching and closure |
 | 16 | IV · VLTS, [Living Travel System](travel-system.md) | Merged in #95 | 07, 09, 15 | Atlas, time, supplies and encounters | Travel uncertainty and encounter triggers |
 | 17 | V · [Integration, campaign UI and GPT context](living-world-release.md) | Implemented on review branch | 01–16 | End-to-end regression, privacy and accessible UI | Presentation scope and release criteria |
+
+## Final nine-stage integration wave
+
+PRs #101–108 are merged with passing validation. They cover validation and Elira’s correction, calendar, celestial cycles, cultural calendars, climate, weather, seasonal life, and clothing and exposure. The ninth stage combines their existing owners in the [final Living World integration](living-world-integration.md). Release completion requires player approval, merge, and passing post-merge validation.

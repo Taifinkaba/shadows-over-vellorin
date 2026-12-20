@@ -13,8 +13,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 from campaign_library import Library, FACETS
-from campaign_context import unified
-from session_bridge import handoff
+from living_world_context import continuation_sheet, domain_context, essential_context, trusted_environment
 from character_context import art_manifest, directory
 from character_artwork import ART_MIMES, CANDIDATE
 from cartography import default_theme, scene
@@ -61,10 +60,19 @@ class Handler(BaseHTTPRequestHandler):
             lib = library(gm)
             if action == "home":
                 featured = [r for r in lib.rows.values() if r.get("art") and "party" in r["sections"]]
+                options = self.server.campaign_options if gm else {}
+                env = None
+                if options.get("weather_path") or options.get("weather_region"):
+                    env = trusted_environment(ROOT, weather_path=options["weather_path"],
+                                              weather_region=options["weather_region"])
                 result = dict(gm=gm, sections=lib.sections, facets=sorted(FACETS), featured=featured[:6],
-                              summary=unified(ROOT, 1, gm=gm))
+                              summary=essential_context(ROOT, scope="gm" if gm else "public", environment=env))
             elif action == "handoff" and gm:
-                result = {"text": handoff(ROOT)}
+                result = {"text": continuation_sheet(ROOT)}
+            elif action == "panel" and gm:
+                result = domain_context(ROOT, query["section"], scope="gm",
+                                        checkpoint_id=query.get("checkpoint"),
+                                        startup_options=self.server.campaign_options)
             elif action == "record":
                 result = lib.dossier(query["id"])
             elif action == "search":
@@ -151,9 +159,17 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port",type=int,default=4173)
     parser.add_argument("--gm", action="store_true", help="Create a temporary local GM link. Keep it private.")
+    parser.add_argument("--weather-state", type=Path, help="Trusted local GM weather save")
+    parser.add_argument("--weather-region", help="Verified region ID for the local GM projection")
+    parser.add_argument("--seasonal-location", help="Verified location ID for local seasonal context")
+    parser.add_argument("--clothing-state", type=Path, help="Trusted local GM clothing save")
     opts=parser.parse_args()
+    if not opts.gm and any((opts.weather_state, opts.weather_region, opts.seasonal_location, opts.clothing_state)):
+        parser.error("private scene inputs require local --gm")
     with ThreadingHTTPServer(("127.0.0.1",opts.port),Handler) as server:
         server.campaign_key = secrets.token_urlsafe(32) if opts.gm else None
+        server.campaign_options = dict(weather_path=opts.weather_state, weather_region=opts.weather_region,
+                                       seasonal_location=opts.seasonal_location, clothing_path=opts.clothing_state)
         if opts.gm:
             print(f"Private GM: http://127.0.0.1:{server.server_port}/campaign#{server.campaign_key}", file=sys.stderr, flush=True)
         print(f"Worldforge: http://127.0.0.1:{server.server_port}",flush=True)

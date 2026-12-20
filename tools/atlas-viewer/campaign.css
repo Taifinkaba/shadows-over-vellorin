@@ -52,3 +52,20 @@ dl{margin:0}
 dt{font-weight:bold;color:var(--red);border-top:1px solid var(--line);padding-top:.55rem}
 dd{margin:0 0 .7rem}
 @media(max-width:800px){main{display:block;margin:1rem auto}aside{width:100%;margin-bottom:1rem}#shelves{display:none}header nav{gap:.65rem;font-size:.93rem}header{gap:.5rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid button{padding:.5rem}.grid strong{font-size:1.08rem}}
+
+.hero .identity { font-weight: 700; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; margin: 1rem 0; }
+.stats div { border-block-start: 1px solid #896b44; padding-block-start: .45rem; min-width: 0; }
+.stats dt { color: inherit; border: 0; padding: 0; font-size: .8rem; }
+.stats dd { margin: 0; font-size: clamp(.8rem, 2vw, 1.15rem); font-variant-numeric: tabular-nums; }
+.environment-line, .gear-line { overflow-wrap: anywhere; }
+.hero .warning { border-inline-start: .2rem solid currentColor; padding-inline-start: .65rem; }
+.hero .gear-line { display: block; color: var(--gold); }
+.campaign-sections { margin-block: 1rem; }
+.campaign-section :is(dt, dd, pre) { overflow-wrap: anywhere; word-break: break-word; }
+.choice-list { display: flex; flex-wrap: wrap; gap: .35rem; }
+.action-draft textarea { min-height: 5rem; margin-block: .65rem; }
+@media (max-width: 420px) {
+  .stats { gap: .35rem; }
+  .choice-list button { text-align: start; }
+}
