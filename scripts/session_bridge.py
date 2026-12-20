@@ -32,7 +32,13 @@ END = ["chronology", "checkpoint", "events", "resources", "progression", "invent
 def startup(root, *, scene=False, participants=(),
             weather_path=None, weather_region=None,
             seasonal_location=None, seasonal_scope=None,
-            personal_appointments=(), clothing_path=None):
+            personal_appointments=(), clothing_path=None, accepted_revision=None):
+    if accepted_revision is not None:
+        if __package__:
+            from .living_world_context import verify_accepted_revision
+        else:
+            from living_world_context import verify_accepted_revision
+        verify_accepted_revision(root, accepted_revision)
     cp = read_json(root/START[2])
     bard, ctx = cp["provenance"]["wandering_bard"], cp["context"]
     actor = bard["active_persona"].casefold()
@@ -69,6 +75,21 @@ def startup(root, *, scene=False, participants=(),
     else:
         from environmental_exposure import startup_clothing
     info["clothing"] = startup_clothing(root, info["calendar"], cp["time"], path=clothing_path)
+    if __package__:
+        from .living_world_context import environmental_context
+    else:
+        from living_world_context import environmental_context
+    calendar = info["calendar"]
+    if calendar is not None:
+        if __package__:
+            from .campaign_calendar import CampaignMoment
+        else:
+            from campaign_calendar import CampaignMoment
+        moment = CampaignMoment.from_stamp(dict(year=calendar["year"], day=calendar["annual_day"], time=cp["time"]))
+        info["environment"] = environmental_context(root, moment, region=weather_region,
+                                                    location=cp["location"], current=info["weather"]["current"],
+                                                    gm=True)
+
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
@@ -90,11 +111,11 @@ def startup(root, *, scene=False, participants=(),
 
 
 def handoff(root, *, scene=False, participants=(), weather_path=None, weather_region=None,
-            seasonal_location=None, seasonal_scope=None, personal_appointments=(), clothing_path=None):
+            seasonal_location=None, seasonal_scope=None, personal_appointments=(), clothing_path=None, accepted_revision=None):
     s = startup(root, scene=scene, participants=participants, weather_path=weather_path,
                 weather_region=weather_region, seasonal_location=seasonal_location,
                 seasonal_scope=seasonal_scope, personal_appointments=personal_appointments,
-                clothing_path=clothing_path)
+                clothing_path=clothing_path, accepted_revision=accepted_revision)
     weather = s["weather"]
     current = weather["current"]
     weather_status = (current.get("pattern") or current["status"]) if current else weather["status"]

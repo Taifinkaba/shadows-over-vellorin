@@ -28,6 +28,8 @@ The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and
 
 [Seasonal life](docs/seasonal-life.md) routes agriculture, ecology, commerce, NPC schedules and ordinary activities through the existing campaign authorities.
 
+[Final Living World integration](docs/living-world-integration.md) links the compact campaign interface, gameplay authorization, and Session V continuation.
+
 ## Geography and travel
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.

@@ -20,6 +20,7 @@ try {
                    "action=search&section=finances&gm=true","action=record&id=theron-ashvale","action=handoff"]) {
     assert.doesNotMatch(await (await get(q)).text(),privateTerms);
   }
+  assert.equal((await get("action=panel&section=finances")).status(),404);
   await page.goto(base+"/campaign");
   await page.locator(".portraits img").first().waitFor();
   assert.doesNotMatch(await page.content(),privateTerms);
@@ -36,6 +37,26 @@ try {
   assert.equal(new URL(page.url()).hash,"");
   await page.waitForFunction(()=>document.querySelector(".portraits img")?.naturalWidth>0);
   assert.ok(await page.locator(".portraits img").first().getAttribute("alt"));
+  const panels=page.locator(".campaign-section");
+  assert.equal(await panels.count(),18);
+  assert.equal(await page.locator(".campaign-section[open]").count(),0);
+  const environment=page.locator('[data-panel="environment"]');
+  const wardrobe=page.locator('[data-panel="clothing"]');
+  assert.equal(await environment.locator("dl").count(),0);
+  await environment.locator("summary").focus();
+  await page.keyboard.press("Space");
+  await environment.getByText("Weather status",{exact:true}).waitFor();
+  await wardrobe.locator("summary").click();
+  await wardrobe.getByText("Status",{exact:true}).waitFor();
+  assert.equal(await page.locator(".campaign-section[open]").count(),2);
+  await environment.locator("summary").click();
+  assert.equal(await wardrobe.getAttribute("open"),"");
+  assert.match(await page.locator(".environment-line").innerText(),/Early Autumn.*Unestablished.*Unknown/);
+  await page.getByRole("button",{name:/Enter a custom action/}).click();
+  await page.getByRole("textbox",{name:"Draft action"}).fill("Ask Garrun about the next shelter.");
+  assert.match(await page.locator("#action-draft").inputValue(),/Ask Garrun/);
+  assert.equal(await get("action=panel&section=environment").then(r=>r.status()),404);
+
   await page.getByText("Open GPT handoff").click();
   assert.match(await page.locator("textarea").inputValue(),/END SESSION/);
   async function search(section,query) {
@@ -73,6 +94,19 @@ try {
     await page.locator(".record summary").first().click();
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
+  await page.route("**/api/campaign?*", async route => {
+    if (new URL(route.request().url()).searchParams.get("action") !== "home") return route.continue();
+    const response = await route.fetch();
+    const data = await response.json();
+    data.summary.persona = "Synthetic display with a deliberately long campaign identity";
+    data.summary.character.mp = 999999999999;
+    data.summary.environment.environmental_warnings = ["Synthetic travel warning"];
+    await route.fulfill({response, json:data});
+  });
+  await page.locator("#home").click();
+  await page.getByText("Synthetic travel warning").waitFor();
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.unrouteAll();
   for(const link of ["/","/people"]) assert.equal((await page.request.get(base+link)).status(),200);
   await page.goto(base+"/campaign#invalid");
   await page.reload();

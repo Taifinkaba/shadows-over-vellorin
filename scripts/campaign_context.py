@@ -242,6 +242,10 @@ def unified(root, level, *, gm=False, subject="", section="", filters=None, offs
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--play-context", choices=("public", "player", "gm"),
+                        help="Compact integration context or single domain with --section")
+    parser.add_argument("--accepted-revision", help="Verify a full accepted main SHA for the continuation or play context")
+    parser.add_argument("--continuation", action="store_true", help="Print the local Session V continuation sheet")
     parser.add_argument("--level", type=int, choices=range(1, 6))
     parser.add_argument("--gm", action="store_true", help="Local trusted GM view only")
     parser.add_argument("--handoff", action="store_true")
@@ -274,8 +278,40 @@ def main():
     parser.add_argument("--underworld-kind")
     parser.add_argument("--clothing-state", type=Path, help="Private clothing and exposure state for the GM handoff")
     args = parser.parse_args()
-    if (args.weather_state or args.clothing_state) and not (args.gm and args.handoff):
-        parser.error("private weather and clothing state require --gm --handoff")
+    if (args.weather_state or args.clothing_state) and not (
+            args.gm and (args.handoff or args.play_context == "gm")):
+        parser.error("private weather and clothing state require a trusted local GM context")
+    if args.accepted_revision:
+        if __package__:
+            from .living_world_context import verify_accepted_revision
+        else:
+            from living_world_context import verify_accepted_revision
+        verify_accepted_revision(ROOT, args.accepted_revision)
+    if args.continuation:
+        if __package__:
+            from .living_world_context import continuation_sheet
+        else:
+            from living_world_context import continuation_sheet
+        print(continuation_sheet(ROOT))
+        return
+    if args.play_context:
+        if args.play_context == "gm" and not args.gm:
+            parser.error("GM context requires explicit local --gm")
+        if __package__:
+            from .living_world_context import domain_context, essential_context, trusted_environment
+        else:
+            from living_world_context import domain_context, essential_context, trusted_environment
+        if args.section:
+            view = domain_context(ROOT, args.section, scope=args.play_context, persona=args.actor,
+                                  startup_options={"weather_region": args.weather_region,
+                                                   "weather_path": args.weather_state,
+                                                   "clothing_path": args.clothing_state})
+        else:
+            env = (trusted_environment(ROOT, weather_path=args.weather_state, weather_region=args.weather_region)
+                   if args.gm and args.play_context == "gm" and (args.weather_state or args.weather_region) else None)
+            view = essential_context(ROOT, scope=args.play_context, persona=args.actor, environment=env)
+        print(json.dumps(view, indent=2, ensure_ascii=False))
+        return
     if args.handoff:
         if not args.gm:
             parser.error("handoff requires explicit local --gm")
