@@ -1,0 +1,1025 @@
+{
+  "schema_version": 1,
+  "equipment": [
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "cooking-pot",
+      "name": "Cooking pot",
+      "category": "camp-equipment",
+      "capabilities": [
+        "boiling-vessel"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "cooking-utensils",
+      "name": "Cooking utensils",
+      "category": "camp-equipment",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "knife",
+      "name": "Knife",
+      "category": "camp-equipment",
+      "capabilities": [
+        "cutting-facility"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "skewers",
+      "name": "Skewers",
+      "category": "camp-equipment",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "fire-kit",
+      "name": "Fire kit",
+      "category": "camp-equipment",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "kettle",
+      "name": "Kettle",
+      "category": "camp-equipment",
+      "capabilities": [
+        "boiling-vessel"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "ladle",
+      "name": "Ladle",
+      "category": "camp-equipment",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "basic-preparation-board",
+      "name": "Basic preparation board",
+      "category": "camp-equipment",
+      "capabilities": [
+        "food-preparation-surface"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "skillet",
+      "name": "Skillet",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "searing-surface"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "cauldron",
+      "name": "Cauldron",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "boiling-vessel"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "dutch-oven",
+      "name": "Dutch oven",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "baking-chamber"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "mortar-and-pestle",
+      "name": "Mortar and pestle",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "grinding-facility"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "spice-containers",
+      "name": "Spice containers",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "storage"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "portable-cooking-surface",
+      "name": "Portable cooking surface",
+      "category": "adventurers-kitchen",
+      "capabilities": [
+        "food-preparation-surface"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "specialized-preparation-utensils",
+      "name": "Specialized preparation utensils",
+      "category": "adventurers-kitchen",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "portable-oven",
+      "name": "Portable oven",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "baking-chamber"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "traveling-stove",
+      "name": "Traveling stove",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "controlled-heat-source"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "water-tank",
+      "name": "Water tank",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "storage"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "preparation-counters",
+      "name": "Preparation counters",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "food-preparation-surface"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "pantry-compartments",
+      "name": "Pantry compartments",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "storage"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "insulated-storage",
+      "name": "Insulated storage",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "storage"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "portable-smoking-equipment",
+      "name": "Portable smoking equipment",
+      "category": "mobile-kitchen",
+      "capabilities": [
+        "smoking-chamber"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "wagon-kitchen-module",
+      "name": "Wagon kitchen module",
+      "category": "mobile-kitchen",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "stationary-oven",
+      "name": "Stationary oven",
+      "category": "professional-kitchen",
+      "capabilities": [
+        "baking-chamber"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "multiple-cooking-stations",
+      "name": "Multiple cooking stations",
+      "category": "professional-kitchen",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "professional-preparation-surfaces",
+      "name": "Professional preparation surfaces",
+      "category": "professional-kitchen",
+      "capabilities": [
+        "food-preparation-surface"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "baking-station",
+      "name": "Baking station",
+      "category": "professional-kitchen",
+      "capabilities": [
+        "baking-chamber"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "butchery-station",
+      "name": "Butchery station",
+      "category": "professional-kitchen",
+      "capabilities": [
+        "cutting-facility"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "pantry-and-storage-rooms",
+      "name": "Pantry and storage rooms",
+      "category": "professional-kitchen",
+      "capabilities": [
+        "storage"
+      ],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "beverage-preparation-facility",
+      "name": "Beverage preparation facility",
+      "category": "professional-kitchen",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "commercial-serving-facility",
+      "name": "Commercial serving facility",
+      "category": "professional-kitchen",
+      "capabilities": [],
+      "status": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "runic-temperature-control",
+      "name": "Runic temperature control",
+      "category": "runic-kitchen",
+      "capabilities": [
+        "magical-temperature-control"
+      ],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "magical-preservation-chamber",
+      "name": "Magical preservation chamber",
+      "category": "runic-kitchen",
+      "capabilities": [
+        "preservation"
+      ],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "controlled-heating-enchantments",
+      "name": "Controlled heating enchantments",
+      "category": "runic-kitchen",
+      "capabilities": [
+        "controlled-heat-source"
+      ],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "mana-isolation",
+      "name": "Mana isolation",
+      "category": "runic-kitchen",
+      "capabilities": [
+        "magical-isolation"
+      ],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "specialized-infusion-vessels",
+      "name": "Specialized infusion vessels",
+      "category": "runic-kitchen",
+      "capabilities": [],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "material": null,
+      "quality": null,
+      "weight": null,
+      "volume": null,
+      "portability": null,
+      "workspace": null,
+      "utilities": null,
+      "capacity": null,
+      "techniques": null,
+      "condition": null,
+      "maintenance": null,
+      "owner_refs": null,
+      "access_refs": null,
+      "price_refs": null,
+      "mana_pool_ref": null,
+      "certification": null,
+      "id": "experimental-culinary-enchantments",
+      "name": "Experimental culinary enchantments",
+      "category": "runic-kitchen",
+      "capabilities": [],
+      "status": "research-only",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    }
+  ],
+  "kitchen_states": [
+    "planned",
+    "under-construction",
+    "operational",
+    "unavailable"
+  ]
+}

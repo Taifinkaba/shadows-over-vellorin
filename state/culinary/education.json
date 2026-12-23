@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "ranks": [
+    {
+      "id": "culinary-rank-1",
+      "title": "Untrained"
+    },
+    {
+      "id": "culinary-rank-2",
+      "title": "Novice Cook"
+    },
+    {
+      "id": "culinary-rank-3",
+      "title": "Camp Cook"
+    },
+    {
+      "id": "culinary-rank-4",
+      "title": "Apprentice"
+    },
+    {
+      "id": "culinary-rank-5",
+      "title": "Household Cook"
+    },
+    {
+      "id": "culinary-rank-6",
+      "title": "Journeyman"
+    },
+    {
+      "id": "culinary-rank-7",
+      "title": "Professional Chef"
+    },
+    {
+      "id": "culinary-rank-8",
+      "title": "Gourmet Chef"
+    },
+    {
+      "id": "culinary-rank-9",
+      "title": "Master Chef"
+    },
+    {
+      "id": "culinary-rank-10",
+      "title": "Grandmaster Chef"
+    }
+  ],
+  "technique_stages": [
+    "unknown",
+    "introduced",
+    "theoretical",
+    "practicing",
+    "competent",
+    "advanced",
+    "mastered"
+  ],
+  "methods": [
+    "textbook-reading",
+    "recipe-study",
+    "observation",
+    "apprenticeship",
+    "guided-instruction",
+    "practice",
+    "kitchen-work",
+    "examination",
+    "competition",
+    "experimentation",
+    "recipe-development"
+  ],
+  "threshold_candidates": [],
+  "source_refs": [
+    "docs/culinary-system.md"
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "books": [
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "fire-salt-and-the-hearth",
+      "title": "Fire, Salt and the Hearth",
+      "series": "Foundational Culinary Textbooks",
+      "volume": 1,
+      "curriculum": [
+        "Fire management",
+        "Knife fundamentals",
+        "Boiling",
+        "Basic roasting",
+        "Simple breads",
+        "Campfire meals",
+        "Ingredient identification"
+      ],
+      "techniques": [
+        "boiling",
+        "roasting",
+        "breadmaking"
+      ],
+      "recipes": [],
+      "recommended_ranks": [
+        "culinary-rank-1",
+        "culinary-rank-2"
+      ],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-hearthkeepers-ladle",
+      "title": "The Hearthkeeper's Ladle",
+      "series": "Foundational Culinary Textbooks",
+      "volume": 2,
+      "curriculum": [
+        "Household cooking",
+        "Soups and stews",
+        "Sauces",
+        "Ingredient preparation",
+        "Portioning",
+        "Kitchen organization"
+      ],
+      "techniques": [
+        "stewing",
+        "sauce-preparation",
+        "portioning"
+      ],
+      "recipes": [],
+      "recommended_ranks": [
+        "culinary-rank-3",
+        "culinary-rank-4"
+      ],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "spices-of-the-wandering-roads",
+      "title": "Spices of the Wandering Roads",
+      "series": "Foundational Culinary Textbooks",
+      "volume": 3,
+      "curriculum": [
+        "Regional seasoning",
+        "Food preservation",
+        "Ingredient substitutions",
+        "Advanced preparation",
+        "Traveling cuisine",
+        "Efficient batch cooking"
+      ],
+      "techniques": [
+        "drying",
+        "salting"
+      ],
+      "recipes": [],
+      "recommended_ranks": [
+        "culinary-rank-5",
+        "culinary-rank-6"
+      ],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-gilded-platter",
+      "title": "The Gilded Platter",
+      "series": "Foundational Culinary Textbooks",
+      "volume": 4,
+      "curriculum": [
+        "Gourmet cooking",
+        "Noble dining",
+        "Presentation",
+        "Multi-course meals",
+        "Professional kitchen management"
+      ],
+      "techniques": [
+        "plating",
+        "multi-course-preparation"
+      ],
+      "recipes": [],
+      "recommended_ranks": [
+        "culinary-rank-7",
+        "culinary-rank-8"
+      ],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "grandmaster-of-the-flame",
+      "title": "Grandmaster of the Flame",
+      "series": "Foundational Culinary Textbooks",
+      "volume": 5,
+      "curriculum": [
+        "Culinary innovation",
+        "Signature dishes",
+        "Advanced preparation",
+        "Rare ingredients",
+        "Large-scale kitchen coordination",
+        "Original recipe development"
+      ],
+      "techniques": [],
+      "recipes": [],
+      "recommended_ranks": [
+        "culinary-rank-9",
+        "culinary-rank-10"
+      ],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-adventurers-hearth",
+      "title": "The Adventurer's Hearth",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Campfire meals and workspace"
+      ],
+      "techniques": [
+        "open-hearth-cooking"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-butchers-compendium",
+      "title": "The Butcher's Compendium",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Meat preparation and portioning"
+      ],
+      "techniques": [
+        "meat-preparation",
+        "portioning"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-copper-kettle",
+      "title": "The Copper Kettle",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Liquid cooking and vessel care"
+      ],
+      "techniques": [
+        "boiling",
+        "simmering"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-traveling-provisioner",
+      "title": "The Traveling Provisioner",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Trail provisions and storage"
+      ],
+      "techniques": [
+        "drying",
+        "salting"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "from-orchard-to-table",
+      "title": "From Orchard to Table",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Orchard food and fruit preparations"
+      ],
+      "techniques": [
+        "juice-preparation"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "roots-herbs-and-aromatics",
+      "title": "Roots, Herbs and Aromatics",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Plant identification and culinary aromatics"
+      ],
+      "techniques": [
+        "vegetable-preparation"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-fishermans-table",
+      "title": "The Fisherman's Table",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Fish preparation and cooking"
+      ],
+      "techniques": [
+        "fish-preparation",
+        "poaching"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-brewers-almanac",
+      "title": "The Brewer's Almanac",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Brewing and fermentation"
+      ],
+      "techniques": [
+        "brewing",
+        "fermentation"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-art-of-the-noble-banquet",
+      "title": "The Art of the Noble Banquet",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Banquet service and presentation"
+      ],
+      "techniques": [
+        "multi-course-preparation",
+        "plating"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-street-merchants-kitchen",
+      "title": "The Street Merchant's Kitchen",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Portable preparation and service"
+      ],
+      "techniques": [
+        "grilling"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "broths-and-arcane-reductions",
+      "title": "Broths and Arcane Reductions",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Arcane culinary research"
+      ],
+      "techniques": [
+        "mana-infusion",
+        "reductions"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "research-only",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-healers-hearth",
+      "title": "The Healer's Hearth",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Medicinal food research and certification boundaries"
+      ],
+      "techniques": [],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "research-only",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-silent-pantry",
+      "title": "The Silent Pantry",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Food safety and fictional culinary toxicology"
+      ],
+      "techniques": [],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-festival-cooks-handbook",
+      "title": "The Festival Cook's Handbook",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Festival batch planning and coordination"
+      ],
+      "techniques": [
+        "multi-course-preparation"
+      ],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    },
+    {
+      "author_ref": null,
+      "edition": null,
+      "origin_ref": null,
+      "language": null,
+      "availability": null,
+      "rarity": null,
+      "required_knowledge": null,
+      "study_requirements": null,
+      "assessment_requirements": null,
+      "ownership_refs": null,
+      "access_refs": null,
+      "historical_evidence": null,
+      "id": "the-kitchens-of-vellorin",
+      "title": "The Kitchens of Vellorin",
+      "series": null,
+      "volume": null,
+      "curriculum": [
+        "Regional practices and regional variation"
+      ],
+      "techniques": [],
+      "recipes": [],
+      "recommended_ranks": [],
+      "status": "approved-design",
+      "visibility": "design",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ]
+    }
+  ]
+}
