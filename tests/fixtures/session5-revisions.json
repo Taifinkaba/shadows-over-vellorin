@@ -129,6 +129,10 @@
       "before_sha256": "5b4d2ce48ade74a8e6e3fd4e12f58e40fcce0681b9e77d1516603b5565b7d9e0",
       "after_sha256": "dc5aca9bf53a63def12252ca33f852d64d8cefaa9b117357f1478c91d8a9da28"
     },
+    "tests/test_living_characters.py": {
+      "before_sha256": "5bd990c4247c3bdd5814b67ace8d08c7828c7519a644d19ee4dfa3c0674d2c60",
+      "after_sha256": "7b3004c56389bff466c93fbaa53a2212a3ab25d3178b0f049887264836b7392a"
+    },
     "tests/test_living_guilds.py": {
       "before_sha256": "953dbf40e050ae5b9af6269d447070b04e24d8cfc1e9f24eeacbeca0f0663168",
       "after_sha256": "f911998b2f95a434e99c0ec33e8764b7d5559db2d637eea506dc0e3b9e96bd03"
