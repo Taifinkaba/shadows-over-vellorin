@@ -187,7 +187,7 @@ def employment_opportunities(rows, local, end, *, persona=None, skills=None, sco
 
 def festival_plan(root, checkpoint, *, persona):
     """Return the current plan's qualified targets to its specifically documented principals."""
-    if persona not in {"duskiel", "venom"} or checkpoint["provenance"].get("session") != 4:
+    if persona not in {"duskiel", "venom"} or checkpoint["provenance"].get("session") not in {4, 5}:
         return None
     path = "state/session4.json"
     register = read_json(root / path)
@@ -225,7 +225,7 @@ def current_business_commitments(root, checkpoint, *, persona):
                     "clearstream-irrigation", "grand-festival"),
         "venom": ("grand-festival",),
     }.get(persona, ())
-    if not routed or checkpoint["provenance"].get("session") != 4:
+    if not routed or checkpoint["provenance"].get("session") not in {4, 5}:
         return ()
     source = "state/session4.json"
     known = read_json(root / source)["register"]

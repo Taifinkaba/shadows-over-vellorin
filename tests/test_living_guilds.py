@@ -5,6 +5,8 @@ from pathlib import Path
 import unittest
 
 from scripts import guild_context as gc, living_guilds as g
+from snapshot_helpers import current_event_stamp
+
 from scripts.campaign_context import build_context
 from scripts.factions import Agreement, Delegation
 from scripts.validate import ValidationError, read_json
@@ -303,7 +305,7 @@ class GuildTests(unittest.TestCase):
         for kind in ("credential", "registration", "promotion"):
             change = dict(owner_path=owner, domain="guild", claim_id=g.claim(kind, WAY, "record"),
                           before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=277, campaign_time="16:30",
+            event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(**current_event_stamp(ROOT),
                 event_id="fixture-event", event_type="guild-activity", originating_system="guild",
                 actor_ids=["duskiel"], affected_entity_ids=[WAY], faction_refs=[WAY], public_persona_id="duskiel",
                 visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

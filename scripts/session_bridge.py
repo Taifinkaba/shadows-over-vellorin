@@ -128,17 +128,22 @@ def handoff(root, *, scene=False, participants=(), weather_path=None, weather_re
         seasonal_line.append(f"Seasonal life · {season} · {local} · personal commitments {commitments}")
     b, p, c = s["wandering"], s["stats"], s["checkpoint"]
     policy = s["permissions"] or {}
+    purse, reserve = b["earned_purse_cp"], b["emergency_reserve_cp"]
+    purse_line = (f"Earned {purse:,} CP · reserve {reserve:,} CP · keep estate funds separate."
+                  if purse is not None and reserve is not None else
+                  "Closing purse and reserve unverified. Retrieve the dated finance ledger separately.")
     return "\n".join([
         f'GM only · {s["repository"]} · {s["branch"]}',
         f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
         s["situation"], s["next_scene"],
         *seasonal_line,
         f"Weather · {weather_status} · clothing and exposure · {s['clothing']['status']}",
-        f'Level {p["level"]} · HP {p["hp"]}/{p["hp_max"]} · personal MP {p["mp"]}/{p["mp_max"]} · '
+        f"Level {p['level']} · HP {p['hp']}/{p['hp_max']} · personal MP "
+        f"{p['mp'] if p['mp'] is not None else 'unknown'}/{p['mp_max']} · "
         f'DEF {p["defense"]} / {s["equipped_defense"]} equipped · public rank {b["public_rank"] if s["persona"] == "Duskiel" else b.get("venom_public_rank") or "unverified"}',
         "Companions recorded here — " + (", ".join(s["companions"]) or "none listed"),
         f'Company {b["party_id"]} · captain {b["captain_id"]} · contract {b["active_contract"] or "none recorded"}',
-        f'Earned {b["earned_purse_cp"]:,} CP · reserve {b["emergency_reserve_cp"]:,} CP · keep estate funds separate.',
+        purse_line,
         "Equipment and permitted effects — " + ", ".join(policy.get("approved", [])),
         "Restricted — " + ", ".join(policy.get("restricted", [])),
         "Objectives — " + " / ".join(s["objectives"]), s["verification"],
@@ -194,6 +199,13 @@ def personas(root):
     return views
 
 
+def finance_checkpoint(root, checkpoint):
+    """Return the checkpoint reconciled by the dated finance ledger."""
+    session_close = checkpoint.get("provenance", {}).get("session5", {})
+    path = session_close.get("finance_as_of_checkpoint")
+    return read_json(root / path) if path else checkpoint
+
+
 def release_check(root):
     """Cheap joins for every full validation. Deep catalog checks run in release tests."""
     cp = read_json(root/START[2])
@@ -205,14 +217,16 @@ def release_check(root):
     # The combined Day 117 persona and account projection starts at ledger v17.
     if ledger["schema_version"] < 17:
         return
+    ledger_checkpoint = finance_checkpoint(root, cp)
     finance = ledger["as_of"]
-    require(all(finance[k] == cp[k] for k in ("date", "time", "location"))
-            and finance["session_status"] == cp["status"], "checkpoint and ledger need reconciliation")
-    bard = cp["provenance"]["wandering_bard"]
+    require(all(finance[k] == ledger_checkpoint[k] for k in ("date", "time", "location"))
+            and finance["session_status"] == ledger_checkpoint["status"], "checkpoint and ledger need reconciliation")
+    bard = ledger_checkpoint["provenance"]["wandering_bard"]
     accounts = ledger["wandering_accounts"]
     require(accounts["earned-personal-purse"]["balance_cp"] == bard["earned_purse_cp"]
             and accounts["original-emergency-reserve"]["balance_cp"] == bard["emergency_reserve_cp"],
             "review wandering balances against their ledger")
+    bard = cp["provenance"]["wandering_bard"]
     refs = read_json(root/"state/relationships/registry.json")["public_identity_refs"]
     require(refs.get(bard["active_persona"].casefold()) == bard["active_persona"]
             and bard["captain_id"] in cp["context"]["party_roles"], "review active persona and captain")

@@ -217,7 +217,8 @@ class EventTests(unittest.TestCase):
         before = [path.read_bytes() for path in paths]
         checkpoint = json.loads(before[0])
         self.assertEqual(checkpoint["status"], "ENDED")
-        moment = Moment(862, 277, 16, 30)
+        year, day = map(int, checkpoint["date"].split()[1::2])
+        moment = Moment.from_stamp(dict(year=year, day=day, time=checkpoint["time"]))
 
         def projection():
             return asdict(solar_conditions(moment)), asdict(lunar_conditions(moment)), upcoming_events(
@@ -226,8 +227,7 @@ class EventTests(unittest.TestCase):
 
         self.assertEqual(projection(), projection())
         self.assertEqual(before, [path.read_bytes() for path in paths])
-        self.assertEqual((checkpoint["date"], checkpoint["time"]), ("Year 862 Day 277", "16:30"))
-        self.assertEqual(moment.format_date(), "Harvestfall 4, Year 862")
+        self.assertEqual(moment.stamp(), dict(year=year, day=day, time=checkpoint["time"]))
         for field in (b"hp_max: 58", b"mp_max: 121"):
             self.assertIn(field, before[2])
         self.assertEqual(set(asdict(astronomical_illumination(moment))),

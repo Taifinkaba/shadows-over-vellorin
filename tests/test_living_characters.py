@@ -113,11 +113,18 @@ class LivingCharacterTests(unittest.TestCase):
         current["shipped_artwork_files"] = len(original_art)
         current["approved_artwork"] = len({row["entity_id"] for row in original_art
                                            if row["approval"] == "approved-reference"})
-        self.assertEqual(population["after"], current)
+        owners = {row["id"]: row for row in audit_data["owners"]}
+        expected = deepcopy(population["after"])
+        if self.sheet("theron-ashvale")["mp"] is None:
+            self.assertEqual(owners["theron-ashvale"]["missing"]["combat"], ["mp"])
+            self.assertIn("mp", owners["theron-ashvale"]["intentional_unknowns"])
+            self.assertFalse(owners["theron-ashvale"]["complete_combat"])
+            expected["missing_by_category"]["combat"] += 1
+            expected["complete_combat"] -= 1
+        self.assertEqual(expected, current)
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
-        civilians = {row["id"]: row for row in audit_data["owners"]}
-        self.assertIn("current combat assessment not required", civilians["harlan-wheatmere"]["not_applicable"])
-        self.assertIn("current combat assessment not required", civilians["tazari-moonstep"]["not_applicable"])
+        self.assertIn("current combat assessment not required", owners["harlan-wheatmere"]["not_applicable"])
+        self.assertIn("current combat assessment not required", owners["tazari-moonstep"]["not_applicable"])
         self.assertTrue(any(edge["source"] == "borren-thornroot" and edge["target"] == "veyla-thornroot"
                             for edge in self.data["connections"]))
         context = local_context(ROOT, "torran-thornroot", "professional")

@@ -31,5 +31,6 @@ class EternalLegacyTests(unittest.TestCase):
         self.assertEqual(cash['controlled']['amount_cp'], ledger['endpoint']['total_cp'])
         self.assertEqual(cash['committed_unpaid']['amount_cp'], ledger['year860_domestic_allocations_cp']['healing_springs_commitment'])
         self.assertIsNone(cash['uncommitted']['amount_cp'])
-        self.assertEqual(cash['earned-personal-purse']['amount_cp'], cp['provenance']['wandering_bard']['earned_purse_cp'])
-        self.assertEqual(cash['original-emergency-reserve']['amount_cp'], cp['provenance']['wandering_bard']['emergency_reserve_cp'])
+        for ident in ('earned-personal-purse', 'original-emergency-reserve'):
+            self.assertEqual(cash[ident]['amount_cp'], ledger['wandering_accounts'][ident]['balance_cp'])
+            self.assertIn(ledger['as_of']['date'], cash[ident]['verified_date'])

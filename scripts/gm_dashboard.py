@@ -128,7 +128,7 @@ def build_dashboard(root):
     hero={}
     for field in ('hp','hp_max','mp','mp_max','defense'):
         hero[field]=value(c['theron'][field],checkpoint+'#/theron/'+field,date)
-    if year_end or working_treasury:
+    if year_end or working_treasury or c['theron']['mp'] is None:
         hero['mp']['as_of'] = None
         hero['mp']['qualification'] = 'Last tracked; current reading unverified'
     for field in ('equipped_defense','staff_mp','staff_mp_max','wagon_mp','wagon_mp_max','chronos_eye_locked','dragon_slayer_locked'):
@@ -190,8 +190,8 @@ def build_dashboard(root):
         for ident in ('earned-personal-purse', 'original-emergency-reserve'):
             finances[ident.replace('-', '_')+'_cp'] = value(
                 ledger['wandering_accounts'][ident]['balance_cp'],
-                ledgerref+'#/wandering_accounts/'+ident+'/balance_cp', date,
-                'Independent balance outside the domestic treasury')
+                ledgerref+'#/wandering_accounts/'+ident+'/balance_cp', ledger['as_of']['date'],
+                'Last ledger balance outside the domestic treasury')
     if beyond:
         allocations = ledger[window+'_domestic_allocations_cp']
         for field, key, qualification in (

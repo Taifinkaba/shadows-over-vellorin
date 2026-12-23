@@ -1,3 +1,14 @@
+# Session V reconciliation queue
+
+The closing scene is recorded from the player handoff. Recover the ordered play record before posting any individual changes that depend on it.
+
+- Match qualifying XP to original receipts before adopting the cumulative estimate. Verify other characters' ranks and pools independently.
+- Confirm closing personal mana, equipment charges, effects, weather, clothing and exposure. Do not infer recovery from capacity.
+- Verify the five offenders' custody, injuries, merchant care, the item-by-item personal claim and third-party title, and the notebook's access and custody. The camp personal claim, possible stolen property and evidence are separate.
+- Recover the actual purse postings, reserve statements, Ashen Mile payment and custody receipts, Crossroads repair and construction receipts, and festival commitments. Earlier financial accounts remain dated last reports.
+- Verify the approved name-to-owner mapping before changing stable identities, aliases or related references. Check new names with VNIR before adding new owners. Recover the original composition records and the corrected relationship scene.
+- Retrieve scoped research and equipment trial evidence, failures and actual certificates. Designs, read formulas and experiments do not grant practical abilities. Keep restricted discoveries and receipts in private storage.
+
 # Open verifications — Year 860 close
 
 Preserve these as open, without inventing resolutions:

@@ -72,3 +72,10 @@ def current_scene(root):
     """Read the canonical fields that every live dashboard projects."""
     cp = json.loads((root / "state/checkpoint.json").read_text())
     return {key: cp[key] for key in ("date", "time", "location", "status")}
+
+
+def current_event_stamp(root):
+    """Date synthetic reconciliation events at the checkout's current instant."""
+    checkpoint = current_scene(root)
+    year, day = map(int, checkpoint["date"].split()[1::2])
+    return {"campaign_year": year, "campaign_day": day, "campaign_time": checkpoint["time"]}

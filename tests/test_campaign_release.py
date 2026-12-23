@@ -166,7 +166,10 @@ class Integration(unittest.TestCase):
 
     def test_l_complete_or_nothing(self):
         row = events.live("test-session","objective")
-        row.update(visibility="gm-restricted", actor_ids=["duskiel"],public_persona_id="duskiel")
+        checkpoint = read_json(ROOT / events.CHECKPOINT)
+        day = int(checkpoint["date"].rsplit(" ", 1)[1])
+        row.update(visibility="gm-restricted", actor_ids=["duskiel"], public_persona_id="duskiel",
+                   campaign_day=day, campaign_time=checkpoint["time"])
         paths = [events.QUEST,events.ITEM,"state/finance-ledger.json","state/relationships/records/rel-aeloryn--theron-ashvale.json"]
         domains = ["quest","inventory","finance","relationship"]
         row["state_changes"] = [dict(owner_path=path,domain=domain,claim_id="test-"+domain,
@@ -258,8 +261,11 @@ class ReleaseViews(unittest.TestCase):
         self.assertNotIn("capability_routes",one)
         self.assertEqual(self.context(2)["resources"]["equipped_defense"],cp["resources"]["equipped_defense"])
         text=bridge.handoff(ROOT)
+        amounts = (one["wandering"]["earned_purse_cp"], one["wandering"]["emergency_reserve_cp"])
+        expected_finances = (tuple(f"{amount:,}" for amount in amounts) if all(x is not None for x in amounts)
+                             else ("Closing purse and reserve unverified",))
         for word in (one["checkpoint"]["date"], one["checkpoint"]["time"], "START SESSION", "END SESSION",
-                     f'{one["wandering"]["earned_purse_cp"]:,}', f'{one["wandering"]["emergency_reserve_cp"]:,}'):
+                     *expected_finances):
             self.assertIn(word,text)
         self.assertLess(len(text),3200)
         packet=dict.fromkeys(bridge.END,"verified unchanged")

@@ -5,6 +5,8 @@ from pathlib import Path
 import unittest
 
 from scripts import quests as q, quest_context as ui, quest_rewards as money
+from snapshot_helpers import current_event_stamp
+
 from scripts.campaign_context import build_context
 from scripts.guild_context import history, WAYFARERS
 from scripts.validate import ValidationError, read_json
@@ -301,7 +303,7 @@ class QuestTests(unittest.TestCase):
         old = b"synthetic earlier snapshot"
         change = dict(owner_path=owner, domain="quest", claim_id=money.claim(quest, "objective", "task"),
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=277, campaign_time="16:30",
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(**current_event_stamp(ROOT),
             event_id="fixture-progress", event_type="quest-progression", originating_system="quest",
             actor_ids=["duskiel"], affected_entity_ids=[quest], quest_refs=[quest], public_persona_id="duskiel",
             visibility="gm-restricted", reconciliation_status="staged", chronological_sequence=1,

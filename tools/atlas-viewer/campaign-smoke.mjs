@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import {spawn} from "node:child_process";
 import {once} from "node:events";
+import {readFileSync} from "node:fs";
 import {chromium} from "playwright";
 
+const checkpoint=JSON.parse(readFileSync(new URL("../../state/checkpoint.json", import.meta.url), "utf8"));
 const server=spawn("python",["server.py","--port","0","--gm"]);
 let browser;
 try {
@@ -51,7 +53,10 @@ try {
   assert.equal(await page.locator(".campaign-section[open]").count(),2);
   await environment.locator("summary").click();
   assert.equal(await wardrobe.getAttribute("open"),"");
-  assert.match(await page.locator(".environment-line").innerText(),/Early Autumn.*Unestablished.*Unknown/);
+  assert.match(await page.locator(".environment-line").innerText(),/Reference season.*Autumn.*Unestablished.*Unknown/);
+  if (checkpoint.theron.mp === null) {
+    assert.match(await page.locator(".hero").innerText(), /MP\s+Unknown \/ [0-9,]+/);
+  }
   await page.getByRole("button",{name:/Enter a custom action/}).click();
   await page.getByRole("textbox",{name:"Draft action"}).fill("Ask Garrun about the next shelter.");
   assert.match(await page.locator("#action-draft").inputValue(),/Ask Garrun/);

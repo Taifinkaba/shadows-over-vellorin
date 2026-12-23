@@ -1,3 +1,7 @@
+# Session V closing reconciliation
+
+Records the played Day 302 closing scene, the explicit Level 17 attribute allocation, the reported instrument condition and the open evidence and custody questions. Current mana and unverified cash effects remain open. [Session V chronicle](chronicles/year862-days277-302-session-v.md)
+
 # Final Living World integration
 
 Adds a compact scope-aware campaign dashboard, gameplay interval integration, distinct session handoffs and preservation coverage. [Final integration and readiness](../docs/living-world-integration.md)

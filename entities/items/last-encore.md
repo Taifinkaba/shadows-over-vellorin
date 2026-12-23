@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days277-302-session-v.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 ---
@@ -17,3 +18,7 @@ Self-tuning costs 3 MP. Lullaby (28 MP) is theory. Dissonant (35 MP) and Soverei
 ## Year 862 Day 117 adoption
 
 Maintained at 600 CP to 98/100, then reduced to 97/100 in the Spire. Duskiel equipment only.
+
+## Year 862 Day 302 close
+
+Closing integrity was reported at 97/100. The axe module was used, retrieved and reassembled. Exact axe statistics and certification evidence await reconciliation.

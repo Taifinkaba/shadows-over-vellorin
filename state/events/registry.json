@@ -115,6 +115,54 @@
       "correction_of": null,
       "correction_note": null,
       "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-d302-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 302,
+      "campaign_time": "15:45",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 1,
+      "session_id": "session-5",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days277-302-session-v.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s5-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "e47ce8daddf2382fd873e93af15732dd6aa176e8d8becab86b572875bc5087af",
+          "after_sha256": "96fc1afc43cc89cb796ada90127dd6b57297ee8795f08484e5c5e1dc64bfcb74"
+        },
+        {
+          "domain": "inventory",
+          "claim_id": "s5-last-encore-close-observation",
+          "owner_path": "entities/items/last-encore.md",
+          "before_sha256": "e8a6b25fc18b4dd36a63c9c662c8faa88bf0f4c526476ed947a85873bb6639a7",
+          "after_sha256": "4a7220f1eab909e4e34f810e3d5285fc5b92316823f561883fc3ebf910c93ee6"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
     }
   ]
 }

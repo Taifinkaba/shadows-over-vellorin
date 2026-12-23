@@ -360,11 +360,10 @@ class IntegrationTests(unittest.TestCase):
                      "state/weather/state.json", "state/finance-ledger.json", "entities/characters/elira-dawnpetal.md")
         before = {path: (ROOT / path).read_bytes() for path in protected}
         checkpoint = json.loads(before["state/checkpoint.json"])
-        self.assertEqual((checkpoint["date"], checkpoint["time"], checkpoint["status"]),
-                         ("Year 862 Day 277", "16:30", "ENDED"))
-        self.assertIn("Southern trade road", checkpoint["location"])
+        self.assertEqual(checkpoint["status"], "ENDED")
         report = startup(ROOT)
-        self.assertEqual(report["calendar"]["date_label"], "Harvestfall 4, Year 862")
+        self.assertEqual(report["checkpoint"]["date"], checkpoint["date"])
+        self.assertEqual(report["calendar"]["annual_day"], checkpoint["calendar"]["annual_day"])
         self.assertEqual(report["seasonal_life"]["local_records_status"], "unresolved-location")
         festival = report["seasonal_life"]["festival_plan"]
         self.assertEqual([festival[key]["day"] for key in ("proposed_delivery_day", "opening_day", "closing_day")],
@@ -374,12 +373,14 @@ class IntegrationTests(unittest.TestCase):
         self.assertEqual({path: (ROOT / path).read_bytes() for path in protected}, before)
 
     def test_rescheduled_private_commitment_in_startup(self):
-        now = CampaignMoment(862, 277, 16, 30)
+        checkpoint = json.loads((ROOT / "state/checkpoint.json").read_text())
+        year, day = map(int, checkpoint["date"].split()[1::2])
+        now = CampaignMoment.from_stamp(dict(year=year, day=day, time=checkpoint["time"]))
         at = now.add(days=1)
         appointment = event(ident="booked", at=at, audience=Audience("private"),
                             changes=(EventChange(at, SOURCE, new_start=at.add(days=1)),))
         view = startup(ROOT, personal_appointments=(appointment,))["seasonal_life"]
-        self.assertEqual(view["personal_commitments"][0]["window"]["start"]["annual_day"], 279)
+        self.assertEqual(view["personal_commitments"][0]["window"]["start"]["annual_day"], at.add(days=1).annual_day)
         self.assertEqual(view["climate_status"], "unresolved")
         self.assertEqual(view["weather_status"], "unestablished")
 

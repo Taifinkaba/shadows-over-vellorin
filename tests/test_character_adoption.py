@@ -2,6 +2,7 @@
 from pathlib import Path
 import unittest
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.character_context import active_social, directory, local_context, read_sheet
 from scripts.validate import read_json
 from scripts.validate_characters import validate_vlcs
@@ -74,7 +75,8 @@ class CharacterAdoptionTests(unittest.TestCase):
 
     def test_checkpoint_and_existing_pools(self):
         checkpoint = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, checkpoint)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         sheet = read_sheet(ROOT / self.index["theron-ashvale"]["path"])
         self.assertEqual(sheet["physical_details"]["weight_lb"], 400)
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"], checkpoint["resources"])

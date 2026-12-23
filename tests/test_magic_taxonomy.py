@@ -63,8 +63,12 @@ class MagicTaxonomyTests(unittest.TestCase):
         self.assertEqual(effective_mana_cost(6, ordinary_personal=True), 6)
         state = read_json(ROOT / "state/checkpoint.json")
         for resource in ("hp", "mp"):
-            self.assertLessEqual(state["theron"][resource], state["theron"][resource + "_max"])
-            self.assertGreaterEqual(state["theron"][resource], 0)
+            reading = state["theron"][resource]
+            if reading is None:
+                self.assertEqual((resource, state["provenance"]["session"]), ("mp", 5))
+                continue
+            self.assertLessEqual(reading, state["theron"][resource + "_max"])
+            self.assertGreaterEqual(reading, 0)
         authority = read_json(ROOT / "state/magic/authority-references.json")
         self.assertEqual(authority["historical_pool_refs"][0]["as_of"], "Year 860 Day 365")
         self.assertNotIn("current_balance", authority["historical_pool_refs"][0])

@@ -2,6 +2,7 @@
 from pathlib import Path
 import unittest
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.character_context import active_social, directory, get_context, local_context
 from scripts.character_population import validate_population
 from scripts.validate import read_json
@@ -79,5 +80,6 @@ class CharacterPopulationTests(unittest.TestCase):
         self.assertTrue(all((ROOT / row["file"]).is_file() for row in art if row["file"]))
         self.assertIn("Borin Stringwright", local_context(ROOT, "borin-stringwright", "artwork")["image_prompt"])
         checkpoint = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, checkpoint)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"], checkpoint["resources"])
