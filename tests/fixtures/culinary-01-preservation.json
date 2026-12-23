@@ -1,6 +1,6 @@
 {
   "baseline": "ce3fb2a7cc0c3435c0f3af545c7eb0569da5bdfc",
-  "sha256": {
+  "baseline_sha256": {
     "changes/chronicles/year862-day61-hidden-treasures.md": "cd4ec383ce521d2cc6b0a5df3a9d6d055537df9d45926a3ca2eb5dc1319b084a",
     "changes/chronicles/year862-days277-302-session-v.md": "bf30b27a8bae5789cdc31b82cfa42825027ef9f741af6a7389ea56052ae56046",
     "docs/seasonal-life.md": "70eff47898c72d9b540a4ba018c66166a224a4cbd0400f9929ef2a75e6f18392",

@@ -142,7 +142,7 @@ class CulinaryRegistryTests(unittest.TestCase):
 class CulinaryPreservationTests(unittest.TestCase):
     def test_existing_canonical_records_hold_reviewed_baseline_bytes(self):
         manifest = read_json(ROOT / "tests/fixtures/culinary-01-preservation.json")
-        for path, expected in manifest["sha256"].items():
+        for path, expected in manifest["baseline_sha256"].items():
             with self.subTest(path=path):
                 self.assertEqual(sha256((ROOT / path).read_bytes()).hexdigest(), expected)
 
