@@ -1,0 +1,45 @@
+{
+  "source_ref": "docs/culinary-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "9bc932cb38f8d08045e422fd5e49072eba95be01f63ae10b23183dd07873c7e2",
+      "after_sha256": "d2adb8166f19877deb6219ba72a299f581eb037f40565a022621466143a7450b"
+    },
+    "README.md": {
+      "before_sha256": "ea14ab69918d17a14c6f8e8734993e7baf29ac51ef4057e473d7f37832b50cca",
+      "after_sha256": "fb1daf721bc05cc60d8a4f18bfe2d48507662ce5f3c1120aced4072b18721b7b"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "e04f9fe9e2cfc84acc4ce7af111748e8eca9cf82ccc2f0a7377c82bb3d948d70",
+      "after_sha256": "bd9752ef456a17c5e59671ca711767ef2312d6b764cd6c42994660bae8d156b7"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "386b59a41fd20260707e42320675f4f3e59a45b58d1c84dc797a3f5e58581f39",
+      "after_sha256": "6e869aab3a35cb538385fa563d895e4e817da771d8440231414b13bb9422cf18"
+    },
+    "docs/validation.md": {
+      "before_sha256": "0cfcd81fda96d02d7a608e22e3c753a13c2277836a2fdc366228f0826697d651",
+      "after_sha256": "d8f6761114e509687a1e33c7b90e956063b8cf32e579eb41cce0dc858842f3ac"
+    },
+    "index.json": {
+      "before_sha256": "227f18cb3fe27304df08658236d465c6746c7535842d02990417551cdc852e74",
+      "after_sha256": "c1eac9133f99090d2b912f7d8cf79579c2c093ccb59d3f7ed79985a2f44b68bd"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "0a47fbf77f42305388248c7ab1d2d6c17bb6ee9efbd65107ee91d4a6ac1c8017",
+      "after_sha256": "ae12f1ed32f691871f551e101dd40157824b349edc4615a12a24ce75a7fe84bf"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "4c8d60f821df206f0f9a5d2779ca9344fda3b3dcb86b4588014f612e7db3303f",
+      "after_sha256": "da9565090671bf48a671147b2ee30b854ad4c845c32fb086351126e47c1af78c"
+    },
+    "state/naming/frequency-audit.json": {
+      "before_sha256": "f46194496d434bfba770a30e862524e138d73b9b763e0444880271392811e3c1",
+      "after_sha256": "83e7ef507abd4c7bb8b6ba5af12c18b027a471e1acc021242373d277613c57eb"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "45d66a5d199e89737003a90c4d19f879042338ff2c6bdb681824ec75a0d9f8b9",
+      "after_sha256": "1e81ceaef3a1d1584ab07966de2a45305990096a68c66a1b74dd58f5df687858"
+    }
+  }
+}
