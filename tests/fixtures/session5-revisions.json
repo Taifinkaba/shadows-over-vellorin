@@ -121,6 +121,10 @@
       "before_sha256": "5b4d2ce48ade74a8e6e3fd4e12f58e40fcce0681b9e77d1516603b5565b7d9e0",
       "after_sha256": "dc5aca9bf53a63def12252ca33f852d64d8cefaa9b117357f1478c91d8a9da28"
     },
+    "tests/test_magic_taxonomy.py": {
+      "before_sha256": "9fa708fbed4d7cf1fa33a7bd47b638d447b76f81d584231a91618a817f99574b",
+      "after_sha256": "c2b47297b97a239643d54fe4cbafbd5fc903c4efd25b61494885ae5f2097e7b4"
+    },
     "tests/test_naming.py": {
       "before_sha256": "3023d71a65c2ea941cf78a5637d3917d542889b4bcaa929b431bfe96b72382c1",
       "after_sha256": "ed499d94ae2ca1611596dffb80a1c4e854ff48e9ef443ace704754d221ded5c0"
