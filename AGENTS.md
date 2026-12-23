@@ -175,6 +175,17 @@ During play use the approved Year 861 road rule once per meaningful segment. Est
 
 Garrun leads Crossroads. Respect independent NPC decisions, Duskiel’s ordinary wandering and concealed capabilities, Venom’s restrictions and separately authorized, finite Legion work. Subjective thought never accelerates the road. Reconcile actual journey outcomes, concurrent resources and calendar intervals once. Maintenance advances nothing.
 
+### Living culinary system
+
+Use [VLCyS](docs/culinary-system.md) for scoped recipes, techniques and
+read-only preparation assessments. Verify the active persona, recipe access,
+competence, workspace, title, available inputs and authorized time separately.
+Garrun directs company staffing. Preparation plans and prospective recipes create
+no items, effects or clock changes. Resolve uncertain cooking through the sourced
+d20 workflow. Reconcile actual outcomes once through the original owners and
+shared events. Keep unrevealed recipes and private receipts outside the public
+repository.
+
 ### Unified session workflow
 
 Use [Living World sessions](docs/living-world-sessions.md) and the [release authority map](docs/living-world-release.md). START SESSION verifies current main, precedence, checkpoint, handoff, active persona, actual resources, party, relationships, appointments, rules and unresolved evidence. Resume exactly where play stopped. Use the compact local GM handoff and current scene, then retrieve only needed mechanics and owners. GM access never establishes character knowledge. Do not publish private links, receipts, secrets or unrestricted generated context.

@@ -1,3 +1,10 @@
+# Living Culinary System foundation
+
+Adds scoped recipe and technique references, an evidence-gated preparation planner,
+and sourced cooking checks. The starter recipes remain proposals. The historical
+audit preserves the existing owners and the ended Session V endpoint.
+[Culinary system guide](../docs/culinary-system.md)
+
 # Session V closing reconciliation
 
 Records the played Day 302 closing scene, the explicit Level 17 attribute allocation, the reported instrument condition and the open evidence and custody questions. Current mana and unverified cash effects remain open. [Session V chronicle](chronicles/year862-days277-302-session-v.md)

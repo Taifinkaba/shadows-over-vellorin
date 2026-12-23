@@ -30,6 +30,12 @@ The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and
 
 [Final Living World integration](docs/living-world-integration.md) links the compact campaign interface, gameplay authorization, and Session V continuation.
 
+## Cooking and recipes
+
+The [Living Culinary System](docs/culinary-system.md) defines recipe references,
+techniques and read-only preparation checks. Use the original inventory, economy,
+agency and calendar owners for played outcomes.
+
 ## Geography and travel
 
 [Travel retrieval guide](docs/geography-and-travel.md) routes to the indexed location hierarchy, road registry and travel procedure. Historical reports, proposed corridors and unknown conditions remain distinct; no automatic travel or resource spending.

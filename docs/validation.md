@@ -375,3 +375,14 @@ Run `python scripts/campaign_context.py venom --topic equipment --participant ma
 ## Living character system
 
 Run `python scripts/validate_characters.py`, `python scripts/character_audit.py`, and the atlas browser suite. The stand-alone VLCS validator checks on-disk artwork against the manifest. Core validation checks schema, IDs, source links and access policy in representative historical fixtures, which omit artwork binaries.
+
+## Culinary foundation
+
+Core validation checks the versioned culinary registries against their schema,
+rejects duplicate IDs and bad or restricted references, and verifies alignment
+between recipes and their independent classification domains. The dedicated
+culinary tests exercise exact batch arithmetic, shared stock, station limits,
+visibility, authorization, and checked or routine outcomes without staging any
+campaign changes. The preservation fixture records the accepted Session V and
+historical evidence bytes. See the [culinary guide](culinary-system.md) for
+remaining evidence checks.

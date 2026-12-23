@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "dining_classes": [
+    {
+      "id": "poor",
+      "label": "Poor"
+    },
+    {
+      "id": "common",
+      "label": "Common"
+    },
+    {
+      "id": "middle-class",
+      "label": "Middle class"
+    },
+    {
+      "id": "wealthy",
+      "label": "Wealthy"
+    },
+    {
+      "id": "noble",
+      "label": "Noble"
+    },
+    {
+      "id": "royal",
+      "label": "Royal"
+    }
+  ],
+  "ingredient_rarities": [
+    {
+      "id": "common",
+      "label": "Common"
+    },
+    {
+      "id": "uncommon",
+      "label": "Uncommon"
+    },
+    {
+      "id": "rare",
+      "label": "Rare"
+    },
+    {
+      "id": "very-rare",
+      "label": "Very rare"
+    },
+    {
+      "id": "extremely-rare",
+      "label": "Extremely rare"
+    },
+    {
+      "id": "legendary",
+      "label": "Legendary"
+    },
+    {
+      "id": "mythical",
+      "label": "Mythical"
+    }
+  ],
+  "dish_qualities": [
+    {
+      "id": "ruined",
+      "label": "Ruined"
+    },
+    {
+      "id": "poor",
+      "label": "Poor"
+    },
+    {
+      "id": "acceptable",
+      "label": "Acceptable"
+    },
+    {
+      "id": "good",
+      "label": "Good"
+    },
+    {
+      "id": "excellent",
+      "label": "Excellent"
+    },
+    {
+      "id": "masterpiece",
+      "label": "Masterpiece"
+    }
+  ],
+  "culinary_properties": [
+    {
+      "id": "ordinary",
+      "label": "Ordinary"
+    },
+    {
+      "id": "preserved",
+      "label": "Preserved"
+    },
+    {
+      "id": "medicinal",
+      "label": "Medicinal"
+    },
+    {
+      "id": "alchemical",
+      "label": "Alchemical"
+    },
+    {
+      "id": "enchanted",
+      "label": "Enchanted"
+    },
+    {
+      "id": "experimental",
+      "label": "Experimental"
+    }
+  ],
+  "meal_categories": [
+    {
+      "id": "breakfast",
+      "label": "Breakfast"
+    },
+    {
+      "id": "lunch",
+      "label": "Lunch"
+    },
+    {
+      "id": "dinner",
+      "label": "Dinner"
+    },
+    {
+      "id": "supper",
+      "label": "Supper"
+    },
+    {
+      "id": "snack",
+      "label": "Snack"
+    },
+    {
+      "id": "appetizer",
+      "label": "Appetizer"
+    },
+    {
+      "id": "soup",
+      "label": "Soup"
+    },
+    {
+      "id": "stew",
+      "label": "Stew"
+    },
+    {
+      "id": "main-course",
+      "label": "Main course"
+    },
+    {
+      "id": "side-dish",
+      "label": "Side dish"
+    },
+    {
+      "id": "salad",
+      "label": "Salad"
+    },
+    {
+      "id": "bread",
+      "label": "Bread"
+    },
+    {
+      "id": "pastry",
+      "label": "Pastry"
+    },
+    {
+      "id": "dessert",
+      "label": "Dessert"
+    },
+    {
+      "id": "confectionery",
+      "label": "Confectionery"
+    },
+    {
+      "id": "beverage",
+      "label": "Beverage"
+    },
+    {
+      "id": "preserved-provision",
+      "label": "Preserved provision"
+    },
+    {
+      "id": "trail-ration",
+      "label": "Trail ration"
+    },
+    {
+      "id": "banquet-course",
+      "label": "Banquet course"
+    },
+    {
+      "id": "ceremonial-dish",
+      "label": "Ceremonial dish"
+    }
+  ],
+  "equipment_categories": [
+    {
+      "id": "camp-equipment",
+      "label": "Camp equipment"
+    },
+    {
+      "id": "adventurers-kitchen",
+      "label": "Adventurer's kitchen"
+    },
+    {
+      "id": "mobile-kitchen",
+      "label": "Mobile kitchen"
+    },
+    {
+      "id": "professional-kitchen",
+      "label": "Professional kitchen"
+    },
+    {
+      "id": "runic-kitchen",
+      "label": "Runic kitchen"
+    }
+  ],
+  "equipment_capabilities": [
+    {
+      "id": "controlled-heat-source",
+      "label": "Controlled heat source"
+    },
+    {
+      "id": "open-flame",
+      "label": "Open flame"
+    },
+    {
+      "id": "boiling-vessel",
+      "label": "Boiling vessel"
+    },
+    {
+      "id": "searing-surface",
+      "label": "Searing surface"
+    },
+    {
+      "id": "baking-chamber",
+      "label": "Baking chamber"
+    },
+    {
+      "id": "cutting-facility",
+      "label": "Cutting facility"
+    },
+    {
+      "id": "grinding-facility",
+      "label": "Grinding facility"
+    },
+    {
+      "id": "food-preparation-surface",
+      "label": "Food preparation surface"
+    },
+    {
+      "id": "water-access",
+      "label": "Water access"
+    },
+    {
+      "id": "drying-facility",
+      "label": "Drying facility"
+    },
+    {
+      "id": "smoking-chamber",
+      "label": "Smoking chamber"
+    },
+    {
+      "id": "storage",
+      "label": "Storage"
+    },
+    {
+      "id": "preservation",
+      "label": "Preservation"
+    },
+    {
+      "id": "magical-temperature-control",
+      "label": "Magical temperature control"
+    },
+    {
+      "id": "magical-isolation",
+      "label": "Magical isolation"
+    }
+  ],
+  "recipe_knowledge": [
+    {
+      "id": "unknown-recipe",
+      "label": "Unknown recipe"
+    },
+    {
+      "id": "known-recipe-title",
+      "label": "Known recipe title"
+    },
+    {
+      "id": "accessible-recipe-instructions",
+      "label": "Accessible recipe instructions"
+    },
+    {
+      "id": "theoretical-understanding",
+      "label": "Theoretical understanding"
+    },
+    {
+      "id": "practically-demonstrated-recipe",
+      "label": "Practically demonstrated recipe"
+    },
+    {
+      "id": "practiced-recipe",
+      "label": "Practiced recipe"
+    },
+    {
+      "id": "mastered-recipe",
+      "label": "Mastered recipe"
+    },
+    {
+      "id": "original-recipe-development",
+      "label": "Original recipe development"
+    }
+  ],
+  "ordinary_meal_effects": [
+    {
+      "id": "nourishment",
+      "label": "Nourishment"
+    },
+    {
+      "id": "hunger-satisfaction",
+      "label": "Hunger satisfaction"
+    },
+    {
+      "id": "warmth",
+      "label": "Warmth"
+    },
+    {
+      "id": "comfort",
+      "label": "Comfort"
+    },
+    {
+      "id": "enjoyment",
+      "label": "Enjoyment"
+    },
+    {
+      "id": "hospitality",
+      "label": "Hospitality"
+    },
+    {
+      "id": "ordinary-recovery-support",
+      "label": "Ordinary recovery support"
+    }
+  ],
+  "preparation_modes": [
+    {
+      "id": "routine-proven-work",
+      "label": "Routine proven work"
+    },
+    {
+      "id": "uncertain-preparation",
+      "label": "Uncertain preparation"
+    },
+    {
+      "id": "unfamiliar-technique",
+      "label": "Unfamiliar technique"
+    },
+    {
+      "id": "insufficient-prerequisites",
+      "label": "Insufficient prerequisites"
+    },
+    {
+      "id": "environmental-difficulty",
+      "label": "Environmental difficulty"
+    },
+    {
+      "id": "interrupted-preparation",
+      "label": "Interrupted preparation"
+    },
+    {
+      "id": "controlled-experimentation",
+      "label": "Controlled experimentation"
+    }
+  ],
+  "disciplines": [
+    "fire-cooking",
+    "liquid-cooking",
+    "pan-cooking",
+    "slow-cooking",
+    "baking",
+    "preservation",
+    "butchery-and-preparation",
+    "beverage-preparation",
+    "gourmet-cuisine",
+    "magical-cuisine"
+  ],
+  "techniques": [
+    {
+      "id": "roasting",
+      "label": "Roasting",
+      "disciplines": [
+        "fire-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "grilling",
+      "label": "Grilling",
+      "disciplines": [
+        "fire-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "spit-roasting",
+      "label": "Spit-roasting",
+      "disciplines": [
+        "fire-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "smoking",
+      "label": "Smoking",
+      "disciplines": [
+        "fire-cooking",
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "open-hearth-cooking",
+      "label": "Open-hearth cooking",
+      "disciplines": [
+        "fire-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "boiling",
+      "label": "Boiling",
+      "disciplines": [
+        "liquid-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "simmering",
+      "label": "Simmering",
+      "disciplines": [
+        "liquid-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "stewing",
+      "label": "Stewing",
+      "disciplines": [
+        "liquid-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "poaching",
+      "label": "Poaching",
+      "disciplines": [
+        "liquid-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "steaming",
+      "label": "Steaming",
+      "disciplines": [
+        "liquid-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "frying",
+      "label": "Frying",
+      "disciplines": [
+        "pan-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "searing",
+      "label": "Searing",
+      "disciplines": [
+        "pan-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "sauteing",
+      "label": "Sautéing",
+      "disciplines": [
+        "pan-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "braising",
+      "label": "Braising",
+      "disciplines": [
+        "slow-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "slow-roasting",
+      "label": "Slow-roasting",
+      "disciplines": [
+        "slow-cooking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "breadmaking",
+      "label": "Breadmaking",
+      "disciplines": [
+        "baking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "pastry-preparation",
+      "label": "Pastry preparation",
+      "disciplines": [
+        "baking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "pie-making",
+      "label": "Pie making",
+      "disciplines": [
+        "baking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "cake-preparation",
+      "label": "Cake preparation",
+      "disciplines": [
+        "baking"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "drying",
+      "label": "Drying",
+      "disciplines": [
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "curing",
+      "label": "Curing",
+      "disciplines": [
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "salting",
+      "label": "Salting",
+      "disciplines": [
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "pickling",
+      "label": "Pickling",
+      "disciplines": [
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "fermentation",
+      "label": "Fermentation",
+      "disciplines": [
+        "preservation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "meat-preparation",
+      "label": "Meat preparation",
+      "disciplines": [
+        "butchery-and-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "fish-preparation",
+      "label": "Fish preparation",
+      "disciplines": [
+        "butchery-and-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "vegetable-preparation",
+      "label": "Vegetable preparation",
+      "disciplines": [
+        "butchery-and-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "portioning",
+      "label": "Portioning",
+      "disciplines": [
+        "butchery-and-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "brewing",
+      "label": "Brewing",
+      "disciplines": [
+        "beverage-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "winemaking",
+      "label": "Winemaking",
+      "disciplines": [
+        "beverage-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "tea-preparation",
+      "label": "Tea preparation",
+      "disciplines": [
+        "beverage-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "juice-preparation",
+      "label": "Juice preparation",
+      "disciplines": [
+        "beverage-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "beverage-blending",
+      "label": "Beverage blending",
+      "disciplines": [
+        "beverage-preparation"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "sauce-preparation",
+      "label": "Sauce preparation",
+      "disciplines": [
+        "gourmet-cuisine"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "reductions",
+      "label": "Reductions",
+      "disciplines": [
+        "gourmet-cuisine"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "plating",
+      "label": "Plating",
+      "disciplines": [
+        "gourmet-cuisine"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "multi-course-preparation",
+      "label": "Multi-course preparation",
+      "disciplines": [
+        "gourmet-cuisine"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "mana-infusion",
+      "label": "Mana infusion",
+      "disciplines": [
+        "magical-cuisine"
+      ],
+      "status": "research-only"
+    },
+    {
+      "id": "enchanted-preparation",
+      "label": "Enchanted preparation",
+      "disciplines": [
+        "magical-cuisine"
+      ],
+      "status": "research-only"
+    },
+    {
+      "id": "specialized-magical-ingredient-processing",
+      "label": "Specialized magical ingredient processing",
+      "disciplines": [
+        "magical-cuisine"
+      ],
+      "status": "research-only"
+    }
+  ],
+  "culinary_rank_refs": [
+    "culinary-rank-1",
+    "culinary-rank-2",
+    "culinary-rank-3",
+    "culinary-rank-4",
+    "culinary-rank-5",
+    "culinary-rank-6",
+    "culinary-rank-7",
+    "culinary-rank-8",
+    "culinary-rank-9",
+    "culinary-rank-10"
+  ]
+}

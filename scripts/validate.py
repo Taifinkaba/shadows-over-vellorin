@@ -970,6 +970,13 @@ def validate(root):
             load_catalog(root)
         except ValueError as exc:
             raise ValidationError(str(exc)) from exc
+    if (root / "state/culinary").exists() or "living-culinary-system" in records:
+        if __package__:
+            from .culinary_system import load_catalog as load_culinary_catalog
+        else:
+            from culinary_system import load_catalog as load_culinary_catalog
+        require("living-culinary-system" in records, "culinary registry requires its indexed rules owner")
+        load_culinary_catalog(root)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note
