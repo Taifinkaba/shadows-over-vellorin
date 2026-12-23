@@ -4,6 +4,8 @@ from pathlib import Path
 import unittest
 
 from scripts import underworld as u
+from snapshot_helpers import current_event_stamp
+
 from scripts.campaign_context import build_context
 from scripts.factions import Delegation
 from scripts.validate import ValidationError, read_json
@@ -131,7 +133,7 @@ class UnderworldTests(unittest.TestCase):
         old = b"synthetic disagreement"
         change = dict(owner_path=owner, domain="faction", claim_id="peaceful-settlement",
                       before_sha256=sha256(old).hexdigest(), after_sha256=sha256((ROOT/owner).read_bytes()).hexdigest())
-        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(campaign_day=277, campaign_time="16:30",
+        event = read_json(ROOT/"state/events/registry.json")["events"][0] | dict(**current_event_stamp(ROOT),
             event_id="fixture-talks", event_type="faction-operation", originating_system="faction",
             actor_ids=["venom"], affected_entity_ids=["crossroads-company"], faction_refs=["crossroads-company"],
             public_persona_id="venom", visibility="gm-restricted", reconciliation_status="staged",

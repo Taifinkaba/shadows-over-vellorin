@@ -23,14 +23,14 @@
     "reviewed_catalog_profiles": 232,
     "missing_by_category": {
       "appearance": 679,
-      "identity": 337,
-      "combat": 239
+      "combat": 240,
+      "identity": 337
     },
     "conflicts": 4,
     "complete_physical": 77,
     "historical_combat_profiles": 40,
     "dedicated_creature_profiles": 78,
-    "complete_combat": 6,
+    "complete_combat": 5,
     "social_profiles": 294,
     "approved_artwork": 215,
     "shipped_artwork_files": 234
@@ -89,9 +89,13 @@
           "hair",
           "skin"
         ],
-        "combat": []
+        "combat": [
+          "mp"
+        ]
       },
-      "intentional_unknowns": [],
+      "intentional_unknowns": [
+        "mp"
+      ],
       "not_applicable": [],
       "recoverable_candidates": [
         "Owner has narrative context."
@@ -107,7 +111,7 @@
       "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
@@ -16836,7 +16840,8 @@
       "historical_candidate_refs": [
         "changes/chronicles/year861-days001-078-wandering-bard.md",
         "changes/chronicles/year862-days241-277-ashen-mile.md",
-        "archive/session-handoffs/year861-day102-user-handoff.txt"
+        "archive/session-handoffs/year861-day102-user-handoff.txt",
+        "archive/checkpoints/year862-day277.json"
       ],
       "conflicts": [],
       "missing": {
