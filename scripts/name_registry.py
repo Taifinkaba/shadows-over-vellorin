@@ -153,8 +153,10 @@ def exact_names(rows):
     return names
 
 
-def compare_name(label, rows, thresholds, *, local=(), pronunciation=None, excluding=None):
+def compare_name(label, rows, thresholds, *, local=(), pronunciation=None, excluding=None,
+                 given_name=None, entity_type="characters"):
     key = name_key(label)
+    proposed_given = name_key(given_name or label).partition(" ")[0]
     findings = []
     for row in rows:
         ident = row["entity_id"]
@@ -164,9 +166,10 @@ def compare_name(label, rows, thresholds, *, local=(), pronunciation=None, exclu
         category = None
         if key and key in keys:
             category = "persona-collision" if row["entity_type"] == "public-persona" else "exact"
-        elif (ident in local and row["entity_type"] == "characters" and key.split()
-              and any(other.split() and key.split()[0] == other.split()[0] for other in keys)):
-            category = "shared-scene-given-name"
+        elif (entity_type == row["entity_type"] == "characters" and proposed_given
+              and proposed_given in {name_key(row["given_name"] or row["canonical_name"]).partition(" ")[0],
+                                     *(name_key(alias).partition(" ")[0] for alias in row["aliases"] if alias)}):
+            category = "shared-scene-given-name" if ident in local else "shared-given-name"
         elif pronunciation and row["pronunciation"] and pronunciation == row["pronunciation"]:
             category = "pronunciation"
         elif any(min(len(key), len(other)) >= thresholds["min_similarity_length"]
@@ -265,7 +268,8 @@ def candidate_names(rows, resources, *, count=5, seed=None, local=(), structure=
         if key in seen:
             continue
         seen.add(key)
-        findings = compare_name(name, rows, resources["thresholds"], local=local)
+        findings = compare_name(name, rows, resources["thresholds"], local=local,
+                                given_name=first, entity_type=entity_type)
         if any(hit["severity"] != "warning" for hit in findings):
             continue
         tokens = key.split()
@@ -398,7 +402,8 @@ def main():
                 if not args.label:
                     parser.error("check needs a proposed name")
                 result = compare_name(args.label, rows, resources["thresholds"], local=local,
-                                      pronunciation=args.pronunciation, excluding=args.owner)
+                                      pronunciation=args.pronunciation, excluding=args.owner,
+                                      given_name=next(iter(args.given), None), entity_type=args.entity_type)
                 if any(r["entity_id"] == args.owner for r in find_name(rows, args.label)):
                     result = apply_exceptions(result, reviewed_exceptions(root, rows), args.owner)
             else:

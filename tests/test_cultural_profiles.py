@@ -4,6 +4,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.casting_audit import audit_cast, repeated
 from scripts.character_context import cultural_claims, get_context
 from scripts.culture_context import regional_context, topic_context
@@ -132,7 +133,8 @@ class CulturalProfileTests(unittest.TestCase):
         self.assertEqual(len(load_store(ROOT)[2]), 55)
         self.assertTrue(validate_ledger(ROOT, committed=True)["events"])
         state = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(state["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, state)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertGreaterEqual(read_json(ROOT / "state/finance-ledger.json")["endpoint"]["total_cp"], 0)
         arts = read_json(ROOT / "state/characters/artwork.json")["records"]
         self.assertEqual(sum(row["approval"] == "approved-reference" for row in arts), 216)

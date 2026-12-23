@@ -1,6 +1,6 @@
 # Final Living World integration
 
-The final integration joins the approved systems in PRs #101–108 on one campaign clock. The current endpoint is **Year 862, Day 277, Harvestfall 4, 4:30 PM, Southern trade road, returning caravan, Session IV ENDED**. Reading any view or this guide leaves that endpoint intact. Session V awaits player instruction.
+The final integration joins the approved systems in PRs #101–108 on one campaign clock. The integration baseline was **Year 862, Day 277, Harvestfall 4, 4:30 PM, southern trade road, returning caravan, Session IV ended**. The [checkpoint](../state/checkpoint.json) determines the current endpoint.
 
 ## Authority and dependencies
 

@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts import character_designs
+from scripts.session_bridge import finance_checkpoint
 from scripts.character_context import directory, get_context, local_context, read_sheet
 from scripts.validate import ValidationError, read_json
 
@@ -82,7 +83,8 @@ class CharacterCompletionTests(unittest.TestCase):
         self.assertEqual(theron["living_profile"]["sections"]["appearance"]["height"]["value"],
                          {"value": 65, "unit": "in"})
         checkpoint = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, checkpoint)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertEqual(local_context(ROOT, "theron-ashvale", "combat")["separate_resources"],
                          checkpoint["resources"])
 

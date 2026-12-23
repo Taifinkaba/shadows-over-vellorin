@@ -145,6 +145,7 @@ class Handler(BaseHTTPRequestHandler):
                                 "Hollow Exchange, Caelthorne",
                                 "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
                                 "Southern trade road, returning caravan",
+                                "Charcoal burner's clearing, eastern woodland, southern trade road",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

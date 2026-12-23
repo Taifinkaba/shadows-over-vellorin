@@ -4,27 +4,27 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 277"
-  time: "16:30"
-  location: "Southern trade road, returning caravan"
+  date: "Year 862 Day 302"
+  time: "15:45"
+  location: "Charcoal burner's clearing, eastern woodland, southern trade road"
   status: "ENDED"
-  theron.hp: 5451
-  theron.hp_max: 5451
-  theron.mp: 7180
-  theron.mp_max: 7180
+  theron.hp: 5470
+  theron.hp_max: 5470
+  theron.mp: null
+  theron.mp_max: 7206
   theron.defense: 72
   theron.rank: "S+"
-  theron.level: 16
+  theron.level: 17
   theron.str: 33
   theron.dex: 33
   theron.con: 38
-  theron.int: 33
+  theron.int: 35
   theron.wis: 30
   theron.cha: 25
   theron.unspent_attributes: 0
   resources.equipped_defense: 90
   resources.bracers_defense_bonus: null
-  resources.staff_mp: 100000
+  resources.staff_mp: null
   resources.staff_mp_max: 100000
   resources.wagon_mp: null
   resources.wagon_mp_max: 60
@@ -629,19 +629,19 @@ character_sheet:
   age: 25
   role: Battlemage, advanced runecrafter and Eighth Witness
   rank: S+
-  xp: 24000
+  xp: null
   progression_refs: [s4-migration-theron-ashvale]
-  level: 16
-  hp: 5451
-  hp_max: 5451
-  mp: 7180
-  mp_max: 7180
+  level: 17
+  hp: 5470
+  hp_max: 5470
+  mp: null
+  mp_max: 7206
   defense: 72
   equipped_defense: 90
   str: 33
   dex: 33
   con: 38
-  int: 33
+  int: 35
   wis: 30
   cha: 25
   unspent_attributes: 0
@@ -672,17 +672,17 @@ character_sheet:
   - Traveling musical instruments
   - Infinite Vault V
   mount: Barrow
-  personal_cash: 1,557 GP 4 SP 3 CP reported earned; 424 GP 2 SP original emergency reserve
+  personal_cash: Closing personal purse and reserve require reconciliation.
   relationships:
     father: aric-ashvale
     sister: lyanna-ashvale
     uncle: caelan-ashvale
     bonded_wolf: shade
     mother: therons-mother
-  assessment: General level 16. Level 13 historical and level 16 numerical rewards
-    remain open.
-  recorded_context: Year 862 Day 277 at 16:30. Southern trade road, returning caravan. Session ended.
-    Verify active effects. Ashvale equipment reservoirs are last-recorded charges.
+  assessment: Level 17 with both points allocated to INT. Closing XP is provisional.
+    Historical Level 13 and 16 numerical resource claims remain open.
+  recorded_context: Year 862 Day 302 at 15:45. Session V ended. Current personal and
+    independent equipment mana were not recovered from the closing record.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
@@ -692,7 +692,7 @@ character_sheet:
   resources:
     equipped_defense: 90
     bracers_defense_bonus: null
-    staff_mp: 100000
+    staff_mp: null
     staff_mp_max: 100000
     wagon_mp: null
     wagon_mp_max: 60
@@ -707,16 +707,16 @@ character_sheet:
         max: 80
     aux_mana:
       sovereign-eclipse:
-        current: 100000
+        current: null
         max: 100000
       black-runeblade:
-        current: 8000
+        current: null
         max: 8000
       white-runeblade:
-        current: 8000
+        current: null
         max: 8000
       sovereign-infinite-vault-i:
-        current: 40000
+        current: null
         max: 40000
       sovereign-heart-ii:
         current: null

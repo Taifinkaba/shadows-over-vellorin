@@ -1,20 +1,20 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 277",
-  "time": "16:30",
-  "location": "Southern trade road, returning caravan",
+  "date": "Year 862 Day 302",
+  "time": "15:45",
+  "location": "Charcoal burner's clearing, eastern woodland, southern trade road",
   "theron": {
-    "hp": 5451,
-    "hp_max": 5451,
-    "mp": 7180,
-    "mp_max": 7180,
+    "hp": 5470,
+    "hp_max": 5470,
+    "mp": null,
+    "mp_max": 7206,
     "defense": 72,
     "rank": "S+",
-    "level": 16,
+    "level": 17,
     "str": 33,
     "dex": 33,
     "con": 38,
-    "int": 33,
+    "int": 35,
     "wis": 30,
     "cha": 25,
     "unspent_attributes": 0
@@ -32,18 +32,24 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days241-277-ashen-mile.md",
+  "source": "changes/chronicles/year862-days277-302-session-v.md",
   "context": {
-    "safety": "Session IV ended with the returning caravan. No further movement.",
+    "safety": "Session V ended in the clearing after five offenders were subdued alive and three merchants were rescued. Garrun directs custody and departure. No departure recorded.",
     "companions_present": [],
     "party_roles": {
-      "garrun-flintbeard": "Independent captain",
-      "theron-ashvale": "Ordinary member under the public identity Duskiel, E Rank"
+      "garrun-flintbeard": "Directs custody, evidence, restitution and departure",
+      "rhovan-ashfang": "Investigates",
+      "morga-ironroot": "Inventories",
+      "veyla-thornroot": "Protects the clearing",
+      "elira-dawnpetal": "Attends medical care",
+      "fenn-quickwhistle": "Guards the convoy",
+      "iselle-moonbrook": "Guards the convoy",
+      "sylvara-emberveil": "Guards the convoy"
     },
     "projects": {
-      "next_playable": "Await explicit START SESSION at the same instant.",
+      "next_playable": "Await explicit START SESSION in the clearing at 15:45.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
-      "advancement": "Level 16, migration baseline 24000 XP. Next 27200. Level 13 and 16 attribute claims settled in CHA. HP and MP claims unresolved."
+      "advancement": "Level 17 and INT +2 recorded. The cumulative XP report remains provisional until individual awards can be checked. Historical HP and MP claims remain open."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -53,10 +59,11 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "The Ashen Mile fieldwork complete. Guild closure and 280 GP pending.",
-      "Oswin reports Day 281. Verify parking before towing.",
-      "Liora farewell and correspondence recorded. Supplier replies unresolved.",
-      "Festival delivery target Day 359, opening Day 361.",
+      "Personal claim on offender gear awaits title review. Keep evidence and possible stolen property separate.",
+      "Magical investigation selected. Preserve the notebook and satchel evidence and check access before use.",
+      "The Ashen Mile Guild closure, reported 280 GP and restitution transfers need receipts.",
+      "Crimson shawl for Fenn remains a gift idea.",
+      "Festival delivery target Day 359, opening Day 361 and closing Day 365. Supplier replies unresolved.",
       "Seven imprints await personal assessment.",
       "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
       "Gilded Triad inscriptions retained; associated site and origins unverified."
@@ -67,7 +74,7 @@
   "resources": {
     "equipped_defense": 90,
     "bracers_defense_bonus": null,
-    "staff_mp": 100000,
+    "staff_mp": null,
     "staff_mp_max": 100000,
     "wagon_mp": null,
     "wagon_mp_max": 60,
@@ -85,19 +92,19 @@
     },
     "aux_mana": {
       "sovereign-eclipse": {
-        "current": 100000,
+        "current": null,
         "max": 100000
       },
       "black-runeblade": {
-        "current": 8000,
+        "current": null,
         "max": 8000
       },
       "white-runeblade": {
-        "current": 8000,
+        "current": null,
         "max": 8000
       },
       "sovereign-infinite-vault-i": {
-        "current": 40000,
+        "current": null,
         "max": 40000
       },
       "sovereign-heart-ii": {
@@ -111,8 +118,8 @@
   },
   "calendar": {
     "season": null,
-    "annual_day": 277,
-    "historical_label": "Played endpoint. Season unverified."
+    "annual_day": 302,
+    "historical_label": "Played endpoint. Local season and weather unverified."
   },
   "custody": {
     "reviewed": 4,
@@ -124,17 +131,17 @@
     "halden_status": "Free, voluntarily protected at Ashvale Estate"
   },
   "provenance": {
-    "classification": "PLAYER-APPROVED PLAYED SESSION",
-    "adoption_source_ref": "changes/chronicles/year862-days241-277-ashen-mile.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day241.json",
+    "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
+    "adoption_source_ref": "changes/chronicles/year862-days277-302-session-v.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day277.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Duskiel and Oswin traveling with the caravan.",
-      "evidence_ref": "changes/chronicles/year862-days241-277-ashen-mile.md"
+      "status": "Company assignments recorded. Exact personnel at Duskiel's position are unverified.",
+      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md"
     },
     "current_equipment": {
-      "status": "Reported equipped DEF 90. Verify worn pieces. Independent charges are last reports.",
-      "evidence_ref": "changes/chronicles/year862-days241-277-ashen-mile.md",
+      "status": "Equipped DEF 90 from the closing report. Last Encore reassembled at 97/100. Other worn pieces and independent charges unverified.",
+      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": null,
@@ -216,10 +223,10 @@
       "mana_suppression_active": true,
       "ashvale_equipment_equipped": false,
       "residence_id": "chandlers-house",
-      "earned_purse_cp": 144887,
-      "emergency_reserve_cp": 42420,
+      "earned_purse_cp": null,
+      "emergency_reserve_cp": null,
       "legion_total": 2619,
-      "harvest_vitality": 30,
+      "harvest_vitality": null,
       "harvest_threshold": 40,
       "innate_physical_resistance_percent": 16,
       "tested_direct_magic_resistance_percent": 6,
@@ -227,7 +234,7 @@
       "transformation_active": false,
       "active_effects": [
         "Empty Presence",
-        "Sovereign Harvest"
+        "Ward Sense"
       ],
       "last_encore_integrity": 97,
       "research_books": 60,
@@ -239,8 +246,8 @@
       "next_chapter": null,
       "next_meeting": null
     },
-    "session": 4,
-    "chapter": "IV",
+    "session": 5,
+    "chapter": "V",
     "session4": {
       "migration_xp": 24000,
       "next_level_xp": 27200,
@@ -253,6 +260,12 @@
       "permanent_members": 9,
       "progression_ref": "state/progression/day277-migration.json",
       "register_ref": "state/session4.json"
+    },
+    "session5": {
+      "individual_xp_postings": null,
+      "last_reconciled_xp": 24000,
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "mana_armor_ii_active": false
     }
   }
 }

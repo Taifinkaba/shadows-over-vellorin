@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.character_context import directory, get_context
 from scripts.name_registry import (
     apply_exceptions, audit, audit_summary, candidate_names, compare_name, config,
@@ -67,6 +68,10 @@ class NamingTests(unittest.TestCase):
         b = example("b", "Arel Toveth")
         findings = compare_name(a["canonical_name"], [b], self.thresholds, local={"b"})
         self.assertEqual(findings[0]["severity"], "strong-warning")
+        remote = compare_name("Verrin Árel", [b], self.thresholds, given_name="Árel")
+        self.assertEqual([(hit["category"], hit["severity"]) for hit in remote],
+                         [("shared-given-name", "warning")])
+        self.assertEqual(compare_name("Arel Toveth", [b], self.thresholds, excluding="b"), [])
         frequencies = lexical_frequencies([a, b], self.thresholds)
         self.assertEqual(frequencies["given_name_proxies"]["arel"], 2)
         self.assertEqual(frequencies["prefixes"]["tove"], 2)
@@ -124,7 +129,8 @@ class NamingTests(unittest.TestCase):
         self.assertEqual(published["unresolved_identity_reviews"], 3)
         self.assertEqual(validate_ledger(ROOT, committed=True)["events"][0]["reconciliation_status"], "historical-reference")
         state = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(state["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, state)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertGreaterEqual(read_json(ROOT / "state/finance-ledger.json")["endpoint"]["total_cp"], 0)
         artwork = read_json(ROOT / "state/characters/artwork.json")["records"]
         self.assertEqual(sum(row["approval"] == "approved-reference" for row in artwork), 216)

@@ -29,4 +29,4 @@ python scripts/character_context.py --mode naming --faction crossroads-company
 python scripts/validate_names.py
 ```
 
-The public audit is reproducible with `python scripts/name_registry.py audit-summary d2b17a9`. The candidate commands only emit proposals. The approved owner IDs, chronology, relationships, finances and artwork are unaffected.
+The public audit is reproducible with `python scripts/name_registry.py audit-summary d2b17a9`. The check flags exact full-name and alias collisions, and flags matching given names across the directory with stronger warnings for the current scene. For a family-first proposal, pass the given component with `--given`. The candidate commands only emit proposals. The approved owner IDs, chronology, relationships, finances and artwork are unaffected.

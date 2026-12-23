@@ -1,6 +1,7 @@
 from copy import deepcopy
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from scripts.session_bridge import startup, handoff
 from scripts.thornbridge import validate_supplement, validate_checkpoint, validate_finances
@@ -13,15 +14,23 @@ class Thornbridge(unittest.TestCase):
     def test_closing_context(self):
         cp = read_json(ROOT / "archive/checkpoints/year862-day241.json")
         validate_checkpoint(ROOT, cp)
-        view = startup(ROOT, scene=True)
+        archived = read_json(ROOT / "archive/checkpoints/year862-day277.json")
+        current = ROOT / "state/checkpoint.json"
+
+        def historic_checkpoint(path):
+            return archived if path == current else read_json(path)
+
+        with patch("scripts.session_bridge.read_json", side_effect=historic_checkpoint):
+            view = startup(ROOT, scene=True)
+            text = handoff(ROOT)
         register = read_json(ROOT / "state/session4.json")
         compact = {key: register[key] for key in ("contract", "horses", "vehicles", "verification")}
-        compact["close"] = read_json(ROOT / "state/checkpoint.json")["provenance"]["session4"]
+        compact["close"] = archived["provenance"]["session4"]
         self.assertEqual(view["session4"], compact)
         self.assertNotIn("Northern Veil", str(view["session4"]))
         self.assertEqual(view["persona"], "Duskiel")
-        self.assertIn("public rank E", handoff(ROOT))
-        self.assertIn("The Ashen Mile", handoff(ROOT))
+        self.assertIn("public rank E", text)
+        self.assertIn("The Ashen Mile", text)
         self.assertEqual(read_json(ROOT / "state/session3.json")["research"]["mental"]["subjective_minutes"], 24*10)
         cp["time"] = "22:31"
         with self.assertRaises(ValidationError):

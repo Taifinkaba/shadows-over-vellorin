@@ -6,6 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.migrate_shared_events import export, historical_event, historical_references
 from scripts.reconcile_events import CHECKPOINT, verify_batch
 from scripts.shared_events import REGISTRY, public_context, validate_ledger
@@ -37,7 +38,8 @@ class SharedEventTests(unittest.TestCase):
     def test_checkpoint_reference_preserves_authoritative_time(self):
         registry = validate_ledger(ROOT, committed=True)
         checkpoint = read_json(ROOT / CHECKPOINT)
-        self.assertEqual(checkpoint["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, checkpoint)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         row = registry["events"][0]
         self.assertEqual(row["reconciliation_status"], "historical-reference")
         self.assertEqual((row["campaign_year"], row["campaign_day"], row["campaign_time"]), (862, 117, "21:00"))
@@ -138,6 +140,10 @@ class SharedEventTests(unittest.TestCase):
         row = live("atomic", "reward")
         second = live("parallel", "independent-asset", owner=ITEM, domain="inventory", seq=2)
         checkpoint = (ROOT / CHECKPOINT).read_bytes()
+        snapshot = json.loads(checkpoint)
+        day = int(snapshot["date"].rsplit(" ", 1)[1])
+        for fixture_event in (row, second):
+            fixture_event.update(campaign_day=day, campaign_time=snapshot["time"])
         base = {QUEST: b"before", ITEM: b"before", CHECKPOINT: checkpoint}
         complete = {QUEST: b"after", ITEM: b"after", CHECKPOINT: checkpoint}
         self.assertEqual(verify_batch(ledger(), ledger(row, second), base.get, complete.get), 2)
@@ -150,12 +156,14 @@ class SharedEventTests(unittest.TestCase):
             verify_batch(ledger(), ledger(row, second), base.get, complete.get)
         with self.assertRaisesRegex(ValueError, "immutable"):
             verify_batch(ledger(row), ledger(second), base.get, complete.get)
-        snapshot = json.loads(checkpoint)
-        snapshot["time"] = "16:31"
+        hour, minute = map(int, snapshot["time"].split(":"))
+        minute_after = hour * 60 + minute + 1
+        later = f"{minute_after // 60:02d}:{minute_after % 60:02d}"
+        snapshot["time"] = later
         complete[CHECKPOINT] = json.dumps(snapshot).encode()
         with self.assertRaisesRegex(ValueError, "unauthorized"):
             verify_batch(ledger(), ledger(row), base.get, complete.get)
         future = live("future", "forward")
-        future["campaign_time"] = "16:31"
+        future.update(campaign_day=day, campaign_time=later)
         with self.assertRaisesRegex(ValueError, "later than"):
             validate_ledger(ROOT, ledger(future))

@@ -338,7 +338,7 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
     elif section == "finances":
         if actor == "duskiel":
             value = {"earned_purse_cp": bard["earned_purse_cp"],
-                     "emergency_reserve_cp": bard["original_emergency_reserve_cp"]}
+                     "emergency_reserve_cp": bard["emergency_reserve_cp"]}
         if scope == "gm":
             if __package__:
                 from .economy_context import build_economy_context
@@ -349,7 +349,8 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
                 ids = tuple(row["account_id"] for row in read_json(refs)["accounts"]
                             if actor in row["access_permissions"])
                 view = build_economy_context(root, actor, observer="player", account_ids=ids)
-                value = dict(value or {}, scoped_accounts=view["accounts"])
+                ledger_date = read_json(root / "state/finance-ledger.json")["as_of"]["date"]
+                value = dict(value or {}, scoped_accounts=view["accounts"], accounts_as_of=ledger_date)
                 section_sources.append("state/economy/references.json")
         section_sources.append("state/finance-ledger.json")
     elif section in {"inventory", "animals", "vehicles", "properties"}:
@@ -405,18 +406,19 @@ def continuation_sheet(root):
     weather = env.get("current_conditions") or env["weather_status"]
     provenance = read_json(root / CHECKPOINT)["provenance"]
     session = provenance.get("session")
-    number = ("II", "III", "IV", "V")[session - 1] if type(session) is int and 1 <= session <= 4 else (
+    number = ("II", "III", "IV", "V", "VI")[session - 1] if type(session) is int and 1 <= session <= 5 else (
         str(session + 1) if type(session) is int else "next")
     close = provenance.get("session4", {}) if session == 4 else {}
     progression = ()
     if close.get("migration_xp") is not None and close.get("next_level_xp") is not None:
         progression = (f'XP at the recorded migration · {close["migration_xp"]:,}/{close["next_level_xp"]:,}',)
+    mana = f'{p["mp"]:,}' if p["mp"] is not None else "unknown"
     return "\n".join((
         f"Shadows Over Vellorin · Session {number} continuation",
         "Private campaign context · github.com/Taifinkaba/shadows-over-vellorin · main",
         f'{date} · {time} · {c["location"]} · {c["status"]}',
         f'{view["persona"]} · Level {p["level"]} · Public Rank {p["public_rank"] or "unverified"}',
-        f'HP {p["hp"]:,}/{p["hp_max"]:,} · MP {p["mp"]:,}/{p["mp_max"]:,} · DEF {p["equipped_defense"]}',
+        f'HP {p["hp"]:,}/{p["hp_max"]:,} · MP {mana}/{p["mp_max"]:,} · DEF {p["equipped_defense"]}',
         *progression,
         c["situation"], c["next_scene"],
         "Present · " + (", ".join(view["companions"]) or "unestablished"),

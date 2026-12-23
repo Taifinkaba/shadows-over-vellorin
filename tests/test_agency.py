@@ -5,6 +5,7 @@ import unittest
 
 from jsonschema import Draft202012Validator
 
+from scripts.session_bridge import finance_checkpoint
 from scripts.agency import (INTENSITY, commitments, schedule_conflicts, transition, validate_agency,
                             validate_decision, validate_receipts, witness_knowledge)
 from scripts.agency_context import agency_context
@@ -168,6 +169,7 @@ class AgencyTests(unittest.TestCase):
     def test_authorities_and_checkpoint_unchanged(self):
         self.assertEqual(INTENSITY["NPC independence"], 5)
         cp = read_json(ROOT / "state/checkpoint.json")
-        self.assertEqual(cp["date"], read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
+        self.assertEqual(finance_checkpoint(ROOT, cp)["date"],
+                         read_json(ROOT / "state/finance-ledger.json")["as_of"]["date"])
         self.assertTrue(validate_ledger(ROOT, committed=True)["events"])
         self.assertGreaterEqual(read_json(ROOT / "state/finance-ledger.json")["endpoint"]["total_cp"], 0)

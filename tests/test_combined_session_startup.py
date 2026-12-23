@@ -91,14 +91,16 @@ class CombinedStartupTests(TestCase):
             self.assertIn("resources", view)
             self.assertIn("progression", view)
             self.assertIn("relationships", view)
-            self.assertIn("session4", view)
+            if self.checkpoint["provenance"]["session"] == 4:
+                self.assertIn("session4", view)
             self.assertEqual(view["stats"], self.checkpoint["theron"])
             self.assertEqual({path: path.read_bytes() for path in files}, before)
 
     def test_future_private_timestamps_require_review_at_startup(self):
         weather_model = WeatherModel.load(ROOT)
         clothing_model = Exposure.load(ROOT)
-        now = CampaignMoment.from_stamp({"year": 862, "day": 277, "time": self.checkpoint["time"]})
+        year, day = map(int, self.checkpoint["date"].split()[1::2])
+        now = CampaignMoment.from_stamp({"year": year, "day": day, "time": self.checkpoint["time"]})
         future = now.add(hours=1)
         # The private weather fixture uses an unrelated synthetic year so no test
         # generates weather for the actual road or a future campaign scene.
