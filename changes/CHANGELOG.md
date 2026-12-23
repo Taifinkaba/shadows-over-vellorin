@@ -1,3 +1,10 @@
+# Combined Living Culinary System practice
+
+Adds education and recipe familiarity reviews, ingredient and equipment catalogs,
+station reservations, material preservation and serving receipts, and individual
+dietary and meal experience reviews. The original campaign owners retain all played
+effects. [Culinary system guide](../docs/culinary-system.md)
+
 # Living Culinary System foundation
 
 Adds scoped recipe and technique references, an evidence-gated preparation planner,

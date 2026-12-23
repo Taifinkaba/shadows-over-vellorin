@@ -386,3 +386,9 @@ visibility, authorization, and checked or routine outcomes without staging any
 campaign changes. The preservation fixture records the accepted Session V and
 historical evidence bytes. See the [culinary guide](culinary-system.md) for
 remaining evidence checks.
+
+Combined culinary validation checks the five applied catalogs and the historical
+reference audit against the [applied schema](../state/culinary/practice.schema.json).
+The culinary practice tests use disposable inputs to exercise provenance, access,
+educational evidence, shared station resources, quantity conservation, storage,
+consumption replay, individual reactions and the existing relationship rules.

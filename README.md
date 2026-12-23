@@ -33,8 +33,9 @@ The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and
 ## Cooking and recipes
 
 The [Living Culinary System](docs/culinary-system.md) defines recipe references,
-techniques and read-only preparation checks. Use the original inventory, economy,
-agency and calendar owners for played outcomes.
+training, ingredient and equipment references, read-only preparation and preservation
+checks, and individual meal experiences. Use the original inventory, economy, agency,
+calendar, relationship and character owners for played outcomes.
 
 ## Geography and travel
 

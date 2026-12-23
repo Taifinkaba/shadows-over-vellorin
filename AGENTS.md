@@ -184,7 +184,11 @@ Garrun directs company staffing. Preparation plans and prospective recipes creat
 no items, effects or clock changes. Resolve uncertain cooking through the sourced
 d20 workflow. Reconcile actual outcomes once through the original owners and
 shared events. Keep unrevealed recipes and private receipts outside the public
-repository.
+repository. Review demonstrated culinary competence independently from rank and book
+access. Use original lot, workstation and scheduling evidence before staging work.
+Record portions through inventory and review each diner's consent, dietary
+evidence and experience independently. Route significant meal effects to the
+condition or relationship owner.
 
 ### Unified session workflow
 

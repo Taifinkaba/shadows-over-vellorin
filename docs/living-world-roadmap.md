@@ -33,15 +33,11 @@ PRs #101–108 are merged with passing validation. They cover validation and Eli
 
 ## Living Culinary System
 
-The [culinary guide](culinary-system.md) defines shared contracts for six
-separately reviewed PRs. After the foundation lands, education, equipment and
-meal experience may proceed independently with coordinated shared-file edits.
-
 | PR | Scope | Depends on |
 | --- | --- | --- |
-| 01 | Foundation, classifications, recipe registry, planning, sourced checks and scoped context | Existing Living World owners and Session V reconciliation |
-| 02 | Culinary education, training, familiarity, books and qualifications | Culinary PR 01 |
-| 03 | Ingredients, equipment, storage and processing | Culinary PR 01 |
-| 04 | Preferences, dietary needs, hospitality and meal experience | Culinary PR 01 |
-| 05 | Scope pending player review | Culinary foundation |
-| 06 | Historical migration, magical meals and interface expansion | Approved preceding culinary reviews |
+| 01 | Foundation, recipe registry, planning and scoped context, merged in #111 | Existing Living World owners and Session V reconciliation |
+| 02 | Combined education, ingredients, equipment, preservation and individual meal experiences | Culinary PR 01 |
+| 03 | Culinary businesses, professions, regional cuisine and festival catering | Culinary PR 02 |
+| 04 | Magical culinary effects, historical migration, final integration and campaign UI | Approved preceding culinary reviews |
+
+The [culinary guide](culinary-system.md) documents the authority boundaries and gameplay workflow.
