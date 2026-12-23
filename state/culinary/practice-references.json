@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "existing-books",
+      "summary": "Earlier books and individual copies retain their original acquisition and custody history. No physical copy of any of these twenty curricular titles is verified.",
+      "owner_ids": [],
+      "source_refs": [
+        "state/inventory/references.json",
+        "state/session4.json",
+        "changes/chronicles/year862-days241-277-ashen-mile.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "botanical-and-agriculture",
+      "summary": "The Emberpear service and recorded cultivation concern the established fruit. The traveling collection, farm and botanical division retain their separate holdings and purposes. Other specimens have no inferred edibility.",
+      "owner_ids": [
+        "century-bloom-emberpears",
+        "traveling-botanical-collection",
+        "thornroot-family-farm",
+        "sovereign-botanical-division"
+      ],
+      "source_refs": [
+        "entities/items/century-bloom-emberpears.md",
+        "entities/mechanics/traveling-botanical-collection.md",
+        "entities/locations/thornroot-family-farm.md",
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "provisions-and-materials",
+      "summary": "Historic trail purchases, provisions and wildlife material reports describe dated lots. Current usable quantity, title, handling and edibility require individual receipts.",
+      "owner_ids": [
+        "therons-commercial-estate"
+      ],
+      "source_refs": [
+        "entities/locations/therons-commercial-estate.md",
+        "docs/ecology-system.md",
+        "state/inventory/references.json",
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "cooking-wagons",
+      "summary": "Wayfarer's Cottage Mk I lists an unbuilt compact kitchen. The independent wagon owners retain distinct capacities, reservoirs, status and access. Reported camp cookware remains pending custody and title verification.",
+      "owner_ids": [
+        "crossroads-expedition-wagon",
+        "sovereign-expedition-wagon",
+        "vanguard-wagon",
+        "ashvale-wagon",
+        "modular-utility-wagon-system",
+        "salvage-freight-wagon-i",
+        "salvage-covered-wagon-ii",
+        "freight-wagon-ii-day117"
+      ],
+      "source_refs": [
+        "entities/items/crossroads-expedition-wagon.md",
+        "entities/items/sovereign-expedition-wagon.md",
+        "entities/items/vanguard-wagon.md",
+        "entities/items/ashvale-wagon.md",
+        "entities/items/modular-utility-wagon-system.md",
+        "entities/items/salvage-freight-wagon-i.md",
+        "entities/items/salvage-covered-wagon-ii.md",
+        "entities/items/freight-wagon-ii-day117.md",
+        "state/session4.json",
+        "changes/chronicles/year862-days277-302-session-v.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "suppliers-and-festival",
+      "summary": "Markets, temporary stall activity and the Wandering Tankard proposal retain their original status. Day 359 delivery and Days 361\u2013365 festival plans do not establish supplier confirmation, new stock or hiring.",
+      "owner_ids": [
+        "the-wandering-tankard",
+        "therons-commercial-estate"
+      ],
+      "source_refs": [
+        "entities/quests/the-wandering-tankard.md",
+        "entities/locations/therons-commercial-estate.md",
+        "state/session4.json",
+        "docs/seasonal-life.md",
+        "state/next-chat-handoff.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "meals-and-preferences",
+      "summary": "The Ashen Mile chronicle establishes a specific dinner. Its occurrence supplies no recurring preference, dietary requirement, culinary rank or new relationship adjustment.",
+      "owner_ids": [],
+      "source_refs": [
+        "changes/chronicles/year862-days241-277-ashen-mile.md",
+        "docs/relationship-system-guide.md"
+      ],
+      "visibility": "gm-reference"
+    }
+  ]
+}

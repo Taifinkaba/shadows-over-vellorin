@@ -170,16 +170,130 @@ deliveries stay unverified. Pot and utensils in Session V remain reported
 belongings pending custody and title review. This audit creates no historical
 recipe, new inventory, staffing decision, operating kitchen or sale.
 
-## Interfaces for follow-up PRs
+## Education and profession
 
-| PR | Scope | Foundation contract |
-| --- | --- | --- |
-| 02 | Education, ten ranks, books, apprenticeships and assessments | Use the ten stable `culinary-rank-N` references and exact-persona recipe knowledge states. Submit verified competence for a required rank or specialized technique, and preserve instruction access separately from book title or practice. |
-| 03 | Ingredients, equipment, preservation and inventory processing | Provide original-owner ingredient lots, measured units and condition with separate access evidence. Supply station capabilities and capacity rather than inferring them from category. Route actual processing through inventory. |
-| 04 | Preferences, dietary limits, hospitality and meal experience | Supply independently reviewed dietary restrictions and evidence. Use descriptive ordinary meal effects as references and reconcile individual relationships and conditions through their owners. |
-| 05 | Final scope requires player review | Leave orchestration and recipe content expansion for the applicable approved pass. |
-| 06 | Historical migration, magical meals and interface expansion | Keep historical receipts and certifications separate from definitions. Use existing magic and owner reconciliation to resolve any supported effects. |
+The [education catalog](../state/culinary/education.json) defines ten culinary ranks and seven
+technique stages. The [book catalog](../state/culinary/books.json) describes five approved
+foundational volumes and fifteen specialty titles. Curriculum describes a proposed path to
+learning. Copies, authors, editions, stock, prices and access require original evidence. A
+`ReadingGrant` belongs to a particular physical copy, actor and persona. Use the existing
+reading and license review for scope, permission, language, authenticity and expiry.
 
-After PR 01 lands, PRs 02–04 can use their separate contracts concurrently.
-Coordinate shared edits to AGENTS, README, the index, changelog, session bridge,
-validators, preservation fixtures and context routing when the branches are reviewed.
+`LearningEvidence` refers to a completed interval, outcome, technique, recipe, access and
+any required equipment or instruction. `review_learning` reports theory and practice
+separately. Record failed attempts, exact demonstrated quality and actual feedback.
+`review_rank` evaluates a distinct authorized assessment against a proposed rank. Unknown
+rank remains unknown until the appropriate owner records an assessment. An explicitly
+approved point threshold can supplement, but does not replace, assessment evidence. The
+registry contains no active point thresholds. `recipe_familiarity` keeps instruction access,
+theory, practice and mastery independent. Signature dishes require reviewed mastery, repeated
+demonstration and a separately evidenced designation. General rank supplies no technique
+mastery, teaching authority, license, character XP or magical certification.
+
+## Ingredients, harvesting and equipment
+
+[Ingredient definitions](../state/culinary/ingredients.json) cover twenty-one categories.
+Resolve current title, custody, lot quantity, exact unit, condition, edible use and
+verified restrictions independently. `ingredient_lot` projects an original inventory
+item into the preparation planner. It can report an unknown quantity or access finding
+while keeping material identity and measured units. Verified contaminated and spoiled
+inputs are unsuitable even if a recipe accepts any preparation state. A substitution
+requires the recipe's compatibility checks and each diner's own restriction review.
+
+`review_sourcing` checks permission, identified specimen, condition, tools, competence,
+yield, processing and storage. Actual harvested wildlife material uses the existing ecology
+receipt and its remaining-yield check. Cultivation and gathered botanicals retain their
+agriculture, ecology and inventory owners. Merchant sourcing requires the separately
+documented payment and title. True Dragons and sapient people are outside ordinary harvest
+routes. Defeat, death, rarity or a record of possession establish no edible yield.
+
+The [equipment catalog](../state/culinary/equipment.json) defines capabilities across five
+tiers. Named designs do not supply a station or an operating capacity. At a real kitchen,
+review each station's working capabilities, access, staffing limit, serving capacity,
+dependencies, storage and restrictions. Set a verified affirmative finding for a utility
+that is either satisfied or explicitly unnecessary for that station. The reservation
+review rejects duplicate identifiers and withholds stations when overlapping workers,
+tools, resources or the station itself conflict. Planned and under-construction kitchens
+stay outside ordinary preparation. Runic facilities need an independently verified
+engineering authorization for their documented capability and separate pool.
+
+## Preservation, actual servings and consumption
+
+[Preservation methods](../state/culinary/preservation.json) include ordinary processing,
+storage approaches and a certified magic route. A `Processing` review stages exact
+elapsed work, condition, storage and consumable evidence through inventory. The recorded
+input quantity must equal output plus loss in the source unit. Keep custody and owner
+unchanged by processing. Source-backed usable periods require independent evidence.
+
+`review_storage` reuses the seasonal preservation review and consults a supplied
+material-specific `StorageRule` for elapsed time, temperature, moisture, container
+condition, processing state and initial condition. Unknown rates return unresolved.
+A projection only sets a review date. No automatic loss is written during play or
+maintenance. An actual spoilage finding goes through inventory.
+
+A `Batch` describes a produced meal alongside its original inventory item and production
+receipt. Supply a reviewed roll or routine outcome, exact elapsed time, actual quality,
+verified consumed lots, output and provenance when using `stage_cooked_batch`. Review
+inventory and quality for an interrupted, failed or partial attempt before recording
+its particular changes. `batch_view` reads the remaining servings from inventory.
+`stage_consumption` requires individual choice, dietary compatibility and either a
+reviewed usable period or a separate current inspection. Its receipt binds the diner,
+the consumed portion and the original inventory transaction for experience review.
+
+## Individual preferences and dining experiences
+
+A character owner may provide an optional `Profile` containing scoped `Preference` claims.
+Keep personal statements, observed choices, repeated preferences, verified restrictions,
+third-party reports and assumptions distinct. One choice is an observation. Review the
+individual and the actual context. Culture and species describe no automatic preferences.
+
+`menu_compatibility` evaluates verified dietary coverage, reviewed alternatives and
+ingredient tags. Missing knowledge yields an unresolved review. The result carries
+neither consent nor enjoyment. Each `meal_experience` uses an individual consumption
+receipt and sourced observations about freshness, quality, surroundings, company,
+presentation, service, memory or other relevant factors. Diners can respond differently
+to the same dish. Nourishment, warmth, comfort and ordinary recovery are referrals to
+their existing owners. Descriptors carry no HP, MP, XP, attribute or combat changes.
+
+The ordinary shared meal adapter accepts a separately authorized VLRS
+`shared-activity` event with a reviewed direction and contextual base value in the
+existing 0–2 range. Use `meal-{consumption-event-id}-{direction-ref}` as its stable claim ID. The original relationship owner applies repetition, modifiers,
+bounds and replay checks. Keep attraction, romance, agreements and formal relationship
+statuses with their independently evidenced owners. Use stable event, claim and
+transaction identities when submitting an isolated owner batch via `review_owner_changes`.
+
+## Applied context and data dictionary
+
+Use `--topic culinary --culinary-section SECTION --culinary-subject ID`. The
+`education` and `preservation` sections provide concise rules. Trusted local
+`--gm` can inspect `books`, `ingredient-catalog`, `equipment-catalog` and
+`practice-references`. The Python interface accepts exact-persona reviewed
+`Disclosure` records for `rank`, `competence`, `familiarity`, `available-books`,
+`accessible-ingredients`, `stations`, `preservation-reviews` and `meal-experiences`.
+`preferences` takes an original-owner profile and individual disclosure evidence.
+A query without an applicable disclosure returns unknown. Keep sensitive health,
+identity and personal preferences outside public context. Ordinary session startup
+and shutdown use their existing paths.
+
+| Reference | Meaning |
+| --- | --- |
+| [Applied schema](../state/culinary/practice.schema.json) | Version 1 definitions, bibliographic evidence, ingredient and equipment classifications, preservation methods and historical references. |
+| `LearningEvidence`, `ReadingGrant` | Original actor, persona, source, mode and elapsed interval. Owner reviews supply the outcome. |
+| `Kitchen`, `KitchenStation`, `Reservation` | One operational state, individual capacities and authorized intervals with named staff and resources. |
+| `Processing`, `Storage`, `StorageRule` | Actual work versus a read-only storage projection. Data includes source unit, output, loss, utility clearance and any applicable elapsed rate. |
+| `Batch`, `MealConsumptionReceipt` | Played output provenance and exact diner portions tied to the original inventory receipts. |
+| `Profile`, `Preference`, `Disclosure` | Original character owner, evidence type and explicit persona scope. An empty review discloses no character record. |
+
+The [applied historical audit](../state/culinary/practice-references.json) routes
+existing books, botanical and provision records, estate facilities, wagons, suppliers,
+festival plans and a documented dinner. It establishes no retrospective mastery,
+dietary trait, physical kitchen, available ingredient lot or confirmed delivery.
+Garrun retains Crossroads command, and any Shadow Legion participation still
+requires the existing authorization and agency procedures.
+
+## Culinary release sequence
+
+1. Core foundation and recipe registry, merged in PR #111.
+2. Combined education, ingredient, equipment, preservation and meal experience reviews.
+3. Businesses, professions, regional cuisine and festival catering.
+4. Magical culinary effects, historical migration, final integration and campaign UI.

@@ -1,0 +1,1255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VLCyS applied culinary reference registries",
+  "$defs": {
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "education": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "ranks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "id",
+              "title"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 10
+        },
+        "technique_stages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "methods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "threshold_candidates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "points": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "approved": {
+                "const": false
+              }
+            },
+            "required": [
+              "id",
+              "points",
+              "source_refs",
+              "approved"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "ranks",
+        "technique_stages",
+        "methods",
+        "threshold_candidates",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "books": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "books": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "series": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "volume": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 5
+                  }
+                ]
+              },
+              "author_ref": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "edition": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "origin_ref": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "language": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "availability": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "rarity": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/id"
+                  }
+                ]
+              },
+              "required_knowledge": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "curriculum": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "techniques": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "recipes": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "recommended_ranks": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "study_requirements": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "assessment_requirements": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "ownership_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "access_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "historical_evidence": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "visibility": {
+                "const": "design"
+              },
+              "status": {
+                "enum": [
+                  "approved-design",
+                  "research-only"
+                ]
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "series",
+              "volume",
+              "author_ref",
+              "edition",
+              "origin_ref",
+              "language",
+              "availability",
+              "rarity",
+              "required_knowledge",
+              "curriculum",
+              "techniques",
+              "recipes",
+              "recommended_ranks",
+              "study_requirements",
+              "assessment_requirements",
+              "ownership_refs",
+              "access_refs",
+              "historical_evidence",
+              "visibility",
+              "status",
+              "source_refs"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 20
+        }
+      },
+      "required": [
+        "schema_version",
+        "books"
+      ],
+      "additionalProperties": false
+    },
+    "ingredients": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "sourcing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "ingredients": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "category": {
+                "$ref": "#/$defs/id"
+              },
+              "rarity": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/id"
+                  }
+                ]
+              },
+              "source_material_ref": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/id"
+                  }
+                ]
+              },
+              "edibility_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "flavor": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "texture": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "uses": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "preparation": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "substitutions": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "region_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "seasonal_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "harvest_conditions": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "units": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "enum": [
+                            "count",
+                            "mass",
+                            "volume",
+                            "culinary-portion"
+                          ]
+                        },
+                        "id": {
+                          "$ref": "#/$defs/id"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "preservation": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "storage": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "condition_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "dietary_restrictions": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "price_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "research_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "certification": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "status": {
+                "enum": [
+                  "design",
+                  "owner-reference"
+                ]
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "aliases",
+              "category",
+              "rarity",
+              "source_material_ref",
+              "edibility_refs",
+              "flavor",
+              "texture",
+              "uses",
+              "preparation",
+              "substitutions",
+              "region_refs",
+              "seasonal_refs",
+              "harvest_conditions",
+              "units",
+              "preservation",
+              "storage",
+              "condition_refs",
+              "dietary_restrictions",
+              "price_refs",
+              "research_refs",
+              "certification",
+              "status",
+              "source_refs"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "categories",
+        "conditions",
+        "sourcing",
+        "ingredients"
+      ],
+      "additionalProperties": false
+    },
+    "equipment": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "kitchen_states": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "equipment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "category": {
+                "$ref": "#/$defs/id"
+              },
+              "material": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "quality": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "weight": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "quantity": {
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^[0-9]+(?:\\.[0-9]+|/[1-9][0-9]*)?$"
+                          }
+                        ]
+                      },
+                      "unit": {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "count",
+                              "mass",
+                              "volume",
+                              "culinary-portion"
+                            ]
+                          },
+                          "id": {
+                            "$ref": "#/$defs/id"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "quantity",
+                      "unit"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "volume": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "quantity": {
+                        "anyOf": [
+                          {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^[0-9]+(?:\\.[0-9]+|/[1-9][0-9]*)?$"
+                          }
+                        ]
+                      },
+                      "unit": {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "count",
+                              "mass",
+                              "volume",
+                              "culinary-portion"
+                            ]
+                          },
+                          "id": {
+                            "$ref": "#/$defs/id"
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "id"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "quantity",
+                      "unit"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "portability": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "workspace": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "utilities": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "capabilities": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "capacity": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                ]
+              },
+              "techniques": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/id"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "condition": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "maintenance": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "owner_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "access_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "price_refs": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/text"
+                    },
+                    "uniqueItems": true,
+                    "minItems": 0
+                  }
+                ]
+              },
+              "mana_pool_ref": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "certification": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "$ref": "#/$defs/text"
+                  }
+                ]
+              },
+              "status": {
+                "enum": [
+                  "design",
+                  "research-only",
+                  "owner-reference"
+                ]
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "category",
+              "material",
+              "quality",
+              "weight",
+              "volume",
+              "portability",
+              "workspace",
+              "utilities",
+              "capabilities",
+              "capacity",
+              "techniques",
+              "condition",
+              "maintenance",
+              "owner_refs",
+              "access_refs",
+              "price_refs",
+              "mana_pool_ref",
+              "certification",
+              "status",
+              "source_refs"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "kitchen_states",
+        "equipment"
+      ],
+      "additionalProperties": false
+    },
+    "preservation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "methods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "methods",
+        "source_refs"
+      ],
+      "additionalProperties": false
+    },
+    "practice-references": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "summary": {
+                "$ref": "#/$defs/text"
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "owner_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 0
+              },
+              "visibility": {
+                "const": "gm-reference"
+              }
+            },
+            "required": [
+              "id",
+              "summary",
+              "source_refs",
+              "owner_ids",
+              "visibility"
+            ],
+            "additionalProperties": false
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "references"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/education"
+    },
+    {
+      "$ref": "#/$defs/books"
+    },
+    {
+      "$ref": "#/$defs/ingredients"
+    },
+    {
+      "$ref": "#/$defs/equipment"
+    },
+    {
+      "$ref": "#/$defs/preservation"
+    },
+    {
+      "$ref": "#/$defs/practice-references"
+    }
+  ]
+}

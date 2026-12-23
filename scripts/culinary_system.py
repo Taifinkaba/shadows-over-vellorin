@@ -280,7 +280,8 @@ def _compatible(row, lot, dietary):
 def _lot_match(row, lot, dietary):
     """True for verified usable stock, false for incompatibility, None for an open check."""
     material_ids = {row["material_ref"], *(sub["material_ref"] for sub in row["substitutions"])}
-    if lot.material_ref not in material_ids or lot.access.value is False:
+    if (lot.material_ref not in material_ids or lot.access.value is False
+            or lot.condition in {"spoiled", "contaminated"}):
         return False
     if lot.unit is not None and lot.unit != _unit(row["unit"]):
         return False
@@ -655,12 +656,21 @@ class RecipeDiscovery:
     evidence_ref: str
 
 
-def culinary_context(root, persona, *, section="rules", subject=None, gm=False, discoveries=(), preparation=None):
+def culinary_context(root, persona, *, section="rules", subject=None, gm=False, discoveries=(), preparation=None,
+                     disclosures=(), profiles=(), verified_sources=()):
     """Return one bounded section. Local GM grants and exact-persona disclosures are caller-reviewed."""
+    if __package__:
+        from .culinary_practice import SECTIONS, load_practice, practice_context
+    else:
+        from culinary_practice import SECTIONS, load_practice, practice_context
     catalog = load_catalog(root)
+    if section in SECTIONS:
+        data = load_practice(root, catalog)
+        return practice_context(data, persona, section, subject, gm=gm, disclosures=disclosures,
+                                profiles=profiles, verified_sources=verified_sources) if data else {"status": "unknown"}
     if section == "rules":
         return {"source_refs": (RULES,), "status": "reference",
-                "sections": ("classifications", "techniques", "recipes", "ingredients", "equipment", "eligibility")}
+                "sections": ("classifications", "techniques", "recipes", "ingredients", "equipment", "eligibility", *SECTIONS)}
     if section == "classifications":
         if subject is None:
             return {key: catalog.classifications[key] for key in (*DIMENSIONS, "culinary_rank_refs")}
