@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "estate-food-service",
+      "status": "historical-reference",
+      "summary": "The estate records prior festival food service, market activity and a protected nursery. It supplies neither a current kitchen assessment nor a canonical recipe.",
+      "owner_ids": [
+        "therons-commercial-estate"
+      ],
+      "source_refs": [
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "thornroot-supply",
+      "status": "historical-reference",
+      "summary": "The farm is an existing agricultural owner. Current supplies and any festival commitments require the original evidence.",
+      "owner_ids": [
+        "thornroot-family-farm"
+      ],
+      "source_refs": [
+        "entities/locations/thornroot-family-farm.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "emberpear-cultivation",
+      "status": "historical-reference",
+      "summary": "The Century-Bloom Emberpear is a recorded luxury delicacy. Botanical and item records own the historical cultivation, trial pricing and quantities.",
+      "owner_ids": [
+        "sovereign-botanical-division",
+        "century-bloom-emberpears"
+      ],
+      "source_refs": [
+        "entities/factions/sovereign-botanical-division.md",
+        "entities/items/century-bloom-emberpears.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "wandering-tankard-design",
+      "status": "prospective-reference",
+      "summary": "Licensing, startup options and supplies remain prospective. A temporary historical festival stall does not establish a permanent tavern.",
+      "owner_ids": [
+        "the-wandering-tankard"
+      ],
+      "source_refs": [
+        "entities/quests/the-wandering-tankard.md",
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "company-work",
+      "status": "historical-reference",
+      "summary": "Garrun controls Crossroads Company assignments. The company record does not authorize culinary staffing or access to workspaces.",
+      "owner_ids": [
+        "crossroads-company"
+      ],
+      "source_refs": [
+        "entities/factions/crossroads-company.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "wagon-kitchen-design",
+      "status": "prospective-reference",
+      "summary": "Session IV lists a compact kitchen in the unbuilt Wayfarer's Cottage Mk I blueprint. Inspect each separate wagon owner for its actual capabilities and access.",
+      "owner_ids": [
+        "crossroads-expedition-wagon",
+        "modular-utility-wagon-system"
+      ],
+      "source_refs": [
+        "state/session4.json",
+        "entities/items/crossroads-expedition-wagon.md",
+        "entities/items/modular-utility-wagon-system.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "hostelry",
+      "status": "historical-reference",
+      "summary": "Existing inn and tavern references support local service inquiries. They do not establish a current menu, stock, staffing or kitchen access.",
+      "owner_ids": [
+        "silverbrook-honeycomb-hearth-inn",
+        "lockhaven-quiet-oar-tavern"
+      ],
+      "source_refs": [
+        "entities/locations/silverbrook-honeycomb-hearth-inn.md",
+        "entities/locations/lockhaven-quiet-oar-tavern.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "festival-preparation",
+      "status": "prospective-reference",
+      "summary": "The Year 862 Session IV and seasonal references retain Day 359 delivery and Days 361–365 festival targets and planned cooks, bakers and beverage servers. Supplier commitments and delivery need independent confirmation.",
+      "owner_ids": [
+        "grand-festival-of-dragons-year860"
+      ],
+      "source_refs": [
+        "state/session4.json",
+        "docs/seasonal-life.md",
+        "entities/mechanics/grand-festival-of-dragons-year860.md",
+        "state/next-chat-handoff.md"
+      ],
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "session-v-cookware",
+      "status": "reported-pending",
+      "summary": "The close reports a pot and utensils among claimed offender belongings. Title and custody review remain pending.",
+      "owner_ids": [],
+      "source_refs": [
+        "changes/chronicles/year862-days277-302-session-v.md",
+        "state/open-verifications.md"
+      ],
+      "visibility": "gm-reference"
+    }
+  ]
+}

@@ -47,7 +47,13 @@ def permits_ability(policy, action):
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
                   economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
-                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None, wardrobe_query=None):
+                  advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None, wardrobe_query=None, culinary_query=None):
+    if "culinary" in topics:
+        if __package__:
+            from .culinary_system import culinary_context
+        else:
+            from culinary_system import culinary_context
+        return {"culinary": culinary_context(root, actor, **(culinary_query or {}))}
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
     if "clothing" in topics or "exposure" in topics:
@@ -267,6 +273,8 @@ def main():
     parser.add_argument("--faction", help="Filter faction context by exact organization or authority ID")
     parser.add_argument("--weather-region", help="Established region ID for weather context or GM handoff")
     parser.add_argument("--weather-state", type=Path, help="Private saved weather state for the GM handoff")
+    parser.add_argument("--culinary-section", default="rules")
+    parser.add_argument("--culinary-subject", help="Exact culinary record or classification ID")
     parser.add_argument("--travel-section")
     parser.add_argument("--travel-subject")
     parser.add_argument("--quest-section")
@@ -343,7 +351,10 @@ def main():
                                                 "region": args.quest_region},
                                    guild_query={"subject": args.guild_subject, "kind": args.guild_kind},
                                    underworld_query={"subject": args.underworld_subject, "kind": args.underworld_kind},
-                                   faction_query={"subject": args.faction}), indent=2, ensure_ascii=False))
+                                   faction_query={"subject": args.faction},
+                                   culinary_query={"section": args.culinary_section,
+                                                   "subject": args.culinary_subject, "gm": args.gm}),
+                     indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

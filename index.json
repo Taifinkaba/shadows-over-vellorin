@@ -9757,6 +9757,19 @@
       "tags": [
         "vlcs-population-handoff"
       ]
+    },
+    {
+      "id": "living-culinary-system",
+      "type": "rules",
+      "title": "Vellorin Living Culinary System",
+      "path": "entities/rules/living-culinary-system.md",
+      "status": "user-locked",
+      "visibility": "gm-reference",
+      "tags": [
+        "culinary",
+        "recipe",
+        "cooking"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

@@ -30,3 +30,18 @@ Phase IV is complete through PR #95. Phase V is awaiting player review and indep
 ## Final nine-stage integration wave
 
 PRs #101–108 are merged with passing validation. They cover validation and Elira’s correction, calendar, celestial cycles, cultural calendars, climate, weather, seasonal life, and clothing and exposure. The ninth stage combines their existing owners in the [final Living World integration](living-world-integration.md). Release completion requires player approval, merge, and passing post-merge validation.
+
+## Living Culinary System
+
+The [culinary guide](culinary-system.md) defines shared contracts for six
+separately reviewed PRs. After the foundation lands, education, equipment and
+meal experience may proceed independently with coordinated shared-file edits.
+
+| PR | Scope | Depends on |
+| --- | --- | --- |
+| 01 | Foundation, classifications, recipe registry, planning, sourced checks and scoped context | Existing Living World owners and Session V reconciliation |
+| 02 | Culinary education, training, familiarity, books and qualifications | Culinary PR 01 |
+| 03 | Ingredients, equipment, storage and processing | Culinary PR 01 |
+| 04 | Preferences, dietary needs, hospitality and meal experience | Culinary PR 01 |
+| 05 | Scope pending player review | Culinary foundation |
+| 06 | Historical migration, magical meals and interface expansion | Approved preceding culinary reviews |

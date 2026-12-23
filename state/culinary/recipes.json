@@ -1,0 +1,430 @@
+{
+  "schema_version": 1,
+  "recipes": [
+    {
+      "id": "ash-baked-tubers",
+      "name": "Ash-baked tubers",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for ash-baked tubers.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "side-dish",
+        "trail-ration"
+      ],
+      "dining_class": "poor",
+      "ingredient_rarity": "common",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "open-hearth-cooking"
+      ],
+      "required_equipment": [
+        "open-flame"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "travelers-onion-and-barley-broth",
+      "name": "Traveler's onion and barley broth",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for traveler's onion and barley broth.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "soup",
+        "supper"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": "common",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "simmering"
+      ],
+      "required_equipment": [
+        "boiling-vessel"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "woodland-venison-stew",
+      "name": "Woodland venison stew",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for woodland venison stew.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "stew",
+        "main-course"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "stewing"
+      ],
+      "required_equipment": [
+        "boiling-vessel"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "herb-roasted-poultry",
+      "name": "Herb-roasted poultry",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for herb-roasted poultry.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course",
+        "dinner"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "roasting"
+      ],
+      "required_equipment": [
+        "controlled-heat-source"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "rustic-hearth-bread",
+      "name": "Rustic hearth bread",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for rustic hearth bread.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "bread"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": "common",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": [
+        "baking-chamber"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "honey-and-berry-tart",
+      "name": "Honey and berry tart",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for honey and berry tart.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "pastry",
+        "dessert"
+      ],
+      "dining_class": "wealthy",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "pastry-preparation"
+      ],
+      "required_equipment": [
+        "baking-chamber"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "noble-saffron-roasted-pheasant",
+      "name": "Noble saffron-roasted pheasant",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for noble saffron-roasted pheasant.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "banquet-course",
+        "main-course"
+      ],
+      "dining_class": "noble",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "roasting"
+      ],
+      "required_equipment": [
+        "controlled-heat-source"
+      ],
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "conceptual-emberpear-dessert",
+      "name": "Conceptual Emberpear dessert",
+      "alternate_names": [],
+      "description": "Prospective preparation concept for conceptual emberpear dessert.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/items/century-bloom-emberpears.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "dessert",
+        "banquet-course"
+      ],
+      "dining_class": "royal",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "experimental"
+      ],
+      "ingredients": [
+        {
+          "id": "fruit",
+          "material_ref": "century-bloom-emberpears",
+          "quantity": null,
+          "unit": null,
+          "preparation_state": null,
+          "condition": null,
+          "culinary_function": null,
+          "substitutions": [],
+          "substitution_restrictions": [],
+          "dietary_tags": []
+        }
+      ],
+      "optional_ingredients": null,
+      "techniques": null,
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    }
+  ]
+}
