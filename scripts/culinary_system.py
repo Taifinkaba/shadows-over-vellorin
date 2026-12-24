@@ -113,7 +113,14 @@ def load_catalog(root):
         require((groups == {"magical-cuisine"}) == (technique["status"] == "research-only")
                 and ("magical-cuisine" not in groups or groups == {"magical-cuisine"}),
                 "magical technique must remain research-only")
-    catalog = CulinaryCatalog(schema, classifications, _identified(recipes["recipes"], "recipes"),
+    regional_path = root / DIRECTORY / "regional-recipes.json"
+    regional = read_json(regional_path) if regional_path.is_file() else {"recipes": []}
+    if regional_path.is_file():
+        _shape(schema, "recipe_registry", regional)
+        require(all(row["status"] == "proposed" for row in regional["recipes"]),
+                "editorial regional catalog cannot activate recipes")
+    catalog = CulinaryCatalog(schema, classifications,
+                              _identified([*recipes["recipes"], *regional["recipes"]], "recipes"),
                               _identified(references["references"], "historical references"))
     index = _identified(read_json(root / "index.json")["entries"], "index")
     restricted = {row["path"] for row in index.values() if row["visibility"] == "gm-secret"}
@@ -459,7 +466,7 @@ def _stations(recipe, prep, batch, blocked, unknown, catalog):
     return capacity_review, (), (), tuple(possible)
 
 
-def plan_preparation(catalog, recipe_id, prep, *, fixture_recipe=None):
+def plan_preparation(catalog, recipe_id, prep, *, fixture_recipe=None, infusion=None):
     """Assess a single exact persona and scene using reviewed inputs, without applying a change."""
     require(prep.actor and prep.persona, "preparation needs actor and active persona")
     require(type(prep.servings) is int and prep.servings > 0, "invalid requested servings")
@@ -501,8 +508,18 @@ def plan_preparation(catalog, recipe_id, prep, *, fixture_recipe=None):
         require_fact(f"competence: {skill}", prep.competence.get(skill, UNKNOWN))
     research = {technique["id"] for technique in catalog.classifications["techniques"]
                 if technique["status"] == "research-only"}
-    if research.intersection(techniques or ()) or set(recipe["culinary_properties"]) & {"enchanted", "alchemical", "medicinal"}:
-        blocked.append("special effects and magical preparation are outside this release")
+    requires_magic = bool(research.intersection(techniques or ())
+                          or set(recipe["culinary_properties"]) & {"enchanted", "alchemical", "medicinal"})
+    certified = False
+    if requires_magic:
+        if __package__:
+            from .culinary_magic import permits_preparation
+        else:
+            from culinary_magic import permits_preparation
+        certified = permits_preparation(infusion, recipe, prep.actor, prep.persona)
+        if not certified:
+            blocked.append("special effects and magical preparation are outside this release" if fixture
+                           else "special effects and magical preparation require scoped certification")
     declared = set()
     for key in ("environmental_restrictions", "other_prerequisites"):
         if recipe[key] is None:
@@ -515,6 +532,11 @@ def plan_preparation(catalog, recipe_id, prep, *, fixture_recipe=None):
             require_fact(label, evidence)
     batch = _batch_plan(recipe, prep.servings, blocked, unknown)
     requirements, missing, unverified, allocation = _ingredients(recipe, prep, batch, blocked, unknown)
+    if certified:
+        exact = sum(_quantity(row["quantity"]) for row in allocation if row["lot"] == infusion.ingredient_lot)
+        if batch is None or (batch["batch_count"], prep.servings, exact) != (
+                infusion.batches, infusion.servings, _quantity(infusion.quantity)) or batch["partial_servings"]:
+            blocked.append("infusion requires the certified whole batches and exact allocated ingredient")
     capacity, equipment_missing, equipment_unknown, possible = _stations(recipe, prep, batch, blocked, unknown, catalog)
     if equipment_missing:
         blocked.append("required equipment")
@@ -581,7 +603,7 @@ class CookingRule:
 
 
 def resolve_cooking(catalog, plan, *, check_id, technique, mode, rule, context, previous_ids=(), rng=None,
-                    fixture_recipe=None):
+                    fixture_recipe=None, infusion=None):
     """Stage a check receipt for the shared-event workflow. Resources and actual yield need review."""
     if __package__:
         from .combat_resolution import authorize
@@ -600,10 +622,20 @@ def resolve_cooking(catalog, plan, *, check_id, technique, mode, rule, context, 
         recipe = fixture_recipe
     require(recipe is not None and recipe["status"] in {"established", "synthetic"}, "recipe is inactive")
     require(technique in (recipe["techniques"] or ()), "technique is outside the recipe")
-    require(technique not in {row["id"] for row in catalog.classifications["techniques"]
-                              if row["status"] == "research-only"}, "magical technique is research-only")
-    require(not set(recipe["culinary_properties"]) & {"enchanted", "alchemical", "medicinal"},
-            "special effects are outside this release")
+    requires_magic = (set(recipe["techniques"] or ()) & {row["id"] for row in catalog.classifications["techniques"]
+                                                        if row["status"] == "research-only"}
+                      or bool(set(recipe["culinary_properties"]) & {"enchanted", "alchemical", "medicinal"}))
+    if requires_magic:
+        if __package__:
+            from .culinary_magic import permits_preparation
+        else:
+            from culinary_magic import permits_preparation
+        require(permits_preparation(infusion, recipe, plan["actor"], plan["persona"])
+                and technique == infusion.certificate.technique
+                and context.get("operation_id") == infusion.production_event
+                and (plan["proposed_batch_count"], plan["intended_servings"]) == (infusion.batches, infusion.servings)
+                and infusion.operation_ref in context["verified_rules"],
+                "magical technique is research-only without verified preparation and certification")
     receipt = {"id": check_id, "actor": plan["actor"], "persona": plan["persona"],
                "recipe": recipe["id"], "technique": technique, "rule_ref": rule.ruling_ref,
                "preparation_mode": mode, "actual_servings": None, "wasted_or_unusable_servings": None,
@@ -663,14 +695,21 @@ def culinary_context(root, persona, *, section="rules", subject=None, gm=False, 
         from .culinary_practice import SECTIONS, load_practice, practice_context
     else:
         from culinary_practice import SECTIONS, load_practice, practice_context
+    if __package__:
+        from .culinary_context import SECTIONS as RELEASE_SECTIONS, release_context
+    else:
+        from culinary_context import SECTIONS as RELEASE_SECTIONS, release_context
     catalog = load_catalog(root)
+    if section in RELEASE_SECTIONS:
+        return release_context(root, catalog, persona, section, subject, gm=gm, disclosures=disclosures,
+                               verified_sources=verified_sources)
     if section in SECTIONS:
         data = load_practice(root, catalog)
         return practice_context(data, persona, section, subject, gm=gm, disclosures=disclosures,
                                 profiles=profiles, verified_sources=verified_sources) if data else {"status": "unknown"}
     if section == "rules":
         return {"source_refs": (RULES,), "status": "reference",
-                "sections": ("classifications", "techniques", "recipes", "ingredients", "equipment", "eligibility", *SECTIONS)}
+                "sections": ("classifications", "techniques", "recipes", "ingredients", "equipment", "eligibility", *SECTIONS, *RELEASE_SECTIONS)}
     if section == "classifications":
         if subject is None:
             return {key: catalog.classifications[key] for key in (*DIMENSIONS, "culinary_rank_refs")}

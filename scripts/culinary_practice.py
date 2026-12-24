@@ -158,7 +158,7 @@ def practice_context(data, persona, section, subject, *, gm=False, disclosures=(
 
 
 def prepare_scene(catalog, data, recipe_id, prep, *, start, end, kitchen, reservations, existing=(),
-                  rank_review=None, techniques=()):
+                  rank_review=None, techniques=(), infusion=None):
     """Adapt reviewed station intervals and sliced persona-specific skill evidence to the existing planner."""
     validate_range(start, end)
     require(all(row.start <= start < end <= row.end for row in reservations),
@@ -169,7 +169,7 @@ def prepare_scene(catalog, data, recipe_id, prep, *, start, end, kitchen, reserv
     competence = competence_evidence(catalog, data["education"], rank_review=rank_review, techniques=techniques)
     verified = replace(prep, equipment=reviewed["stations"] if reservations else prep.equipment,
                        competence={**prep.competence, **competence}, available_minutes=start.minutes_until(end))
-    return {**plan_preparation(catalog, recipe_id, verified), "station_review": reviewed["restrictions"]}
+    return {**plan_preparation(catalog, recipe_id, verified, infusion=infusion), "station_review": reviewed["restrictions"]}
 
 
 def review_owner_changes(root, prior_ledger, candidate_ledger, before, expected, *, event_id, claim_id):

@@ -109,7 +109,7 @@ def resolve_check(*, check_id, previous_ids=(), modifiers, context, actor, targe
 
 def review_close(root, report, last_played, *, stopped=False, weather_model=None, weather_state=None,
                  exposure_model=None, exposure_state=None, activities=(), authorized_play=False,
-                 resolved_activity_refs=(), previously_used=(), candidate_review=None):
+                 resolved_activity_refs=(), previously_used=(), candidate_review=None, culinary_claims=(), culinary_events=()):
     """Prepare a private close packet and optional isolated owner review. Never apply it."""
     if stopped is not True or last_played.get("status") != "ENDED":
         raise ValueError("close requires the exact ended checkpoint")
@@ -128,6 +128,14 @@ def review_close(root, report, last_played, *, stopped=False, weather_model=None
     clothing_save = exposure_model.review_close(exposure_state, at) if exposure_model is not None else None
     activity_review = close_activity_review(activities, at, authorized_play=authorized_play,
                                             resolved_refs=resolved_activity_refs, previously_used=previously_used)
+    if __package__:
+        from .culinary_context import closure_review
+    else:
+        from culinary_context import closure_review
+    culinary = closure_review(culinary_claims, at=at, verified_events=culinary_events)
+    if culinary and candidate_review is not None:
+        if not set(culinary) <= set(candidate_review["expected"]):
+            raise ValueError("missing verified culinary effects in owner candidate")
     reviewed = reviewed_batch(root, **candidate_review) if candidate_review is not None else None
     endpoint = f'{calendar["date_label"]} · {calendar["time_label"]} · {last_played["location"]}'
     code_sections = ("chronology", "events", "new_entities", "resources", "finances", "inventory",
@@ -137,6 +145,7 @@ def review_close(root, report, last_played, *, stopped=False, weather_model=None
     implementation = "\n".join(("Codex reconciliation packet", endpoint, *changes,
         f"Private saves · weather {weather_save is not None} · clothing {clothing_save is not None}",
         f"Resolved activities · {len(activity_review)}",
+        *((f"Culinary owner claims · {len(culinary)}",) if culinary else ()),
         "Run owner validators and shared-event reconciliation on the isolated candidate.", implementation))
     continuation = "\n".join(("GPT continuation · private scene context", endpoint,
         str(review["uncertainties"]), continuation,
@@ -145,7 +154,8 @@ def review_close(root, report, last_played, *, stopped=False, weather_model=None
         "checkpoint": dict(last_played),
         "codex_handoff": implementation,
         "gpt_handoff": continuation,
-        "private_candidates": {"weather": weather_save, "clothing": clothing_save, "activities": activity_review},
+        "private_candidates": {"weather": weather_save, "clothing": clothing_save, "activities": activity_review,
+                               **({"culinary": culinary} if culinary else {})},
         "reviewed_owners": reviewed,
     }
 

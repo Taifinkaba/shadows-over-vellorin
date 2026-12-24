@@ -51,7 +51,7 @@ preparation state or condition with no restriction. For rank, `"none"` is an
 explicit absence of a threshold. For batch capacity, `"unlimited"` records the
 absence of a recipe-specific cap. It supplies no equipment, stock or time.
 
-The eight prospective designs range from ash-baked tubers to a conceptual
+The foundation's eight prospective designs range from ash-baked tubers to a conceptual
 Emberpear dessert. The Emberpear owner establishes a luxury ingredient and some
 historic service, not the dessert's formula. Quantities, origin, author, prices,
 preparation times and other unsupported details remain unknown. Synthetic recipes
@@ -291,9 +291,129 @@ dietary trait, physical kitchen, available ingredient lot or confirmed delivery.
 Garrun retains Crossroads command, and any Shadow Legion participation still
 requires the existing authorization and agency procedures.
 
+## Commerce, workforce and catering
+
+[Release definitions](../state/culinary/release.json) describe business categories,
+employment arrangements, professional roles, and competition designs. Use a
+`Business` to reference the existing business owner and independently verified
+facilities, menus, operating state, staff, schedules, permits and obligations.
+A versioned `Menu` lists dishes and service options. `review_menu` needs the
+merchant's actual opening, available portions, buyer scope and applicable quote.
+Historic prices, forecasts, offers, agreements and completed payments remain
+distinct. `stage_food_trade` joins a supported quote to the existing inventory
+title transfer and the original buyer and seller accounts. Related receipts share
+the same event and transaction IDs. Partial service and additional lots require
+separately supported portions or an aggregate receipt reviewed by their owners.
+
+For scenarios, `forecast` calculates production cost, exact per-serving cost,
+unsold portions, waste, gross revenue, operating expenses and break-even
+feasibility in copper. Use explicit zero for a cost known to be absent and null
+for a cost still open. Use `realized_report` only on completed original account
+receipts. Supplier stages distinguish negotiations and agreement from dispatch,
+partial delivery and completion. Review invoices and payments independently.
+
+Employment reviews require the applicable owner, consent, terms, qualifications,
+schedule and exact compensation where owed. `review_shifts` checks people,
+capacity, rest, prior commitments and shared tools. Professional evidence and
+notifications route through their original owners. Garrun directs Crossroads,
+and Legion work requires explicit supported authorization. NPC opportunity
+reviews use VLAS and applicable time, knowledge, resources and consent.
+`expedition_meal_review` connects the existing seasonal cooking opportunity to
+documented camp, wagon or settlement access and the travel party's schedule.
+
+`plan_catering` takes separate service windows, recipe plans, verified staff,
+exclusive dependencies, original inventory quantities, supplier receipts and a
+cost scenario. It aggregates exact lot requirements and detects overlaps. Review
+water, fuel, storage, maintenance, packaging, stalls and other site assumptions
+through explicit resource evidence. Production is projected, and an event still
+needs authorization. Vendors retain their own goods and receipts. Contest
+criteria and outcomes require the relevant organizer and judges, with no
+automatic prizes or rank adjustments.
+
+The festival view reads the original Session IV register and calendar
+occurrence. Year 862 Day 359 remains the delivery target and Days 361–365 the
+planned festival. Staffing and spending figures remain proposals. GM access
+is scoped to the chosen persona's own investment proposal. A separate
+investment-share calculation needs completed original receipts. Vendor
+settlement, fees and refunds use original owner evidence.
+
+## Regional cuisine and historical references
+
+The regional collection contains 14 contextual study categories and a curated
+set of prospective dishes. [Traditions](../state/culinary/regional-cuisine.json)
+route applicable geography and culture records. They do not assign habits to
+a population or tastes to a person. Recipe origins, actual seasonal
+availability, ingredients, quantities and prices remain unknown unless sourced.
+`recipe_acquisition` requires persona access and a specific played receipt.
+Reverse engineering needs actual study and a documented trial. Familiarity and
+practical mastery remain independent.
+
+The [historical projection](../state/culinary/historical-references.json) pins
+excerpts and owner paths for historical meals, ingredient and equipment
+purchases, earlier stock, distinct inns and other facilities, and unresolved
+catering or custody questions. Use the original source for quantities and
+timing. There is no ledger replay. Exact serving evidence, missing session
+receipts, private preferences, purchases, author attribution and culinary
+qualifications remain open where unsupported.
+
+## Magical preparation, research and recipient review
+
+The effect and research lists define scope for review. The shipped catalogs
+contain no active culinary certification or numerical balance default. Use the
+original magic education, specialist competence, engineering, equipment and
+inventory owners. Experimental observations and failures can be reviewed
+through the existing engineering workflow. Training, trials, stability,
+certification, approved production and monitoring remain distinct.
+
+An independently verified `Certificate` binds one recipe, written rule,
+identified edible material, measured batch quantity, technique, actual
+equipment and pool kind. Verify the practitioner, lot, equipment condition and
+access. `review_infusion` previews a bounded withdrawal from a particular pool.
+`plan_preparation` and `resolve_cooking` accept that review for the exact
+authorized magical preparation. Record actual cooked output with the original
+inventory owner. `confirm_infused_output` requires its production receipt and
+the separately verified finite mana receipt. It verifies consumption of the
+certified input. A concept or an ordinary cooking check supplies neither
+receipt.
+
+`resolve_effect` requires a matching individual serving receipt and verifies
+recipient scope, contraindications, activation, expiration and stacking. Its
+stable claim attaches to that consumption and certification. Restoration is
+bounded by the actual original resource maximum. HP, MP or condition outcomes
+remain original-owner proposals until separately reconciled. No automatic
+healing, ongoing recovery or effects occur during maintenance. Lawful,
+identified, non-sapient monster material still needs original edibility and
+research evidence. True Dragons and spirits remain outside ordinary culinary
+harvesting. Fictional contamination or suspected illness requires separate
+observations and owner referral.
+
+## Campaign workspace and session flow
+
+The trusted local campaign dashboard has an optional **Culinary** disclosure.
+Its twelve independent panels load only when opened. Exact recipe lookup shows
+a concise card with classification, technique and ingredient requirements,
+equipment, timings, servings, knowledge and eligibility. Proposed dishes stay
+proposed. Verified live recipe or pantry details need a reviewed persona
+disclosure. Action buttons draft an editable proposal and never dispatch a
+gameplay request. The text alternative is the existing culinary CLI topic.
+
+Examples include `--culinary-section professions`, `--culinary-section
+recipe-catalog --culinary-subject grilled-river-trout --gm`,
+`--culinary-section festival-planning`, `--culinary-section culinary-profile
+--culinary-subject ID` and `--culinary-section historical-references --gm`.
+Use `Disclosure` with reviewed sources for known recipes, private equipment
+and actual preparations. Keep the default scene and handoff small.
+`startup(..., culinary_query=...)` is opt-in for trusted local use.
+`review_close(..., culinary_claims=..., culinary_events=...)` accepts only
+already played events by the exact final instant. It checks claims against
+the isolated original-owner batch when provided. No closure work is played.
+
 ## Culinary release sequence
 
-1. Core foundation and recipe registry, merged in PR #111.
-2. Combined education, ingredient, equipment, preservation and meal experience reviews.
-3. Businesses, professions, regional cuisine and festival catering.
-4. Magical culinary effects, historical migration, final integration and campaign UI.
+1. PR #111 established the culinary foundation and recipe registry.
+2. PR #112 added education, ingredients, equipment, preservation and meal experiences.
+3. PR #113 adds commerce, workforce, regional cuisine, festival catering, magical preparation, historical references and final integration.
+
+Review remaining difficulty, study, mastery, pricing, wage, throughput,
+spoilage, mana and effect values individually. Unmerged or absent play remains
+pending with the original evidence queues.

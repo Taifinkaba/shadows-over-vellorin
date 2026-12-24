@@ -99,6 +99,11 @@ Record unresolved conflicts in [open verifications](../state/open-verifications.
 Approved designs, proposed material, experiments, certifications, superseded
 versions and confidential observations have separate scopes.
 
+Culinary plans join the existing inventory, economy, agency, calendar, magic,
+character and relationship authorities. The culinary module owns definitions
+and reviews. A played outcome uses the original owner and shared event.
+[Culinary guide](culinary-system.md)
+
 ## Directory coverage and interpretation
 
 The source index holds 285 characters, 104 creatures, 185 locations including

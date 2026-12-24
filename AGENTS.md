@@ -188,7 +188,11 @@ repository. Review demonstrated culinary competence independently from rank and 
 access. Use original lot, workstation and scheduling evidence before staging work.
 Record portions through inventory and review each diner's consent, dietary
 evidence and experience independently. Route significant meal effects to the
-condition or relationship owner.
+condition or relationship owner. Review commerce and catering with original
+accounts, suppliers and station assignments. Require scoped certification,
+actual batch and serving receipts, and finite pools for culinary effects.
+Keep historical projections and independently reviewed closure claims distinct
+from gameplay.
 
 ### Unified session workflow
 

@@ -33,11 +33,10 @@ PRs #101–108 are merged with passing validation. They cover validation and Eli
 
 ## Living Culinary System
 
-| PR | Scope | Depends on |
-| --- | --- | --- |
-| 01 | Foundation, recipe registry, planning and scoped context, merged in #111 | Existing Living World owners and Session V reconciliation |
-| 02 | Combined education, ingredients, equipment, preservation and individual meal experiences | Culinary PR 01 |
-| 03 | Culinary businesses, professions, regional cuisine and festival catering | Culinary PR 02 |
-| 04 | Magical culinary effects, historical migration, final integration and campaign UI | Approved preceding culinary reviews |
+| PR | Scope |
+| --- | --- |
+| #111 | Core foundation, recipe registry, preparation and scoped retrieval |
+| #112 | Education, ingredients, equipment, preservation and meal experiences |
+| #113 | Commerce, workforce, regional cuisine, catering, certified effects, historical references and final integration |
 
-The [culinary guide](culinary-system.md) documents the authority boundaries and gameplay workflow.
+The [culinary guide](culinary-system.md) records the authority boundaries and remaining evidence requirements.

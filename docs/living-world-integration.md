@@ -28,6 +28,11 @@ Each essential view carries the checkpoint and projection identities. During pla
 
 In GPT use supported independent disclosures or compact labeled summaries with details on request. Assign letters to relevant actions, including a custom action. When controls are available they may prefill a proposal. In text, display the letter and action as ordinary text. Keep meaningful choices with the player and show actual rules, modifiers, dice and consequences when uncertainty needs a roll. A supplied test roller is labeled as such. Use named speakers and attribute each spoken line. Use the [permanent narration rules](narration-format.md) for speaker attribution, bounded narration and mechanical resolution. Chromium verifies repository controls, independent disclosure, keyboard access and responsive layout. GPT rendering depends on the active client.
 
+The trusted campaign workspace lazily loads an optional Culinary disclosure
+with twelve independent sections and exact recipe lookup. The existing draft
+text field accepts culinary proposals. The public journal and compact default
+projection retain their prior scope. [Culinary guide](culinary-system.md)
+
 ## Authorized scene intervals
 
 `living_world_play.resolve_interval` accepts the existing downtime slots, actual start and end, authorizations, current weather state, and individually verified exposure inputs. It uses the canonical clock for concurrent travel, research or independent work. It stages the same elapsed time once, segments at clock and weather boundaries, and delegates progression to the existing weather and clothing models. It cannot initialize weather. Initialize a verified region with the weather owner only after explicit gameplay authorization. Maintain route conditions and wearer reviews as separate inputs, and apply a consequence once through the relevant owner.
