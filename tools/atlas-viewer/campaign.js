@@ -79,7 +79,7 @@ function browse(section) {
 const number = new Intl.NumberFormat("en-US");
 const format = value => value == null ? "Unknown" : number.format(value);
 
-function sectionDisclosure(parent, key, title, checkpoint) {
+function sectionDisclosure(parent, key, title, checkpoint, endpoint = "panel") {
   const panel = el("details", parent, null, "record campaign-section");
   panel.dataset.panel = key;
   el("summary", panel, title);
@@ -92,7 +92,7 @@ function sectionDisclosure(parent, key, title, checkpoint) {
     body.replaceChildren();
     el("small", body, "Loading section…");
     try {
-      const query = new URLSearchParams({action:"panel", section:key, checkpoint});
+      const query = new URLSearchParams({action:endpoint, section:key, checkpoint});
       const response = await fetch("/api/campaign?" + query, {headers:auth, cache:"no-store"});
       if (!response.ok) throw Error();
       const result = await response.json();
@@ -105,6 +105,69 @@ function sectionDisclosure(parent, key, title, checkpoint) {
       status = "idle";
     }
   });
+}
+
+function culinaryWorkspace(parent, checkpoint) {
+  const details = el("details", parent, null, "record");
+  details.dataset.culinaryWorkspace = "";
+  el("summary", details, "Culinary");
+  const body = el("div", details);
+  let loaded = false;
+  details.addEventListener("toggle", async () => {
+    if (!details.open || loaded) return;
+    loaded = true;
+    try {
+      const response = await fetch("/api/campaign?action=culinary-index", {headers:auth, cache:"no-store"});
+      if (!response.ok) throw Error();
+      const data = await response.json();
+      const panels = el("div", body, null, "campaign-sections");
+      for (const [key, title] of Object.entries(data.panels)) {
+        sectionDisclosure(panels, key, title, checkpoint, "culinary-panel");
+      }
+      const form = el("form", body);
+      const inputLabel = el("label", form, "Exact recipe ID ");
+      const recipe = el("input", inputLabel);
+      recipe.required = true;
+      const submit = el("button", form, "Open recipe card");
+      submit.type = "submit";
+      const output = el("div", body);
+      output.setAttribute("aria-live", "polite");
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        output.textContent = "Looking up recipe…";
+        try {
+          const query = new URLSearchParams({action:"culinary-panel", section:"recipe-catalog",
+                                             subject:recipe.value.trim(), checkpoint});
+          const found = await fetch("/api/campaign?" + query, {headers:auth, cache:"no-store"});
+          if (!found.ok) throw Error();
+          const card = await found.json();
+          output.replaceChildren();
+          if (card.value.cards?.length) show(output, card.value.cards[0]);
+          else el("p", output, "Recipe unavailable for this query.");
+        } catch {
+          output.textContent = "Recipe unavailable. Refresh the dashboard to check the checkpoint.";
+        }
+      });
+      const actions = el("div", body, null, "choice-list");
+      for (const [id, title] of Object.entries(data.actions)) {
+        action(actions, title, () => {
+          const draft = $("action-draft");
+          if (!draft) return;
+          const amount = id === "change-servings" ? " Requested servings: " : "";
+          draft.value = title + (recipe.value.trim() ? " · " + recipe.value.trim() : "") + "." + amount;
+          draft.focus();
+        });
+      }
+    } catch {
+      outputCulinaryError(body);
+      loaded = false;
+    }
+  });
+}
+
+function outputCulinaryError(body) {
+  body.replaceChildren();
+  el("p", body, "Culinary workspace unavailable. Reopen to retry.");
 }
 
 function draftChoices(parent, choices) {
@@ -175,6 +238,7 @@ function dashboard() {
       action(content,"Open GPT handoff",handoff,"primary");
       const list = el("div",content,null,"campaign-sections");
       for (const [key,title] of Object.entries(s.sections)) sectionDisclosure(list,key,title,s.checkpoint_id);
+      culinaryWorkspace(content, s.checkpoint_id);
       draftChoices(content,s.choices);
     } else {
       el("div",hero,"Living world · Field journal","kicker");

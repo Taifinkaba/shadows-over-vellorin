@@ -1,0 +1,85 @@
+{
+  "source_ref": "docs/culinary-system.md",
+  "revisions": {
+    "AGENTS.md": {
+      "before_sha256": "435b563172b41ab65d019b9261c512f9bb0facba97e2dd1bfe74976f6e5a36ab",
+      "after_sha256": "2c051707d20b9486c1336037e4d837a648215f9d83010aa9e7ede2dc5713592d"
+    },
+    "README.md": {
+      "before_sha256": "4527f5601dde9e28694a41af74dbe6daf451395503ec9efd10f68901a30af16c",
+      "after_sha256": "61cd5fb70785c23151c47f84e18c8512f3fdde5daf0ada6edcff6549b5b663bc"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "53765ab4ce7b68651b3ff49527c7538728c08df2abc72a0271226cac4ce8bcd3",
+      "after_sha256": "067eb89843bb43835df518476ab0c0c46d2a1c3c98cd424d178e8f8802241747"
+    },
+    "docs/culinary-system.md": {
+      "before_sha256": "a37e707fcf7e9e2b0aac5ade5fcfca31fa55c106a97380f8974c1ceb1b773c8d",
+      "after_sha256": "1d46ae0fddd327a9c0279e2990c1a43e5de2dd01becde47a5f9afe41c5d87c51"
+    },
+    "docs/living-world-integration.md": {
+      "before_sha256": "414c16fbced7e4c1030b9cbc8bf1ae4bebd07c2fa532e028b54bcf1339fee229",
+      "after_sha256": "283b9391d9442f43f47271881a53831fe17adac8303cfc991f604454b1682f06"
+    },
+    "docs/living-world-release.md": {
+      "before_sha256": "876174eefa6b2970b2c993dd6a292946284120c47cda78c061d7e8ae0192f563",
+      "after_sha256": "3d2a85fc6cb5566486de119da36d129b4f6c9da3a444f1dc825fcfa0fb8f7ffe"
+    },
+    "docs/living-world-roadmap.md": {
+      "before_sha256": "ecae4991cc880a70e4538c597872b1df14c8014c06a05ea78e9aa47927b19103",
+      "after_sha256": "b643fe678f6e4403076bf9de0073cf522442589c501c12c06fb747dcd857dcd3"
+    },
+    "docs/living-world-sessions.md": {
+      "before_sha256": "1d60a1c6d56ff4f6447e53ee841b7e12f7e6877df9fb78f80085a729548828ff",
+      "after_sha256": "d5fd04babb06c5269254decdd89e21388f625353b6cc62f1d8095c3bf211b8bb"
+    },
+    "docs/validation.md": {
+      "before_sha256": "ccb45556ff0e9306e70cef3abb1b1e52c1909c8a475073b0f21710951243bdfb",
+      "after_sha256": "37cad9aba1c7a9388452923b56756c272cd3edd0e156be7fa7f0543925b7ead8"
+    },
+    "entities/rules/living-culinary-system.md": {
+      "before_sha256": "ea9af5654389069462866d49340ceac74603ec9725925b76086472376002d7ba",
+      "after_sha256": "5f8c484ede973f1a7d9e19158712d858693e44bcea8112365c0ecee64091a225"
+    },
+    "index.json": {
+      "before_sha256": "3ba90512cfd042db9614e9099cc53bbf8517ed0c56954f68d2be677cba59259a",
+      "after_sha256": "98e8f0a0bd3c71a990c8e029b6d893659915974e86986c99daba76c23e674590"
+    },
+    "scripts/culinary_practice.py": {
+      "before_sha256": "5cab21e9daf53aa9cccb1ed5733286327823951f8e384dd9b304537123212bc2",
+      "after_sha256": "d6e15861b612e0a6fe386d17c07585dfab48889fc1c5e0def24272ab349c8eec"
+    },
+    "scripts/culinary_system.py": {
+      "before_sha256": "72391ca03a84e81cdbf0551bf9e3562d2a111f80a921e92ced33d3a206ee51b2",
+      "after_sha256": "b9b86919d8bd5f785cff6b9cf285f6e6344257596c0459ef95a3465d493d1567"
+    },
+    "scripts/living_world_play.py": {
+      "before_sha256": "443626501d2535252d960056edc06bebbaaf93bfe3172a1991f350fd8a7f3bf8",
+      "after_sha256": "3f2cf93702d1b0b842eca7bc02bd0e1775ed9bf0acb39039c9bc2145b1463857"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "28857ed6caf1ec9104bdcc4287a71c46ead371ea3ca0e74eaa082b62530e42e3",
+      "after_sha256": "5f42326258b0c15730d9014d3b06f07e01de7a11c6d761dbd17922c24dacda51"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "42f08f64534dafd909f05ff4a1eaad838f669ffda78bec9e9dea7e47597383fe",
+      "after_sha256": "45782816e06f4cf05c39f16d569a267ccec0053d84bc47b15ad31d91edf08e9a"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "4c8496b99614d9a1440458a6cdfa5a813e355d91abd24b53bda2ca2ec76a2ec3",
+      "after_sha256": "198432725f6405e2e5115f6b14a4bad8df1ea51b80adad3f9e94ae19d81ef9c9"
+    },
+    "tools/atlas-viewer/campaign-smoke.mjs": {
+      "before_sha256": "951618603a150debc7a08c744b8b7e57a630b006196e42a3c1d73aed1471ad74",
+      "after_sha256": "bc20f16ee1031f24340374db40c7d7d45908dcc97f69c9d8dd462b6cafa0bd75"
+    },
+    "tools/atlas-viewer/campaign.js": {
+      "before_sha256": "9c3caf39004ba5d134bba14bf303edbfc26c5bb73b297916a8e7e2356927c775",
+      "after_sha256": "cf6f46f5b38c6acc3128764f2b7104d6461440071cec1ec1faf34df791adf227"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "62f5952a7151668537152892766130d782ac8c48b63916e521e0121cf2650e7d",
+      "after_sha256": "64638d32daf28c22ff75c54a385999f1a613bb46e07cf6e350586e7d9521bbdb"
+    }
+  }
+}

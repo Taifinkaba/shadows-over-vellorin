@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "traditions": [
+    {
+      "id": "farming",
+      "status": "prospective",
+      "locations": [
+        "thornroot-family-farm"
+      ],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/locations/thornroot-family-farm.md"
+      ],
+      "recipes": [
+        "garlic-butter-potatoes",
+        "buttermilk-skillet-bread",
+        "spring-pea-and-herb-stew"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "coastal",
+      "status": "prospective",
+      "locations": [
+        "lockhaven"
+      ],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/locations/lockhaven.md"
+      ],
+      "recipes": [
+        "citrus-poached-fish",
+        "coastal-herb-cakes",
+        "salt-cured-fish-strips"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "river",
+      "status": "prospective",
+      "locations": [
+        "rivermere-league"
+      ],
+      "cultures": [
+        "river-trade-reference"
+      ],
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/locations/rivermere-league.md",
+        "state/cultures/registry.json"
+      ],
+      "recipes": [
+        "grilled-river-trout",
+        "river-greens-and-onion-broth",
+        "cool-mint-and-barley-cup"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "forest",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "woodland-mushroom-soup",
+        "smoked-venison-platter",
+        "honeyed-pine-nut-clusters"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "mountain",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "mountain-oats-and-cultured-cream",
+        "dry-herb-trail-crackers"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "trade-city",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "spiced-orchard-fritters",
+        "three-spice-tea",
+        "folded-market-hand-pie"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "northern",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "slow-braised-winter-roots",
+        "dark-rye-and-seed-loaf"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "southern",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "sun-dried-fruit-strips",
+        "chilled-orchard-drink"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "desert",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "date-and-seed-flatbread",
+        "spiced-date-infusion"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "nomadic",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "skewer-roasted-herb-roots",
+        "salted-travel-curds"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "religious",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "shared-harvest-loaf",
+        "reflective-herb-infusion"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "noble",
+      "status": "prospective",
+      "locations": [
+        "ashvale-estate"
+      ],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/locations/ashvale-estate.md"
+      ],
+      "recipes": [
+        "herb-crusted-roast-lamb",
+        "whole-roasted-duck",
+        "pear-and-herb-reduction-tart"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "royal",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "royal-mixed-roast-platter",
+        "orchard-glass-confection",
+        "emberpear-banquet-jewel",
+        "ceremonial-frostfruit-cordial"
+      ],
+      "season_refs": []
+    },
+    {
+      "id": "adventurer",
+      "status": "prospective",
+      "locations": [],
+      "cultures": [],
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "recipes": [
+        "camp-bread-pockets",
+        "pot-trail-stew",
+        "smoked-expedition-portions"
+      ],
+      "season_refs": []
+    }
+  ]
+}

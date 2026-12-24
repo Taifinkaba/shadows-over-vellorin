@@ -15,6 +15,7 @@ sys.path.insert(0,str(ROOT/"scripts"))
 from campaign_library import Library, FACETS
 from living_world_context import continuation_sheet, domain_context, essential_context, trusted_environment
 from character_context import art_manifest, directory
+from culinary_context import ACTIONS, PANELS, workspace_panel
 from character_artwork import ART_MIMES, CANDIDATE
 from cartography import default_theme, scene
 from worldforge import ACTIVE_EDITION, approved, edition_inputs, journey, load_atlas, player_export, straight_line
@@ -73,6 +74,11 @@ class Handler(BaseHTTPRequestHandler):
                 result = domain_context(ROOT, query["section"], scope="gm",
                                         checkpoint_id=query.get("checkpoint"),
                                         startup_options=self.server.campaign_options)
+            elif action == "culinary-index" and gm:
+                result = {"panels": PANELS, "actions": ACTIONS}
+            elif action == "culinary-panel" and gm:
+                result = {"value": workspace_panel(ROOT, query["section"], gm=True, persona=None,
+                           checkpoint_id=query.get("checkpoint"), subject=query.get("subject"))}
             elif action == "record":
                 result = lib.dossier(query["id"])
             elif action == "search":

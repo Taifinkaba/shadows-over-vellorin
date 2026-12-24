@@ -32,7 +32,7 @@ END = ["chronology", "checkpoint", "events", "resources", "progression", "invent
 def startup(root, *, scene=False, participants=(),
             weather_path=None, weather_region=None,
             seasonal_location=None, seasonal_scope=None,
-            personal_appointments=(), clothing_path=None, accepted_revision=None):
+            personal_appointments=(), clothing_path=None, accepted_revision=None, culinary_query=None):
     if accepted_revision is not None:
         if __package__:
             from .living_world_context import verify_accepted_revision
@@ -54,6 +54,12 @@ def startup(root, *, scene=False, participants=(),
                 settings=INTENSITY, party=ctx["party_roles"], wandering=bard,
                 permissions=policy.get(actor+"_policy"), equipment=build_inventory_context(
                     root, actor, observer="player", panels=["equipped-gear"])["inventory"])
+    if culinary_query is not None:
+        if __package__:
+            from .culinary_system import culinary_context
+        else:
+            from culinary_system import culinary_context
+        info["culinary"] = culinary_context(root, actor, gm=True, **culinary_query)
     if __package__:
         from .weather import startup_weather
     else:
@@ -111,7 +117,7 @@ def startup(root, *, scene=False, participants=(),
 
 
 def handoff(root, *, scene=False, participants=(), weather_path=None, weather_region=None,
-            seasonal_location=None, seasonal_scope=None, personal_appointments=(), clothing_path=None, accepted_revision=None):
+            seasonal_location=None, seasonal_scope=None, personal_appointments=(), clothing_path=None, accepted_revision=None, culinary_query=None):
     s = startup(root, scene=scene, participants=participants, weather_path=weather_path,
                 weather_region=weather_region, seasonal_location=seasonal_location,
                 seasonal_scope=seasonal_scope, personal_appointments=personal_appointments,

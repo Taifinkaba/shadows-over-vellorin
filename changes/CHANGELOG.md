@@ -1,3 +1,11 @@
+# Living Culinary System final integration
+
+Adds regional proposals, commerce, workforce and catering reviews, independently
+certified magical preparation and a scoped historical projection. The local
+campaign workspace adds optional culinary panels and action drafting. The
+checkpoint, played records and campaign resources retain their baseline data.
+[Culinary system guide](../docs/culinary-system.md)
+
 # Combined Living Culinary System practice
 
 Adds education and recipe familiarity reviews, ingredient and equipment catalogs,

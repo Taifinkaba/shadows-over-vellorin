@@ -61,6 +61,27 @@ try {
   await page.getByRole("textbox",{name:"Draft action"}).fill("Ask Garrun about the next shelter.");
   assert.match(await page.locator("#action-draft").inputValue(),/Ask Garrun/);
   assert.equal(await get("action=panel&section=environment").then(r=>r.status()),404);
+  assert.equal((await get("action=culinary-index")).status(),404);
+  assert.equal((await get("action=culinary-panel&section=festival-planning")).status(),404);
+  const culinary=page.locator("[data-culinary-workspace]");
+  assert.equal(await culinary.getAttribute("open"),null);
+  await culinary.locator("summary").first().focus();
+  await page.keyboard.press("Space");
+  const culinaryPanels=culinary.locator(".campaign-section");
+  await culinaryPanels.first().waitFor();
+  assert.equal(await culinaryPanels.count(),12);
+  assert.equal(await culinary.locator(".campaign-section[open]").count(),0);
+  await culinary.getByText("Cooking profile",{exact:true}).click();
+  await culinary.getByText("unknown",{exact:true}).first().waitFor();
+  await culinary.getByText("Food preservation",{exact:true}).click();
+  await culinary.getByText("Methods",{exact:true}).waitFor();
+  assert.equal(await culinary.locator(".campaign-section[open]").count(),2);
+  await culinary.getByRole("textbox",{name:"Exact recipe ID"}).fill("grilled-river-trout");
+  await culinary.getByRole("button",{name:"Open recipe card"}).click();
+  await culinary.getByText("Grilled river trout",{exact:true}).waitFor();
+  await culinary.getByRole("button",{name:"Propose preparing a meal"}).click();
+  assert.match(await page.locator("#action-draft").inputValue(),/grilled-river-trout/);
+  assert.equal(await get("action=prepare-meal").then(r=>r.status()),404);
 
   await page.getByText("Open GPT handoff").click();
   assert.match(await page.locator("textarea").inputValue(),/END SESSION/);

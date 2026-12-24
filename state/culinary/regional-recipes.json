@@ -1,0 +1,1817 @@
+{
+  "schema_version": 1,
+  "recipes": [
+    {
+      "id": "garlic-butter-potatoes",
+      "name": "Garlic butter potatoes",
+      "alternate_names": [],
+      "description": "Editorial farming cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "side-dish"
+      ],
+      "dining_class": "poor",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "braising"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "buttermilk-skillet-bread",
+      "name": "Buttermilk skillet bread",
+      "alternate_names": [],
+      "description": "Editorial farming cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "bread"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "spring-pea-and-herb-stew",
+      "name": "Spring pea and herb stew",
+      "alternate_names": [],
+      "description": "Editorial farming cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "stew"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "stewing"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "citrus-poached-fish",
+      "name": "Citrus poached fish",
+      "alternate_names": [],
+      "description": "Editorial coastal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "poaching"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "coastal-herb-cakes",
+      "name": "Coastal herb cakes",
+      "alternate_names": [],
+      "description": "Editorial coastal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "pastry"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "pastry-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "salt-cured-fish-strips",
+      "name": "Salt-cured fish strips",
+      "alternate_names": [],
+      "description": "Editorial coastal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "preserved-provision"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "preserved"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "salting"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "grilled-river-trout",
+      "name": "Grilled river trout",
+      "alternate_names": [],
+      "description": "Editorial river cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "grilling"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "river-greens-and-onion-broth",
+      "name": "River greens and onion broth",
+      "alternate_names": [],
+      "description": "Editorial river cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "soup"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "simmering"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "cool-mint-and-barley-cup",
+      "name": "Cool mint and barley cup",
+      "alternate_names": [],
+      "description": "Editorial river cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "beverage-blending"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "woodland-mushroom-soup",
+      "name": "Woodland mushroom soup",
+      "alternate_names": [],
+      "description": "Editorial forest cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "soup"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "simmering"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "smoked-venison-platter",
+      "name": "Smoked venison platter",
+      "alternate_names": [],
+      "description": "Editorial forest cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "wealthy",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "smoking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "honeyed-pine-nut-clusters",
+      "name": "Honeyed pine nut clusters",
+      "alternate_names": [],
+      "description": "Editorial forest cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "confectionery"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": null,
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "mountain-oats-and-cultured-cream",
+      "name": "Mountain oats and cultured cream",
+      "alternate_names": [],
+      "description": "Editorial mountain cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "breakfast"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "simmering"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "dry-herb-trail-crackers",
+      "name": "Dry herb trail crackers",
+      "alternate_names": [],
+      "description": "Editorial mountain cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "trail-ration"
+      ],
+      "dining_class": "poor",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "spiced-orchard-fritters",
+      "name": "Spiced orchard fritters",
+      "alternate_names": [],
+      "description": "Editorial trade city cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "snack"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "frying"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "three-spice-tea",
+      "name": "Three-spice tea",
+      "alternate_names": [],
+      "description": "Editorial trade city cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "tea-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "folded-market-hand-pie",
+      "name": "Folded market hand pie",
+      "alternate_names": [],
+      "description": "Editorial trade city cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "pastry"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "pie-making"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "slow-braised-winter-roots",
+      "name": "Slow-braised winter roots",
+      "alternate_names": [],
+      "description": "Editorial northern cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "stew"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "braising"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "dark-rye-and-seed-loaf",
+      "name": "Dark rye and seed loaf",
+      "alternate_names": [],
+      "description": "Editorial northern cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "bread"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "sun-dried-fruit-strips",
+      "name": "Sun-dried fruit strips",
+      "alternate_names": [],
+      "description": "Editorial southern cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "trail-ration"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "drying"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "chilled-orchard-drink",
+      "name": "Chilled orchard drink",
+      "alternate_names": [],
+      "description": "Editorial southern cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "juice-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "date-and-seed-flatbread",
+      "name": "Date and seed flatbread",
+      "alternate_names": [],
+      "description": "Editorial desert cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "bread"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "spiced-date-infusion",
+      "name": "Spiced date infusion",
+      "alternate_names": [],
+      "description": "Editorial desert cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "middle-class",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "tea-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "skewer-roasted-herb-roots",
+      "name": "Skewer-roasted herb roots",
+      "alternate_names": [],
+      "description": "Editorial nomadic cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "grilling"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "salted-travel-curds",
+      "name": "Salted travel curds",
+      "alternate_names": [],
+      "description": "Editorial nomadic cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "preserved-provision"
+      ],
+      "dining_class": "poor",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "preserved"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "salting"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "shared-harvest-loaf",
+      "name": "Shared harvest loaf",
+      "alternate_names": [],
+      "description": "Editorial religious cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "ceremonial-dish"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "reflective-herb-infusion",
+      "name": "Reflective herb infusion",
+      "alternate_names": [],
+      "description": "Editorial religious cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "tea-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "herb-crusted-roast-lamb",
+      "name": "Herb-crusted roast lamb",
+      "alternate_names": [],
+      "description": "Editorial noble cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "noble",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "roasting"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "whole-roasted-duck",
+      "name": "Whole roasted duck",
+      "alternate_names": [],
+      "description": "Editorial noble cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "main-course"
+      ],
+      "dining_class": "noble",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "roasting"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "pear-and-herb-reduction-tart",
+      "name": "Pear and herb reduction tart",
+      "alternate_names": [],
+      "description": "Editorial noble cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "dessert"
+      ],
+      "dining_class": "wealthy",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "pastry-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "royal-mixed-roast-platter",
+      "name": "Royal mixed roast platter",
+      "alternate_names": [],
+      "description": "Editorial royal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "banquet-course"
+      ],
+      "dining_class": "royal",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "multi-course-preparation"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "orchard-glass-confection",
+      "name": "Orchard glass confection",
+      "alternate_names": [],
+      "description": "Editorial royal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "confectionery"
+      ],
+      "dining_class": "royal",
+      "ingredient_rarity": "extremely-rare",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "plating"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "emberpear-banquet-jewel",
+      "name": "Emberpear banquet jewel",
+      "alternate_names": [],
+      "description": "Editorial royal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md",
+        "entities/items/century-bloom-emberpears.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "dessert"
+      ],
+      "dining_class": "royal",
+      "ingredient_rarity": "rare",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "plating"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "ceremonial-frostfruit-cordial",
+      "name": "Ceremonial frostfruit cordial",
+      "alternate_names": [],
+      "description": "Editorial royal cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "beverage"
+      ],
+      "dining_class": "royal",
+      "ingredient_rarity": "legendary",
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "beverage-blending"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "camp-bread-pockets",
+      "name": "Camp bread pockets",
+      "alternate_names": [],
+      "description": "Editorial adventurer cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "trail-ration"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "breadmaking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "pot-trail-stew",
+      "name": "Pot trail stew",
+      "alternate_names": [],
+      "description": "Editorial adventurer cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "stew"
+      ],
+      "dining_class": "poor",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "ordinary"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "stewing"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    },
+    {
+      "id": "smoked-expedition-portions",
+      "name": "Smoked expedition portions",
+      "alternate_names": [],
+      "description": "Editorial adventurer cuisine concept.",
+      "status": "proposed",
+      "provenance": "prospective",
+      "source_refs": [
+        "docs/culinary-system.md"
+      ],
+      "culture_refs": null,
+      "region_refs": null,
+      "meal_categories": [
+        "preserved-provision"
+      ],
+      "dining_class": "common",
+      "ingredient_rarity": null,
+      "culinary_properties": [
+        "preserved"
+      ],
+      "ingredients": null,
+      "optional_ingredients": null,
+      "techniques": [
+        "smoking"
+      ],
+      "required_equipment": null,
+      "optional_equipment": null,
+      "minimum_rank_ref": null,
+      "specialized_prerequisites": null,
+      "difficulty_ref": null,
+      "preparation_minutes": null,
+      "cooking_minutes": null,
+      "resting_minutes": null,
+      "batch_size": null,
+      "servings": null,
+      "capacity": null,
+      "fuel": null,
+      "water": null,
+      "dietary_considerations": null,
+      "storage_requirements": null,
+      "preservation_refs": null,
+      "quality_outcomes": null,
+      "ordinary_meal_effect_refs": null,
+      "magical_certification_refs": null,
+      "visibility": "gm-reference",
+      "discovery_ref": null,
+      "environmental_restrictions": null,
+      "other_prerequisites": null
+    }
+  ]
+}

@@ -974,11 +974,15 @@ def validate(root):
         if __package__:
             from .culinary_system import load_catalog as load_culinary_catalog
             from .culinary_practice import load_practice
+            from .culinary_context import load_release
         else:
             from culinary_system import load_catalog as load_culinary_catalog
             from culinary_practice import load_practice
+            from culinary_context import load_release
         require("living-culinary-system" in records, "culinary registry requires its indexed rules owner")
-        load_practice(root, load_culinary_catalog(root))
+        culinary = load_culinary_catalog(root)
+        load_practice(root, culinary)
+        load_release(root, culinary)
     quest_note = (f"; proposed quest plan pending {len(quest_readiness['missing_answer_approvals'])} answer approvals / "
                   f"{len(quest_readiness['unfilled_clue_route_ids'])} clue routes" if quest_readiness else "")
     return f"OK: {len(entries)} entity records, {len(archive_paths)} archived modules, checkpoint valid" + quest_note

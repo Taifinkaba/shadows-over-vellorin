@@ -35,7 +35,8 @@ The [cultural calendar](docs/cultural-calendars.md) lists recurring holidays and
 The [Living Culinary System](docs/culinary-system.md) defines recipe references,
 training, ingredient and equipment references, read-only preparation and preservation
 checks, and individual meal experiences. Use the original inventory, economy, agency,
-calendar, relationship and character owners for played outcomes.
+calendar, relationship and character owners for played outcomes. The trusted campaign
+workspace can open culinary panels and draft proposals on demand.
 
 ## Geography and travel
 

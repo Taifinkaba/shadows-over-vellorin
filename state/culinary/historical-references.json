@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "references": [
+    {
+      "id": "day276-dinner",
+      "kind": "historical-meal",
+      "owner_ids": [],
+      "source_path": "changes/chronicles/year862-days241-277-ashen-mile.md",
+      "source_refs": [
+        "changes/chronicles/year862-days241-277-ashen-mile.md"
+      ],
+      "evidence": "Veyla and Duskiel had dinner Day 276.",
+      "summary": "A historical dinner is established. Its menu and separate portion receipts are unspecified.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": {
+        "year": 862,
+        "day": 276
+      },
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "emberpear-service",
+      "kind": "historical-meal",
+      "owner_ids": [
+        "century-bloom-emberpears"
+      ],
+      "source_path": "entities/items/century-bloom-emberpears.md",
+      "source_refs": [
+        "entities/items/century-bloom-emberpears.md"
+      ],
+      "evidence": "Rare delicacy served at both the original Grand Dragon Festival",
+      "summary": "The ingredient was served at two documented events. No precise preparation or buyer inventory is inferred.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "emberpear-historical-stock",
+      "kind": "historical-stock",
+      "owner_ids": [
+        "century-bloom-emberpears",
+        "sovereign-botanical-division"
+      ],
+      "source_path": "entities/items/century-bloom-emberpears.md",
+      "source_refs": [
+        "entities/items/century-bloom-emberpears.md",
+        "entities/factions/sovereign-botanical-division.md"
+      ],
+      "evidence": "- Preserved fruit: 800.",
+      "summary": "The cultivation owner records a dated historical lot, with current stock unverified.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "qadresh-spices",
+      "kind": "historical-ingredient-purchase",
+      "owner_ids": [],
+      "source_path": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "evidence": "spices3",
+      "summary": "Spices are listed among historical Qadresh purchases. Variety and closing quantity remain unverified.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "qadresh-cookware",
+      "kind": "historical-equipment-purchase",
+      "owner_ids": [],
+      "source_path": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "evidence": "cookware9",
+      "summary": "The Qadresh entry records cookware. Current owner access is unverified.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "temporary-stall",
+      "kind": "historical-stock",
+      "owner_ids": [],
+      "source_path": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "evidence": "3200 original servings,40 samples20 rejected,3140 sold out",
+      "summary": "Historical festival stock and realized commerce stay in the earlier chronicle.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "festival-merchant-drinks",
+      "kind": "historical-stock",
+      "owner_ids": [],
+      "source_path": "changes/chronicles/year862-day61-hidden-treasures.md",
+      "source_refs": [
+        "changes/chronicles/year862-day61-hidden-treasures.md"
+      ],
+      "evidence": "pear wine40012",
+      "summary": "The earlier stall lists pear wine and other drinks. This is neither current stock nor a recipe.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "cottage-kitchen",
+      "kind": "planned-facility",
+      "owner_ids": [
+        "modular-utility-wagon-system",
+        "sovereign-expedition-wagon",
+        "crossroads-expedition-wagon"
+      ],
+      "source_path": "state/session4.json",
+      "source_refs": [
+        "state/session4.json",
+        "entities/items/modular-utility-wagon-system.md",
+        "entities/items/sovereign-expedition-wagon.md",
+        "entities/items/crossroads-expedition-wagon.md"
+      ],
+      "evidence": "Compact kitchen.",
+      "summary": "The cottage blueprint has a compact kitchen on paper. Wagon capacities and physical construction remain separate.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "grand-festival-suppliers",
+      "kind": "unresolved-historical-claim",
+      "owner_ids": [
+        "therons-commercial-estate"
+      ],
+      "source_path": "state/session4.json",
+      "source_refs": [
+        "state/session4.json",
+        "entities/locations/therons-commercial-estate.md"
+      ],
+      "evidence": "Recipient list, replies, fees, plot and deliveries unconfirmed.",
+      "summary": "Supplier replies, deliveries and fees stay unverified.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "close-cookware",
+      "kind": "unresolved-historical-claim",
+      "owner_ids": [
+        "crossroads-company"
+      ],
+      "source_path": "changes/chronicles/year862-days277-302-session-v.md",
+      "source_refs": [
+        "changes/chronicles/year862-days277-302-session-v.md",
+        "entities/factions/crossroads-company.md"
+      ],
+      "evidence": "a cooking pot, a utensils set",
+      "summary": "The closing account lists these items pending title and custody review.",
+      "personas": [
+        "duskiel"
+      ],
+      "recorded": {
+        "year": 862,
+        "day": 302
+      },
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "silverbrook-honeycomb-hearth-inn",
+      "kind": "historical-facility",
+      "owner_ids": [
+        "silverbrook-honeycomb-hearth-inn"
+      ],
+      "source_path": "entities/locations/silverbrook-honeycomb-hearth-inn.md",
+      "source_refs": [
+        "entities/locations/silverbrook-honeycomb-hearth-inn.md"
+      ],
+      "evidence": "Local played observation",
+      "summary": "The establishment has an independent source. Current service, menu and supplies are unverified.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "lockhaven-quiet-oar-tavern",
+      "kind": "historical-facility",
+      "owner_ids": [
+        "lockhaven-quiet-oar-tavern"
+      ],
+      "source_path": "entities/locations/lockhaven-quiet-oar-tavern.md",
+      "source_refs": [
+        "entities/locations/lockhaven-quiet-oar-tavern.md"
+      ],
+      "evidence": "Local played observation",
+      "summary": "The establishment has an independent source. Current service, menu and supplies are unverified.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "lockhaven-turning-wheel-inn",
+      "kind": "historical-facility",
+      "owner_ids": [
+        "lockhaven-turning-wheel-inn"
+      ],
+      "source_path": "entities/locations/lockhaven-turning-wheel-inn.md",
+      "source_refs": [
+        "entities/locations/lockhaven-turning-wheel-inn.md"
+      ],
+      "evidence": "Local played observation",
+      "summary": "The establishment has an independent source. Current service, menu and supplies are unverified.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "estate-merchant-terms",
+      "kind": "historical-facility",
+      "owner_ids": [
+        "ashvale-estate"
+      ],
+      "source_path": "entities/locations/ashvale-estate.md",
+      "source_refs": [
+        "entities/locations/ashvale-estate.md"
+      ],
+      "evidence": "merchant goods are not estate inventory",
+      "summary": "Estate facilities and independent vendor goods retain separate title.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "traveling-specimens",
+      "kind": "historical-stock",
+      "owner_ids": [
+        "traveling-botanical-collection",
+        "thornroot-family-farm"
+      ],
+      "source_path": "entities/mechanics/traveling-botanical-collection.md",
+      "source_refs": [
+        "entities/mechanics/traveling-botanical-collection.md",
+        "entities/locations/thornroot-family-farm.md"
+      ],
+      "evidence": "Current traveling collection:",
+      "summary": "The botanical archive retains dated specimens and custody. Edibility and current quantities require review.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "wandering-tankard",
+      "kind": "planned-facility",
+      "owner_ids": [
+        "the-wandering-tankard"
+      ],
+      "source_path": "entities/quests/the-wandering-tankard.md",
+      "source_refs": [
+        "entities/quests/the-wandering-tankard.md"
+      ],
+      "evidence": "## Proposed startup costs",
+      "summary": "The traveling beverage business and the earlier temporary stall have separate authorities.",
+      "personas": [],
+      "recorded": null,
+      "original_event_id": null,
+      "visibility": "gm-reference"
+    }
+  ]
+}

@@ -392,3 +392,10 @@ reference audit against the [applied schema](../state/culinary/practice.schema.j
 The culinary practice tests use disposable inputs to exercise provenance, access,
 educational evidence, shared station resources, quantity conservation, storage,
 consumption replay, individual reactions and the existing relationship rules.
+
+The [final culinary release schema](../state/culinary/release.schema.json)
+checks professions, commercial categories, regional collections and historical
+source projections. Regional dishes also pass the foundation recipe schema.
+Final tests cover scoped menus and payment staging, staffing conflicts,
+festival dependencies, certified meal receipts, owner preservation and campaign
+workspace disclosures. Numerical candidates carry no active values.
