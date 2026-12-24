@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "source_refs": [
+    "docs/culinary-system.md",
+    "docs/economy-system.md",
+    "docs/npc-agency.md",
+    "docs/magic-engineering.md",
+    "docs/cultural-system.md"
+  ],
+  "business_categories": [
+    "inn",
+    "tavern",
+    "restaurant",
+    "bakery",
+    "pastry-shop",
+    "butcher-shop",
+    "fishmonger",
+    "brewery",
+    "winery",
+    "tea-house",
+    "street-food-stall",
+    "traveling-food-wagon",
+    "catering-company",
+    "commercial-kitchen",
+    "preservation-facility",
+    "ingredient-merchant",
+    "gourmet-food-merchant",
+    "culinary-school",
+    "recipe-publisher"
+  ],
+  "business_states": [
+    "projected",
+    "proposed",
+    "under-construction",
+    "operational",
+    "temporarily-closed",
+    "permanently-closed"
+  ],
+  "roles": [
+    {
+      "id": "kitchen-apprentice",
+      "title": "Kitchen apprentice",
+      "responsibility": "Learning and basic preparation"
+    },
+    {
+      "id": "kitchen-assistant",
+      "title": "Kitchen assistant",
+      "responsibility": "Kitchen support"
+    },
+    {
+      "id": "household-cook",
+      "title": "Household cook",
+      "responsibility": "Household meals"
+    },
+    {
+      "id": "camp-cook",
+      "title": "Camp cook",
+      "responsibility": "Expedition meals"
+    },
+    {
+      "id": "line-cook",
+      "title": "Line cook",
+      "responsibility": "Assigned preparation stations"
+    },
+    {
+      "id": "baker",
+      "title": "Baker",
+      "responsibility": "Bread and baked goods"
+    },
+    {
+      "id": "pastry-chef",
+      "title": "Pastry chef",
+      "responsibility": "Pastries and desserts"
+    },
+    {
+      "id": "butcher",
+      "title": "Butcher",
+      "responsibility": "Meat preparation"
+    },
+    {
+      "id": "fishmonger",
+      "title": "Fishmonger",
+      "responsibility": "Seafood processing and trade"
+    },
+    {
+      "id": "brewer",
+      "title": "Brewer",
+      "responsibility": "Beverage production"
+    },
+    {
+      "id": "provisioner",
+      "title": "Provisioner",
+      "responsibility": "Purchasing and supply"
+    },
+    {
+      "id": "preservation-specialist",
+      "title": "Preservation specialist",
+      "responsibility": "Processing and storage"
+    },
+    {
+      "id": "beverage-server",
+      "title": "Beverage server",
+      "responsibility": "Beverage preparation and service"
+    },
+    {
+      "id": "sous-chef",
+      "title": "Sous chef",
+      "responsibility": "Kitchen coordination"
+    },
+    {
+      "id": "head-chef",
+      "title": "Head chef",
+      "responsibility": "Menu, production and staffing"
+    },
+    {
+      "id": "gourmet-chef",
+      "title": "Gourmet chef",
+      "responsibility": "Advanced cuisine"
+    },
+    {
+      "id": "banquet-master",
+      "title": "Banquet master",
+      "responsibility": "Large-scale catering"
+    },
+    {
+      "id": "culinary-instructor",
+      "title": "Culinary instructor",
+      "responsibility": "Qualified instruction"
+    },
+    {
+      "id": "culinary-researcher",
+      "title": "Culinary researcher",
+      "responsibility": "Recipe experimentation"
+    },
+    {
+      "id": "grandmaster-chef",
+      "title": "Grandmaster chef",
+      "responsibility": "Exceptional culinary expertise"
+    }
+  ],
+  "employment_arrangements": [
+    "permanent",
+    "temporary",
+    "apprenticeship",
+    "seasonal",
+    "contract-catering",
+    "independent-vendor",
+    "festival",
+    "part-time",
+    "professional-tutoring"
+  ],
+  "professional_evidence": [
+    "completed-apprenticeship",
+    "demonstrated-technique",
+    "successful-service",
+    "production-experience",
+    "recipe-specialization",
+    "management",
+    "professional-examination",
+    "competition-result",
+    "instructor-approval"
+  ],
+  "opportunities": [
+    "prepare-meal",
+    "eat",
+    "purchase-food",
+    "visit-business",
+    "study-book",
+    "practice-technique",
+    "kitchen-work",
+    "invite-to-meal",
+    "decline-invitation",
+    "develop-preference",
+    "host-gathering",
+    "pursue-career",
+    "expedition-provisioning",
+    "preserve-food",
+    "caravan-catering",
+    "local-ingredient-inquiry"
+  ],
+  "collection_types": [
+    "regional-cookbook",
+    "household",
+    "family",
+    "merchant",
+    "festival",
+    "seasonal",
+    "ceremonial",
+    "tavern",
+    "guild",
+    "traveling",
+    "rare-ingredient"
+  ],
+  "competitions": [
+    "breadmaking",
+    "camp-cooking",
+    "regional-exhibition",
+    "baking-and-pastry",
+    "gourmet",
+    "beverage",
+    "signature-dish",
+    "experimental-magical-demonstration"
+  ],
+  "judging": [
+    "flavor",
+    "technique",
+    "presentation",
+    "originality",
+    "ingredient-suitability",
+    "preparation-quality",
+    "consistency",
+    "service"
+  ],
+  "magical_categories": [
+    "ordinary",
+    "medicinal",
+    "alchemical",
+    "mana-infused",
+    "enchanted",
+    "elemental",
+    "experimental",
+    "ceremonial",
+    "monster-derived"
+  ],
+  "effects": [
+    "hp-restoration",
+    "mp-restoration",
+    "stamina-support",
+    "elemental-resistance",
+    "temperature-tolerance",
+    "recovery-support",
+    "sensory-enhancement",
+    "environmental-adaptation",
+    "condition-treatment"
+  ],
+  "research_stages": [
+    "ingredient-identification",
+    "culinary-theory",
+    "property-analysis",
+    "experimental-preparation",
+    "stability-assessment",
+    "controlled-trials",
+    "documented-results",
+    "safety-review",
+    "practical-certification",
+    "approved-production",
+    "monitoring"
+  ],
+  "numerical_candidates": [
+    {
+      "domain": "difficulty",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "study-threshold",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "technique-modifier",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "mastery",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "throughput",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "pricing",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "wages",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "preservation",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "effect-strength",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "duration",
+      "status": "unresolved",
+      "value": null
+    },
+    {
+      "domain": "mana-cost",
+      "status": "unresolved",
+      "value": null
+    }
+  ]
+}
