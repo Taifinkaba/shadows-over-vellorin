@@ -21,7 +21,7 @@ class FactionTests(unittest.TestCase):
         validate_factions(ROOT)
         data = faction_file(ROOT,"references")
         self.assertEqual(Counter(r["operating_status"] for r in data["organizations"]),
-                         {"active":13,"proposed":15,"historical":2,"unresolved":1})
+                         {"active":13,"proposed":15,"historical":2,"unresolved":5})
         sources = {r["id"]:r["source_ref"] for r in data["authorities"]}
         self.assertEqual(sources["crossroads-command"], OWNER)
         self.assertEqual(sources["legion-command"], "entities/mechanics/shadow-legion.md")

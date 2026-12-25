@@ -269,6 +269,14 @@
       "before_sha256": "d52d74a48eecd257fa892354b9bf310f3f665d62e4af0ea3fb4e66abdf42653f",
       "after_sha256": "c7241db783145853eaa5eccdcdb704f35017c1975cdac5eb4a5a441dcc587e31"
     },
+    "tests/test_eternal_legacy.py": {
+      "before_sha256": "dc5aca9bf53a63def12252ca33f852d64d8cefaa9b117357f1478c91d8a9da28",
+      "after_sha256": "45bfd2f8a4318a2ccdd1b2c8fdb355fd409ae6592c78d7272d2eecb253127a3c"
+    },
+    "tests/test_factions.py": {
+      "before_sha256": "6a5c0a04773218d4af1b402f7e23c19b465408469807d339469fa97a80f54383",
+      "after_sha256": "90e4b4625377e9a95cedfb92f07559a8bd4b6f67597d258bed978d815f319400"
+    },
     "tests/test_living_characters.py": {
       "before_sha256": "7b3004c56389bff466c93fbaa53a2212a3ab25d3178b0f049887264836b7392a",
       "after_sha256": "f80de6b0623e1afaa7641db6711b2e389fe1e92b8831b0e2852c8183125cfa39"
