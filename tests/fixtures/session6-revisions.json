@@ -281,6 +281,10 @@
       "before_sha256": "7b3004c56389bff466c93fbaa53a2212a3ab25d3178b0f049887264836b7392a",
       "after_sha256": "f80de6b0623e1afaa7641db6711b2e389fe1e92b8831b0e2852c8183125cfa39"
     },
+    "tests/test_living_travel.py": {
+      "before_sha256": "eafbb2deec0e4c31315cc9ee37c80ff563fd9f92e92a0d6b0eb443aec7e7a351",
+      "after_sha256": "4ef126dbe9dad7983e874089c4d9d0ee0b091b21c909d47e60198c991464a243"
+    },
     "tests/test_living_world_integration.py": {
       "before_sha256": "32a9e363e2515bcb03efabca2b1c057d3a5f8373c00dd7dafcf951b946036d0d",
       "after_sha256": "1a0f3f55a6a6a189fd0862d6703af077981929f57235b58f0347acc2e3022785"
