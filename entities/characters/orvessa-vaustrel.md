@@ -5,13 +5,14 @@ status: canon
 visibility: gm-reference
 source_refs:
 - changes/chronicles/year862-days302-318-session-vi.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Orvessa Vaustrel
 
 Expressed conditional interest in ongoing commercial referrals. No exclusivity or romance was established.
 
-First recorded in Year 862, Days 307–308. Exact scene, appearance, personality and private circumstances remain unverified. Artwork awaits profile evidence and publication review.
+Recovered Session VI evidence for Year 862, Day 307, 14:15–23:25. Investor. Acquired properties through debt settlements. The origin of threatening letters remained unverified. Expressed capacity-dependent commercial referral interest without granting exclusivity or a fee. Artwork awaits visual evidence and publication review.
 
 ## Character sheet
 
@@ -20,18 +21,22 @@ character_sheet:
   id: orvessa-vaustrel
   name: Orvessa Vaustrel
   aliases: []
-  role: null
-  ancestry: null
-  sex: null
-  age: null
+  role: Investor
+  ancestry: Human
+  sex: female
+  age: 44
   skills: []
   abilities: []
   equipment: []
-  assessment: Individual profile details require the Session VI transcript.
+  assessment: Recoverable profile as of Year 862 Session VI. Current pools, combat
+    rank and unsourced personal details remain unverified.
   recorded_context: Expressed conditional interest in ongoing commercial referrals.
-    No exclusivity or romance was established.
+    No exclusivity or romance was established. Acquired properties through debt settlements.
+    The origin of threatening letters remained unverified. Expressed capacity-dependent
+    commercial referral interest without granting exclusivity or a fee.
   source_refs:
   - changes/chronicles/year862-days302-318-session-vi.md
+  - changes/chronicles/year862-days302-318-session-vi-evidence.md
   cha: null
   con: null
   defense: null
@@ -51,10 +56,13 @@ character_sheet:
   unspent_attributes: null
   wis: null
   character_design_profile:
-    appearance: Appearance unverified, pending source review.
+    appearance: No verified full likeness.
     wardrobe_and_props: Wardrobe and carried property unverified.
-    practice_and_professional_skills: Expressed conditional interest in ongoing commercial
-      referrals. No exclusivity or romance was established.
-  image_generator_prompt: Hold artwork for Orvessa Vaustrel pending review of appearance
-    and publication evidence.
+    practice_and_professional_skills: Investor. Acquired properties through debt settlements.
+      The origin of threatening letters remained unverified. Expressed capacity-dependent
+      commercial referral interest without granting exclusivity or a fee.
+  image_generator_prompt: Orvessa Vaustrel. Investor. Acquired properties through
+    debt settlements. The origin of threatening letters remained unverified. Expressed
+    capacity-dependent commercial referral interest without granting exclusivity or
+    a fee. No verified full likeness. Hold for visual evidence and publication review.
 ```

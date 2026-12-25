@@ -62,7 +62,7 @@
     },
     "region": null,
     "owner": "entities/quests/midnight-escort.md",
-    "sha256": "e1ac2c9b68f08bd8e93258e1dfbadbe7aec7acbf3057fe677be60202dda55ba6"
+    "sha256": "7f752485b32836c28317a89ea6712ea9e45fdae1f064da9905304b1ec800f806"
   },
   {
     "key": "silent-observatory-commission",
@@ -75,7 +75,7 @@
     },
     "region": null,
     "owner": "entities/quests/silent-observatory-commission.md",
-    "sha256": "5bf3feba1e6958b0115f45e3df11fc6fd6c9f951e1f9e3b474efe9315ec906ca"
+    "sha256": "afde3bd6aed6a1faef71fe4604d889572f41ab8c23d13a88f514a946189cc8bb"
   },
   {
     "key": "forbidden-relic",
@@ -88,6 +88,6 @@
     },
     "region": null,
     "owner": "entities/quests/forbidden-relic.md",
-    "sha256": "943f8e55c5b20df6604720015c9ff137081da6af651fced74aeb557b8f933eb8"
+    "sha256": "8a8a21482956450e682c4037654908214c774cbc408f54a3c4097376824d8797"
   }
 ]

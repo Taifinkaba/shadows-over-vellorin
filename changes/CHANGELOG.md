@@ -1,5 +1,9 @@
 # Living Culinary System final integration
 
+## Year 862 Day 318 · Session VI historical recovery
+
+- Recover [chronology and source grades](chronicles/year862-days302-318-session-vi-evidence.md), post the supported expense detail, enrich original NPC and research owners, and preserve scoped culinary and creative evidence. Route recorded cognition cycles to Sovereign Thought Acceleration at the existing effective tariff.
+
 ## Year 862 Day 318 · Session VI close
 
 - Adopt the [played endpoint](chronicles/year862-days302-318-session-vi.md) and frozen Session VII handoff. Reconcile supported commissions, expedition findings, scoped capability rules and itemized receipts. Track missing transcripts, cash movement, chronology and certification evidence.

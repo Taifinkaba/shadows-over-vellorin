@@ -20,12 +20,12 @@
       "unknown": 78
     },
     "height": {
-      "documented": 227,
-      "unknown": 70
+      "documented": 231,
+      "unknown": 66
     },
     "weight": {
-      "documented": 223,
-      "unknown": 74
+      "documented": 227,
+      "unknown": 70
     },
     "ancestral_background": {
       "documented": 0,
@@ -52,20 +52,20 @@
       "unknown": 253
     },
     "species": {
-      "documented": 235,
-      "unknown": 62
+      "documented": 246,
+      "unknown": 51
     },
     "region": {
       "documented": 23,
       "unknown": 274
     },
     "profession": {
-      "documented": 222,
-      "unknown": 75
+      "documented": 232,
+      "unknown": 65
     },
     "age": {
-      "documented": 235,
-      "unknown": 62
+      "documented": 246,
+      "unknown": 51
     },
     "approved_artwork": {
       "documented": 198,
@@ -75,31 +75,31 @@
   "measurement_variation": {
     "height": {
       "unit": "in",
-      "numeric_count": 227,
+      "numeric_count": 231,
       "unique_values": 37,
       "min": 38.0,
       "max": 93.0
     },
     "weight": {
       "unit": "lb",
-      "numeric_count": 223,
+      "numeric_count": 227,
       "unique_values": 110,
       "min": 48.0,
       "max": 412.0
     }
   },
   "species_groups": {
-    "human": 110,
-    "dwarf": 22,
+    "human": 116,
+    "dwarf": 24,
     "elf": 16,
-    "half-elf": 14,
+    "half-elf": 16,
     "orc": 6,
     "tiefling": 6,
     "halfling": 5,
+    "high elf": 5,
     "aetherborn": 5,
     "half-orc": 5,
     "sea elf": 4,
-    "high elf": 4,
     "tabaxi": 4,
     "firbolg": 3,
     "goblin": 3,
@@ -125,19 +125,19 @@
     "tortle": 1
   },
   "human_reference": {
-    "owners": 110,
+    "owners": 116,
     "skin_tone_documented": 91,
     "distinct_skin_tone_labels": 52,
     "hair_texture_documented": 0,
     "body_shape_documented": 101,
     "ancestral_background_documented": 0
   },
-  "profession_distinct_labels": 204,
+  "profession_distinct_labels": 213,
   "age_bands": {
-    "18–34": 56,
-    "35–64": 141,
+    "18–34": 59,
+    "35–64": 146,
     "under-18": 4,
-    "65-plus": 34
+    "65-plus": 37
   },
   "pattern_signals": {
     "skin_tone": {

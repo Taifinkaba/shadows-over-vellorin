@@ -5,13 +5,14 @@ status: canon
 visibility: gm-reference
 source_refs:
 - changes/chronicles/year862-days302-318-session-vi.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Maelric Fenward
 
 Joined the Forbidden Relic expedition as guide. Helped identify the credible undocumented interior space on Day 318.
 
-First recorded in Year 862, Days 316–317. Exact scene, appearance, personality and private circumstances remain unverified. Artwork awaits profile evidence and publication review.
+Recovered Session VI evidence for Year 862, Day 316. Regional guide and driver. Practical and observant. Previously guided an expedition to the exterior once. Interior expertise and exact closing position remain unverified. Artwork awaits visual evidence and publication review.
 
 ## Character sheet
 
@@ -20,18 +21,22 @@ character_sheet:
   id: maelric-fenward
   name: Maelric Fenward
   aliases: []
-  role: Expedition guide
-  ancestry: null
-  sex: null
-  age: null
+  role: Regional guide and driver
+  ancestry: Human
+  sex: male
+  age: 41
   skills: []
   abilities: []
   equipment: []
-  assessment: Individual profile details require the Session VI transcript.
+  assessment: Recoverable profile as of Year 862 Session VI. Current pools, combat
+    rank and unsourced personal details remain unverified.
   recorded_context: Joined the Forbidden Relic expedition as guide. Helped identify
-    the credible undocumented interior space on Day 318.
+    the credible undocumented interior space on Day 318. Practical and observant.
+    Previously guided an expedition to the exterior once. Interior expertise and exact
+    closing position remain unverified.
   source_refs:
   - changes/chronicles/year862-days302-318-session-vi.md
+  - changes/chronicles/year862-days302-318-session-vi-evidence.md
   cha: null
   con: null
   defense: null
@@ -51,10 +56,13 @@ character_sheet:
   unspent_attributes: null
   wis: null
   character_design_profile:
-    appearance: Appearance unverified, pending source review.
+    appearance: No verified full likeness.
     wardrobe_and_props: Wardrobe and carried property unverified.
-    practice_and_professional_skills: Joined the Forbidden Relic expedition as guide.
-      Helped identify the credible undocumented interior space on Day 318.
-  image_generator_prompt: Hold artwork for Maelric Fenward pending review of appearance
-    and publication evidence.
+    practice_and_professional_skills: Regional guide and driver. Practical and observant.
+      Previously guided an expedition to the exterior once. Interior expertise and
+      exact closing position remain unverified.
+  image_generator_prompt: Maelric Fenward. Regional guide and driver. Practical and
+    observant. Previously guided an expedition to the exterior once. Interior expertise
+    and exact closing position remain unverified. No verified full likeness. Hold
+    for visual evidence and publication review.
 ```

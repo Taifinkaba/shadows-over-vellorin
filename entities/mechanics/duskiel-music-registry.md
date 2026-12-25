@@ -7,6 +7,7 @@ source_refs:
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
 - changes/chronicles/year862-days302-318-session-vi.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Duskiel Music Registry
@@ -130,7 +131,7 @@ Liora courtship included music. Day 247 tavern income was 30 CP. New composition
 
 ## Session VI composition drafts
 
-These Duskiel originals are registered as concepts or drafts. Individual lyrics, arrangements, and evidence of learning, rehearsal, performance or publication require the session text. The prior 40-song repertoire remains intact.
+These Duskiel originals are registered as concepts or drafts. The recovered draft notes below preserve available original words and arrangement descriptions. Learning, rehearsal, performance and publication still require separate evidence. The prior 40-song repertoire remains intact.
 
 | Vellorin title | Inspiration named in the handoff |
 | --- | --- |
@@ -141,3 +142,71 @@ These Duskiel originals are registered as concepts or drafts. Individual lyrics,
 | A Pair of Tangled Hearts | the perfect pair |
 | Beyond the Final Road | See You Again |
 | The Seasons of a Wandering Soul | 7 Years |
+
+## Recovered draft evidence
+
+The Year My Heart Remembered is a melancholic remembrance ballad. My Anchor in the Storm is a romantic lay on steadiness and companionship. Through Every Turning Season is a pastoral ballad on affection and the seasons. The Echo of You is an atmospheric ballad about enduring affection, memory and distance. Complete lyrics for these four are unavailable.
+
+The three draft texts below are the original Vellorin words retained in the player-supplied summary. Their learning, rehearsal, performance and publication remain unestablished.
+
+### A Pair of Tangled Hearts
+
+Medieval folk with a bossa-nova influence. Last Encore, lute and soft hand percussion. 78 BPM, 4/4, approximately three minutes. Bittersweet, intimate and playful.
+
+```text
+Two tangled hearts beneath the moon,
+We dance apart, yet share a tune.
+Though neither knows where love may lead,
+Your crooked smile is all I need.
+```
+
+### Beyond the Final Road
+
+Remembrance ballad in D major, 76 BPM and 6/8. Verse Bm–G–D–A, chorus G–Bm–A–D. Last Encore, flute and bowed strings. Approximately four minutes.
+
+```text
+Your chair stands empty by the flame,
+Yet every ember knows your name.
+The hills we climbed, the storms we bore,
+Still echo on the distant shore.
+
+Beyond the final road we tread,
+Beyond the words we left unsaid,
+Where neither grief nor shadows stay,
+I'll keep a place for you someday.
+
+I'll carry tales through winter's snow,
+To towns you never lived to know.
+And when my wandering days are done,
+We'll rest beneath another sun.
+```
+
+### The Seasons of a Wandering Soul
+
+Narrative lay in G major, 88 BPM and 4/4. Verse Em–G–C–Am, chorus C–D–G–Em. Last Encore, fiddle and hand drum. Approximately four to five minutes.
+
+```text
+I carved a ship from fallen pine,
+And swore the distant seas were mine.
+With muddy boots and pockets bare,
+I chased the kingdoms in the air.
+
+The seasons turn, the rivers run,
+The evening follows every sun.
+Of all the treasures I could claim,
+I hope someone remembers my name.
+
+I crossed the hills with friends beside,
+Through summer's warmth and winter's tide.
+Some found a hearth, some wandered far,
+Some left their names beneath a star.
+
+When silver threads adorn my hair,
+I'll pull another wooden chair,
+And tell the children gathered near,
+Of roads I walked and friends held dear.
+```
+
+### Day 306 performance record
+
+The summary reports performances of The Wild Rover, The Copper Kettle, The Smith, the Scribe and the Sailor, “Rose and Thorn,” and Where the Honeyflowers Grow. The first, second, third and fifth titles route to entries already in the repertoire. “Rose and Thorn” is a reported performance title with composition ownership, full text and exact catalog match open. None of the seven new drafts was reported performed.

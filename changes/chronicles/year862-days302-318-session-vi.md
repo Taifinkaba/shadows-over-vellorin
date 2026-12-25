@@ -35,3 +35,5 @@ Carry forward authorized Black Company commercial and staffing assessment, exist
 [Duskiel's composition drafts](../../entities/mechanics/duskiel-music-registry.md) and the cookbook/lesson counts preserve the supported creative and educational outcomes. Compare individual recipe, instruction, purchase, meal and performance evidence with the original culinary, inventory, relationship and financial owners before posting more details.
 
 See the [checkpoint](../../state/checkpoint.json), [ledger](../../state/finance-ledger.json) and [verification queue](../../state/open-verifications.md).
+
+See the [recovered historical evidence](year862-days302-318-session-vi-evidence.md) for the later source review, chronology and original-owner corrections.

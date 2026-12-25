@@ -349,6 +349,7 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
             value = {key: finance[key] for key in (
                 "opening_cp", "closing_cp", "provisional_net_cp",
                 "provisional_net_excluding_advance_cp", "conditional_advance_cp",
+                "itemized_expenses_cp", "itemized_net_cp",
                 "intact_delivery_receivable_cp",
             )}
         if scope == "gm":
