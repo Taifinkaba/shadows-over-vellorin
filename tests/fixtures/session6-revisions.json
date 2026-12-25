@@ -237,6 +237,10 @@
       "before_sha256": "b3d3ecc2653965af911cd52b8dc5e84a0ea3948e3a0fd5f52abb2d4d36ca926b",
       "after_sha256": "6ca660e4c3e89b51567a04ca42227ba58dd398a471c88e4082f76c48a79c2bd4"
     },
+    "state/naming/frequency-audit.json": {
+      "before_sha256": "83e7ef507abd4c7bb8b6ba5af12c18b027a471e1acc021242373d277613c57eb",
+      "after_sha256": "0ee14ba0cff1c47452503ed26bfba75d4d6d9d7a94af360ff62cddd4ae193126"
+    },
     "state/next-chat-handoff.md": {
       "before_sha256": "c72e170d56e38937399cc16758ee9a2999e9807a778cba64a9844a6745b9bdd8",
       "after_sha256": "1d519efdc39ef7c8a02ca8a88a17136a36202f34d34247f947d8f166ba4579b8"
@@ -264,6 +268,14 @@
     "tests/test_culinary_validation.py": {
       "before_sha256": "d52d74a48eecd257fa892354b9bf310f3f665d62e4af0ea3fb4e66abdf42653f",
       "after_sha256": "c7241db783145853eaa5eccdcdb704f35017c1975cdac5eb4a5a441dcc587e31"
+    },
+    "tests/test_living_characters.py": {
+      "before_sha256": "7b3004c56389bff466c93fbaa53a2212a3ab25d3178b0f049887264836b7392a",
+      "after_sha256": "f80de6b0623e1afaa7641db6711b2e389fe1e92b8831b0e2852c8183125cfa39"
+    },
+    "tests/test_living_world_integration.py": {
+      "before_sha256": "32a9e363e2515bcb03efabca2b1c057d3a5f8373c00dd7dafcf951b946036d0d",
+      "after_sha256": "1a0f3f55a6a6a189fd0862d6703af077981929f57235b58f0347acc2e3022785"
     },
     "tests/test_session5.py": {
       "before_sha256": "c65ab3b77cdf5593b83b6930d2e5e595a6b9b99e0f3fbd9bae8107786756bb79",

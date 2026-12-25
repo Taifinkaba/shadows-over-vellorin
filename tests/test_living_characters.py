@@ -121,6 +121,17 @@ class LivingCharacterTests(unittest.TestCase):
             self.assertFalse(owners["theron-ashvale"]["complete_combat"])
             expected["missing_by_category"]["combat"] += 1
             expected["complete_combat"] -= 1
+        for entry in read_json(ROOT / "index.json")["entries"]:
+            if entry["type"] != "characters" or "session-vi" not in entry.get("tags", []):
+                continue
+            owner = owners[entry["id"]]
+            self.assertTrue(owner["restricted_fields"])
+            self.assertFalse(owner["complete_physical"])
+            self.assertFalse(owner["complete_combat"])
+            expected["count_by_type"]["characters"] += 1
+            expected["count_by_kind"][owner["kind"]] += 1
+            for category, gaps in owner["missing"].items():
+                expected["missing_by_category"][category] += len(gaps)
         self.assertEqual(expected, current)
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         self.assertIn("current combat assessment not required", owners["harlan-wheatmere"]["not_applicable"])

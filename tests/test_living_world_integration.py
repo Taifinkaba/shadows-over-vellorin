@@ -134,7 +134,8 @@ class LivingWorldIntegrationTests(TestCase):
         prior = pipeline.read_bytes()
         self.assertEqual(festival_plan(ROOT, self.cp, persona="duskiel")["proposed_delivery_day"]["day"], 359)
         self.assertFalse(festival_plan(ROOT, self.cp, persona="duskiel")["supplier_delivery_confirmed"])
-        view = domain_context(ROOT, "festival", scope="player", persona="duskiel")
+        active = self.cp["provenance"]["wandering_bard"]["active_persona"].casefold()
+        view = domain_context(ROOT, "festival", scope="player", persona=active)
         self.assertEqual(view["value"]["opening_day"]["day"], 361)
         self.assertEqual(view["value"]["closing_day"]["day"], 365)
         vendor = BusinessSlot("fixture-business", "supplier",
@@ -213,9 +214,11 @@ class LivingWorldIntegrationTests(TestCase):
         self.assertEqual(essential_context(ROOT), {"scope": "public"})
         with self.assertRaises(ValueError):
             domain_context(ROOT, "finances", scope="public")
+        active = self.cp["provenance"]["wandering_bard"]["active_persona"].casefold()
+        inactive = "venom" if active == "duskiel" else "duskiel"
         with self.assertRaises(ValueError):
-            essential_context(ROOT, scope="player", persona="venom")
-        view = essential_context(ROOT, scope="player", persona="duskiel")
+            essential_context(ROOT, scope="player", persona=inactive)
+        view = essential_context(ROOT, scope="player", persona=active)
         self.assertNotIn("research", view["sections"])
         self.assertNotIn("true_rank", view["character"])
         self.assertNotIn("S+", continuation_sheet(ROOT))
@@ -230,7 +233,7 @@ class LivingWorldIntegrationTests(TestCase):
         self.assertEqual(scene_choices()[-1]["id"], "custom")
         candidate = deepcopy(self.cp)
         candidate["theron"]["hp"] -= 1
-        live = essential_context(ROOT, scope="player", persona="duskiel", reviewed_scene=candidate)
+        live = essential_context(ROOT, scope="player", persona=active, reviewed_scene=candidate)
         self.assertEqual(context_changes(view, live)["changed"]["character"]["hp"],
                          candidate["theron"]["hp"])
         self.assertEqual(path.read_bytes(), before)

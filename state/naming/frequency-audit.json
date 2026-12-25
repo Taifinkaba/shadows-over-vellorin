@@ -10,19 +10,19 @@
   },
   "indexed_coverage_and_aggregate_audit": {
     "by_type": {
-      "mechanics": 102,
-      "quests": 58,
+      "mechanics": 103,
+      "quests": 64,
       "creatures": 104,
-      "characters": 285,
-      "locations": 185,
-      "factions": 31,
+      "characters": 297,
+      "locations": 187,
+      "factions": 35,
       "rules": 22,
-      "items": 43
+      "items": 46
     },
-    "owners": 830,
-    "named_owners": 826,
-    "distinct_spellings": 829,
-    "distinct_canonical_spellings": 818,
+    "owners": 858,
+    "named_owners": 854,
+    "distinct_spellings": 857,
+    "distinct_canonical_spellings": 846,
     "exact_canonical_group_count": 8,
     "alias_collision_group_count": 0,
     "similar_canonical_pair_count": 16,
@@ -50,9 +50,9 @@
       "elara": 3,
       "vesper": 1,
       "silas": 0,
-      "sovereign": 21,
+      "sovereign": 22,
       "eternal": 2,
-      "ancient": 7,
+      "ancient": 8,
       "grand": 6
     }
   },
