@@ -244,8 +244,8 @@ class ReleaseViews(unittest.TestCase):
                          "mara-fenwick")
         self.assertEqual(self.context(5,section="characters",filters={"organization":"crossroads-company"})["total"],9)
         self.assertFalse(self.public.search(section="finances")["results"])
-        self.assertEqual(self.context(5,section="quests",filters={"quest":"Active"})["results"][0]["id"],
-                         "forgotten-custodian")
+        active_quests = self.context(5, section="quests", filters={"quest": "Active"})["results"]
+        self.assertTrue({"forbidden-relic", "forgotten-custodian"} <= {row["id"] for row in active_quests})
 
     def test_thornbridge_index(self):
         self.assertEqual(self.gm.search(query="Brassbutton")["results"][0]["title"], "Copperleaf Artificers")

@@ -257,6 +257,10 @@
       "before_sha256": "198432725f6405e2e5115f6b14a4bad8df1ea51b80adad3f9e94ae19d81ef9c9",
       "after_sha256": "daa2680010a389bf35e7994d85cfde60dfc6b51970c153dd54885b137ba90c49"
     },
+    "tests/test_campaign_release.py": {
+      "before_sha256": "5ffc6c28cb203545fa8336d44ae1456528b9b65c11a215578802f4732b888083",
+      "after_sha256": "d3309619f6b1b29ecbbaae836580fe0296f6e4e2437ef61b9d44cbfd302a8ebd"
+    },
     "tests/test_culinary_validation.py": {
       "before_sha256": "d52d74a48eecd257fa892354b9bf310f3f665d62e4af0ea3fb4e66abdf42653f",
       "after_sha256": "c7241db783145853eaa5eccdcdb704f35017c1975cdac5eb4a5a441dcc587e31"
