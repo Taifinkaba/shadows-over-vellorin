@@ -62,8 +62,9 @@ def migrate(root):
     audit, profiles, records, events = {}, {}, {}, []
     relation_ids = defaultdict(set)
     candidates = {"characters", "creatures", "factions"}
+    post_migration_tags = {"year862-day117", "vlcs-population-handoff", "session-vi"}
     for ident, entry in entries.items():
-        if entry["type"] not in candidates or {"year862-day117", "vlcs-population-handoff"}.intersection(entry.get("tags", [])):
+        if entry["type"] not in candidates or post_migration_tags.intersection(entry.get("tags", [])):
             continue
         path = root / entry["path"]
         # Read each candidate. Restricted owners are accounted for without exporting their contents.

@@ -322,6 +322,36 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "quest_id": "venom-lead-the-traitors-fortune",
       "source_ref": "entities/quests/venom-lead-the-traitors-fortune.md",
       "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "midnight-escort",
+      "source_ref": "entities/quests/midnight-escort.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "silent-observatory-commission",
+      "source_ref": "entities/quests/silent-observatory-commission.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "forbidden-relic",
+      "source_ref": "entities/quests/forbidden-relic.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "the-broken-covenant",
+      "source_ref": "entities/quests/the-broken-covenant.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "the-crownless-fortune",
+      "source_ref": "entities/quests/the-crownless-fortune.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
+      "quest_id": "venom-commercial-protection-opportunities",
+      "source_ref": "entities/quests/venom-commercial-protection-opportunities.md",
+      "knowledge": "requires-discovery-review"
     }
   ],
   "mystery_owner_ref": "quest-evidence-and-mysteries",

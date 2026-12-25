@@ -142,15 +142,19 @@ class CulinaryRegistryTests(unittest.TestCase):
 class CulinaryPreservationTests(unittest.TestCase):
     def test_existing_canonical_records_hold_reviewed_baseline_bytes(self):
         manifest = read_json(ROOT / "tests/fixtures/culinary-01-preservation.json")
+        revisions = read_json(ROOT / "tests/fixtures/session6-revisions.json")["revisions"]
         for path, expected in manifest["baseline_sha256"].items():
             with self.subTest(path=path):
+                if path in revisions:
+                    self.assertEqual(revisions[path]["before_sha256"], expected)
+                    expected = revisions[path]["after_sha256"]
                 self.assertEqual(sha256((ROOT / path).read_bytes()).hexdigest(), expected)
 
     def test_culinary_context_is_opt_in_at_existing_session_boundaries(self):
         self.assertNotIn("culinary", essential_context(ROOT, scope="player"))
         handoff = continuation_sheet(ROOT)
         self.assertNotIn("rustic-hearth-bread", handoff)
-        self.assertIn("Day 302", handoff)
+        self.assertIn(f'Day {read_json(ROOT / "state/checkpoint.json")["calendar"]["annual_day"]}', handoff)
         report = {key: "Unchanged in this check" for key in END}
         checkpoint = read_json(ROOT / "state/checkpoint.json")
         report["checkpoint"] = checkpoint

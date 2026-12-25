@@ -12,7 +12,9 @@
       "automatic-life-steal",
       "passive-mana-assimilation",
       "natural-resistances",
-      "private-raze-aegis-analysis"
+      "private-raze-aegis-analysis",
+      "continuous-ward-sense",
+      "certified-private-subjective-acceleration"
     ],
     "restricted": [
       "direct-personal-spellcasting",
@@ -21,7 +23,8 @@
       "magical-flight",
       "legion-quest-combat",
       "bard-equipment",
-      "last-encore"
+      "last-encore",
+      "automatic-identity-switch"
     ]
   },
   "entries": [
@@ -197,6 +200,23 @@
         "year862-day117-allocations",
         "chandlers-house",
         "contract-registry"
+      ]
+    },
+    {
+      "id": "standing-mental-analysis",
+      "topics": [
+        "mental",
+        "investigation",
+        "research"
+      ],
+      "certification": "reference",
+      "summary": "Use established recognition, Ward Sense, Raze comparison, Aegis monitoring and eligible certified subjective acceleration automatically during authorized play. Experimental integrations and significant decisions retain their own requirements.",
+      "owner_ids": [
+        "eternal-mind",
+        "theron-skills",
+        "sovereign-thought-acceleration",
+        "chronos-eye",
+        "session-vi-reference-architecture"
       ]
     }
   ]

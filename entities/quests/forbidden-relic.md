@@ -1,0 +1,14 @@
+---
+id: forbidden-relic
+type: quests
+status: canon
+visibility: gm-reference
+source_refs:
+- changes/chronicles/year862-days302-318-session-vi.md
+---
+
+# The Forbidden Relic
+
+Accepted Day 315 after authentication of the collector's representative and reserved funding. Deadline Day 329. Compensation 1,750 GP: conditional 500 GP advance received and 1,250 GP due upon intact delivery. Sponsor provides a wagon, two horses, provisions, guide and antiquities specialist. Venom retains independently produced research notes. Additional discoveries require separate title determination. The handoff confirms negotiated nonperformance and advance-settlement terms but does not give their exact text.
+
+The [installation](../locations/unidentified-ancient-installation.md) was reached after an upland campsite. The relic was identified on Day 318. At 17:00 it remains untouched and unrecovered and the commission remains open. Operation Forbidden Ascension is the first pending Session VII action. Use the [handoff](../../state/next-chat-handoff.md) and evaluate removal only once appropriate conditions are established.

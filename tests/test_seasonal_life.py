@@ -377,7 +377,8 @@ class IntegrationTests(unittest.TestCase):
         year, day = map(int, checkpoint["date"].split()[1::2])
         now = CampaignMoment.from_stamp(dict(year=year, day=day, time=checkpoint["time"]))
         at = now.add(days=1)
-        appointment = event(ident="booked", at=at, audience=Audience("private"),
+        active = checkpoint["provenance"]["wandering_bard"]["active_persona"].casefold()
+        appointment = event(ident="booked", at=at, organizer=active, audience=Audience("private"),
                             changes=(EventChange(at, SOURCE, new_start=at.add(days=1)),))
         view = startup(ROOT, personal_appointments=(appointment,))["seasonal_life"]
         self.assertEqual(view["personal_commitments"][0]["window"]["start"]["annual_day"], at.add(days=1).annual_day)

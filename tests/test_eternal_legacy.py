@@ -21,7 +21,7 @@ class EternalLegacyTests(unittest.TestCase):
         self.assertEqual(hero['mp']['value'], cp['theron']['mp'])
         self.assertEqual(hero['staff_mp']['value'], cp['resources']['staff_mp'])
         self.assertEqual(hero['auxiliary_mana']['value']['white-runeblade']['current'], cp['resources']['aux_mana']['white-runeblade']['current'])
-        self.assertEqual(hero['public_identity']['value'], cp['provenance']['wandering_bard']['public_identity'])
+        self.assertEqual(hero['public_identity']['value'], cp['provenance']['wandering_bard']['active_persona'])
         self.assertEqual(hero['equipped_defense']['value'], cp['resources']['equipped_defense'])
         self.assertIsNone(hero['staff_mp']['as_of'])
         self.assertFalse(hero['chronos_eye_locked']['value'])

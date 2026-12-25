@@ -171,10 +171,9 @@ function outputCulinaryError(body) {
 }
 
 function draftChoices(parent, choices) {
-  if (!choices.length) return;
   const area = el("section", parent, null, "action-draft");
   el("h2", area, "Draft an action");
-  const buttons = el("div", area, null, "choice-list");
+  const buttons = choices.length ? el("div", area, null, "choice-list") : null;
   const draft = el("textarea", area);
   draft.id = "action-draft";
   draft.setAttribute("aria-label", "Draft action");

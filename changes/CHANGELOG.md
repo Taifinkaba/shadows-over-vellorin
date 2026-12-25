@@ -1,5 +1,9 @@
 # Living Culinary System final integration
 
+## Year 862 Day 318 · Session VI close
+
+- Adopt the [played endpoint](chronicles/year862-days302-318-session-vi.md) and frozen Session VII handoff. Reconcile supported commissions, expedition findings, scoped capability rules and itemized receipts. Track missing transcripts, cash movement, chronology and certification evidence.
+
 Adds regional proposals, commerce, workforce and catering reviews, independently
 certified magical preparation and a scoped historical projection. The local
 campaign workspace adds optional culinary panels and action drafting. The

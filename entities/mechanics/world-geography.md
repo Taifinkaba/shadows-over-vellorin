@@ -24,6 +24,7 @@ source_refs:
 - entities/locations/hollow-first-hour.md
 - entities/locations/hollow-veil.md
 - changes/chronicles/phase2-02-settlement-approval.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 ## Year 860 Day 60 adoption
@@ -1603,6 +1604,18 @@ The following single JSON block owns directory membership and containment edges.
           ]
         }
       ]
+    },
+    {
+      "id": "silent-observatory",
+      "kind": "landmark",
+      "classification": "CONFIRMED CANON",
+      "parents": []
+    },
+    {
+      "id": "unidentified-ancient-installation",
+      "kind": "dungeon-site",
+      "classification": "CONFIRMED CANON",
+      "parents": []
     }
   ]
 }

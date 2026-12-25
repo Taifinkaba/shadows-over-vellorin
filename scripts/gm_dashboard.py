@@ -147,8 +147,8 @@ def build_dashboard(root):
         hero['auxiliary_mana'] = value(c['resources']['aux_mana'], checkpoint+'#/resources/aux_mana', date,
                                        'Finite blade and protective equipment reservoirs')
     if wandering:
-        hero['public_identity'] = value(c['provenance']['wandering_bard']['public_identity'],
-                                        checkpoint+'#/provenance/wandering_bard/public_identity', date)
+        hero['public_identity'] = value(c['provenance']['wandering_bard']['active_persona'],
+                                        checkpoint+'#/provenance/wandering_bard/active_persona', date)
         hero['staff_mp']['as_of'] = None
         hero['staff_mp']['qualification'] = 'Last recorded charge of stored equipment'
         hero['auxiliary_mana']['as_of'] = None

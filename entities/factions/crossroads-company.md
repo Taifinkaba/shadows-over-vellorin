@@ -9,6 +9,7 @@ source_refs:
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 # Crossroads Company
@@ -73,3 +74,7 @@ Garrun retains command of nine. Rhovan is a ranger and archer. Sylvara has equip
 ## Year 862 Day 277
 
 Garrun independently commands nine members. Operation Rising Company is registered from Day 272 at 13:35. Members choose training. No schedule grants advancement. The Ashen Mile awaits closure. Adopt the [administrative migration](/state/progression/day277-migration.json) over earlier statistics. Company treasury remains separate from the Day 267 personal distribution. See the [Session IV register](/state/session4.json).
+
+## Session VI · Days 302–306
+
+Duskiel's handoff reports company and commercial activity, independent correspondence, festival supplier coordination, culinary study and practice, a clothing collection and purchases, meals, companion care and musical activity. Garrun remains responsible for Crossroads decisions. Event-level transfers, correspondence outcomes, expenditures and exact dates await individual evidence. Keep the Day 302 clearing and its unresolved obligations in the previous chronicle.

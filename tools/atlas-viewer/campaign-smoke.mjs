@@ -57,9 +57,14 @@ try {
   if (checkpoint.theron.mp === null) {
     assert.match(await page.locator(".hero").innerText(), /MP\s+Unknown \/ [0-9,]+/);
   }
-  await page.getByRole("button",{name:/Enter a custom action/}).click();
-  await page.getByRole("textbox",{name:"Draft action"}).fill("Ask Garrun about the next shelter.");
-  assert.match(await page.locator("#action-draft").inputValue(),/Ask Garrun/);
+  const customAction = page.getByRole("button",{name:/Enter a custom action/});
+  if (checkpoint.status === "ENDED") {
+    assert.equal(await customAction.count(), 0);
+  } else {
+    await customAction.click();
+    await page.getByRole("textbox",{name:"Draft action"}).fill("Ask about the next shelter.");
+    assert.match(await page.locator("#action-draft").inputValue(),/Ask about the next shelter/);
+  }
   assert.equal(await get("action=panel&section=environment").then(r=>r.status()),404);
   assert.equal((await get("action=culinary-index")).status(),404);
   assert.equal((await get("action=culinary-panel&section=festival-planning")).status(),404);

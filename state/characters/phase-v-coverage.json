@@ -13140,6 +13140,126 @@
       "restricted_fields": [],
       "conflicts": [],
       "exemption": null
+    },
+    "orraven-caskmere": {
+      "owner_id": "orraven-caskmere",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/orraven-caskmere.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "irvessa-drelmont": {
+      "owner_id": "irvessa-drelmont",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/irvessa-drelmont.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "zevrith-maureth": {
+      "owner_id": "zevrith-maureth",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/zevrith-maureth.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "keldrissa-mornacre": {
+      "owner_id": "keldrissa-mornacre",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/keldrissa-mornacre.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "orvessa-vaustrel": {
+      "owner_id": "orvessa-vaustrel",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/orvessa-vaustrel.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "thalvorn": {
+      "owner_id": "thalvorn",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/thalvorn.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "asterelle-quillmere": {
+      "owner_id": "asterelle-quillmere",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/asterelle-quillmere.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "dorrumik-bronzefell": {
+      "owner_id": "dorrumik-bronzefell",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/dorrumik-bronzefell.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "nerivelle-harthwick": {
+      "owner_id": "nerivelle-harthwick",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/nerivelle-harthwick.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "corveth-rindleford": {
+      "owner_id": "corveth-rindleford",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/corveth-rindleford.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "maelric-fenward": {
+      "owner_id": "maelric-fenward",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/maelric-fenward.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
+    },
+    "ysmerelle-dawnquill": {
+      "owner_id": "ysmerelle-dawnquill",
+      "status": "exempt-source-bound",
+      "exemption": "Role or appearance evidence is incomplete. Review the Session VI transcript before adopting profile details or commissioning artwork.",
+      "source_refs": [
+        "entities/characters/ysmerelle-dawnquill.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "artwork_prompt_status": "source-bound"
     }
   },
   "restricted_indexed_owner_count": 0

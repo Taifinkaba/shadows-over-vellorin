@@ -6,6 +6,7 @@ visibility: gm-reference
 source_refs:
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year861-days079-102-wandering-bard.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 # Duskiel Music Registry
@@ -126,3 +127,17 @@ For a wandering heart to find.
 ## Year 862 Day 277
 
 Liora courtship included music. Day 247 tavern income was 30 CP. New composition titles and individual performances require verification. No additional mastery. See the [Session IV register](/state/session4.json).
+
+## Session VI composition drafts
+
+These Duskiel originals are registered as concepts or drafts. Individual lyrics, arrangements, and evidence of learning, rehearsal, performance or publication require the session text. The prior 40-song repertoire remains intact.
+
+| Vellorin title | Inspiration named in the handoff |
+| --- | --- |
+| The Year My Heart Remembered | Happiest Year |
+| My Anchor in the Storm | Steady |
+| Through Every Turning Season | seasons |
+| The Echo of You | About You |
+| A Pair of Tangled Hearts | the perfect pair |
+| Beyond the Final Road | See You Again |
+| The Seasons of a Wandering Soul | 7 Years |

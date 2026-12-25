@@ -6,6 +6,7 @@ visibility: gm-reference
 source_refs:
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 # Venom
@@ -118,3 +119,11 @@ Day105 purse1317.32GP.
 ## Year 862 Day 277
 
 Rhazek Ordelain letter dispatched Day 275. No reply or new heist. Last cash 22,755 GP and appraisals 3,470 GP remain separate. Festival contribution proposed only. Vespara relationship remains persona-specific. See the [Session IV register](/state/session4.json).
+
+## Session VI standing practice and loadout
+
+Venom is reserved, deliberate, calculating and assertive. He speaks when appropriate. Use his own equipment, reputation, contacts and documented access. Direct public spellcasting, Spatial Step, flight, automatic persona changes and Legion deployment remain outside standing authority.
+
+The Session VI kit records Obsidian Visage, Nightweave Mantle, reinforced black leather armor, Ashwalker Boots, Nightgrip Gloves, Blackfang Shortsword (last recorded durability 97/100), Twin Vipers, blacksteel throwing knives, compact crossbow, Whisperfang I, Resonant Veil I and extradimensional storage. Current ammunition, independent charges and other item conditions are unverified. No Duskiel equipment or commercial standing transfers.
+
+Continue Ward Sense and passive recognition within known scope. Raze provides autonomous comparative analysis and flags contradictions. Aegis monitors mental integrity. Use parallel processing and certified subjective acceleration when useful and eligible. See [Eternal Mind](eternal-mind.md).

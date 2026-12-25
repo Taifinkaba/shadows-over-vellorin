@@ -152,6 +152,7 @@ class Handler(BaseHTTPRequestHandler):
                                 "Roadhouse Mk II, Stonebridge Stables, Thornbridge",
                                 "Southern trade road, returning caravan",
                                 "Charcoal burner's clearing, eastern woodland, southern trade road",
+                                "Unidentified ancient installation, central relic chamber",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

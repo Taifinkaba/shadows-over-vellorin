@@ -209,12 +209,17 @@ class LivingTravel(unittest.TestCase):
         query = dict(section="animal", subject="barrow", grants=[("duskiel", card)])
         self.assertEqual(build_context(ROOT, "venom", ["travel"], travel_query=query), {"travel": []})
         self.assertFalse(ui.context(ROOT, "duskiel", **(query | dict(grants=[("duskiel", replace(card, digest="x"))]))))
-        panel = ui.render(ROOT, "duskiel", [("animal", "barrow"), ("location", "current")], query["grants"])
+        panel = ui.render(ROOT, "duskiel", [("animal", "barrow")], query["grants"])
         self.assertIn("&lt;sample&gt;", panel)
-        self.assertEqual(panel.count("</details>"), 2)
-        self.assertNotIn("Hollow Exchange", panel)
-        self.assertIn(escape(current_scene(ROOT)["location"]), panel)
-        self.assertFalse(ui.context(ROOT, "venom", section="location", subject="current"))
+        self.assertEqual(panel.count("</details>"), 1)
+        checkpoint = read_json(ROOT / "state/checkpoint.json")
+        active = checkpoint["provenance"]["wandering_bard"]["active_persona"].casefold()
+        inactive = "venom" if active == "duskiel" else "duskiel"
+        location = ui.render(ROOT, active, [("location", "current")], query["grants"])
+        self.assertEqual(location.count("</details>"), 1)
+        self.assertNotIn("Hollow Exchange", location)
+        self.assertIn(escape(current_scene(ROOT)["location"]), location)
+        self.assertFalse(ui.context(ROOT, inactive, section="location", subject="current"))
         self.assertFalse(ui.context(ROOT, "venom", section="pin", subject="secret"))
     def test_shared_owner_and_replay(self):
         quest = "travel-routes"

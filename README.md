@@ -90,7 +90,7 @@ workspace can open culinary panels and draft proposals on demand.
 
 ## Current checkpoint
 
-Session IV ended at **Year 862 Day 277, 16:30** on the southern trade road with the returning caravan. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year862-days241-277-ashen-mile.md) · [Session register](state/session4.json).
+Session VI ended at **Year 862 Day 318, 17:00** in the central relic chamber of an unidentified installation. [Checkpoint](state/checkpoint.json) · [Handoff](state/next-chat-handoff.md) · [Chronicle](changes/chronicles/year862-days302-318-session-vi.md).
 
 ## Caveat
 This is a **curated entity extraction**, not a verified transcription of every historical chat message. The entity set covers major named people, creatures, places, items, quests, factions and core rules. Secondary locations and NPCs remain discoverable in the archived registry and can be promoted into entities on demand, with evidence.

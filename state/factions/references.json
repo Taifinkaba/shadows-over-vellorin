@@ -248,6 +248,38 @@
       "operating_status": "active",
       "source_status": "canon",
       "visibility": "gm-reference"
+    },
+    {
+      "id": "caskmere-commercial-office",
+      "category": "commercial",
+      "source_ref": "entities/factions/caskmere-commercial-office.md",
+      "operating_status": "unresolved",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "local-antiquarian-circle",
+      "category": "antiquarian",
+      "source_ref": "entities/factions/local-antiquarian-circle.md",
+      "operating_status": "unresolved",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "velvet-court",
+      "category": "unclassified",
+      "source_ref": "entities/factions/velvet-court.md",
+      "operating_status": "unresolved",
+      "source_status": "canon",
+      "visibility": "gm-reference"
+    },
+    {
+      "id": "independent-freight-consortium",
+      "category": "commercial",
+      "source_ref": "entities/factions/independent-freight-consortium.md",
+      "operating_status": "unresolved",
+      "source_status": "canon",
+      "visibility": "gm-reference"
     }
   ],
   "authorities": [

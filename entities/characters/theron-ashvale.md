@@ -4,13 +4,13 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 302"
-  time: "15:45"
-  location: "Charcoal burner's clearing, eastern woodland, southern trade road"
+  date: "Year 862 Day 318"
+  time: "17:00"
+  location: "Unidentified ancient installation, central relic chamber"
   status: "ENDED"
   theron.hp: 5470
   theron.hp_max: 5470
-  theron.mp: null
+  theron.mp: 7026
   theron.mp_max: 7206
   theron.defense: 72
   theron.rank: "S+"
@@ -22,7 +22,7 @@ checkpoint_values:
   theron.wis: 30
   theron.cha: 25
   theron.unspent_attributes: 0
-  resources.equipped_defense: 90
+  resources.equipped_defense: 78
   resources.bracers_defense_bonus: null
   resources.staff_mp: null
   resources.staff_mp_max: 100000
@@ -59,6 +59,7 @@ source_refs:
 - changes/chronicles/year848-day156-end-session.md
 - changes/chronicles/year848-day181-endpoint-adoption.md
 - changes/chronicles/year848-day181-cottage-mana-reconciliation.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 ## Year 860 Day 365 adoption
@@ -611,6 +612,10 @@ Active persona [Venom](/entities/mechanics/venom-persona.md). HP 5,451/5,451 and
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-theron-ashvale. Earlier readings remain historical. Player correction to CHA only. HP and MP claims unresolved.
 
+## Session VI closing readings
+
+Year 862 Day 318 at 17:00. Level 17, HP 5,470/5,470, personal MP 7,026/7,206, natural DEF 72, equipped DEF 78. Physical resistance 16%, direct magical resistance 6%, stable mental condition. No attribute or XP change is substantiated. See the dated checkpoint for the active scene and pool accounting.
+
 ## Character sheet
 
 ```yaml
@@ -634,10 +639,10 @@ character_sheet:
   level: 17
   hp: 5470
   hp_max: 5470
-  mp: null
+  mp: 7026
   mp_max: 7206
   defense: 72
-  equipped_defense: 90
+  equipped_defense: 78
   str: 33
   dex: 33
   con: 38
@@ -690,7 +695,7 @@ character_sheet:
   - wandering-instruments-and-equipment
   - sovereign-infinite-vault-i
   resources:
-    equipped_defense: 90
+    equipped_defense: 78
     bracers_defense_bonus: null
     staff_mp: null
     staff_mp_max: 100000
@@ -722,7 +727,7 @@ character_sheet:
         current: null
         max: 250
     equipped_defense_contributions:
-      reported-kit-total-bonus: 18
+      reported-kit-total-bonus: 6
   physical_details:
     height: 5 ft 5 in
     weight_lb: 400

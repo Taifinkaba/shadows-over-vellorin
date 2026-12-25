@@ -14,7 +14,7 @@ OPENING = "archive/checkpoints/year862-day277.json"
 PLACE = "Charcoal burner's clearing, eastern woodland, southern trade road"
 
 
-def validate_checkpoint(root, state):
+def validate_historical_close_readings(root, state):
     opening = read_json(root / OPENING)
     validate_historical_close(root, opening)
     prior = opening["theron"]
@@ -33,14 +33,11 @@ def validate_checkpoint(root, state):
     require(state["theron"] == expected and close["individual_xp_postings"] is None
             and close["last_reconciled_xp"] == opening["provenance"]["session4"]["migration_xp"],
             "Session V advancement must preserve the supported readings and unposted XP")
-    sheet = read_sheet(root / "entities/characters/theron-ashvale.md")
-    require(all(sheet.get(key) == value for key, value in expected.items())
-            and sheet["xp"] is None, "Session V character sheet differs from the closing readings")
     pools = state["resources"]
     previous_pools = opening["resources"]
     require(pools == dict(previous_pools, staff_mp=None, aux_mana={
         key: dict(pool, current=None) for key, pool in previous_pools["aux_mana"].items()
-    }) and sheet["resources"] == pools, "Session V independent pool readings remain unverified")
+    }), "Session V independent pool readings remain unverified")
     require(all(state[key] == opening[key] for key in ("money", "world", "custody")),
             "Session V created an unsupported owner change")
     bard = provenance["wandering_bard"]
@@ -48,3 +45,13 @@ def validate_checkpoint(root, state):
             and bard["harvest_vitality"] is None
             and close["mana_armor_ii_active"] is bard["internal_mana_armor_active"] is False,
             "Session V created an unsupported closing balance, vitality or armor effect")
+
+
+def validate_checkpoint(root, state):
+    validate_historical_close_readings(root, state)
+    expected = state["theron"]
+    sheet = read_sheet(root / "entities/characters/theron-ashvale.md")
+    require(all(sheet.get(key) == value for key, value in expected.items())
+            and sheet["xp"] is None, "Session V character sheet differs from the closing readings")
+    require(sheet["resources"] == state["resources"],
+            "Session V character sheet differs from the independent pool readings")

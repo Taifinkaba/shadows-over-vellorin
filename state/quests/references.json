@@ -50,5 +50,44 @@
     "region": "silverbrook",
     "owner": "entities/quests/wg-sb-861-101-001.md",
     "sha256": "63af518e7f665aea1bac74093ed3df54c5c06c19c99b86a52726cc56041eff32"
+  },
+  {
+    "key": "midnight-escort",
+    "section": "independent",
+    "persona": "venom",
+    "status": "Paid",
+    "fields": {
+      "title": "Midnight Escort",
+      "history": "Completed and fully paid after peaceful de-escalation."
+    },
+    "region": null,
+    "owner": "entities/quests/midnight-escort.md",
+    "sha256": "e1ac2c9b68f08bd8e93258e1dfbadbe7aec7acbf3057fe677be60202dda55ba6"
+  },
+  {
+    "key": "silent-observatory-commission",
+    "section": "independent",
+    "persona": "venom",
+    "status": "Paid",
+    "fields": {
+      "title": "Silent Observatory commission",
+      "history": "Archaeological protection and investigation completed. The original fee and extension were fully paid."
+    },
+    "region": null,
+    "owner": "entities/quests/silent-observatory-commission.md",
+    "sha256": "5bf3feba1e6958b0115f45e3df11fc6fd6c9f951e1f9e3b474efe9315ec906ca"
+  },
+  {
+    "key": "forbidden-relic",
+    "section": "independent",
+    "persona": "venom",
+    "status": "Active",
+    "fields": {
+      "title": "The Forbidden Relic",
+      "progress": "Located and untouched. Intact delivery due Day 329. Operation Forbidden Ascension is pending."
+    },
+    "region": null,
+    "owner": "entities/quests/forbidden-relic.md",
+    "sha256": "943f8e55c5b20df6604720015c9ff137081da6af651fced74aeb557b8f933eb8"
   }
 ]

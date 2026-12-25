@@ -5362,6 +5362,66 @@
       "account_id": "earned-personal-purse",
       "source_ref": "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
       "period": "D114–117"
+    },
+    {
+      "id": "s6-midnight-escort-advance",
+      "event": "midnight-escort",
+      "amount_cp": 1500,
+      "cash_effect_cp": 1500,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "venom-personal-funds",
+      "source_ref": "changes/chronicles/year862-days302-318-session-vi.md"
+    },
+    {
+      "id": "s6-midnight-escort-final",
+      "event": "midnight-escort",
+      "amount_cp": 3000,
+      "cash_effect_cp": 3000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "venom-personal-funds",
+      "source_ref": "changes/chronicles/year862-days302-318-session-vi.md"
+    },
+    {
+      "id": "s6-silent-observatory-advance",
+      "event": "silent-observatory-commission",
+      "amount_cp": 4000,
+      "cash_effect_cp": 4000,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "venom-personal-funds",
+      "source_ref": "changes/chronicles/year862-days302-318-session-vi.md"
+    },
+    {
+      "id": "s6-silent-observatory-final",
+      "event": "silent-observatory-commission",
+      "amount_cp": 13500,
+      "cash_effect_cp": 13500,
+      "direction": "inflow",
+      "kind": "revenue",
+      "status": "received",
+      "date": null,
+      "account_id": "venom-personal-funds",
+      "source_ref": "changes/chronicles/year862-days302-318-session-vi.md"
+    },
+    {
+      "id": "s6-forbidden-relic-advance",
+      "event": "forbidden-relic",
+      "amount_cp": 50000,
+      "cash_effect_cp": 50000,
+      "direction": "inflow",
+      "kind": "conditional-advance",
+      "status": "received",
+      "date": "Year 862 Day 315",
+      "account_id": "venom-personal-funds",
+      "source_ref": "changes/chronicles/year862-days302-318-session-vi.md"
     }
   ],
   "controlled_cash": {
@@ -6331,5 +6391,26 @@
     "golden_crown_opening": 1904000,
     "disposition_gross": 386000,
     "disposition_expenses": 14500
+  },
+  "session6_venom": {
+    "source_ref": "changes/chronicles/year862-days302-318-session-vi.md",
+    "account_id": "venom-personal-funds",
+    "opening_cp": null,
+    "closing_cp": null,
+    "transaction_ids": [
+      "s6-midnight-escort-advance",
+      "s6-midnight-escort-final",
+      "s6-silent-observatory-advance",
+      "s6-silent-observatory-final",
+      "s6-forbidden-relic-advance"
+    ],
+    "provisional_net_cp": 69670,
+    "provisional_net_excluding_advance_cp": 19670,
+    "itemized_receipts_cp": 72000,
+    "conditional_advance_cp": 50000,
+    "unitemized_net_difference_cp": -2330,
+    "intact_delivery_receivable_cp": 125000,
+    "ordinary_salvage_appraisal_cp": 2100,
+    "unsigned_recurring_projection_cp": 68500
   }
 }
