@@ -142,12 +142,15 @@ class CulinaryRegistryTests(unittest.TestCase):
 class CulinaryPreservationTests(unittest.TestCase):
     def test_existing_canonical_records_hold_reviewed_baseline_bytes(self):
         manifest = read_json(ROOT / "tests/fixtures/culinary-01-preservation.json")
-        revisions = read_json(ROOT / "tests/fixtures/session6-revisions.json")["revisions"]
+        fixtures = ROOT / "tests/fixtures"
+        revision_history = [read_json(fixtures / name)["revisions"]
+                            for name in ("session6-revisions.json", "session6-recovery-revisions.json")]
         for path, expected in manifest["baseline_sha256"].items():
             with self.subTest(path=path):
-                if path in revisions:
-                    self.assertEqual(revisions[path]["before_sha256"], expected)
-                    expected = revisions[path]["after_sha256"]
+                for revisions in revision_history:
+                    if path in revisions:
+                        self.assertEqual(revisions[path]["before_sha256"], expected)
+                        expected = revisions[path]["after_sha256"]
                 self.assertEqual(sha256((ROOT / path).read_bytes()).hexdigest(), expected)
 
     def test_culinary_context_is_opt_in_at_existing_session_boundaries(self):

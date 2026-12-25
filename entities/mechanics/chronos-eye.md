@@ -5,6 +5,7 @@ status: canon
 visibility: gm-reference
 source_refs:
 - changes/chronicles/year860-day365-eternal-legacy.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Chronos Eye and Temporal Combinations
@@ -56,3 +57,7 @@ Chronos Eye and Thought Acceleration remain separate abilities.
 | Thousand Futures Formation | 480 | 3/5 |
 
 Chronos Eye activation and upkeep remain separately payable whenever required.
+
+## Session VI terminology correction
+
+The recovered session labels certain private cognition cycles “Chronos Eye.” Those cycles use [Sovereign Thought Acceleration](sovereign-thought-acceleration.md) and its 90 MP tariff. This owner's foresight and combinations retain their own effects, costs, prerequisites and recovery.

@@ -109,3 +109,7 @@ proofs. Closure does not schedule or execute any work.
 START SESSION can load the [seasonal life](seasonal-life.md) context for an established region, location and persona. Check known personal and business commitments, available local records and unresolved conditions before offering activities. At END SESSION, use the activity close review and send only actual evidenced outcomes to the existing owners and shared event workflow. Preserve the final played instant.
 
 Use the [final Living World integration](living-world-integration.md) for the compact scene context, authorized intervals, and separate Codex and GPT close handoffs.
+
+### Detailed Session VI close standard
+
+Use the [evidence preservation requirements](end-session-codex-template.md#preserve-the-detailed-closing-evidence) during END SESSION. Retain all material receipts with their scopes, independently of the compact continuation sheet. During START SESSION recover the matching private evidence and consult the current persona's equipment, capabilities and participants before taking up a pending instruction.

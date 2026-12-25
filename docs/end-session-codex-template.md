@@ -152,3 +152,11 @@ Reconcile inventory, title, condition, resource and cargo changes with their
 authoritative owners and linked transactions. Preserve unknown quantities
 and avoid replaying historical acquisition, consumption or salvage. Use
 the [inventory procedure](inventory-system.md) and the shared event workflow.
+
+## Preserve the detailed closing evidence
+
+Keep a complete chronological archive alongside the compact continuation sheet. Long sessions can use linked sections or files. A later maintainer should be able to follow each material fact to its owner and original receipt. Preserve the authority level of direct player corrections, played outcomes, numerical receipts, tool results, assistant summaries, theory, provisional calculations and unresolved instructions. Restore private evidence in authorized storage before adjudicating the next session.
+
+Use the existing ordered shared-event workflow. For each material event retain start and end on the physical campaign clock, location, active persona, actual instruction and participants, governing ability or rule, observations, unknowns, genuine dice evidence and mapping, consequence, and follow-up. Record exact resource pools and changes, candidate XP and posting status, finances, inventory/title and custody, relationships, research, creative work, culinary work, quests and independent operations when applicable. A missing roll-to-check mapping remains missing. Keep the source receipt and its scope attached even when the published projection uses a shorter reference. Report tentative or failed experiments alongside the successful ones.
+
+Close the physical clock at the last resolved instant and retain outstanding instructions with their own pending status. Give the implementation and continuation handoffs separately. Use the continuation handoff to retrieve the active persona's equipment, applicable mechanics, participants, contracts, open decisions and unresolved evidence.

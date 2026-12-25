@@ -407,3 +407,9 @@ Show only meaningful, player-known developments in scene prose. Use the [relatio
 Use the compact player card with HP/MP bars, six attributes, natural and equipped DEF, conditional DEF when verified, active persona/effects and relevant separate reservoirs. Keep the detailed trackers independently closed. Active-play choices use clickable A–E where supported, with E combining compatible actions and a custom action option. Present no gameplay options during an ended session until the player resumes. Use appropriate approved art and attributed dialogue. Venom speaks economically and maintains an ominous, controlled demeanor.
 
 Retrieve the [capability registry](../entities/mechanics/theron-capability-registry.md) before training or invention, and consult [ancient lore continuity](../entities/rules/ancient-lore-continuity.md) before adjudicating discoveries.
+
+## Session VI investigation and portrayal
+
+Use natural, restrained Venom dialogue. Keep private analytical work and internal observations within their established channels. NPCs retain their judgment, and significant choices, promises and commitments remain with the player.
+
+Present the actual mastered recognition and scope before rolling for novelty. Use the [standing analytical procedure](../entities/mechanics/eternal-mind.md#acting-on-available-evidence), with the correct current mana tariff and one physical clock. Combine compatible authorized work. Use different observations after failed investigations of unchanged evidence. Maintain meaningful dialogue and consequences, exact time and available location, a compact HUD and optional independent details. Show relevant reviewed maps or art when they add scene information. At session close preserve ordered evidence and pending actions separately.

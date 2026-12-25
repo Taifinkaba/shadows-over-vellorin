@@ -7,6 +7,7 @@ source_refs:
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-days302-318-session-vi.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Venom
@@ -127,3 +128,11 @@ Venom is reserved, deliberate, calculating and assertive. He speaks when appropr
 The Session VI kit records Obsidian Visage, Nightweave Mantle, reinforced black leather armor, Ashwalker Boots, Nightgrip Gloves, Blackfang Shortsword (last recorded durability 97/100), Twin Vipers, blacksteel throwing knives, compact crossbow, Whisperfang I, Resonant Veil I and extradimensional storage. Current ammunition, independent charges and other item conditions are unverified. No Duskiel equipment or commercial standing transfers.
 
 Continue Ward Sense and passive recognition within known scope. Raze provides autonomous comparative analysis and flags contradictions. Aegis monitors mental integrity. Use parallel processing and certified subjective acceleration when useful and eligible. See [Eternal Mind](eternal-mind.md).
+
+## Recovered portrayal and scope
+
+Use restrained, natural dialogue when useful. Keep internal analysis private. Routine interaction gives no authority to speak significant decisions or promises for the player or to take charge of an expedition. The repaired identity record supports no automatic activation of Resonant Veil as a consequence of a persona change. Historical costs and ammunition allocations belong to their original receipts. Reported serviceability does not establish new condition or exact ammunition counts. The proposed Nightgrip tips remain unverified.
+
+## Black Company continuity
+
+Black Banner is the earlier name of the Black Company. The existing captain is Rhazek. The surname evidence remains [unresolved](../../state/open-verifications.md). The historical crew also lists Zahra Kel, Borsh Granitehand, Ilyana Serrat, Keth Marruk and Osric Damar. Three constructs, 28 horses and 20 vehicles are historical reports. Their availability remains unverified. The Day 316 reply confirms existing personnel commitments and recommends assessing a separate six-guard division. The later memorandum was prepared and unsent. Preserve estate commitments, previous authority and preliminary budget review. No hires, new capital, extraordinary-risk assignment or new heist were authorized.

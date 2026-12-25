@@ -305,9 +305,10 @@ def financial_report(root):
         classified = {domain: [] for domain in DOMAINS[1:4]}
         unclassified = []
         personal_postings = []
-        venom_postings = set(ledger.get('session6_venom', {}).get('transaction_ids', ()))
+        session6_postings = {ident for scope in ('session6_venom', 'session6_duskiel')
+                             for ident in ledger.get(scope, {}).get('transaction_ids', ())}
         for tx in ledger['transactions']:
-            if tx['id'] in venom_postings:
+            if tx['id'] in session6_postings:
                 continue
             if ledger['schema_version'] in (16, 17, 18) and tx['account_id'] == 'earned-personal-purse':
                 personal_postings.append(tx)

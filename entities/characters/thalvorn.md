@@ -5,13 +5,14 @@ status: canon
 visibility: gm-reference
 source_refs:
 - changes/chronicles/year862-days302-318-session-vi.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Thalvorn
 
 Named during commercial introductions.
 
-First recorded in Year 862, Days 307–308. Exact scene, appearance, personality and private circumstances remain unverified. Artwork awaits profile evidence and publication review.
+Recovered Session VI evidence for Year 862, Day 307, 14:15–23:25. Household guard captain. Led the four-person household guard detail, inclusive of the captain. Artwork awaits visual evidence and publication review.
 
 ## Character sheet
 
@@ -20,17 +21,20 @@ character_sheet:
   id: thalvorn
   name: Thalvorn
   aliases: []
-  role: null
-  ancestry: null
-  sex: null
-  age: null
+  role: Household guard captain
+  ancestry: Human
+  sex: male
+  age: 46
   skills: []
   abilities: []
   equipment: []
-  assessment: Individual profile details require the Session VI transcript.
-  recorded_context: Named during commercial introductions.
+  assessment: Recoverable profile as of Year 862 Session VI. Current pools, combat
+    rank and unsourced personal details remain unverified.
+  recorded_context: Named during commercial introductions. Led the four-person household
+    guard detail, inclusive of the captain.
   source_refs:
   - changes/chronicles/year862-days302-318-session-vi.md
+  - changes/chronicles/year862-days302-318-session-vi-evidence.md
   cha: null
   con: null
   defense: null
@@ -50,9 +54,11 @@ character_sheet:
   unspent_attributes: null
   wis: null
   character_design_profile:
-    appearance: Appearance unverified, pending source review.
+    appearance: No verified full likeness.
     wardrobe_and_props: Wardrobe and carried property unverified.
-    practice_and_professional_skills: Named during commercial introductions.
-  image_generator_prompt: Hold artwork for Thalvorn pending review of appearance and
-    publication evidence.
+    practice_and_professional_skills: Household guard captain. Led the four-person
+      household guard detail, inclusive of the captain.
+  image_generator_prompt: Thalvorn. Household guard captain. Led the four-person household
+    guard detail, inclusive of the captain. No verified full likeness. Hold for visual
+    evidence and publication review.
 ```

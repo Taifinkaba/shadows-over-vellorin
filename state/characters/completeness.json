@@ -22,8 +22,8 @@
     "pending_designs": 0,
     "reviewed_catalog_profiles": 232,
     "missing_by_category": {
-      "appearance": 751,
-      "identity": 383,
+      "appearance": 743,
+      "identity": 340,
       "combat": 239
     },
     "conflicts": 4,
@@ -20331,6 +20331,7 @@
       "historical_candidate_refs": [
         "changes/chronicles/year862-day61-hidden-treasures.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md",
         "archive/session-handoffs/year847-day153-user-handoff.txt",
         "archive/checkpoints/year848-day156-entity-records.json",
         "archive/checkpoints/year848-day181-unresolved-adoption.json",
@@ -23754,7 +23755,8 @@
       "structured_sections": 0,
       "prose_candidates": [],
       "historical_candidate_refs": [
-        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "conflicts": [],
       "missing": {
@@ -24601,10 +24603,12 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/orraven-caskmere.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24619,7 +24623,6 @@
         "identity": [
           "age",
           "ancestry",
-          "role",
           "sex"
         ],
         "appearance": [
@@ -24667,10 +24670,15 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/irvessa-drelmont.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24682,12 +24690,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -24733,10 +24736,15 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/zevrith-maureth.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24748,12 +24756,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -24799,10 +24802,15 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/keldrissa-mornacre.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24814,12 +24822,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -24865,10 +24868,15 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/orvessa-vaustrel.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24880,12 +24888,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -24931,10 +24934,15 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/thalvorn.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
       "structured_sections": 1,
       "prose_candidates": [
@@ -24942,16 +24950,12 @@
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md",
         "changes/chronicles/year862-days302-318-session-vi.md"
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -24997,32 +25001,29 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/asterelle-quillmere.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -25036,7 +25037,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -25061,32 +25061,29 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/dorrumik-bronzefell.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -25100,7 +25097,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -25125,32 +25121,29 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/nerivelle-harthwick.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -25164,7 +25157,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -25189,32 +25181,29 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/corveth-rindleford.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
-        "name"
+        "name",
+        "ancestry",
+        "sex",
+        "age",
+        "role"
       ],
-      "structured_sections": 1,
+      "structured_sections": 2,
       "prose_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "historical_candidate_refs": [],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "role",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
           "hair",
-          "height",
-          "skin",
-          "weight"
+          "skin"
         ],
         "combat": []
       },
@@ -25228,7 +25217,6 @@
         "current combat assessment not required"
       ],
       "recoverable_candidates": [
-        "Appearance prose or design is available. Verify individual claims before adoption.",
         "Owner has narrative context."
       ],
       "intentional_mysteries": [],
@@ -25253,10 +25241,14 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/maelric-fenward.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
         "name",
+        "ancestry",
+        "sex",
+        "age",
         "role"
       ],
       "structured_sections": 1,
@@ -25269,11 +25261,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",
@@ -25319,10 +25307,14 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/ysmerelle-dawnquill.md",
-        "changes/chronicles/year862-days302-318-session-vi.md"
+        "changes/chronicles/year862-days302-318-session-vi.md",
+        "changes/chronicles/year862-days302-318-session-vi-evidence.md"
       ],
       "structured_identity_fields": [
         "name",
+        "ancestry",
+        "sex",
+        "age",
         "role"
       ],
       "structured_sections": 1,
@@ -25335,11 +25327,7 @@
       ],
       "conflicts": [],
       "missing": {
-        "identity": [
-          "age",
-          "ancestry",
-          "sex"
-        ],
+        "identity": [],
         "appearance": [
           "build",
           "eyes",

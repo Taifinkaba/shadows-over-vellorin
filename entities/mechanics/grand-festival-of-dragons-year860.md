@@ -5,6 +5,7 @@ status: canon
 visibility: gm-reference
 source_refs:
 - changes/chronicles/year860-day365-eternal-legacy.md
+- changes/chronicles/year862-days302-318-session-vi-evidence.md
 ---
 
 # Year 860 Grand Festival
@@ -115,3 +116,7 @@ Other principal animals received independent roaming freedom.
 Visiting dragons were free to return home.
 
 See [party finances](party-finances.md) for the corrected admission and settlement entries, and [the arena record](../locations/ashvale-grand-arena.md) for certified safety limits.
+
+## Year 862 · Session VI planning
+
+Supplier coordination target Day 320, staffing Day 335, inventory preparation Day 350, delivery Day 359, setup Day 360, opening Day 361 and closing Day 365. Six proposed stations and 95 personnel remain planning figures. Contribution allocations and supplier coordination are commitments under review, with actual transfers recorded as zero. See the recovered chronicle for station names and remaining dependencies.

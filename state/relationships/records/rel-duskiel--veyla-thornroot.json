@@ -27,7 +27,15 @@
         "trust": null
       },
       "non_applicable_attributes": [],
-      "qualitative_evidence": [],
+      "qualitative_evidence": [
+        {
+          "description": "Discussed a possible visit to Greenhollow after the festival. No travel commitment or appointment was made.",
+          "source_refs": [
+            "changes/chronicles/year862-days302-318-session-vi-evidence.md"
+          ],
+          "visibility": "player_known"
+        }
+      ],
       "first_impression": null,
       "compatibility": {
         "adventuring": null,
@@ -85,7 +93,8 @@
   "favors": [],
   "event_refs": [],
   "source_refs": [
-    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+    "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
+    "changes/chronicles/year862-days302-318-session-vi-evidence.md"
   ],
   "verification_status": "source-supported"
 }
