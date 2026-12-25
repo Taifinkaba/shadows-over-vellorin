@@ -177,6 +177,10 @@
       "before_sha256": "900b69572003a7694a1222cd2423232f2cac100cc930905c02022513a95f425d",
       "after_sha256": "40411bdc8440727db3a22c49a5c152cc7906e647a608ac0f4f293bcf767dc1ed"
     },
+    "state/cultures/diversity-audit.json": {
+      "before_sha256": "db7c43500aa903e488e15b1735a21afe7064ad9844fceae5cd81e522d53b54c2",
+      "after_sha256": "51c4cb7a4911ec1002174bf1520ca71b9eb924c531d3a5b5b23d08582dca83da"
+    },
     "state/finance-ledger.json": {
       "before_sha256": "6ca660e4c3e89b51567a04ca42227ba58dd398a471c88e4082f76c48a79c2bd4",
       "after_sha256": "71ac588634c28513093597ee7f5b6a4b9408ed582fa1af56897585e63e5de8c4"
@@ -208,6 +212,10 @@
     "tests/test_culinary_validation.py": {
       "before_sha256": "c7241db783145853eaa5eccdcdb704f35017c1975cdac5eb4a5a441dcc587e31",
       "after_sha256": "369e6e078340208b3e211bc61dfe1e3ee0e108b50175b380ecac4898457c7770"
+    },
+    "tests/test_mind_behind_mask.py": {
+      "before_sha256": "f2fa55f117ef8836c5be77d99c4a47a38b5771dc57d41a7ec9c305d006ac58e4",
+      "after_sha256": "70c2e65b2ae721188641c294243646674878799c8fad7239c01c20dff16d12a0"
     },
     "tests/test_session6_evidence.py": {
       "before_sha256": null,
