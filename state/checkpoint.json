@@ -1,12 +1,12 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 302",
-  "time": "15:45",
-  "location": "Charcoal burner's clearing, eastern woodland, southern trade road",
+  "date": "Year 862 Day 318",
+  "time": "17:00",
+  "location": "Unidentified ancient installation, central relic chamber",
   "theron": {
     "hp": 5470,
     "hp_max": 5470,
-    "mp": null,
+    "mp": 7026,
     "mp_max": 7206,
     "defense": 72,
     "rank": "S+",
@@ -32,24 +32,18 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days277-302-session-v.md",
+  "source": "changes/chronicles/year862-days302-318-session-vi.md",
   "context": {
-    "safety": "Session V ended in the clearing after five offenders were subdued alive and three merchants were rescued. Garrun directs custody and departure. No departure recorded.",
+    "safety": "Venom reached the central relic chamber. The relic is untouched and unrecovered. Both stationary constructs have unresolved operational status.",
     "companions_present": [],
     "party_roles": {
-      "garrun-flintbeard": "Directs custody, evidence, restitution and departure",
-      "rhovan-ashfang": "Investigates",
-      "morga-ironroot": "Inventories",
-      "veyla-thornroot": "Protects the clearing",
-      "elira-dawnpetal": "Attends medical care",
-      "fenn-quickwhistle": "Guards the convoy",
-      "iselle-moonbrook": "Guards the convoy",
-      "sylvara-emberveil": "Guards the convoy"
+      "maelric-fenward": "Expedition guide. Exact closing position unverified.",
+      "ysmerelle-dawnquill": "Antiquities specialist. Exact closing position unverified."
     },
     "projects": {
-      "next_playable": "Await explicit START SESSION in the clearing at 15:45.",
+      "next_playable": "Await explicit START SESSION at 17:00. First pending action: Operation Forbidden Ascension.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
-      "advancement": "Level 17 and INT +2 recorded. The cumulative XP report remains provisional until individual awards can be checked. Historical HP and MP claims remain open."
+      "advancement": "Level 17 readings retained. Session VI XP remains unposted pending qualifying receipts."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -59,20 +53,16 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Personal claim on offender gear awaits title review. Keep evidence and possible stolen property separate.",
-      "Magical investigation selected. Preserve the notebook and satchel evidence and check access before use.",
-      "The Ashen Mile Guild closure, reported 280 GP and restitution transfers need receipts.",
-      "Crimson shawl for Fenn remains a gift idea.",
-      "Festival delivery target Day 359, opening Day 361 and closing Day 365. Supplier replies unresolved.",
-      "Seven imprints await personal assessment.",
-      "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
-      "Gilded Triad inscriptions retained; associated site and origins unverified."
+      "Investigate relic function, both constructs and complete observable architecture.",
+      "Verify safe independent containment and removal conditions.",
+      "Document unrelated discoveries and prospective salvage separately.",
+      "Forbidden Relic deadline Day 329. Vaustrel offer expires Day 322."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 90,
+    "equipped_defense": 78,
     "bracers_defense_bonus": null,
     "staff_mp": null,
     "staff_mp_max": 100000,
@@ -113,12 +103,12 @@
       }
     },
     "equipped_defense_contributions": {
-      "reported-kit-total-bonus": 18
+      "reported-kit-total-bonus": 6
     }
   },
   "calendar": {
     "season": null,
-    "annual_day": 302,
+    "annual_day": 318,
     "historical_label": "Played endpoint. Local season and weather unverified."
   },
   "custody": {
@@ -132,22 +122,20 @@
   },
   "provenance": {
     "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
-    "adoption_source_ref": "changes/chronicles/year862-days277-302-session-v.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day277.json",
+    "adoption_source_ref": "changes/chronicles/year862-days302-318-session-vi.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day302.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Company assignments recorded. Exact personnel at Duskiel's position are unverified.",
-      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md"
+      "status": "Venom is confirmed in the chamber. Expedition specialists’ exact positions are unverified.",
+      "evidence_ref": "changes/chronicles/year862-days302-318-session-vi.md"
     },
     "current_equipment": {
-      "status": "Equipped DEF 90 from the closing report. Last Encore reassembled at 97/100. Other worn pieces and independent charges unverified.",
-      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md",
+      "status": "Venom loadout. Blackfang Shortsword last recorded at 97/100. Independent charges unverified.",
+      "evidence_ref": "changes/chronicles/year862-days302-318-session-vi.md",
       "night_sovereign_carried_not_equipped": null
     },
-    "exact_room": null,
-    "conditional_defense": {
-      "internal_mana_armor_ii": 108
-    },
+    "exact_room": "central relic chamber",
+    "conditional_defense": {},
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
@@ -216,7 +204,7 @@
     "wandering_bard": {
       "public_identity": "Duskiel",
       "public_rank": "E",
-      "active_contract": "The Ashen Mile",
+      "active_contract": null,
       "captain_id": "garrun-flintbeard",
       "party_id": "crossroads-company",
       "combat_started": false,
@@ -233,21 +221,20 @@
       "internal_mana_armor_active": false,
       "transformation_active": false,
       "active_effects": [
-        "Empty Presence",
         "Ward Sense"
       ],
       "last_encore_integrity": 97,
       "research_books": 60,
       "botanical_specimens_last_count": 35,
       "ordinary_recovered_books": 16,
-      "active_persona": "Duskiel",
+      "active_persona": "Venom",
       "venom_public_rank": null,
-      "venom_criminal_reputation": 18,
+      "venom_criminal_reputation": null,
       "next_chapter": null,
       "next_meeting": null
     },
-    "session": 5,
-    "chapter": "V",
+    "session": 6,
+    "chapter": "VI",
     "session4": {
       "migration_xp": 24000,
       "next_level_xp": 27200,
@@ -266,6 +253,29 @@
       "last_reconciled_xp": 24000,
       "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
       "mana_armor_ii_active": false
+    },
+    "session6": {
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "individual_xp_postings": null,
+      "mental_condition": "stable",
+      "ward_sense_active": true,
+      "physical_resistance_percent": 16,
+      "direct_magic_resistance_percent": 6,
+      "shadow_legion_deployed": false,
+      "region": null,
+      "active_quest_id": "forbidden-relic",
+      "pending_operation": "Operation Forbidden Ascension",
+      "relic_recovered": false,
+      "construct_operational_status": null,
+      "day318_personal_mp": {
+        "start": 7206,
+        "cycle_costs": [
+          90,
+          90
+        ],
+        "end": 7026,
+        "independent_reservoir_spent": 0
+      }
     }
   }
 }

@@ -212,8 +212,12 @@ def validate_finance_v3(root,state,l):
 
 
 def validate_checkpoint6(root,s):
-    if __package__:from .validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE,WANDERING_BARD_SOURCE,HIDDEN_TREASURES_SOURCE,MASK_SOURCE,V_SOURCE
-    else:from validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE,WANDERING_BARD_SOURCE,HIDDEN_TREASURES_SOURCE,MASK_SOURCE,V_SOURCE
+    if __package__:from .validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE,WANDERING_BARD_SOURCE,HIDDEN_TREASURES_SOURCE,MASK_SOURCE,V_SOURCE,VI_SOURCE
+    else:from validate import require,keys,repository_file,read_json,YEAR853_SOURCE,WESTBRIDGE_SOURCE,DAY145_SOURCE,CONFLUENCE_SOURCE,BEYOND_SOURCE,WORLDROOT_SOURCE,ETERNAL_LEGACY_SOURCE,WANDERING_BARD_SOURCE,HIDDEN_TREASURES_SOURCE,MASK_SOURCE,V_SOURCE,VI_SOURCE
+    if s["source"] == VI_SOURCE:
+        if __package__: from .session6 import validate_checkpoint
+        else: from session6 import validate_checkpoint
+        return validate_checkpoint(root, s)
     if s["source"] == V_SOURCE:
         if __package__: from .session5 import validate_checkpoint
         else: from session5 import validate_checkpoint

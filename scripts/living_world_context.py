@@ -218,7 +218,7 @@ def essential_context(root, *, scope="public", persona=None, environment=None, r
                     "weather_status", "current_conditions", "temperature_c", "environmental_warnings")},
                 choices=scene_choices(underway=bool(bard.get("active_contract") and "road" in cp["location"].lower()),
                                       companions=bool(ctx["companions_present"]), assets=bool(bard.get("active_contract")),
-                                      local_scope=env.get("region") is not None),
+                                      local_scope=env.get("region") is not None) if cp["status"] != "ENDED" else [],
                 sections={key: label for key, label in SECTIONS.items() if scope == "gm" or key not in GM_ONLY},
                 source_refs=[CHECKPOINT, cp["source"], CONTEXT_GUIDE])
     data["checkpoint_id"] = _identifier(checkpoint)
@@ -332,13 +332,25 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
             section_sources.append("docs/clothing-and-exposure.md" if section == "clothing" else "docs/seasonal-life.md")
     elif section == "quests":
         value = {"objectives": ctx["outstanding_clues"], "company_contract": bard.get("active_contract")}
+        if actor == "venom" and (close := cp["provenance"].get("session6")):
+            value.update(active_quest=close["active_quest_id"], pending_operation=close["pending_operation"])
     elif section == "company":
         value = {"captain": bard.get("captain_id"), "companions": ctx["companions_present"],
                  "assignments": ctx["party_roles"], "contract": bard.get("active_contract")}
+        if actor == "venom" and cp["provenance"].get("session6"):
+            value.update(captain=None, contract=cp["provenance"]["session6"]["active_quest_id"])
     elif section == "finances":
         if actor == "duskiel":
             value = {"earned_purse_cp": bard["earned_purse_cp"],
                      "emergency_reserve_cp": bard["emergency_reserve_cp"]}
+        elif actor == "venom" and cp["provenance"].get("session6"):
+            ledger = read_json(root / "state/finance-ledger.json")
+            finance = ledger["session6_venom"]
+            value = {key: finance[key] for key in (
+                "opening_cp", "closing_cp", "provisional_net_cp",
+                "provisional_net_excluding_advance_cp", "conditional_advance_cp",
+                "intact_delivery_receivable_cp",
+            )}
         if scope == "gm":
             if __package__:
                 from .economy_context import build_economy_context
@@ -406,7 +418,7 @@ def continuation_sheet(root):
     weather = env.get("current_conditions") or env["weather_status"]
     provenance = read_json(root / CHECKPOINT)["provenance"]
     session = provenance.get("session")
-    number = ("II", "III", "IV", "V", "VI")[session - 1] if type(session) is int and 1 <= session <= 5 else (
+    number = ("II", "III", "IV", "V", "VI", "VII")[session - 1] if type(session) is int and 1 <= session <= 6 else (
         str(session + 1) if type(session) is int else "next")
     close = provenance.get("session4", {}) if session == 4 else {}
     progression = ()

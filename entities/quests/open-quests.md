@@ -7,6 +7,7 @@ source_refs:
 - archive/session-handoffs/year847-day472-user-handoff.txt
 - archive/session-handoffs/year848-day124-user-handoff.txt
 - changes/chronicles/year848-day137-end-session.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 ## Day137 session end override
@@ -39,3 +40,7 @@ Day 124 Seven Bells priorities: secure prisoners/records and rest; investigate w
 ## Character reference retrieval
 
 Character references: [Halvek](../characters/halvek.md) and [Dalmor](../characters/dalmor.md). Approved appearance does not establish a meeting, whereabouts or outcome.
+
+## Year 862 Day 318
+
+[The Forbidden Relic](forbidden-relic.md) is active and awaits the pending operation. [Midnight Escort](midnight-escort.md) and the [Silent Observatory commission](silent-observatory-commission.md) are complete and paid. [Protection offers](venom-commercial-protection-opportunities.md) remain unsigned. [The Broken Covenant](the-broken-covenant.md) and [The Crownless Fortune](the-crownless-fortune.md) remain unverified. These leads are distinct from the Silent Auction, the Black Ledger, the Hollow Crown and the Traitor's Fortune.

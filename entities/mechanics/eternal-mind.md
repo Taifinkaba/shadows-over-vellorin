@@ -7,6 +7,7 @@ source_refs:
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
+- changes/chronicles/year862-days302-318-session-vi.md
 ---
 
 # Project Eternal Mind
@@ -56,3 +57,11 @@ Sovereign Thought Acceleration at 24× sustained complex cognition and memory co
 ## Year 862 Day 277
 
 Retain 24× certification. At 48× only controlled activation and cancellation were demonstrated. The reported 696 subjective hours equal 174 four-hour cycles arithmetically. At the established 24× ten-minute protocol that would require 29 physical hours before recovery. Individual timing, overlaps and repetitions remain unverified. See the [Session IV register](/state/session4.json).
+
+## Session VI standing analysis
+
+Continuously compare sensed information with existing knowledge, using Ward Sense within established limits. Recognize mastered principles automatically and present relevant conclusions, credible options and contradictions without waiting for individual ability prompts. Raze autonomously compares evidence. Aegis monitors mental integrity. Parallel cognition can support ongoing physical work only within established restrictions. Use certified acceleration when useful, eligible and payable. Routine mastery needs no ordinary INT check. Resolve unfamiliar mechanisms, experimental integration and incomplete evidence normally. Significant decisions remain with the player.
+
+Existing references include Distributed Consciousness, Mental Magic 5/5, Advanced Runecrafting 5/5, Independent Dual-Mind 3/3, Mana Efficiency 5/5 and Dual-casting 5/5. INT 35 gives +12 and WIS 30 gives +10. No added stacking modifier, multiplication across minds or faster physical activity is established.
+
+The Day 318 handoff calls the two 90 MP cycles Chronos Eye. The established 24×, ten physical minutes, four subjective hours and 90 personal MP profile belongs to [Sovereign Thought Acceleration](sovereign-thought-acceleration.md). Keep the actual expenditures and report wording. Chronos Eye's separate foresight tariff remains in [its owner](chronos-eye.md). Verify the name mapping, experimental tariffs, recovery intervals and simultaneous-processing limits before expanding capability. The 48× controlled activation and emergency cancellation remain demonstrated; sustained and mobile use remain experimental. Earlier tests and failures remain evidence.

@@ -2,11 +2,11 @@
   "schema_version": 1,
   "summary": {
     "count_by_type": {
-      "characters": 285,
+      "characters": 297,
       "creatures": 104
     },
     "count_by_kind": {
-      "humanoid": 266,
+      "humanoid": 278,
       "animal": 23,
       "unclassified": 39,
       "dragon": 28,
@@ -22,15 +22,15 @@
     "pending_designs": 0,
     "reviewed_catalog_profiles": 232,
     "missing_by_category": {
-      "appearance": 679,
-      "combat": 240,
-      "identity": 337
+      "appearance": 751,
+      "identity": 383,
+      "combat": 239
     },
     "conflicts": 4,
     "complete_physical": 77,
     "historical_combat_profiles": 40,
     "dedicated_creature_profiles": 78,
-    "complete_combat": 5,
+    "complete_combat": 6,
     "social_profiles": 294,
     "approved_artwork": 215,
     "shipped_artwork_files": 234
@@ -89,13 +89,9 @@
           "hair",
           "skin"
         ],
-        "combat": [
-          "mp"
-        ]
+        "combat": []
       },
-      "intentional_unknowns": [
-        "mp"
-      ],
+      "intentional_unknowns": [],
       "not_applicable": [],
       "recoverable_candidates": [
         "Owner has narrative context."
@@ -111,7 +107,7 @@
       "artwork_count": 1,
       "approved_artwork": false,
       "complete_physical": false,
-      "complete_combat": false,
+      "complete_combat": true,
       "pending_design": false,
       "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
@@ -24597,6 +24593,790 @@
         "proposed_personality": true,
         "proposed_techniques": 0
       }
+    },
+    {
+      "id": "orraven-caskmere",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/orraven-caskmere.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "irvessa-drelmont",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/irvessa-drelmont.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "zevrith-maureth",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/zevrith-maureth.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "keldrissa-mornacre",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/keldrissa-mornacre.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "orvessa-vaustrel",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/orvessa-vaustrel.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "thalvorn",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/thalvorn.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "asterelle-quillmere",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/asterelle-quillmere.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "dorrumik-bronzefell",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/dorrumik-bronzefell.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "nerivelle-harthwick",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/nerivelle-harthwick.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "corveth-rindleford",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/corveth-rindleford.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "role",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "maelric-fenward",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/maelric-fenward.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name",
+        "role"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
+    },
+    {
+      "id": "ysmerelle-dawnquill",
+      "type": "characters",
+      "kind": "humanoid",
+      "status": "reviewed",
+      "sources": [
+        "entities/characters/ysmerelle-dawnquill.md",
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "structured_identity_fields": [
+        "name",
+        "role"
+      ],
+      "structured_sections": 1,
+      "prose_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "historical_candidate_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "conflicts": [],
+      "missing": {
+        "identity": [
+          "age",
+          "ancestry",
+          "sex"
+        ],
+        "appearance": [
+          "build",
+          "eyes",
+          "hair",
+          "height",
+          "skin",
+          "weight"
+        ],
+        "combat": []
+      },
+      "intentional_unknowns": [
+        "personal_cash",
+        "hp",
+        "mp",
+        "defense"
+      ],
+      "not_applicable": [
+        "current combat assessment not required"
+      ],
+      "recoverable_candidates": [
+        "Appearance prose or design is available. Verify individual claims before adoption.",
+        "Owner has narrative context."
+      ],
+      "intentional_mysteries": [],
+      "historical_combat_fields": [],
+      "restricted_fields": [
+        "claims pending visibility review"
+      ],
+      "source_reference_fields": {},
+      "social_profile": false,
+      "relationship_record_count": 0,
+      "artwork_count": 0,
+      "approved_artwork": false,
+      "complete_physical": false,
+      "complete_combat": false,
+      "pending_design": false,
+      "next_review": "Compare owner prose and historical candidates before adopting values."
     }
   ]
 }

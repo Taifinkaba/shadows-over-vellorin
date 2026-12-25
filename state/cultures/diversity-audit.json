@@ -1,75 +1,75 @@
 {
   "schema_version": 1,
-  "indexed_characters": 285,
+  "indexed_characters": 297,
   "sealed_skipped": 0,
   "coverage": {
     "skin_tone": {
       "documented": 185,
-      "unknown": 100
+      "unknown": 112
     },
     "hair_texture": {
       "documented": 1,
-      "unknown": 284
+      "unknown": 296
     },
     "facial_description": {
       "documented": 11,
-      "unknown": 274
+      "unknown": 286
     },
     "body_shape": {
       "documented": 219,
-      "unknown": 66
+      "unknown": 78
     },
     "height": {
       "documented": 227,
-      "unknown": 58
+      "unknown": 70
     },
     "weight": {
       "documented": 223,
-      "unknown": 62
+      "unknown": 74
     },
     "ancestral_background": {
       "documented": 0,
-      "unknown": 285
+      "unknown": 297
     },
     "cultural_background": {
       "documented": 0,
-      "unknown": 285
+      "unknown": 297
     },
     "religious_observance": {
       "documented": 0,
-      "unknown": 285
+      "unknown": 297
     },
     "named_language": {
       "documented": 0,
-      "unknown": 285
+      "unknown": 297
     },
     "clothing": {
       "documented": 209,
-      "unknown": 76
+      "unknown": 88
     },
     "personality": {
       "documented": 44,
-      "unknown": 241
+      "unknown": 253
     },
     "species": {
       "documented": 235,
-      "unknown": 50
+      "unknown": 62
     },
     "region": {
       "documented": 23,
-      "unknown": 262
+      "unknown": 274
     },
     "profession": {
-      "documented": 220,
-      "unknown": 65
+      "documented": 222,
+      "unknown": 75
     },
     "age": {
       "documented": 235,
-      "unknown": 50
+      "unknown": 62
     },
     "approved_artwork": {
       "documented": 198,
-      "unknown": 87
+      "unknown": 99
     }
   },
   "measurement_variation": {
@@ -132,7 +132,7 @@
     "body_shape_documented": 101,
     "ancestral_background_documented": 0
   },
-  "profession_distinct_labels": 202,
+  "profession_distinct_labels": 204,
   "age_bands": {
     "18–34": 56,
     "35–64": 141,

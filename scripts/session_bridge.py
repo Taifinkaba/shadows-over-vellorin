@@ -207,7 +207,8 @@ def personas(root):
 
 def finance_checkpoint(root, checkpoint):
     """Return the checkpoint reconciled by the dated finance ledger."""
-    session_close = checkpoint.get("provenance", {}).get("session5", {})
+    provenance = checkpoint.get("provenance", {})
+    session_close = provenance.get("session6", provenance.get("session5", {}))
     path = session_close.get("finance_as_of_checkpoint")
     return read_json(root / path) if path else checkpoint
 
@@ -235,4 +236,4 @@ def release_check(root):
     bard = cp["provenance"]["wandering_bard"]
     refs = read_json(root/"state/relationships/registry.json")["public_identity_refs"]
     require(refs.get(bard["active_persona"].casefold()) == bard["active_persona"]
-            and bard["captain_id"] in cp["context"]["party_roles"], "review active persona and captain")
+            and (bard["active_persona"] != "Duskiel" or bard["captain_id"] in cp["context"]["party_roles"]), "review active persona and captain")

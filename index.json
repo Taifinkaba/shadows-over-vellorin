@@ -9776,6 +9776,314 @@
         "festival-catering",
         "magical-cuisine"
       ]
+    },
+    {
+      "id": "orraven-caskmere",
+      "type": "characters",
+      "title": "Orraven Caskmere",
+      "path": "entities/characters/orraven-caskmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "irvessa-drelmont",
+      "type": "characters",
+      "title": "Irvessa Drelmont",
+      "path": "entities/characters/irvessa-drelmont.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "zevrith-maureth",
+      "type": "characters",
+      "title": "Zevrith Maureth",
+      "path": "entities/characters/zevrith-maureth.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "keldrissa-mornacre",
+      "type": "characters",
+      "title": "Keldrissa Mornacre",
+      "path": "entities/characters/keldrissa-mornacre.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "orvessa-vaustrel",
+      "type": "characters",
+      "title": "Orvessa Vaustrel",
+      "path": "entities/characters/orvessa-vaustrel.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "thalvorn",
+      "type": "characters",
+      "title": "Thalvorn",
+      "path": "entities/characters/thalvorn.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "asterelle-quillmere",
+      "type": "characters",
+      "title": "Asterelle Quillmere",
+      "path": "entities/characters/asterelle-quillmere.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "dorrumik-bronzefell",
+      "type": "characters",
+      "title": "Dorrumik Bronzefell",
+      "path": "entities/characters/dorrumik-bronzefell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "nerivelle-harthwick",
+      "type": "characters",
+      "title": "Nerivelle Harthwick",
+      "path": "entities/characters/nerivelle-harthwick.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "corveth-rindleford",
+      "type": "characters",
+      "title": "Corveth Rindleford",
+      "path": "entities/characters/corveth-rindleford.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "maelric-fenward",
+      "type": "characters",
+      "title": "Maelric Fenward",
+      "path": "entities/characters/maelric-fenward.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "ysmerelle-dawnquill",
+      "type": "characters",
+      "title": "Ysmerelle Dawnquill",
+      "path": "entities/characters/ysmerelle-dawnquill.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "caskmere-commercial-office",
+      "type": "factions",
+      "title": "Caskmere Commercial Office",
+      "path": "entities/factions/caskmere-commercial-office.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "local-antiquarian-circle",
+      "type": "factions",
+      "title": "Local Antiquarian Circle",
+      "path": "entities/factions/local-antiquarian-circle.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "velvet-court",
+      "type": "factions",
+      "title": "Velvet Court",
+      "path": "entities/factions/velvet-court.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "independent-freight-consortium",
+      "type": "factions",
+      "title": "Independent Freight Consortium",
+      "path": "entities/factions/independent-freight-consortium.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "silent-observatory",
+      "type": "locations",
+      "title": "Silent Observatory",
+      "path": "entities/locations/silent-observatory.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "unidentified-ancient-installation",
+      "type": "locations",
+      "title": "Unidentified ancient installation",
+      "path": "entities/locations/unidentified-ancient-installation.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "silent-observatory-salvage",
+      "type": "items",
+      "title": "Silent Observatory salvage",
+      "path": "entities/items/silent-observatory-salvage.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "midnight-escort",
+      "type": "quests",
+      "title": "Midnight Escort",
+      "path": "entities/quests/midnight-escort.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "silent-observatory-commission",
+      "type": "quests",
+      "title": "Silent Observatory commission",
+      "path": "entities/quests/silent-observatory-commission.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "forbidden-relic",
+      "type": "quests",
+      "title": "The Forbidden Relic",
+      "path": "entities/quests/forbidden-relic.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "the-broken-covenant",
+      "type": "quests",
+      "title": "The Broken Covenant",
+      "path": "entities/quests/the-broken-covenant.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "the-crownless-fortune",
+      "type": "quests",
+      "title": "The Crownless Fortune",
+      "path": "entities/quests/the-crownless-fortune.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "venom-commercial-protection-opportunities",
+      "type": "quests",
+      "title": "Venom commercial protection opportunities",
+      "path": "entities/quests/venom-commercial-protection-opportunities.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "session-vi-reference-architecture",
+      "type": "mechanics",
+      "title": "Session VI reference architecture research",
+      "path": "entities/mechanics/session-vi-reference-architecture.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "sovereign-bracer-mk-i",
+      "type": "items",
+      "title": "Sovereign Bracer Mk I",
+      "path": "entities/items/sovereign-bracer-mk-i.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
+    },
+    {
+      "id": "silken-wraith-mk-i",
+      "type": "items",
+      "title": "Silken Wraith Mk I",
+      "path": "entities/items/silken-wraith-mk-i.md",
+      "status": "research",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-vi"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

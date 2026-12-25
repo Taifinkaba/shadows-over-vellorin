@@ -163,6 +163,47 @@
       "correction_of": null,
       "correction_note": null,
       "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-s6-09-calendar-progression",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 318,
+      "campaign_time": "17:00",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 9,
+      "session_id": "session-6",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s6-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "96fc1afc43cc89cb796ada90127dd6b57297ee8795f08484e5c5e1dc64bfcb74",
+          "after_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
     }
   ]
 }

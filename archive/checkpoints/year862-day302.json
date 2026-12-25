@@ -1,0 +1,271 @@
+{
+  "schema_version": 6,
+  "date": "Year 862 Day 302",
+  "time": "15:45",
+  "location": "Charcoal burner's clearing, eastern woodland, southern trade road",
+  "theron": {
+    "hp": 5470,
+    "hp_max": 5470,
+    "mp": null,
+    "mp_max": 7206,
+    "defense": 72,
+    "rank": "S+",
+    "level": 17,
+    "str": 33,
+    "dex": 33,
+    "con": 38,
+    "int": 35,
+    "wis": 30,
+    "cha": 25,
+    "unspent_attributes": 0
+  },
+  "money": {
+    "total_gp_sp": "558188gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Ashvale domestic last report only. See finance ledger for the separate earned purse and emergency reserve.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "ENDED",
+  "source": "changes/chronicles/year862-days277-302-session-v.md",
+  "context": {
+    "safety": "Session V ended in the clearing after five offenders were subdued alive and three merchants were rescued. Garrun directs custody and departure. No departure recorded.",
+    "companions_present": [],
+    "party_roles": {
+      "garrun-flintbeard": "Directs custody, evidence, restitution and departure",
+      "rhovan-ashfang": "Investigates",
+      "morga-ironroot": "Inventories",
+      "veyla-thornroot": "Protects the clearing",
+      "elira-dawnpetal": "Attends medical care",
+      "fenn-quickwhistle": "Guards the convoy",
+      "iselle-moonbrook": "Guards the convoy",
+      "sylvara-emberveil": "Guards the convoy"
+    },
+    "projects": {
+      "next_playable": "Await explicit START SESSION in the clearing at 15:45.",
+      "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
+      "advancement": "Level 17 and INT +2 recorded. The cumulative XP report remains provisional until individual awards can be checked. Historical HP and MP claims remain open."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "78522gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Year 860 Day 326 independent report; later settlement and legacy deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Personal claim on offender gear awaits title review. Keep evidence and possible stolen property separate.",
+      "Magical investigation selected. Preserve the notebook and satchel evidence and check access before use.",
+      "The Ashen Mile Guild closure, reported 280 GP and restitution transfers need receipts.",
+      "Crimson shawl for Fenn remains a gift idea.",
+      "Festival delivery target Day 359, opening Day 361 and closing Day 365. Supplier replies unresolved.",
+      "Seven imprints await personal assessment.",
+      "Forgotten Custodian: archives damaged; permission is limited to non-disruptive examination.",
+      "Gilded Triad inscriptions retained; associated site and origins unverified."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 90,
+    "bracers_defense_bonus": null,
+    "staff_mp": null,
+    "staff_mp_max": 100000,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": false,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    },
+    "aux_mana": {
+      "sovereign-eclipse": {
+        "current": null,
+        "max": 100000
+      },
+      "black-runeblade": {
+        "current": null,
+        "max": 8000
+      },
+      "white-runeblade": {
+        "current": null,
+        "max": 8000
+      },
+      "sovereign-infinite-vault-i": {
+        "current": null,
+        "max": 40000
+      },
+      "sovereign-heart-ii": {
+        "current": null,
+        "max": 250
+      }
+    },
+    "equipped_defense_contributions": {
+      "reported-kit-total-bonus": 18
+    }
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 302,
+    "historical_label": "Played endpoint. Local season and weather unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
+    "adoption_source_ref": "changes/chronicles/year862-days277-302-session-v.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day277.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "Company assignments recorded. Exact personnel at Duskiel's position are unverified.",
+      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md"
+    },
+    "current_equipment": {
+      "status": "Equipped DEF 90 from the closing report. Last Encore reassembled at 97/100. Other worn pieces and independent charges unverified.",
+      "evidence_ref": "changes/chronicles/year862-days277-302-session-v.md",
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": null,
+    "conditional_defense": {
+      "internal_mana_armor_ii": 108
+    },
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 460,
+      "to_mp": 1200,
+      "difference_mp": 740,
+      "classification": "APPROVED CAPACITY PROGRESSION; detailed expenditure chronology incomplete",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    },
+    "day173_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 6000,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    },
+    "day74_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 16000,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
+    },
+    "boundary": {
+      "crossed": true,
+      "original_side_return_completed": true,
+      "protective_anchors": 7
+    },
+    "worldroot": {
+      "living_transit_completed": true,
+      "trials_completed": [
+        "guardian",
+        "reflection",
+        "equilibrium"
+      ],
+      "grimoires_copied": 12,
+      "stage_one_awakened": true,
+      "transformed": false,
+      "suppression_active": true,
+      "next_operation": null,
+      "physical_condition": "Excellent",
+      "mental_condition": "Excellent"
+    },
+    "year860_close": {
+      "armor_buffer": 2500,
+      "armor_buffer_max": 2500,
+      "transformed": false,
+      "suppression_active": true,
+      "chronos_eye_active": false,
+      "celestial_blessing_stage": 5,
+      "original_runeblade_stage": 3,
+      "equipment_integration_mastery": 3,
+      "next_operation": null
+    },
+    "wandering_bard": {
+      "public_identity": "Duskiel",
+      "public_rank": "E",
+      "active_contract": "The Ashen Mile",
+      "captain_id": "garrun-flintbeard",
+      "party_id": "crossroads-company",
+      "combat_started": false,
+      "mana_suppression_active": true,
+      "ashvale_equipment_equipped": false,
+      "residence_id": "chandlers-house",
+      "earned_purse_cp": null,
+      "emergency_reserve_cp": null,
+      "legion_total": 2619,
+      "harvest_vitality": null,
+      "harvest_threshold": 40,
+      "innate_physical_resistance_percent": 16,
+      "tested_direct_magic_resistance_percent": 6,
+      "internal_mana_armor_active": false,
+      "transformation_active": false,
+      "active_effects": [
+        "Empty Presence",
+        "Ward Sense"
+      ],
+      "last_encore_integrity": 97,
+      "research_books": 60,
+      "botanical_specimens_last_count": 35,
+      "ordinary_recovered_books": 16,
+      "active_persona": "Duskiel",
+      "venom_public_rank": null,
+      "venom_criminal_reputation": 18,
+      "next_chapter": null,
+      "next_meeting": null
+    },
+    "session": 5,
+    "chapter": "V",
+    "session4": {
+      "migration_xp": 24000,
+      "next_level_xp": 27200,
+      "cha_modifier": 7,
+      "regen_mp_per_second": 54,
+      "fleet_report": {
+        "vehicles": 7,
+        "horses": 21
+      },
+      "permanent_members": 9,
+      "progression_ref": "state/progression/day277-migration.json",
+      "register_ref": "state/session4.json"
+    },
+    "session5": {
+      "individual_xp_postings": null,
+      "last_reconciled_xp": 24000,
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "mana_armor_ii_active": false
+    }
+  }
+}
