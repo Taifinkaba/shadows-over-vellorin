@@ -285,6 +285,10 @@
       "before_sha256": "32a9e363e2515bcb03efabca2b1c057d3a5f8373c00dd7dafcf951b946036d0d",
       "after_sha256": "1a0f3f55a6a6a189fd0862d6703af077981929f57235b58f0347acc2e3022785"
     },
+    "tests/test_seasonal_life.py": {
+      "before_sha256": "8b13e17e30553f5214074ce7c8fcf406b14fc5d27ec9a5b3e8ff3d42771354f3",
+      "after_sha256": "623beebbbd20bf61d8faee0537a19de0a92df6fad51e443bf7a9c0ccd3d6cf66"
+    },
     "tests/test_session5.py": {
       "before_sha256": "c65ab3b77cdf5593b83b6930d2e5e595a6b9b99e0f3fbd9bae8107786756bb79",
       "after_sha256": "f135be2974f3adc09d0b0b7d226fecc37b6de78d74bf7fbd7af5ea36cf04d4c7"
