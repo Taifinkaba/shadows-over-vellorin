@@ -277,6 +277,10 @@
       "before_sha256": "bc20f16ee1031f24340374db40c7d7d45908dcc97f69c9d8dd462b6cafa0bd75",
       "after_sha256": "a9132265388fa12b0887d387f43720b1967edc0de09bc6a828ae4de4af282cae"
     },
+    "tools/atlas-viewer/campaign.js": {
+      "before_sha256": "cf6f46f5b38c6acc3128764f2b7104d6461440071cec1ec1faf34df791adf227",
+      "after_sha256": "42c7fdcb3f1806dea30d0ca4795949e9ec373eb741d16ff43e75f27bc644c980"
+    },
     "tools/atlas-viewer/server.py": {
       "before_sha256": "64638d32daf28c22ff75c54a385999f1a613bb46e07cf6e350586e7d9521bbdb",
       "after_sha256": "a863ddf59f8794bc719bfda160c56f92e26dd61256329a823779c5477cc84bbe"
