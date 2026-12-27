@@ -1,5 +1,9 @@
 # Living Culinary System final integration
 
+## Identity-specific equipment and tournament inspection
+
+- Extend the existing inventory context with [equipment evidence and declaration review](../docs/equipment-continuity.md). Preserve historical kit totals, scoped equipment and independently verified functions. Stage the reported Session VII application and housing commission for separate adoption.
+
 ## Year 862 Day 318 · Session VI historical recovery
 
 - Recover [chronology and source grades](chronicles/year862-days302-318-session-vi-evidence.md), post the supported expense detail, enrich original NPC and research owners, and preserve scoped culinary and creative evidence. Route recorded cognition cycles to Sovereign Thought Acceleration at the existing effective tariff.

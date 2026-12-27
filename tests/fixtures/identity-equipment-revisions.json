@@ -1,0 +1,73 @@
+{
+  "source_ref": "docs/equipment-continuity.md",
+  "revisions": {
+    "changes/CHANGELOG.md": {
+      "before_sha256": "2f10daffa97d050d59f8fd731f7887f67a703468bf5a007b2c371a21f44f023f",
+      "after_sha256": "2eb1360ba73fe17b0cbac286e98f26c81cce205c71e7b14f9019c8ff27579c9c"
+    },
+    "docs/equipment-continuity.md": {
+      "before_sha256": null,
+      "after_sha256": "d3b9223284c00d207cb72172d87de73715f357045cddc4d8c6b04e7468c44159"
+    },
+    "docs/inventory-system.md": {
+      "before_sha256": "44f175796a81c091039fafddaa36f52fa65409df6fd0255ff83ae840d5efaf1d",
+      "after_sha256": "0ec14edd71c6f0edf8d9254323184c00949c341f1c435e731b9d36344c559206"
+    },
+    "index.json": {
+      "before_sha256": "8c5be50ea6683bc979f89cf1fca58bdcfe793fcca155d1cc51d025f60bae60af",
+      "after_sha256": "256c3d27f9806979e7cb186fb78095542af5d6aa3fa01ec73e486aee0a7c5402"
+    },
+    "scripts/campaign_context.py": {
+      "before_sha256": "ae12f1ed32f691871f551e101dd40157824b349edc4615a12a24ce75a7fe84bf",
+      "after_sha256": "c217fa282aa1e760739b7a807ca0314a694183952e7413d6b450d8ce8b0f87b6"
+    },
+    "scripts/equipment.py": {
+      "before_sha256": null,
+      "after_sha256": "1afdd1dc0b86811eb336bedc687ac5942d902d969eed532f2f27c5a3ee1e57a1"
+    },
+    "scripts/inventory_context.py": {
+      "before_sha256": "78ca193e4e288d92f4b4c5d4ff676d81bd779c2721e158cccf265c6dce062afc",
+      "after_sha256": "7059bee9535576183558ccd4365c30ca14e79a583d303a75f1298ef2fc62328b"
+    },
+    "scripts/living_world_context.py": {
+      "before_sha256": "d757753a204f46dcc49f93a18d2d4d6c7caac2ab42d84ee112256bd618638d5c",
+      "after_sha256": "074d869b786f8258959bd430e102d4336c03198c862e6654ae7b3e50096730c2"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "31c3c0f1756c8590489a3f5fca7222d461fb7adf7aec5640a96ccace477ca1a0",
+      "after_sha256": "5955c7444f3b08db47b80667b875eec22a0eda7d9156a5f07cf002268b6b9ecf"
+    },
+    "state/inventory/equipment.json": {
+      "before_sha256": null,
+      "after_sha256": "d434cd98daa39fb8c837c685df748d8cd6c65d2dcbef8f747aa5df3bca08398f"
+    },
+    "state/inventory/equipment.schema.json": {
+      "before_sha256": null,
+      "after_sha256": "0ff3709b2976bcd679162b03a5fe9634bb2f47211873ed3244e290664018f71b"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "f50b30060239315245b83827a4e7ef7d61842bf0e23449cafdfd0f13f1f8c6a0",
+      "after_sha256": "094bf36c82e17b5eda1c2fce1429890d6344061dd9804f7ac85ba6d223b751d9"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "55524a2b9ef9b8260d0ce6bc89117c27543fb164276dd72db5f57592b649c7f2",
+      "after_sha256": "37e85b7597254c0b6ef9d2e45466ab5f56be22ff98ed5bdbcb066fe43fc45cb1"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "6199e0e7b33e0e9da03cf624234a36b99d91f08fecb96f1e88fd9164973848d8",
+      "after_sha256": "6ee869461865ab813e4bab402895026c1143a87b948fc8ccc619bb527d7a19f6"
+    },
+    "tests/test_culinary_validation.py": {
+      "before_sha256": "369e6e078340208b3e211bc61dfe1e3ee0e108b50175b380ecac4898457c7770",
+      "after_sha256": "f9a802a733ac0f77db5d7ce23a325d3c44dfd1dbb6ca0456abbb3a9f580e7f44"
+    },
+    "tests/test_equipment.py": {
+      "before_sha256": null,
+      "after_sha256": "63faec0e31888f23547ea1cb14da9874125fbde32a9d2ef8f6a865b86358c9aa"
+    },
+    "tests/test_session6_evidence.py": {
+      "before_sha256": "bb380ee5c03129d359ccdf499ee00d28d61d0ef220550ccbc4a5134f863e23b8",
+      "after_sha256": "da05a8501dad1c6d01524955d95e6036f3bd244cd4c4faaaea5c251d11a887ec"
+    }
+  }
+}

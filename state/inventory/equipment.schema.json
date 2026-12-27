@@ -1,0 +1,923 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "source_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "grade": {
+          "enum": [
+            "owner-record",
+            "historical-record",
+            "direct-play",
+            "supplied-summary"
+          ]
+        },
+        "supports": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "quote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_ref",
+        "date",
+        "grade",
+        "supports",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "function": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "certified",
+            "tested",
+            "experimental",
+            "theoretical",
+            "unverified"
+          ]
+        },
+        "personal_mp": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "duration_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cooldown_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "damage": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "damage_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "effect": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "status",
+        "personal_mp",
+        "duration_seconds"
+      ],
+      "additionalProperties": false
+    },
+    "modification": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "installed",
+            "removed",
+            "unverified"
+          ]
+        },
+        "certification": {
+          "enum": [
+            "certified",
+            "experimental",
+            "unverified"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "status",
+        "certification"
+      ],
+      "additionalProperties": false
+    },
+    "condition": {
+      "type": "object",
+      "properties": {
+        "integrity": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "as_of": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "integrity",
+        "maximum",
+        "as_of"
+      ],
+      "additionalProperties": false
+    },
+    "pool": {
+      "type": "object",
+      "properties": {
+        "unit": {
+          "enum": [
+            "MP"
+          ]
+        },
+        "capacity": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "capacity_as_of": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reading_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "unit",
+        "capacity",
+        "current",
+        "capacity_as_of"
+      ],
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "enum": [
+            "item",
+            "access",
+            "project",
+            "effect",
+            "reference",
+            "component"
+          ]
+        },
+        "parent": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "authority_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assigned_identity": {
+          "enum": [
+            "theron",
+            "duskiel",
+            "venom",
+            null
+          ]
+        },
+        "legal_owner": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "custodian": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "quantity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "historical_quantity": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "slot": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "wearing_status": {
+          "enum": [
+            "worn",
+            "carried",
+            "stored",
+            null
+          ]
+        },
+        "wearing_as_of": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "weight_lb": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "condition": {
+          "$ref": "#/$defs/condition"
+        },
+        "damage": {
+          "type": "object",
+          "properties": {
+            "expression": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          },
+          "required": [
+            "expression",
+            "type"
+          ],
+          "additionalProperties": false
+        },
+        "defense_bonus": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "resistance": {
+          "type": "object",
+          "properties": {
+            "adaptive_percent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "scope": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "adaptive_percent",
+            "scope"
+          ],
+          "additionalProperties": false
+        },
+        "defense_overlaps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/function"
+          }
+        },
+        "modifications": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/modification"
+          }
+        },
+        "pool": {
+          "$ref": "#/$defs/pool"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "construction": {
+          "enum": [
+            "proposed",
+            "designed",
+            "materials-acquired",
+            "commissioned",
+            "under-construction",
+            "mechanically-completed",
+            null
+          ]
+        },
+        "certification": {
+          "enum": [
+            "uncertified",
+            "tested",
+            "mechanical",
+            "partial",
+            "full",
+            null
+          ]
+        },
+        "operational_status": {
+          "enum": [
+            "operational",
+            "damaged",
+            "under-repair",
+            "stored",
+            "retired",
+            "lost-or-destroyed",
+            null
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "visibility": {
+          "enum": [
+            "identity",
+            "gm-only"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        },
+        "unresolved": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "kind",
+        "authority_id",
+        "assigned_identity",
+        "visibility",
+        "evidence",
+        "unresolved"
+      ],
+      "additionalProperties": false
+    },
+    "declaration": {
+      "type": "object",
+      "properties": {
+        "tournament": {
+          "type": "string",
+          "minLength": 1
+        },
+        "competitor": {
+          "enum": [
+            "theron",
+            "duskiel",
+            "venom"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "equipment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "enum": [
+            "item",
+            "function",
+            "modification"
+          ]
+        },
+        "component": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "inspection": {
+          "enum": [
+            "pending",
+            "completed",
+            "not-applicable"
+          ]
+        },
+        "authorization": {
+          "enum": [
+            "declared",
+            "inspection-pending",
+            "inspection-completed",
+            "approved",
+            "approved-with-restrictions",
+            "rejected",
+            "withdrawn",
+            "requires-reinspection",
+            "not-applicable"
+          ]
+        },
+        "inspected_configuration": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "authority": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_status": {
+          "enum": [
+            "staged",
+            "adopted"
+          ]
+        },
+        "visibility": {
+          "enum": [
+            "competitor",
+            "public"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "tournament",
+        "competitor",
+        "category",
+        "equipment_id",
+        "target",
+        "component",
+        "inspection",
+        "authorization",
+        "inspected_configuration",
+        "restrictions",
+        "authority",
+        "evidence_status",
+        "visibility",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "historicalDefense": {
+      "type": "object",
+      "properties": {
+        "persona": {
+          "enum": [
+            "theron",
+            "duskiel",
+            "venom"
+          ]
+        },
+        "natural": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "equipped": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "conditional_equipped": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "as_of": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "persona",
+        "natural",
+        "equipped",
+        "conditional_equipped",
+        "as_of",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "stagedSession": {
+      "type": "object",
+      "properties": {
+        "session": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "minLength": 1
+        },
+        "time": {
+          "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d$",
+          "type": "string"
+        },
+        "persona": {
+          "enum": [
+            "theron",
+            "duskiel",
+            "venom"
+          ]
+        },
+        "status": {
+          "enum": [
+            "staged"
+          ]
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "hp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "hp_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mp_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "natural_def": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "historical_equipped_def": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bracer": {
+          "type": "object",
+          "properties": {
+            "equipment_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "housing_quote_cp": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "reported_deposit_cp": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "outstanding_cp": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "fitting_day": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 365
+            },
+            "reported_status": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "equipment_id",
+            "housing_quote_cp",
+            "reported_deposit_cp",
+            "outstanding_cp",
+            "fitting_day",
+            "reported_status"
+          ],
+          "additionalProperties": false
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "session",
+        "date",
+        "time",
+        "persona",
+        "status",
+        "level",
+        "hp",
+        "hp_max",
+        "mp",
+        "mp_max",
+        "natural_def",
+        "historical_equipped_def",
+        "bracer",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "complete_worn_snapshots": {
+      "type": "object",
+      "properties": {
+        "theron": {
+          "type": "object",
+          "properties": {
+            "as_of": {
+              "type": "string",
+              "minLength": 1
+            },
+            "worn_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidence"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "as_of",
+            "worn_ids",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "duskiel": {
+          "type": "object",
+          "properties": {
+            "as_of": {
+              "type": "string",
+              "minLength": 1
+            },
+            "worn_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidence"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "as_of",
+            "worn_ids",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "venom": {
+          "type": "object",
+          "properties": {
+            "as_of": {
+              "type": "string",
+              "minLength": 1
+            },
+            "worn_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/evidence"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "as_of",
+            "worn_ids",
+            "evidence"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "historical_defense": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/historicalDefense"
+      }
+    },
+    "declarations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/declaration"
+      }
+    },
+    "staged_sessions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/stagedSession"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "equipment",
+    "complete_worn_snapshots",
+    "historical_defense",
+    "declarations",
+    "staged_sessions"
+  ],
+  "additionalProperties": false
+}

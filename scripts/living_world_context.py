@@ -202,18 +202,20 @@ def essential_context(root, *, scope="public", persona=None, environment=None, r
     rank = {"duskiel": bard.get("public_rank"), "venom": bard.get("venom_public_rank")}.get(actor)
     hero = {key: p[key] for key in ("hp", "hp_max", "mp", "mp_max", "level")}
     hero.update(public_rank=rank, equipped_defense=cp["resources"]["equipped_defense"])
-    equipment = {}
+    equipment = {"inventory": {}}
     if (root / "state/inventory/references.json").is_file():
         if __package__:
             from .inventory_context import build_inventory_context
         else:
             from inventory_context import build_inventory_context
-        equipment = build_inventory_context(root, actor, observer="player", panels=("equipped-gear",))["inventory"]
+        equipment = build_inventory_context(root, actor, observer=scope, panels=("equipped-gear",),
+                                            equipment_view="compact", checkpoint=cp)
     data = dict(scope=scope, persona=bard["active_persona"], calendar=calendar, character=hero,
                 scene={"date": cp["date"], "time": cp["time"], "location": cp["location"], "status": cp["status"],
                        "situation": ctx["safety"], "next_scene": ctx["projects"]["next_playable"]},
                 companions=ctx["companions_present"], objectives=ctx["outstanding_clues"][:4],
-                equipment=equipment.get("equipped-gear", [])[:3],
+                equipment=equipment["inventory"].get("equipped-gear", [])[:3],
+                equipment_context=equipment.get("equipment", {}),
                 environment={key: env.get(key) for key in ("reference_season", "meteorological_season",
                     "weather_status", "current_conditions", "temperature_c", "environmental_warnings")},
                 choices=scene_choices(underway=bool(bard.get("active_contract") and "road" in cp["location"].lower()),
@@ -374,7 +376,12 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
         panels = {"inventory": ("equipped-gear", "personal-inventory", "consumables"),
                   "animals": ("mount-equipment",), "vehicles": ("wagon-cargo", "mount-equipment"),
                   "properties": ("property-storage",)}[section]
-        value = build_inventory_context(root, actor, observer="player", panels=panels)["inventory"]
+        inventory = build_inventory_context(root, actor, observer=scope, panels=panels, checkpoint=cp,
+                                            equipment_view="expanded" if section == "inventory" else None)
+        value = inventory["inventory"]
+        if section == "inventory" and inventory.get("equipment"):
+            value["equipment-context"] = inventory["equipment"]
+            section_sources.append("state/inventory/equipment.json")
         if actor == "duskiel" and section in {"animals", "vehicles"} and cp["provenance"].get("session") == 4:
             register = read_json(root / "state/session4.json")
             value["returning_caravan"] = register["horses" if section == "animals" else "vehicles"]

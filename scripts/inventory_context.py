@@ -4,9 +4,11 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 if __package__:
+    from .equipment import equipment_context, validate_equipment
     from .inventory_balance import report
     from .validate import read_json, repository_file, require
 else:
+    from equipment import equipment_context, validate_equipment
     from inventory_balance import report
     from validate import read_json, repository_file, require
 
@@ -16,15 +18,25 @@ PANELS = {"equipped-gear", "personal-inventory", "consumables", "magical-storage
           "party-supplies", "business-inventories"}
 
 
-def build_inventory_context(root, persona, *, observer=None, panels=()):
+def build_inventory_context(root, persona, *, observer=None, panels=(), equipment_view=None,
+                            checkpoint=None):
     root = Path(root)
-    if observer != "player" or not panels:
-        return {"inventory": {}}
-    require(set(panels) <= PANELS, "unknown inventory panel")
-    rows = read_json(root / DIRECTORY / "references.json")["references"]
-    return {"inventory": {panel: [{k: r[k] for k in ("reference_id", "status", "qualification")}
-                                  for r in rows if r["panel"] == panel and persona in r["player_personas"]]
-                          for panel in dict.fromkeys(panels)}}
+    result = {"inventory": {}}
+    if observer not in {"player", "gm"}:
+        return result
+    if panels:
+        require(set(panels) <= PANELS, "unknown inventory panel")
+        rows = read_json(root / DIRECTORY / "references.json")["references"]
+        result["inventory"] = {
+            panel: [{key: row[key] for key in ("reference_id", "status", "qualification")}
+                    for row in rows if row["panel"] == panel and persona in row["player_personas"]]
+            for panel in dict.fromkeys(panels)
+        }
+    if equipment_view is not None:
+        require(equipment_view in {"compact", "expanded"}, "unknown equipment view")
+        result["equipment"] = equipment_context(root, persona, observer=observer,
+                                                expanded=equipment_view == "expanded", checkpoint=checkpoint)
+    return result
 
 
 def validate_inventory(root):
@@ -54,3 +66,4 @@ def validate_inventory(root):
         require(row["source_quote"] is None or row["source_quote"] in source.read_text(),
                 f"{ident}: inventory source quote missing")
     require(report() == read_json(directory / "balancing-report.json"), "stale logistics balance report")
+    validate_equipment(root, index)

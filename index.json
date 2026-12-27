@@ -16,7 +16,8 @@
         "checkpoint",
         "day137",
         "session-iv",
-        "day277-migration"
+        "day277-migration",
+        "identity-equipment"
       ]
     },
     {
@@ -1009,7 +1010,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "day472"
+        "day472",
+        "identity-equipment"
       ]
     },
     {
@@ -1020,7 +1022,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "day472"
+        "day472",
+        "identity-equipment"
       ]
     },
     {
@@ -1086,7 +1089,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "day472"
+        "day472",
+        "identity-equipment"
       ]
     },
     {
@@ -1617,7 +1621,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "day156"
+        "day156",
+        "identity-equipment"
       ]
     },
     {
@@ -3920,7 +3925,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year857",
-        "sovereign-confluence"
+        "sovereign-confluence",
+        "identity-equipment"
       ]
     },
     {
@@ -4940,7 +4946,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year859",
-        "beyond-the-veil"
+        "beyond-the-veil",
+        "identity-equipment"
       ]
     },
     {
@@ -5024,7 +5031,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year860",
-        "worldroot"
+        "worldroot",
+        "identity-equipment"
       ]
     },
     {
@@ -5598,7 +5606,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year860"
+        "year860",
+        "identity-equipment"
       ]
     },
     {
@@ -7376,7 +7385,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year861",
-        "wandering-bard"
+        "wandering-bard",
+        "identity-equipment"
       ]
     },
     {
@@ -8474,7 +8484,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day61"
+        "year862-day61",
+        "identity-equipment"
       ]
     },
     {
@@ -9269,7 +9280,8 @@
       "visibility": "gm-reference",
       "tags": [
         "year862-day117",
-        "session-iv"
+        "session-iv",
+        "identity-equipment"
       ]
     },
     {
@@ -9303,7 +9315,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "identity-equipment"
       ]
     },
     {
@@ -9336,7 +9349,8 @@
       "status": "canon",
       "visibility": "gm-reference",
       "tags": [
-        "year862-day117"
+        "year862-day117",
+        "identity-equipment"
       ]
     },
     {
@@ -10071,7 +10085,8 @@
       "status": "research",
       "visibility": "gm-reference",
       "tags": [
-        "session-vi"
+        "session-vi",
+        "identity-equipment"
       ]
     },
     {
