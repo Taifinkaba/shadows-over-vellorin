@@ -6,10 +6,12 @@ import re
 
 if __package__:
     from .campaign_calendar import checkpoint_view
+    from .equipment import equipment_context
     from .relationship_context import build_relationship_context
     from .validate import read_json, repository_file, require
 else:
     from campaign_calendar import checkpoint_view
+    from equipment import equipment_context
     from relationship_context import build_relationship_context
     from validate import read_json, repository_file, require
 
@@ -46,7 +48,7 @@ def permits_ability(policy, action):
 
 def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
                   combat_encounter=None, combat_observation=None, observer=None,
-                  economy_accounts=(), market=None, inventory_panels=(), magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
+                  economy_accounts=(), market=None, inventory_panels=(), equipment_view=None, magic_query=None, spell_query=None, progression_subject=None, education_query=None, engineering_query=None,
                   advanced_query=None, ecology_query=None, mythology_query=None, religion_query=None, faction_query=None, underworld_query=None, guild_query=None, quest_query=None, travel_query=None, weather_region=None, weather_state=None, wardrobe_query=None, culinary_query=None):
     if "culinary" in topics:
         if __package__:
@@ -56,6 +58,7 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
         return {"culinary": culinary_context(root, actor, **(culinary_query or {}))}
     checkpoint = read_json(root / "state/checkpoint.json")
     scene = {key: checkpoint[key] for key in ("date", "time", "location", "status")}
+    persona = "theron" if actor == "theron-ashvale" else actor
     if "clothing" in topics or "exposure" in topics:
         if __package__:
             from .clothing import wardrobe_context
@@ -103,6 +106,9 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
         else:
             from combat_context import public_combat_view
         view = public_combat_view(combat_encounter, combat_observation, observer=observer, persona=actor)
+        if observer == "gm" or (observer == "player" and (view["active_encounter"] or {}).get("player")):
+            view["equipment"] = equipment_context(root, persona, observer=observer, expanded=True,
+                                                  checkpoint=checkpoint)
         return {"scene": scene, "actor": actor, **view}
     if "factions" in topics:
         if __package__:
@@ -139,7 +145,11 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
             from .magic_engineering import engineering_context
         else:
             from magic_engineering import engineering_context
-        return {"scene": scene, **engineering_context(root, actor, observer=observer, **(engineering_query or {}))}
+        view = engineering_context(root, actor, observer=observer, **(engineering_query or {}))
+        if observer in {"gm", "player"}:
+            view["equipment"] = equipment_context(root, persona, observer=observer, expanded=True,
+                                                  checkpoint=checkpoint)
+        return {"scene": scene, **view}
     if "magic-education" in topics:
         if __package__:
             from .magic_education import education_context
@@ -164,12 +174,17 @@ def build_context(root, actor, topics=(), entity_ids=(), participants=(), *,
         else:
             from magic_context import build_magic_context
         return {"scene": scene, **build_magic_context(root, actor, observer=observer, **(magic_query or {}))}
-    if "inventory" in topics:
+    if "inventory" in topics or "equipment" in topics:
         if __package__:
             from .inventory_context import build_inventory_context
         else:
             from inventory_context import build_inventory_context
-        return {"scene": scene, **build_inventory_context(root, actor, observer=observer, panels=inventory_panels)}
+        if "equipment" in topics and observer not in {"gm", "player"}:
+            return {"inventory": {}}
+        views = build_inventory_context(root, persona, observer=observer, panels=inventory_panels,
+                                        equipment_view=equipment_view or ("expanded" if "equipment" in topics else None),
+                                        checkpoint=checkpoint)
+        return {"scene": scene, **views}
     if "economy" in topics:
         if __package__:
             from .economy_context import build_economy_context
@@ -262,6 +277,7 @@ def main():
     parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("actor", nargs="?", choices=["duskiel", "venom", "theron-ashvale"])
     parser.add_argument("--topic", action="append", default=[])
+    parser.add_argument("--equipment-view", choices=("compact", "expanded"))
     parser.add_argument("--entity", action="append", default=[])
     parser.add_argument("--participant", action="append", default=[])
     parser.add_argument("--discipline", help="Filter the public magic taxonomy")
@@ -341,6 +357,9 @@ def main():
         parser.error("supply an actor or --level")
     print(json.dumps(build_context(ROOT, args.actor, args.topic, args.entity, args.participant,
                                    weather_region=args.weather_region,
+                                   observer="gm" if args.gm and {"equipment", "combat-scene", "magic-engineering"}.intersection(args.topic)
+                                   else None,
+                                   equipment_view=args.equipment_view,
                                    magic_query={"discipline": args.discipline},
                                    ecology_query={"subject": args.ecology_subject, "location": args.ecology_location,
                                                   "category": args.ecology_category},

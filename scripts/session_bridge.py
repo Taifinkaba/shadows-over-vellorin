@@ -44,6 +44,8 @@ def startup(root, *, scene=False, participants=(),
     actor = bard["active_persona"].casefold()
     require(cp["status"] == "ENDED" and all((root/path).is_file() for path in START), "review startup state")
     policy = read_json(root/"state/theron-capabilities.json")
+    equipment = build_inventory_context(root, actor, observer="gm", panels=("equipped-gear",),
+                                        equipment_view="expanded" if scene else "compact", checkpoint=cp)
     info = dict(scope="GM only", branch="main", repository=URL,
                 checkpoint={k: cp[k] for k in ("date", "time", "location", "status")},
                 calendar=checkpoint_view(cp), persona=bard["active_persona"], next_scene=ctx["projects"]["next_playable"],
@@ -52,8 +54,10 @@ def startup(root, *, scene=False, participants=(),
                 verification=ctx["projects"]["advancement"], sources=START + [cp["source"], "state/theron-capabilities.json",
                 "entities/mechanics/shadow-legion.md", "state/finance-ledger.json", "state/inventory/references.json"],
                 settings=INTENSITY, party=ctx["party_roles"], wandering=bard,
-                permissions=policy.get(actor+"_policy"), equipment=build_inventory_context(
-                    root, actor, observer="player", panels=["equipped-gear"])["inventory"])
+                permissions=policy.get(actor+"_policy"), equipment=equipment["inventory"],
+                equipment_context=equipment["equipment"])
+    if info["equipment_context"]:
+        info["sources"].append("state/inventory/equipment.json")
     if culinary_query is not None:
         if __package__:
             from .culinary_system import culinary_context
@@ -198,6 +202,8 @@ def personas(root):
                       **registry["venom_policy"]),
     }
     for persona, row in views.items():
+        equipment = build_inventory_context(root, persona, observer="gm", panels=("equipped-gear",),
+                                            equipment_view="expanded", checkpoint=cp)
         row.update(active=persona == current, demonstrated_to_observer=None, verified_exceptions=None,
                    scene_access=None, conditions="Check actual equipment, resource pool, permission and observer evidence",
                    inventory=build_inventory_context(root, persona, observer="player", panels=["equipped-gear"]),

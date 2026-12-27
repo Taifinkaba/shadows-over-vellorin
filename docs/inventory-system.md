@@ -27,3 +27,9 @@ Entity records, dated chronicles and the checkpoint remain authoritative. The [i
 The [synthetic comparisons](../state/inventory/balancing-report.json) model eleven unrelated loads. A test cart can be within its 450 kg input limit yet exceed its 12 cubic metre input limit. A fixture with unknown magical limits remains unresolved. Recommend checking sourced weight, volume, fit, handling, equipment and animals independently. Use actual exposure, loading time and separate resource readings where available. Numerical encumbrance, coin weight, generic spoilage, durability and handling rates remain unapproved. PR 8 can consume equipment, certification and pool references after this PR is reviewed.
 
 Use [clothing and exposure](clothing-and-exposure.md) for fit, layers, wetness and outfit references. Resolve equipment and completed services through the existing inventory receipts.
+
+## Identity equipment and authorization
+
+Use [the equipment extension](equipment-continuity.md) for historical loadouts, wearable slots, independent pools, evidence grades and tournament inspections. It reuses indexed equipment owners and the inventory context. Equipment state remains read-only until a verified played action is reconciled through the ordinary inventory and finance workflow.
+
+For a trusted local player or GM session, request the compact or expanded equipment view. The GM CLI supports `python scripts/campaign_context.py venom --gm --topic equipment --equipment-view expanded`. The active scene uses a compact equipment projection and the inventory panel supplies expanded details. Public declaration summaries require review and are restricted to the requested competitor and tournament. Unassigned historical references remain in the GM evidence rather than being attached to a persona's loadout.

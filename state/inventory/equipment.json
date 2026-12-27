@@ -1,0 +1,4487 @@
+{
+  "schema_version": 1,
+  "equipment": [
+    {
+      "id": "last-encore",
+      "name": "Last Encore",
+      "category": "weapon",
+      "assigned_identity": "duskiel",
+      "authority_id": "last-encore",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/last-encore.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/last-encore.md",
+          "date": "Year 862 Day 302",
+          "grade": "owner-record",
+          "supports": [
+            "condition",
+            "attachment"
+          ],
+          "quote": "Closing integrity was reported at 97/100. The axe module was used, retrieved and reassembled."
+        },
+        {
+          "source_ref": "entities/items/modular-combat-instrument-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "mechanical-certification"
+          ],
+          "quote": "Mechanical system certified."
+        }
+      ],
+      "unresolved": [
+        "Current custody and wear",
+        "Independent axe damage",
+        "Unverified enchantments"
+      ],
+      "legal_owner": "duskiel",
+      "slot": "main-hand",
+      "condition": {
+        "integrity": 97,
+        "maximum": 100,
+        "as_of": "Year 862 Day 302 15:45"
+      },
+      "damage": {
+        "expression": "1d8+2",
+        "type": null
+      },
+      "construction": "mechanically-completed",
+      "certification": "partial",
+      "functions": [
+        {
+          "id": "reinforced-strike",
+          "name": "Reinforced strike",
+          "status": "certified",
+          "personal_mp": 12,
+          "duration_seconds": 60,
+          "damage": "2d8+2"
+        },
+        {
+          "id": "resonance-strike",
+          "name": "Resonance Strike",
+          "status": "certified",
+          "personal_mp": 18,
+          "duration_seconds": null,
+          "damage": "+1d6"
+        },
+        {
+          "id": "sonic-pulse",
+          "name": "Sonic Pulse",
+          "status": "certified",
+          "personal_mp": 25,
+          "duration_seconds": null,
+          "damage": "2d6",
+          "effect": "20-foot range"
+        },
+        {
+          "id": "harmonic-barrier",
+          "name": "Harmonic Barrier",
+          "status": "certified",
+          "personal_mp": 30,
+          "duration_seconds": 30,
+          "effect": "Absorbs up to 15 damage"
+        },
+        {
+          "id": "self-tuning",
+          "name": "Self-tuning",
+          "status": "certified",
+          "personal_mp": 3,
+          "duration_seconds": null
+        },
+        {
+          "id": "structural-restoration",
+          "name": "Structural Restoration",
+          "status": "experimental",
+          "personal_mp": 20,
+          "duration_seconds": null
+        },
+        {
+          "id": "lullaby",
+          "name": "Lullaby",
+          "status": "theoretical",
+          "personal_mp": 28,
+          "duration_seconds": null
+        },
+        {
+          "id": "dissonant",
+          "name": "Dissonant",
+          "status": "unverified",
+          "personal_mp": 35,
+          "duration_seconds": null
+        },
+        {
+          "id": "sovereign-symphony",
+          "name": "Sovereign Symphony",
+          "status": "unverified",
+          "personal_mp": 120,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "last-encore-axe",
+      "name": "Last Encore detachable axe",
+      "category": "attachment",
+      "assigned_identity": "duskiel",
+      "authority_id": "last-encore",
+      "kind": "component",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/last-encore.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/last-encore.md",
+          "date": "Year 862 Day 302",
+          "grade": "owner-record",
+          "supports": [
+            "attachment"
+          ],
+          "quote": "The axe module was used, retrieved and reassembled."
+        }
+      ],
+      "unresolved": [
+        "Independent damage, damage type and separate authorization"
+      ],
+      "parent": "last-encore",
+      "construction": "mechanically-completed",
+      "certification": null
+    },
+    {
+      "id": "duskiel-ordinary-sword",
+      "name": "Ordinary sword",
+      "category": "weapon",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "archive/checkpoints/year862-day61-handoff.md",
+          "date": "Year 862 Day 61",
+          "grade": "historical-record",
+          "supports": [
+            "historical-inventory",
+            "historical-quantity"
+          ],
+          "quote": "Tidewolf Mask, ordinary sword,6 throwing knives, Last Encore95/100"
+        }
+      ],
+      "unresolved": [
+        "Current quantity, condition, and custody",
+        "Exact combat or magical specifications"
+      ],
+      "legal_owner": "duskiel",
+      "historical_quantity": 1,
+      "slot": "main-hand"
+    },
+    {
+      "id": "duskiel-throwing-knives",
+      "name": "Duskiel throwing knives",
+      "category": "ammunition",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "archive/checkpoints/year862-day61-handoff.md",
+          "date": "Year 862 Day 61",
+          "grade": "historical-record",
+          "supports": [
+            "historical-inventory",
+            "historical-quantity"
+          ],
+          "quote": "Tidewolf Mask, ordinary sword,6 throwing knives, Last Encore95/100"
+        }
+      ],
+      "unresolved": [
+        "Current quantity, condition, and custody",
+        "Exact combat or magical specifications"
+      ],
+      "legal_owner": "duskiel",
+      "historical_quantity": 6,
+      "slot": null
+    },
+    {
+      "id": "tidewolf-mask",
+      "name": "Tidewolf Mask",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "archive/checkpoints/year862-day61-handoff.md",
+          "date": "Year 862 Day 61",
+          "grade": "historical-record",
+          "supports": [
+            "historical-inventory",
+            "historical-quantity"
+          ],
+          "quote": "Tidewolf Mask, ordinary sword,6 throwing knives, Last Encore95/100"
+        }
+      ],
+      "unresolved": [
+        "Current quantity, condition, and custody",
+        "Exact combat or magical specifications"
+      ],
+      "legal_owner": null,
+      "historical_quantity": 1,
+      "slot": "face"
+    },
+    {
+      "id": "whisperweave-chainmail",
+      "name": "Whisperweave Chainmail Mk I",
+      "category": "armor",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "review-queue"
+          ],
+          "quote": "Whisperweave Chainmail."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Session IV and later report",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-construction",
+            "candidate-functions",
+            "historical-defense-attribution"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original item-level construction, inspection, current wear and function evidence"
+      ],
+      "version": "Mk I",
+      "slot": "torso",
+      "construction": "mechanically-completed",
+      "functions": [
+        {
+          "id": "reinforcement",
+          "name": "Reinforcement and impact protection",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "noise",
+          "name": "Noise reduction",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "weight",
+          "name": "Weight regulation and coverage",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "automatic-restoration",
+          "name": "Automatic restoration",
+          "status": "experimental",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "damaged-link-isolation",
+          "name": "Damaged-link isolation",
+          "status": "experimental",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ],
+      "defense_bonus": 18,
+      "condition": {
+        "integrity": 100,
+        "maximum": 100,
+        "as_of": "Session IV summary"
+      },
+      "notes": "12 lb was reported, but its original measurement is unverified."
+    },
+    {
+      "id": "silentstride-boots",
+      "name": "Silentstride Boots Mk I",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "review-queue"
+          ],
+          "quote": "Silentstride Boots."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Session IV and later report",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-construction",
+            "candidate-functions",
+            "historical-defense-attribution"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original item-level construction, inspection, current wear and function evidence"
+      ],
+      "version": "Mk I",
+      "slot": "feet",
+      "construction": "mechanically-completed",
+      "functions": [
+        {
+          "id": "footstep-reduction",
+          "name": "Footstep reduction",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "weather",
+          "name": "Weather protection",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "traction",
+          "name": "Traction",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "shock",
+          "name": "Basic shock absorption",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "advanced-shock",
+          "name": "Advanced shock absorption",
+          "status": "experimental",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "aerial",
+          "name": "Aerial stabilization",
+          "status": "experimental",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "runebound-gloves",
+      "name": "Runebound Gloves Mk I",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "review-queue"
+          ],
+          "quote": "Runebound Gloves."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Session IV and later report",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-construction",
+            "candidate-functions",
+            "historical-defense-attribution"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original item-level construction, inspection, current wear and function evidence"
+      ],
+      "version": "Mk I",
+      "slot": "hands",
+      "construction": "mechanically-completed",
+      "functions": [
+        {
+          "id": "manipulation",
+          "name": "Fine manipulation",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "thermal",
+          "name": "Thermal protection",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "instrument",
+          "name": "Instrument compatibility",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "dexterity",
+          "name": "Dexterity",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "midnight-cowl",
+      "name": "Midnight Cowl Mk I",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "review-queue"
+          ],
+          "quote": "Midnight Cowl."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Session IV and later report",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-construction",
+            "candidate-functions",
+            "historical-defense-attribution"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original item-level construction, inspection, current wear and function evidence"
+      ],
+      "version": "Mk I",
+      "slot": "head",
+      "construction": null,
+      "functions": [
+        {
+          "id": "weather",
+          "name": "Weather resistance",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "detachable-cover",
+          "name": "Detachable face covering",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "pockets",
+          "name": "Concealed pockets",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "hood",
+          "name": "Adjustable hood",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "thermal",
+          "name": "Thermal regulation",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "wanderers-attire",
+      "name": "Wanderer’s Attire Mk I",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "review-queue"
+          ],
+          "quote": "Wanderer's Attire."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Session IV and later report",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-construction",
+            "candidate-functions",
+            "historical-defense-attribution"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original item-level construction, inspection, current wear and function evidence"
+      ],
+      "version": "Mk I",
+      "slot": "underlayer",
+      "construction": null,
+      "functions": [
+        {
+          "id": "lining",
+          "name": "Celestial Silk lining",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "fit",
+          "name": "Custom fit",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "reinforcement",
+          "name": "Reinforcement and armor accommodation",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "wayfarer-mantle",
+      "name": "Wayfarer Mantle",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact specifications and current custody"
+      ],
+      "slot": "back"
+    },
+    {
+      "id": "duskiel-storage-access",
+      "name": "Duskiel extradimensional bag reference",
+      "category": "storage",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "access",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-storage"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Physical instance, reach and contents"
+      ]
+    },
+    {
+      "id": "venom-bag-access",
+      "name": "Venom extradimensional bag permission",
+      "category": "storage",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "access",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "permission"
+          ],
+          "quote": "- Extradimensional bag."
+        }
+      ],
+      "unresolved": [
+        "Physical identity, contents and reachable scope"
+      ]
+    },
+    {
+      "id": "stoneback-tool-sheath",
+      "name": "Stoneback tool sheath",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Stoneback tool sheath: 1."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "stoneback-guitar-pick",
+      "name": "Stoneback guitar pick",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Stoneback guitar pick: 1."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "breathstone-ii",
+      "name": "Breathstone II",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Breathstone II: 12/12 minutes."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "bard-arcane-crystal",
+      "name": "Arcane crystal reservoir",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Arcane crystal reservoir: one."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "acoustic-guitar",
+      "name": "Acoustic guitar",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "1. Acoustic guitar."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "lute",
+      "name": "Lute",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "2. Lute."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "whisper-of-the-greenwood",
+      "name": "Whisper of the Greenwood",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Whisper of the Greenwood, seven-string lyre."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "whistle",
+      "name": "Whistle",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "4. Whistle."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "frame-drum",
+      "name": "Frame drum",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "5. Frame drum."
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel"
+    },
+    {
+      "id": "stringbox",
+      "name": "Stringbox III",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Stringbox III"
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel-and-fenn-equal-shares"
+    },
+    {
+      "id": "wheel-lute",
+      "name": "Wheel-Lute I",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Wheel-Lute I"
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel-and-fenn-equal-shares"
+    },
+    {
+      "id": "portable-key-harp",
+      "name": "Portable Key-Harp I",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Portable Key-Harp I"
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel-and-fenn-equal-shares"
+    },
+    {
+      "id": "rhythm-engine",
+      "name": "Rhythm Engine I",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Rhythm Engine I"
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel-and-fenn-equal-shares"
+    },
+    {
+      "id": "bellows-organ",
+      "name": "Bellows Organ I",
+      "category": "instrument",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": "Year 861 Day 102 historical owner",
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Bellows Organ I"
+        }
+      ],
+      "unresolved": [
+        "Current custody, presence and condition"
+      ],
+      "historical_quantity": 1,
+      "legal_owner": "duskiel-and-fenn-equal-shares"
+    },
+    {
+      "id": "spyglass",
+      "name": "Spyglass",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "compass",
+      "name": "Compass",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "weather-crystal",
+      "name": "Weather crystal",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "seawater-charm",
+      "name": "Seawater charm",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "musical-tuner",
+      "name": "Musical tuner",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "music-box",
+      "name": "Music box",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "bard-notebook",
+      "name": "Notebook",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "bard-carried-tools",
+      "name": "Carried utility tools",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Exact instance, inventory count and specifications"
+      ]
+    },
+    {
+      "id": "portable-workshop",
+      "name": "Portable Workshop",
+      "category": "tool",
+      "assigned_identity": "duskiel",
+      "authority_id": "modular-utility-wagon-system",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/modular-utility-wagon-system.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/session3.json",
+          "date": "Session III",
+          "grade": "historical-record",
+          "supports": [
+            "installed-on-vehicle"
+          ],
+          "quote": "\"Portable Workshop\""
+        }
+      ],
+      "unresolved": [
+        "Current mount, location, access and portability"
+      ],
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "phantomtip-gloves",
+      "name": "Phantomtip Gloves Mk I",
+      "category": "clothing",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ],
+      "notes": "Reported short pointed design and manifestation/retraction tests. Whether a separate pair or modification is unresolved.",
+      "functions": [
+        {
+          "id": "manifestation",
+          "name": "Reported manifestation and retraction",
+          "status": "unverified",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "stillness-fang",
+      "name": "Stillness Fang",
+      "category": "weapon",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "hidden-blades",
+      "name": "Existing hidden blades",
+      "category": "weapon",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "concealed-lower-leg-knife",
+      "name": "Concealed lower-leg knife",
+      "category": "weapon",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ],
+      "notes": "Potential overlap with historical lots. No separate quantity or title is established."
+    },
+    {
+      "id": "additional-throwing-weapons",
+      "name": "Additional throwing weapons",
+      "category": "weapon",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ],
+      "notes": "Potential overlap with historical lots. No separate quantity or title is established."
+    },
+    {
+      "id": "heavy-expedition-boots",
+      "name": "Heavy expedition boots",
+      "category": "clothing",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "fine-full-finger-gloves",
+      "name": "Fine full-finger gloves",
+      "category": "clothing",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "lightweight-greaves",
+      "name": "Lightweight greaves",
+      "category": "armor",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "specialized-climbing-mechanisms",
+      "name": "Specialized climbing mechanisms",
+      "category": "tool",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ]
+    },
+    {
+      "id": "retractable-sole-blade",
+      "name": "Retractable sole-blade project",
+      "category": "weapon",
+      "assigned_identity": null,
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "reference",
+      "visibility": "gm-only",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-design-or-historical-reference"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Original evidence, item identity, persona, damage, tariff, effect and supplies"
+      ],
+      "construction": "proposed"
+    },
+    {
+      "id": "sovereign-bracer-mk-i",
+      "name": "Sovereign Bracer Mk I",
+      "category": "armor",
+      "assigned_identity": "duskiel",
+      "authority_id": "sovereign-bracer-mk-i",
+      "kind": "project",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/sovereign-bracer-mk-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/sovereign-bracer-mk-i.md",
+          "date": "Year 862 Day 318",
+          "grade": "owner-record",
+          "supports": [
+            "housing-quote"
+          ],
+          "quote": "Prototype housing quote negotiated from 28 GP to 25 GP."
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "staged-commission"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Day 352 commission and fitting adoption",
+        "Construction and individual functions"
+      ],
+      "version": "Mk I",
+      "slot": "forearms",
+      "construction": "designed",
+      "certification": "uncertified",
+      "functions": [
+        {
+          "id": "storage",
+          "name": "Modular storage",
+          "status": "theoretical",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "tools",
+          "name": "Tool integration",
+          "status": "theoretical",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "concealed-blade",
+          "name": "Concealed blade",
+          "status": "theoretical",
+          "personal_mp": null,
+          "duration_seconds": null
+        },
+        {
+          "id": "healing",
+          "name": "Healing provision",
+          "status": "theoretical",
+          "personal_mp": null,
+          "duration_seconds": null
+        }
+      ]
+    },
+    {
+      "id": "session-vii-replacement-boots",
+      "name": "Session VII ordinary replacement boots",
+      "category": "clothing",
+      "assigned_identity": "duskiel",
+      "authority_id": "wandering-instruments-and-equipment",
+      "kind": "project",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/wandering-instruments-and-equipment.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "staged-commission"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Commission, specifications and relationship to any existing boot prototype"
+      ],
+      "slot": "feet",
+      "construction": "proposed"
+    },
+    {
+      "id": "obsidian-visage",
+      "name": "Obsidian Visage",
+      "category": "clothing",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Obsidian Visage8.5GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "face",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed",
+      "condition": {
+        "integrity": 100,
+        "maximum": 100,
+        "as_of": "Year 862 Day 117 last integrity report"
+      },
+      "certification": "mechanical"
+    },
+    {
+      "id": "nightweave-mantle",
+      "name": "Nightweave Mantle",
+      "category": "clothing",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Nightweave Mantle11GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "back",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "venom-black-leather",
+      "name": "Reinforced black leather armor",
+      "category": "armor",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Reinforced black leather armor24GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "torso",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "ashwalker-boots",
+      "name": "Ashwalker Boots",
+      "category": "clothing",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Ashwalker Boots6GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "feet",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "nightgrip-gloves",
+      "name": "Nightgrip Gloves",
+      "category": "clothing",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Nightgrip Gloves3.5GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "hands",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed",
+      "modifications": [
+        {
+          "id": "pointed-tips",
+          "revision": 0,
+          "status": "unverified",
+          "certification": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "black-traveling-garments",
+      "name": "Black Traveling Garments",
+      "category": "clothing",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Black Traveling Garments5GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "underlayer",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "blackfang-shortsword",
+      "name": "Blackfang Shortsword",
+      "category": "weapon",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Blackfang Shortsword15GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "main-hand",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed",
+      "condition": {
+        "integrity": 97,
+        "maximum": 100,
+        "as_of": "Session VI last recorded"
+      }
+    },
+    {
+      "id": "twin-vipers",
+      "name": "Twin Vipers",
+      "category": "weapon",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Twin Vipers9GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": null,
+      "historical_quantity": null,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "blacksteel-throwing-knives",
+      "name": "Blacksteel Throwing Knives",
+      "category": "ammunition",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Eight Blacksteel Throwing Knives4.8GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": null,
+      "historical_quantity": 8,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "venom-compact-crossbow",
+      "name": "Compact crossbow",
+      "category": "weapon",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Compact crossbow with20 bolts12GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": "main-hand",
+      "historical_quantity": 1,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "venom-crossbow-bolts",
+      "name": "Compact crossbow bolts",
+      "category": "ammunition",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": "Year 862 Day 117",
+          "grade": "owner-record",
+          "supports": [
+            "historic-acquisition",
+            "historic-quantity"
+          ],
+          "quote": "Compact crossbow with20 bolts12GP."
+        }
+      ],
+      "unresolved": [
+        "Current custody, remaining ammunition or actual wear",
+        "Individual defensive contribution where applicable"
+      ],
+      "slot": null,
+      "historical_quantity": 20,
+      "legal_owner": "venom",
+      "construction": "mechanically-completed"
+    },
+    {
+      "id": "whisperfang-i",
+      "name": "Whisperfang I",
+      "category": "weapon",
+      "assigned_identity": "venom",
+      "authority_id": "whisperfang-i",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/whisperfang-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/whisperfang-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "certification",
+            "tariff",
+            "damage",
+            "last-condition"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Scene access and activation"
+      ],
+      "version": "I",
+      "legal_owner": "venom",
+      "weight_lb": 0.8,
+      "condition": {
+        "integrity": 100,
+        "maximum": 100,
+        "as_of": "Last certified historical report"
+      },
+      "damage": {
+        "expression": "1d4+2",
+        "type": "spectral"
+      },
+      "construction": "mechanically-completed",
+      "certification": "full",
+      "functions": [
+        {
+          "id": "manifestation",
+          "name": "Spectral manifestation",
+          "status": "certified",
+          "personal_mp": 6,
+          "duration_seconds": 60,
+          "damage": "1d4+2",
+          "effect": "One simultaneous manifestation"
+        }
+      ]
+    },
+    {
+      "id": "whisperfang-ii",
+      "name": "Whisperfang II",
+      "category": "weapon",
+      "assigned_identity": "venom",
+      "authority_id": "whisperfang-i",
+      "kind": "project",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/whisperfang-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/whisperfang-i.md",
+          "date": "Session VI",
+          "grade": "owner-record",
+          "supports": [
+            "theoretical-design",
+            "failed-integration"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Manifestation stability and certification"
+      ],
+      "version": "II",
+      "construction": "designed",
+      "certification": "uncertified",
+      "functions": [
+        {
+          "id": "forearm",
+          "name": "Forearm manifestation",
+          "status": "experimental",
+          "personal_mp": 8,
+          "duration_seconds": 60,
+          "damage": "1d4+2"
+        },
+        {
+          "id": "handheld",
+          "name": "Handheld manifestation",
+          "status": "experimental",
+          "personal_mp": 8,
+          "duration_seconds": 60,
+          "damage": "1d6+2"
+        }
+      ]
+    },
+    {
+      "id": "resonant-veil-i",
+      "name": "Resonant Veil I",
+      "category": "enchantment",
+      "assigned_identity": "venom",
+      "authority_id": "venom-persona",
+      "kind": "effect",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/venom-persona.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "certification",
+            "tariff"
+          ],
+          "quote": "8 personal MP activation."
+        },
+        {
+          "source_ref": "entities/items/obsidian-visage.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "host"
+          ],
+          "quote": "Resonant Veil I uses 8 personal MP"
+        }
+      ],
+      "unresolved": [
+        "Actual current activation and individual observer recognition"
+      ],
+      "version": "I",
+      "parent": "obsidian-visage",
+      "certification": "full",
+      "functions": [
+        {
+          "id": "alter-voice",
+          "name": "Alter voice",
+          "status": "certified",
+          "personal_mp": 8,
+          "duration_seconds": 3600
+        }
+      ]
+    },
+    {
+      "id": "sovereign-nexus",
+      "name": "Sovereign Nexus XIX",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "sovereign-nexus",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/sovereign-nexus.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/sovereign-nexus.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "XIX",
+      "slot": "focus",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "pool": {
+        "unit": "MP",
+        "capacity": 100000,
+        "current": null,
+        "capacity_as_of": "Year 860 Day 365"
+      }
+    },
+    {
+      "id": "sovereign-eclipse",
+      "name": "Sovereign Eclipse IV",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "sovereign-eclipse",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/sovereign-eclipse.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/sovereign-eclipse.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "IV",
+      "slot": "focus",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "pool": {
+        "unit": "MP",
+        "capacity": 100000,
+        "current": null,
+        "capacity_as_of": "Year 860 Day 365"
+      }
+    },
+    {
+      "id": "black-runeblade",
+      "name": "Black Runeblade IX",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "original-runeblade-awakening",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/original-runeblade-awakening.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/checkpoint.json",
+          "date": "Year 862 Day 318",
+          "grade": "owner-record",
+          "supports": [
+            "separate-capacity"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-version"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "IX",
+      "slot": "main-hand",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "pool": {
+        "unit": "MP",
+        "capacity": 8000,
+        "current": null,
+        "capacity_as_of": "Year 860 Day 365"
+      }
+    },
+    {
+      "id": "white-runeblade",
+      "name": "White Runeblade IX",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "original-runeblade-awakening",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/original-runeblade-awakening.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/checkpoint.json",
+          "date": "Year 862 Day 318",
+          "grade": "owner-record",
+          "supports": [
+            "separate-capacity"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": null,
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-version"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "IX",
+      "slot": "offhand",
+      "legal_owner": null,
+      "construction": "mechanically-completed",
+      "pool": {
+        "unit": "MP",
+        "capacity": 8000,
+        "current": null,
+        "capacity_as_of": "Year 860 Day 365"
+      }
+    },
+    {
+      "id": "blackscale-sovereign-regalia",
+      "name": "Blackscale Sovereign Regalia IX",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "blackscale-sovereign-regalia",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/blackscale-sovereign-regalia.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/blackscale-sovereign-regalia.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "IX",
+      "slot": "torso",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "defense_bonus": 185,
+      "defense_overlaps": [
+        "frostguard-bracers",
+        "night-sovereign"
+      ],
+      "resistance": {
+        "adaptive_percent": 50,
+        "scope": "certified adaptive conditions only"
+      },
+      "notes": "Certified aggregate armor contribution. Keep its 2,500 absorption buffer separate."
+    },
+    {
+      "id": "frostguard-bracers",
+      "name": "Frostguard Bracers Mk III",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "frostguard-bracers",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/frostguard-bracers.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/frostguard-bracers.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "III",
+      "slot": "forearms",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "defense_bonus": 5,
+      "history": [
+        "Earlier +3 model superseded by the +5 Mk III."
+      ]
+    },
+    {
+      "id": "night-sovereign",
+      "name": "Night Sovereign",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "night-sovereign",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/night-sovereign.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/night-sovereign.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "III",
+      "slot": "face",
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "defense_bonus": 4
+    },
+    {
+      "id": "sovereign-infinite-vault-i",
+      "name": "Sovereign Infinite Vault I",
+      "category": "private-equipment",
+      "assigned_identity": "theron",
+      "authority_id": "sovereign-infinite-vault-i",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/sovereign-infinite-vault-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/sovereign-infinite-vault-i.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-specification",
+            "versions",
+            "capacity-or-defense"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current setup, custody and independent reading"
+      ],
+      "version": "V",
+      "slot": null,
+      "legal_owner": "theron",
+      "construction": "mechanically-completed",
+      "pool": {
+        "unit": "MP",
+        "capacity": 40000,
+        "current": null,
+        "capacity_as_of": "Year 860 Day 365"
+      }
+    },
+    {
+      "id": "dragonveil-mask",
+      "name": "Dragonveil Mask",
+      "category": "clothing",
+      "assigned_identity": "theron",
+      "authority_id": "theron-ashvale",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/characters/theron-ashvale.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/characters/theron-ashvale.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "historical-inventory"
+          ],
+          "quote": "Dragonveil Mask"
+        }
+      ],
+      "unresolved": [
+        "Current location, condition and precise functions"
+      ],
+      "slot": "face"
+    },
+    {
+      "id": "eclipse-sovereigns-project",
+      "name": "Eclipse Sovereigns paired-blade integration",
+      "category": "project",
+      "assigned_identity": "theron",
+      "authority_id": "outstanding-projects",
+      "kind": "project",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/mechanics/outstanding-projects.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/mechanics/outstanding-projects.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "paired-blade-research"
+          ],
+          "quote": null
+        }
+      ],
+      "unresolved": [
+        "Current version and completed integration"
+      ],
+      "construction": "designed"
+    },
+    {
+      "id": "sovereign-heart-ii",
+      "name": "Sovereign Heart II",
+      "category": "armor",
+      "assigned_identity": "theron",
+      "authority_id": "blackscale-sovereign-regalia",
+      "kind": "item",
+      "visibility": "identity",
+      "evidence": [
+        {
+          "source_ref": "entities/items/blackscale-sovereign-regalia.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "authority"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "entities/items/blackscale-sovereign-regalia.md",
+          "date": null,
+          "grade": "owner-record",
+          "supports": [
+            "protective-reserve"
+          ],
+          "quote": "250 MP protective reserve"
+        }
+      ],
+      "unresolved": [
+        "Current independent reading and wear"
+      ],
+      "slot": "neck",
+      "version": "II",
+      "pool": {
+        "unit": "MP",
+        "capacity": 250,
+        "current": null,
+        "capacity_as_of": "Historical protective reserve"
+      }
+    }
+  ],
+  "complete_worn_snapshots": {},
+  "historical_defense": [
+    {
+      "persona": "duskiel",
+      "natural": 72,
+      "equipped": 90,
+      "conditional_equipped": 108,
+      "as_of": "Year 862 Days 241, 277 and 302",
+      "evidence": [
+        {
+          "source_ref": "archive/checkpoints/year862-day241-handoff.md",
+          "date": "Year 862 Day 241",
+          "grade": "historical-record",
+          "supports": [
+            "historical-def",
+            "conditional-def"
+          ],
+          "quote": "DEF 72 natural, reported 90 equipped, 108 with Internal Mana Armor II."
+        },
+        {
+          "source_ref": "archive/checkpoints/year862-day277.json",
+          "date": "Year 862 Day 277",
+          "grade": "historical-record",
+          "supports": [
+            "aggregate-def"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "archive/checkpoints/year862-day302.json",
+          "date": "Year 862 Day 302",
+          "grade": "historical-record",
+          "supports": [
+            "aggregate-def"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "persona": "venom",
+      "natural": 72,
+      "equipped": 78,
+      "conditional_equipped": null,
+      "as_of": "Year 862 Day 318 17:00",
+      "evidence": [
+        {
+          "source_ref": "archive/checkpoints/year862-day117-handoff.md",
+          "date": "Year 862 Day 117",
+          "grade": "historical-record",
+          "supports": [
+            "historical-def"
+          ],
+          "quote": null
+        },
+        {
+          "source_ref": "state/checkpoint.json",
+          "date": "Year 862 Day 318",
+          "grade": "owner-record",
+          "supports": [
+            "observed-aggregate-def"
+          ],
+          "quote": null
+        }
+      ]
+    }
+  ],
+  "declarations": [
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore-axe",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "duskiel-ordinary-sword",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "duskiel-throwing-knives",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "hidden-blades",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "runebound-gloves",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "wanderers-attire",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "wayfarer-mantle",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "tidewolf-mask",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "bard-carried-tools",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "duskiel-storage-access",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "sovereign-bracer-mk-i",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Supplementary inspection required if completed"
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "session-vii-replacement-boots",
+      "target": "item",
+      "component": null,
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Supplementary inspection required if completed"
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "reinforced-strike",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "resonance-strike",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "sonic-pulse",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "harmonic-barrier",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "self-tuning",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "structural-restoration",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "lullaby",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "dissonant",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "last-encore",
+      "target": "function",
+      "component": "sovereign-symphony",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "function",
+      "component": "reinforcement",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "function",
+      "component": "noise",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "function",
+      "component": "weight",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "function",
+      "component": "automatic-restoration",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "whisperweave-chainmail",
+      "target": "function",
+      "component": "damaged-link-isolation",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "footstep-reduction",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "weather",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "traction",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "shock",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "advanced-shock",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "silentstride-boots",
+      "target": "function",
+      "component": "aerial",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "runebound-gloves",
+      "target": "function",
+      "component": "manipulation",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "runebound-gloves",
+      "target": "function",
+      "component": "thermal",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "runebound-gloves",
+      "target": "function",
+      "component": "instrument",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "runebound-gloves",
+      "target": "function",
+      "component": "dexterity",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "function",
+      "component": "weather",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "function",
+      "component": "detachable-cover",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "function",
+      "component": "pockets",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "function",
+      "component": "hood",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "midnight-cowl",
+      "target": "function",
+      "component": "thermal",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "wanderers-attire",
+      "target": "function",
+      "component": "lining",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "wanderers-attire",
+      "target": "function",
+      "component": "fit",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "tournament": "session-vii-tournament-application",
+      "competitor": "duskiel",
+      "category": null,
+      "equipment_id": "wanderers-attire",
+      "target": "function",
+      "component": "reinforcement",
+      "inspection": "pending",
+      "authorization": "declared",
+      "inspected_configuration": null,
+      "restrictions": [
+        "Candidate for individual review. Exact submitted function list unverified."
+      ],
+      "authority": null,
+      "evidence_status": "staged",
+      "visibility": "competitor",
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-day-352-declaration"
+          ],
+          "quote": null
+        }
+      ]
+    }
+  ],
+  "staged_sessions": [
+    {
+      "session": "VII",
+      "date": "Year 862 Day 352",
+      "time": "20:30",
+      "persona": "duskiel",
+      "status": "staged",
+      "level": 17,
+      "hp": 5470,
+      "hp_max": 5470,
+      "mp": 7206,
+      "mp_max": 7206,
+      "natural_def": 72,
+      "historical_equipped_def": 90,
+      "bracer": {
+        "equipment_id": "sovereign-bracer-mk-i",
+        "housing_quote_cp": 2500,
+        "reported_deposit_cp": 500,
+        "outstanding_cp": 2000,
+        "fitting_day": 355,
+        "reported_status": "commissioned-housing"
+      },
+      "evidence": [
+        {
+          "source_ref": "docs/equipment-continuity.md",
+          "date": "Year 862 Day 352",
+          "grade": "supplied-summary",
+          "supports": [
+            "reported-checkpoint",
+            "reported-commission",
+            "reported-application"
+          ],
+          "quote": null
+        }
+      ]
+    }
+  ]
+}

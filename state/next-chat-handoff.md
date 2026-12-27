@@ -35,3 +35,5 @@ Duskiel's cookbook has eight reported entries and two completed professional les
 </details>
 
 Start with the [checkpoint](checkpoint.json), [Session VI chronicle](../changes/chronicles/year862-days302-318-session-vi.md), [index](../index.json), [recovered evidence](../changes/chronicles/year862-days302-318-session-vi-evidence.md) and [open verifications](open-verifications.md). Restore matching private records before adjudication.
+
+For equipment review, retrieve the active persona's [equipment context](../docs/equipment-continuity.md). The later reported Day 352 application, commission and loadout evidence is staged for separate Session VII adoption.
