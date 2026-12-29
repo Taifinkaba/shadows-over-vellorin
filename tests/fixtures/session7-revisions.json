@@ -188,6 +188,10 @@
     "tools/atlas-viewer/campaign-smoke.mjs": {
       "before_sha256": "a9132265388fa12b0887d387f43720b1967edc0de09bc6a828ae4de4af282cae",
       "after_sha256": "2a9321bb45a2434897dd0649e333f0962e767184e2074e08e18f14793a402bb5"
+    },
+    "tools/atlas-viewer/server.py": {
+      "before_sha256": "a863ddf59f8794bc719bfda160c56f92e26dd61256329a823779c5477cc84bbe",
+      "after_sha256": "1558d00434aa840a9ad76abf395b1a135fe441ed3e23075d6bbbe810d8839d2a"
     }
   }
 }
