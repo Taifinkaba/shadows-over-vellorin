@@ -129,7 +129,8 @@
     },
     "current_equipment": {
       "status": "Last arena kit observed at DEF 90. Sleeping worn slots unverified. Last Encore secured in musical configuration.",
-      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md"
+      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+      "night_sovereign_carried_not_equipped": null
     },
     "exact_room": "Sovereign Expedition Caravan",
     "conditional_defense": {

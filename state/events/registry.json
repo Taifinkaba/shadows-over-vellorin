@@ -280,7 +280,7 @@
           "claim_id": "s7-checkpoint",
           "owner_path": "state/checkpoint.json",
           "before_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8",
-          "after_sha256": "495d86b90c8f891a648658a81025c859ab05968678b0adb243f79bf6505b8571"
+          "after_sha256": "e568a0a557822fd12306617cc8e9e561618cf5fc65ffbf497629fe52ce39e002"
         }
       ],
       "resource_changes": [],

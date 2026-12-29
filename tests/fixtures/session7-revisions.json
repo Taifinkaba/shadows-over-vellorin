@@ -117,13 +117,17 @@
       "before_sha256": "2643a06188ad8b88905451fbf4d51fcaa738f3c5de53192cbde24834e3ffd592",
       "after_sha256": "9e02646d35d06de80172ba5fa5391391bd95d0865a9222b34b8c77e18a196022"
     },
+    "state/characters/completeness.json": {
+      "before_sha256": "adebf4834e6c1840cceda94de34c5d75500c85095252940d5c25cb73a7eb4bba",
+      "after_sha256": "4b9b3341e1b834235dba42628f142d61653535500d0e903c161b8ffbc773c384"
+    },
     "state/checkpoint.json": {
       "before_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8",
-      "after_sha256": "495d86b90c8f891a648658a81025c859ab05968678b0adb243f79bf6505b8571"
+      "after_sha256": "e568a0a557822fd12306617cc8e9e561618cf5fc65ffbf497629fe52ce39e002"
     },
     "state/events/registry.json": {
       "before_sha256": "7333175312a9ac00c60fc3c7d42de6a7f803186e359aa421bb1dc44e70b1b5d9",
-      "after_sha256": "f836f54520d6299c44ec78b7467ee0a68a38b3e92cbc85b162c4fbc0dc5ef750"
+      "after_sha256": "d47e9671dd944e371dd9fdf61288bd9d73ce77c46292d382cbbb0610333ba0a8"
     },
     "state/finance-ledger.json": {
       "before_sha256": "71ac588634c28513093597ee7f5b6a4b9408ed582fa1af56897585e63e5de8c4",
