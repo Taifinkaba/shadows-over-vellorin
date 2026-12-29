@@ -4,6 +4,7 @@ type: items
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days277-302-session-v.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -22,3 +23,7 @@ Maintained at 600 CP to 98/100, then reduced to 97/100 in the Spire. Duskiel equ
 ## Year 862 Day 302 close
 
 Closing integrity was reported at 97/100. The axe module was used, retrieved and reassembled. Exact axe statistics and certification evidence await reconciliation.
+
+## Session VII
+
+Integrity reached 100/100 by Day 355 and held through Day 365. Secured in musical configuration after the final performance. Mechanical transitions are certified. Standalone axe damage and wider harmonic integration remain unresolved.

@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "event_id": "y862-d117-checkpoint-reference",
+      "schema_version": 1,
+      "event_type": "checkpoint-reference",
+      "campaign_year": 862,
+      "campaign_day": 117,
+      "campaign_time": "21:00",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": null,
+      "session_id": null,
+      "location_id": "hollow-exchange",
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days062-117-mind-behind-the-mask.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "historical-reference"
+    },
+    {
+      "event_id": "y862-d241-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 241,
+      "campaign_time": "22:30",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 1,
+      "session_id": "session-3",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days117-241-thornbridge.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s3-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "dc8a3bd46fef5c0c38d86b40785de365591bc27cd9133dc6e8b4ef93047b8770",
+          "after_sha256": "c684bdb1ad7895e23c685e1c024199fd69a82f9b8d48863613a21c0a2b5b7edd"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-d277-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 277,
+      "campaign_time": "16:30",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 1,
+      "session_id": "session-4",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days241-277-ashen-mile.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s4-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "c684bdb1ad7895e23c685e1c024199fd69a82f9b8d48863613a21c0a2b5b7edd",
+          "after_sha256": "e47ce8daddf2382fd873e93af15732dd6aa176e8d8becab86b572875bc5087af"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-d302-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 302,
+      "campaign_time": "15:45",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 1,
+      "session_id": "session-5",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days277-302-session-v.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s5-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "e47ce8daddf2382fd873e93af15732dd6aa176e8d8becab86b572875bc5087af",
+          "after_sha256": "96fc1afc43cc89cb796ada90127dd6b57297ee8795f08484e5c5e1dc64bfcb74"
+        },
+        {
+          "domain": "inventory",
+          "claim_id": "s5-last-encore-close-observation",
+          "owner_path": "entities/items/last-encore.md",
+          "before_sha256": "e8a6b25fc18b4dd36a63c9c662c8faa88bf0f4c526476ed947a85873bb6639a7",
+          "after_sha256": "4a7220f1eab909e4e34f810e3d5285fc5b92316823f561883fc3ebf910c93ee6"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-s6-09-calendar-progression",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 318,
+      "campaign_time": "17:00",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 9,
+      "session_id": "session-6",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days302-318-session-vi.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s6-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "96fc1afc43cc89cb796ada90127dd6b57297ee8795f08484e5c5e1dc64bfcb74",
+          "after_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
+    }
+  ]
+}

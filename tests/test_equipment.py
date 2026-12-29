@@ -1,6 +1,7 @@
 """Identity, equipment evidence and tournament safety regressions."""
 from copy import deepcopy
 from hashlib import sha256
+import json
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -69,11 +70,13 @@ class EquipmentTests(unittest.TestCase):
         self.assertEqual(essential_context(ROOT), {"scope": "public"})
         view = essential_context(ROOT, scope="player")
         self.assertEqual(view["equipment_context"]["worn"], [])
-        self.assertEqual(view["equipment_context"]["defense"]["reported_equipped"], 78)
+        self.assertEqual(view["equipment_context"]["defense"]["reported_equipped"], 90)
         self.assertIsNone(view["equipment_context"]["defense"]["derived_equipped"])
-        self.assertEqual(startup(ROOT)["equipment_context"]["identity"], "venom")
+        self.assertEqual(startup(ROOT)["equipment_context"]["identity"], "duskiel")
         expanded = domain_context(ROOT, "inventory", scope="gm")["value"]["equipment-context"]
-        self.assertEqual(expanded["identity"], "venom")
+        self.assertEqual(expanded["identity"], "duskiel")
+        self.assertIn("last-encore", {row["id"] for row in expanded["equipment"]})
+        expanded = equipment_context(ROOT, "venom", observer="gm", expanded=True)
         names = {r["id"] for r in expanded["equipment"]}
         self.assertIn("blacksteel-throwing-knives", names)
         self.assertTrue(names.isdisjoint({"last-encore", "sovereign-eclipse", "phantomtip-gloves"}))
@@ -140,18 +143,21 @@ class EquipmentTests(unittest.TestCase):
                 with self.assertRaises(ValidationError):
                     validate_equipment(ROOT, self.index)
 
-    def test_later_intake_does_not_advance_existing_state(self):
+    def test_original_intake_and_adopted_close(self):
         revisions = read_json(ROOT / "tests/fixtures/session6-revisions.json")["revisions"]
         for path in ("state/checkpoint.json", "archive/checkpoints/year862-day302.json"):
-            self.assertEqual(sha256((ROOT / path).read_bytes()).hexdigest(), revisions[path]["after_sha256"])
+            self.assertEqual(sha256((ROOT / ("archive/checkpoints/year862-day318.json" if path == "state/checkpoint.json" else path)).read_bytes()).hexdigest(), revisions[path]["after_sha256"])
         archive = "archive/checkpoints/year862-day277.json"
         prior = read_json(ROOT / "tests/fixtures/session5-revisions.json")["revisions"][archive]
         self.assertEqual(sha256((ROOT / archive).read_bytes()).hexdigest(), prior["after_sha256"])
         revisions = read_json(ROOT / "tests/fixtures/session6-recovery-revisions.json")["revisions"]
-        self.assertEqual(sha256((ROOT / "state/finance-ledger.json").read_bytes()).hexdigest(),
+        ledger = read_json(ROOT / "state/finance-ledger.json")
+        ledger.pop("session7_settlements")
+        prior_bytes = (json.dumps(ledger, ensure_ascii=False, indent=2) + "\n").encode()
+        self.assertEqual(sha256(prior_bytes).hexdigest(),
                          revisions["state/finance-ledger.json"]["after_sha256"])
         staged = self.data["staged_sessions"][0]
         self.assertEqual(staged["status"], "staged")
         self.assertEqual(staged["bracer"]["reported_deposit_cp"], 500)
-        self.assertEqual(self.items["sovereign-bracer-mk-i"]["construction"], "designed")
+        self.assertEqual(self.items["sovereign-bracer-mk-i"]["construction"], "mechanically-completed")
         self.assertNotEqual(staged["date"], self.checkpoint["date"])

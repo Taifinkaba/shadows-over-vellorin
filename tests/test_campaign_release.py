@@ -245,7 +245,11 @@ class ReleaseViews(unittest.TestCase):
         self.assertEqual(self.context(5,section="characters",filters={"organization":"crossroads-company"})["total"],9)
         self.assertFalse(self.public.search(section="finances")["results"])
         active_quests = self.context(5, section="quests", filters={"quest": "Active"})["results"]
-        self.assertTrue({"forbidden-relic", "forgotten-custodian"} <= {row["id"] for row in active_quests})
+        active_ids = {row["id"] for row in active_quests}
+        self.assertIn("forgotten-custodian", active_ids)
+        self.assertNotIn("forbidden-relic", active_ids)
+        closed_quests = self.context(5, section="quests", filters={"quest": "Closed"})["results"]
+        self.assertIn("forbidden-relic", {row["id"] for row in closed_quests})
 
     def test_thornbridge_index(self):
         self.assertEqual(self.gm.search(query="Brassbutton")["results"][0]["title"], "Copperleaf Artificers")
@@ -264,6 +268,8 @@ class ReleaseViews(unittest.TestCase):
         amounts = (one["wandering"]["earned_purse_cp"], one["wandering"]["emergency_reserve_cp"])
         expected_finances = (tuple(f"{amount:,}" for amount in amounts) if all(x is not None for x in amounts)
                              else ("Closing purse and reserve unverified",))
+        if one.get("settlement"):
+            expected_finances = (one["settlement"],)
         for word in (one["checkpoint"]["date"], one["checkpoint"]["time"], "START SESSION", "END SESSION",
                      *expected_finances):
             self.assertIn(word,text)

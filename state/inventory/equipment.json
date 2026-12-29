@@ -37,19 +37,27 @@
             "mechanical-certification"
           ],
           "quote": "Mechanical system certified."
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "closing-condition"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
-        "Current custody and wear",
         "Independent axe damage",
         "Unverified enchantments"
       ],
       "legal_owner": "duskiel",
       "slot": "main-hand",
       "condition": {
-        "integrity": 97,
+        "integrity": 100,
         "maximum": 100,
-        "as_of": "Year 862 Day 302 15:45"
+        "as_of": "Year 862 Day 365 23:00"
       },
       "damage": {
         "expression": "1d8+2",
@@ -126,7 +134,9 @@
           "personal_mp": 120,
           "duration_seconds": null
         }
-      ]
+      ],
+      "wearing_status": "stored",
+      "wearing_as_of": "Year 862 Day 365 23:00"
     },
     {
       "id": "last-encore-axe",
@@ -154,6 +164,15 @@
             "attachment"
           ],
           "quote": "The axe module was used, retrieved and reassembled."
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "mechanical-transitions"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
@@ -161,7 +180,7 @@
       ],
       "parent": "last-encore",
       "construction": "mechanically-completed",
-      "certification": null
+      "certification": "mechanical"
     },
     {
       "id": "duskiel-ordinary-sword",
@@ -227,6 +246,15 @@
             "historical-quantity"
           ],
           "quote": "Tidewolf Mask, ordinary sword,6 throwing knives, Last Encore95/100"
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "recovered-existing-stock"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
@@ -235,7 +263,8 @@
       ],
       "legal_owner": "duskiel",
       "historical_quantity": 6,
-      "slot": null
+      "slot": null,
+      "notes": "Three recovered after the Maeryn bout. Current total unverified."
     },
     {
       "id": "tidewolf-mask",
@@ -311,10 +340,21 @@
             "historical-defense-attribution"
           ],
           "quote": null
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "isolation-trial"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
-        "Original item-level construction, inspection, current wear and function evidence"
+        "Sleeping worn configuration",
+        "Automatic restoration",
+        "Original weight measurement and inspection evidence"
       ],
       "version": "Mk I",
       "slot": "torso",
@@ -362,7 +402,7 @@
         "maximum": 100,
         "as_of": "Session IV summary"
       },
-      "notes": "12 lb was reported, but its original measurement is unverified."
+      "notes": "Isolation work completed by Day 360. Restoration succeeded at reference scale. Automatic restoration remains unverified. The historical weight report was 12 lb."
     },
     {
       "id": "silentstride-boots",
@@ -741,11 +781,21 @@
             "reported-storage"
           ],
           "quote": null
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "carried-bag"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
-        "Physical instance, reach and contents"
-      ]
+        "Exact contents and occupied capacity"
+      ],
+      "notes": "Personal access to the carried spatial bag was confirmed. Its occupancy and the quantities of stored materials remain unknown."
     },
     {
       "id": "venom-bag-access",
@@ -1883,7 +1933,7 @@
       "category": "armor",
       "assigned_identity": "duskiel",
       "authority_id": "sovereign-bracer-mk-i",
-      "kind": "project",
+      "kind": "item",
       "visibility": "identity",
       "evidence": [
         {
@@ -1912,16 +1962,24 @@
             "staged-commission"
           ],
           "quote": null
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "completed-housing"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
-        "Day 352 commission and fitting adoption",
-        "Construction and individual functions"
+        "Individual magical functions and tournament decisions"
       ],
       "version": "Mk I",
       "slot": "forearms",
-      "construction": "designed",
-      "certification": "uncertified",
+      "construction": "mechanically-completed",
+      "certification": "tested",
       "functions": [
         {
           "id": "storage",
@@ -1951,7 +2009,8 @@
           "personal_mp": null,
           "duration_seconds": null
         }
-      ]
+      ],
+      "notes": "Housing paid in full on Day 355. See the owner for the commission history."
     },
     {
       "id": "session-vii-replacement-boots",
@@ -1959,7 +2018,7 @@
       "category": "clothing",
       "assigned_identity": "duskiel",
       "authority_id": "wandering-instruments-and-equipment",
-      "kind": "project",
+      "kind": "item",
       "visibility": "identity",
       "evidence": [
         {
@@ -1979,13 +2038,25 @@
             "staged-commission"
           ],
           "quote": null
+        },
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "ordinary-fitting"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
-        "Commission, specifications and relationship to any existing boot prototype"
+        "Final price",
+        "Specialized functions"
       ],
       "slot": "feet",
-      "construction": "proposed"
+      "construction": "mechanically-completed",
+      "certification": "mechanical",
+      "notes": "Ordinary replacement pair completed and fitted by Day 356."
     },
     {
       "id": "obsidian-visage",
@@ -2699,7 +2770,7 @@
           "quote": null
         },
         {
-          "source_ref": "state/checkpoint.json",
+          "source_ref": "archive/checkpoints/year862-day318.json",
           "date": "Year 862 Day 318",
           "grade": "owner-record",
           "supports": [
@@ -2750,7 +2821,7 @@
           "quote": null
         },
         {
-          "source_ref": "state/checkpoint.json",
+          "source_ref": "archive/checkpoints/year862-day318.json",
           "date": "Year 862 Day 318",
           "grade": "owner-record",
           "supports": [
@@ -3118,11 +3189,30 @@
           "quote": null
         },
         {
-          "source_ref": "state/checkpoint.json",
+          "source_ref": "archive/checkpoints/year862-day318.json",
           "date": "Year 862 Day 318",
           "grade": "owner-record",
           "supports": [
             "observed-aggregate-def"
+          ],
+          "quote": null
+        }
+      ]
+    },
+    {
+      "persona": "duskiel",
+      "natural": 72,
+      "equipped": 90,
+      "conditional_equipped": 108,
+      "as_of": "Year 862 Day 365, last arena configuration",
+      "evidence": [
+        {
+          "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+          "date": "Year 862 Day 365",
+          "grade": "supplied-summary",
+          "supports": [
+            "observed-arena-kit",
+            "sleeping-configuration-unverified"
           ],
           "quote": null
         }

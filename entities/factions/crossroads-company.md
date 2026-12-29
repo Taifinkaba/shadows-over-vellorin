@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
@@ -78,3 +79,7 @@ Garrun independently commands nine members. Operation Rising Company is register
 ## Session VI · Days 302–306
 
 Duskiel's handoff reports company and commercial activity, independent correspondence, festival supplier coordination, culinary study and practice, a clothing collection and purchases, meals, companion care and musical activity. Garrun remains responsible for Crossroads decisions. Event-level transfers, correspondence outcomes, expenditures and exact dates await individual evidence. Keep the Day 302 clearing and its unresolved obligations in the previous chronicle.
+
+## Year 862 festival
+
+All nine members attended the commercial estate spa on Day 365. Garrun retained command. Individual year-end positions, balances and resource readings require separate reports.

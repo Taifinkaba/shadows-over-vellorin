@@ -153,6 +153,7 @@ class Handler(BaseHTTPRequestHandler):
                                 "Southern trade road, returning caravan",
                                 "Charcoal burner's clearing, eastern woodland, southern trade road",
                                 "Unidentified ancient installation, central relic chamber",
+                                "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate",
                             }):
                         data["checkpoint"]=checkpoint
                     data["defaultThemes"]={mid:default_theme(meta) for mid,meta in data["maps"].items()}

@@ -81,13 +81,13 @@
     "key": "forbidden-relic",
     "section": "independent",
     "persona": "venom",
-    "status": "Active",
+    "status": "Closed",
     "fields": {
       "title": "The Forbidden Relic",
-      "progress": "Located and untouched. Intact delivery due Day 329. Operation Forbidden Ascension is pending."
+      "progress": "Delivered intact and paid in full on Day 321 at 15:10. Research remains open."
     },
     "region": null,
     "owner": "entities/quests/forbidden-relic.md",
-    "sha256": "8a8a21482956450e682c4037654908214c774cbc408f54a3c4097376824d8797"
+    "sha256": "ce50cc32c204cd66a538f8ba5125eebe5e6d85aee19222b5d20fc31c4c853160"
   }
 ]

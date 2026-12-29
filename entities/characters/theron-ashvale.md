@@ -4,13 +4,13 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 318"
-  time: "17:00"
-  location: "Unidentified ancient installation, central relic chamber"
+  date: "Year 862 Day 365"
+  time: "23:00"
+  location: "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate"
   status: "ENDED"
   theron.hp: 5470
   theron.hp_max: 5470
-  theron.mp: 7026
+  theron.mp: 7206
   theron.mp_max: 7206
   theron.defense: 72
   theron.rank: "S+"
@@ -22,7 +22,7 @@ checkpoint_values:
   theron.wis: 30
   theron.cha: 25
   theron.unspent_attributes: 0
-  resources.equipped_defense: 78
+  resources.equipped_defense: 90
   resources.bracers_defense_bonus: null
   resources.staff_mp: null
   resources.staff_mp_max: 100000
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
@@ -639,10 +640,10 @@ character_sheet:
   level: 17
   hp: 5470
   hp_max: 5470
-  mp: 7026
+  mp: 7206
   mp_max: 7206
   defense: 72
-  equipped_defense: 78
+  equipped_defense: 90
   str: 33
   dex: 33
   con: 38
@@ -686,8 +687,7 @@ character_sheet:
     mother: therons-mother
   assessment: Level 17 with both points allocated to INT. Closing XP is provisional.
     Historical Level 13 and 16 numerical resource claims remain open.
-  recorded_context: Year 862 Day 302 at 15:45. Session V ended. Current personal and
-    independent equipment mana were not recovered from the closing record.
+  recorded_context: Year 862 Day 365 at 23:00. Session VII ended. Equipped defense is the last observed arena kit. Sleeping slots and independent charge readings are unverified.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
@@ -695,7 +695,7 @@ character_sheet:
   - wandering-instruments-and-equipment
   - sovereign-infinite-vault-i
   resources:
-    equipped_defense: 78
+    equipped_defense: 90
     bracers_defense_bonus: null
     staff_mp: null
     staff_mp_max: 100000
@@ -727,13 +727,14 @@ character_sheet:
         current: null
         max: 250
     equipped_defense_contributions:
-      reported-kit-total-bonus: 6
+      reported-kit-total-bonus: 18
   physical_details:
     height: 5 ft 5 in
     weight_lb: 400
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year862-days318-365-session-vii.md
   - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year860-day60-worldroot-equilibrium.md
   - changes/chronicles/year859-day74-beyond-the-veil.md

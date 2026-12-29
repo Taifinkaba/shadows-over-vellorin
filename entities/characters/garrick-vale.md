@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
 - changes/chronicles/year853-day52.md
@@ -103,6 +104,9 @@ Returned safely and attended the council. Handled expedition security, logistics
 
 Participated in festival exhibitions and supported the Trial of the Ancient Grounds.
 
+## Year 862 festival
+
+Duskiel won their Day 364 Grand Adventurer match 2–0. The arena used natural DEF 40 and equipped DEF 58 for Garrick. Ironwood Oathblade II used 1d8+4 plus his +6 STR modifier for this weapon. The last bout reading was 119/133 HP and 2/160 equipment mana. Subsequent treatment was observed. The year-end readings remain unknown.
 
 ## Character sheet
 

@@ -32,12 +32,16 @@ Keep inspection status, authorization, authority and restrictions independently.
 
 ## Session VII intake
 
-The supplied brief reports Day 352 at 20:30, Duskiel active at Level 17, 5,470/5,470 HP and 7,206/7,206 personal MP. It reports an amended tournament application and equipment declaration, with no final admission or approval. Event and competition category await verification. This is a staged submission. The authoritative checkpoint precedes this report.
+The supplied brief reports Day 352 at 20:30, Duskiel active at Level 17, 5,470/5,470 HP and 7,206/7,206 personal MP. It reports an amended tournament application and equipment declaration, with no final admission or approval. Event and competition category await verification. This was the initial staged submission before the Day 365 review below.
 
-The supplied brief also reports a 5 GP bracer housing deposit on Day 352, 20 GP outstanding and a fitting planned for Day 355 against the existing 25 GP quote. Ordinary replacement boots are a separate reported commission. Posting the deposit, adopting the housing's commissioned status and changing custody or time require Session VII adoption through the original owners.
+The supplied brief also reports a 5 GP bracer housing deposit on Day 352, 20 GP outstanding and a fitting planned for Day 355 against the existing 25 GP quote. Ordinary replacement boots are a separate reported commission. The subsequent Day 365 review records settlement and construction.
 
 The named December 15 and December 2 text exports, Session VII Master GPT Continuation Sheet PDF and additional equipment reconciliation summaries were unavailable for independent review. The supplied brief is preserved as summarized evidence. Missing tool, garment and concealed-item specifications remain open.
 
 See [inventory and logistics](inventory-system.md), [the equipment data](../state/inventory/equipment.json) and [open verifications](../state/open-verifications.md).
 
 Retrieve the applicable equipment view before adjudicating combat, crafting, equipment inspection or an identity change. Trusted GM combat and engineering retrieval includes the relevant item view. NPC combat observations continue to use the individual observation grant.
+
+## Session VII closing review
+
+The [Day 365 close](../changes/chronicles/year862-days318-365-session-vii.md) supersedes the Day 352 intake for equipment condition and commission outcomes. The original intake records the amount outstanding on Day 352. The bracer housing was subsequently paid in full. The replacement boots were fitted. Individual inspection and enchantment decisions still require evidence. The last observed arena kit gave DEF 90. The worn set at bedtime is unknown.

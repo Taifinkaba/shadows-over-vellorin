@@ -187,7 +187,7 @@ def employment_opportunities(rows, local, end, *, persona=None, skills=None, sco
 
 def festival_plan(root, checkpoint, *, persona):
     """Return the current plan's qualified targets to its specifically documented principals."""
-    if persona not in {"duskiel", "venom"} or checkpoint["provenance"].get("session") not in {4, 5, 6}:
+    if persona not in {"duskiel", "venom"} or checkpoint["provenance"].get("session") not in {4, 5, 6, 7}:
         return None
     path = "state/session4.json"
     register = read_json(root / path)
@@ -197,13 +197,15 @@ def festival_plan(root, checkpoint, *, persona):
     start = CampaignMoment(source_year, opening)
     holidays = holiday_occurrences(load_holidays(root), start, start.add(days=1), catalog=True)
     occurrence = next(item for item in holidays if item.entry_id == "grand-festival-of-dragons")
+    closed = checkpoint["provenance"]["session"] == 7
     return {
-        "status": "planned", "supplier_delivery_confirmed": False,
+        "status": "completed" if closed else "planned", "supplier_delivery_confirmed": closed,
+        "completion_source": checkpoint["source"] if closed else None,
         "proposed_delivery_day": {"year": source_year, "day": delivery},
         "opening_day": {"year": source_year, "day": opening},
         "closing_day": {"year": source_year, "day": occurrence.window.end.add(days=-1).annual_day},
         "source_ref": path, "plan_id": "grand-festival",
-        "preparation_review": ("supplier correspondence", "food and beverage plans", "proposed staffing",
+        "preparation_review": () if closed else ("supplier correspondence", "food and beverage plans", "proposed staffing",
                                "wagon and horse logistics", "proposed stalls", "separate investment plans"),
     }
 
@@ -225,9 +227,10 @@ def current_business_commitments(root, checkpoint, *, persona):
                     "clearstream-irrigation", "grand-festival"),
         "venom": ("grand-festival",),
     }.get(persona, ())
-    if not routed or checkpoint["provenance"].get("session") not in {4, 5, 6}:
+    if not routed or checkpoint["provenance"].get("session") not in {4, 5, 6, 7}:
         return ()
     source = "state/session4.json"
     known = read_json(root / source)["register"]
     return tuple({"id": row["id"], "title": row["name"], "source_ref": source}
-                 for row in known if row["id"] in routed)
+                 for row in known if row["id"] in routed
+                 and (checkpoint["provenance"]["session"] != 7 or row["id"] != "grand-festival"))

@@ -34,11 +34,14 @@ def festival_reference(root, persona, *, gm=False):
 
     expense = re.search(r"expense ([0-9]+) CP", row["correspondence"])
     # A scoped principal can retrieve their own proposed share. There is no combined account view.
-    return {**plan, "proposed_staff": row["staff"], "base_budget_cp": amount("Base operating expenditure"),
+    budget_summary = {"proposed_staff": row["staff"], "base_budget_cp": amount("Base operating expenditure"),
             "contingency_cp": amount("Contingency"), "maximum_budget_cp": amount("Maximum budget"),
             "own_proposed_contribution_cp": amount(f"{persona.capitalize()} proposed contribution"),
             "recorded_aggregate_transfers_cp": row["actual_transfers_cp"],
             "historical_correspondence_expense_cp": int(expense[1]) if expense else None}
+    if plan["status"] == "completed":
+        return {**plan, "original_plan": budget_summary}
+    return {**plan, **budget_summary}
 
 
 @dataclass(frozen=True)

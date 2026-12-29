@@ -100,6 +100,8 @@ def startup(root, *, scene=False, participants=(),
                                                     location=cp["location"], current=info["weather"]["current"],
                                                     gm=True)
 
+    if cp["provenance"].get("session") == 7:
+        info["settlement"] = cp["provenance"]["session7"]["festival_accounts"]
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
         info["sources"].append("state/session3.json")
@@ -142,6 +144,8 @@ def handoff(root, *, scene=False, participants=(), weather_path=None, weather_re
     purse_line = (f"Earned {purse:,} CP · reserve {reserve:,} CP · keep estate funds separate."
                   if purse is not None and reserve is not None else
                   "Closing purse and reserve unverified. Retrieve the dated finance ledger separately.")
+    if s.get("settlement"):
+        purse_line = s["settlement"]
     return "\n".join([
         f'GM only · {s["repository"]} · {s["branch"]}',
         f'{c["date"]} {c["time"]} · {c["location"]} · {c["status"]} · {s["persona"]}',
@@ -214,7 +218,7 @@ def personas(root):
 def finance_checkpoint(root, checkpoint):
     """Return the checkpoint reconciled by the dated finance ledger."""
     provenance = checkpoint.get("provenance", {})
-    session_close = provenance.get("session6", provenance.get("session5", {}))
+    session_close = provenance.get(f"session{provenance.get('session')}", {})
     path = session_close.get("finance_as_of_checkpoint")
     return read_json(root / path) if path else checkpoint
 

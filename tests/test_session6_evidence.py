@@ -15,9 +15,11 @@ ROOT = Path(__file__).resolve().parents[1]
 class SessionVIEvidenceTests(unittest.TestCase):
     def test_frozen_checkpoint_and_shared_history_match_merged_close(self):
         revisions = read_json(ROOT / "tests/fixtures/session6-revisions.json")["revisions"]
-        for ref in ("state/checkpoint.json", "state/events/registry.json"):
+        snapshots = {"state/checkpoint.json": "archive/checkpoints/year862-day318.json",
+                     "state/events/registry.json": "archive/checkpoints/year862-day318-events.json"}
+        for ref in snapshots:
             with self.subTest(ref=ref):
-                self.assertEqual(sha256((ROOT / ref).read_bytes()).hexdigest(), revisions[ref]["after_sha256"])
+                self.assertEqual(sha256((ROOT / snapshots[ref]).read_bytes()).hexdigest(), revisions[ref]["after_sha256"])
         close = read_json(ROOT / "state/checkpoint.json")["provenance"]["session6"]
         self.assertIsNone(close["individual_xp_postings"])
         self.assertFalse(close["relic_recovered"])

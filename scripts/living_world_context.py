@@ -345,6 +345,8 @@ def domain_context(root, section, *, scope="player", persona=None, checkpoint_id
         if actor == "duskiel":
             value = {"earned_purse_cp": bard["earned_purse_cp"],
                      "emergency_reserve_cp": bard["emergency_reserve_cp"]}
+            if cp["provenance"].get("session") == 7:
+                value["settlement"] = cp["provenance"]["session7"]["festival_accounts"]
         elif actor == "venom" and cp["provenance"].get("session6"):
             ledger = read_json(root / "state/finance-ledger.json")
             finance = ledger["session6_venom"]
@@ -426,7 +428,7 @@ def continuation_sheet(root):
     weather = env.get("current_conditions") or env["weather_status"]
     provenance = read_json(root / CHECKPOINT)["provenance"]
     session = provenance.get("session")
-    number = ("II", "III", "IV", "V", "VI", "VII")[session - 1] if type(session) is int and 1 <= session <= 6 else (
+    number = ("II", "III", "IV", "V", "VI", "VII", "VIII")[session - 1] if type(session) is int and 1 <= session <= 7 else (
         str(session + 1) if type(session) is int else "next")
     close = provenance.get("session4", {}) if session == 4 else {}
     progression = ()

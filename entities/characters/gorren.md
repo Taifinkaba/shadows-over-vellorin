@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
 - changes/chronicles/year853-day145-reconciliation.md
@@ -91,6 +92,10 @@ Damage, resistances, movement modifiers, spell costs and prior independent caree
 Do not automatically give Gorren a personal mana pool merely because he received draconic essence.
 
 Paid purchases and remaining recent earnings are in the [DSI ledger](../../state/dsi-finance-ledger.json). Equipment bonuses and further skill gains remain unassessed. [Dragon Slayer training](../mechanics/way-of-the-dragon.md) uses its own registry.
+
+## Year 862 festival
+
+Gorren won his Day 364 Grand Adventurer semifinal against Duskiel 2–0. Elias Renn defeated him 2–0 in the final on Day 365. These results carry no new year-end resource readings.
 
 ## Character sheet
 
