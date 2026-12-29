@@ -4,12 +4,17 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year861-days001-078-wandering-bard.md
 ---
 
 # Oswin
 
 Played Year 861 contact. Recorded association — Willowbrook. See the dated chronicle for context.
+
+## Session VII
+
+The ordinary cottage carriage passed its independent towing checks on Day 347 and entered service. Oswin checked the caravan fittings on Day 365 at 22:10. The cottage invoice is outstanding for verification.
 
 ## Character sheet
 

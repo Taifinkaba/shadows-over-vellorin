@@ -33,7 +33,12 @@ try {
   await page.keyboard.press("Enter");
   assert.equal(await page.locator("details[open]").count(),1);
   await page.goto("about:blank");
+  const homeResponse = page.waitForResponse(response => {
+    const url = new URL(response.url());
+    return url.pathname === "/api/campaign" && url.searchParams.get("action") === "home";
+  });
   await page.goto(base+"/campaign#"+token);
+  const {summary} = await (await homeResponse).json();
   await page.getByText("Open GPT handoff").waitFor();
   await page.locator(".hero .kicker").filter({hasText:/Annual Day [0-9]+/}).waitFor();
   assert.equal(new URL(page.url()).hash,"");
@@ -53,7 +58,10 @@ try {
   assert.equal(await page.locator(".campaign-section[open]").count(),2);
   await environment.locator("summary").click();
   assert.equal(await wardrobe.getAttribute("open"),"");
-  assert.match(await page.locator(".environment-line").innerText(),/Reference season.*Autumn.*Unestablished.*Unknown/);
+  assert.ok(summary.environment.reference_season);
+  const environmentLine = await page.locator(".environment-line").innerText();
+  assert.ok(environmentLine.includes("Reference season · " + summary.environment.reference_season));
+  assert.match(environmentLine, /Weather · Unestablished.*Temperature · Unknown/);
   if (checkpoint.theron.mp === null) {
     assert.match(await page.locator(".hero").innerText(), /MP\s+Unknown \/ [0-9,]+/);
   }

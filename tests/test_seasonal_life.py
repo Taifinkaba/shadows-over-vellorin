@@ -368,7 +368,8 @@ class IntegrationTests(unittest.TestCase):
         festival = report["seasonal_life"]["festival_plan"]
         self.assertEqual([festival[key]["day"] for key in ("proposed_delivery_day", "opening_day", "closing_day")],
                          [359, 361, 365])
-        self.assertFalse(festival["supplier_delivery_confirmed"])
+        self.assertEqual(festival["status"], "completed")
+        self.assertTrue(festival["supplier_delivery_confirmed"])
         self.assertIsNone(festival_plan(ROOT, checkpoint, persona="theron-ashvale"))
         self.assertEqual({path: (ROOT / path).read_bytes() for path in protected}, before)
 

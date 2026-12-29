@@ -7049,5 +7049,32 @@
     ],
     "itemized_inflows_cp": 96,
     "itemized_outflows_cp": 5210
+  },
+  "session7_settlements": {
+    "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+    "as_of": "Year 862 Day 365 23:00",
+    "forbidden_relic": {
+      "prior_advance_id": "s6-forbidden-relic-advance",
+      "delivery_receipt_id": "s7-intact-delivery",
+      "delivery_day": 321,
+      "delivery_cp": 125000,
+      "total_paid_cp": 175000,
+      "outstanding_cp": 0
+    },
+    "bracer_housing": {
+      "deposit": {
+        "id": "s7-housing-deposit",
+        "day": 352,
+        "paid_cp": 500
+      },
+      "balance": {
+        "id": "s7-housing-balance",
+        "day": 355,
+        "paid_cp": 2000
+      },
+      "total_paid_cp": 2500,
+      "outstanding_cp": 0
+    },
+    "private_settlement": "Restore the separate year-end accounts before adjudicating funds."
   }
 }

@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -32,3 +33,7 @@ Paid 730 CP for 150 sq ft physical cellar partition. Approximately 300 sq ft rem
 ## Year 862 Day 277
 
 Oswin reports here Day 281. The existing 600 sq ft courtyard contains a well, covered storage and Salvage Cart I. Verify footprint, entrance and parking clearance before any new placement. No purchase or build. See the [Session IV register](/state/session4.json).
+
+## Session VII
+
+Underground expansion was authorized on Day 354 and awaits structural clearance. The proposed resident steward’s appointment remains unverified. The next annual fee is due on Year 863 Day 21.

@@ -133,7 +133,9 @@ class LivingWorldIntegrationTests(TestCase):
         pipeline = ROOT / "state/finance-ledger.json"
         prior = pipeline.read_bytes()
         self.assertEqual(festival_plan(ROOT, self.cp, persona="duskiel")["proposed_delivery_day"]["day"], 359)
-        self.assertFalse(festival_plan(ROOT, self.cp, persona="duskiel")["supplier_delivery_confirmed"])
+        archived = read_json(ROOT / "archive/checkpoints/year862-day318.json")
+        self.assertFalse(festival_plan(ROOT, archived, persona="duskiel")["supplier_delivery_confirmed"])
+        self.assertTrue(festival_plan(ROOT, self.cp, persona="duskiel")["supplier_delivery_confirmed"])
         active = self.cp["provenance"]["wandering_bard"]["active_persona"].casefold()
         view = domain_context(ROOT, "festival", scope="player", persona=active)
         self.assertEqual(view["value"]["opening_day"]["day"], 361)

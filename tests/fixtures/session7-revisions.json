@@ -1,0 +1,193 @@
+{
+  "source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+  "revisions": {
+    "README.md": {
+      "before_sha256": "56971acb2566cc0e7fc787fe46268521eec80be2068bd941f0106817e084707c",
+      "after_sha256": "ddd76f18d9b1c43eb7f35bdb1570a762a500f52297bc3c0026c1a79b256183b5"
+    },
+    "archive/checkpoints/year862-day318-events.json": {
+      "before_sha256": null,
+      "after_sha256": "7333175312a9ac00c60fc3c7d42de6a7f803186e359aa421bb1dc44e70b1b5d9"
+    },
+    "archive/checkpoints/year862-day318-handoff.md": {
+      "before_sha256": null,
+      "after_sha256": "094bf36c82e17b5eda1c2fce1429890d6344061dd9804f7ac85ba6d223b751d9"
+    },
+    "archive/checkpoints/year862-day318.json": {
+      "before_sha256": null,
+      "after_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8"
+    },
+    "changes/CHANGELOG.md": {
+      "before_sha256": "2eb1360ba73fe17b0cbac286e98f26c81cce205c71e7b14f9019c8ff27579c9c",
+      "after_sha256": "f617c5034b73c8e2cf21103bedb56460c3980d92b88bd844ef596854b1daacae"
+    },
+    "changes/chronicles/year862-days318-365-session-vii.md": {
+      "before_sha256": null,
+      "after_sha256": "3e9d3b8ea4289e270b80669ca05483b4c8c42f0e659b39e2f4812f831c4fe83c"
+    },
+    "docs/equipment-continuity.md": {
+      "before_sha256": "d3b9223284c00d207cb72172d87de73715f357045cddc4d8c6b04e7468c44159",
+      "after_sha256": "7509fff26bbd2c2f3905a10dd996884b541d8e51305e2dc8b0170a38ed32b7a6"
+    },
+    "entities/characters/garrick-vale.md": {
+      "before_sha256": "33a9be4e56b508233c8e2ad38cd1d07cd4ca0cc76b3d682189d6a540ce6b99b6",
+      "after_sha256": "2a516613e9038d9c722c2f74171efe6a7b6a28dc17068169fb5a60ce4b749de4"
+    },
+    "entities/characters/gorren.md": {
+      "before_sha256": "e908d3b89e88a9fa660e97c3d47146a000373cf02bc0a96e82f6651ab979541a",
+      "after_sha256": "20db0f10c2d7296e7d62f995fda041fd185520a7678b9625db4599bc3ac89712"
+    },
+    "entities/characters/maeryn-sol.md": {
+      "before_sha256": "f6d2bc5c81044a9e5b184ae7da347fcd0401439265d05bd4f70a1418bd3714d9",
+      "after_sha256": "a114f0b574802d250b473556fce6f83d37b5f0ba1ce12d25070acac99b747fd3"
+    },
+    "entities/characters/oswin.md": {
+      "before_sha256": "e33be0d162691764aba1499c15d63fbe511c0959385d1d0eaedc10a8e9fd8854",
+      "after_sha256": "0e8e27a427e09caefb48c81628884b6841c6b0ad58a0147cd0d55722df70df6a"
+    },
+    "entities/characters/theron-ashvale.md": {
+      "before_sha256": "b61860b61940cdac485025b9dd8c5b9e3ae6770af4bd72c1de652ca68f3b9664",
+      "after_sha256": "b6394c6a56659b5cf1fb8ac90de2a59871fdebcce028fffe0dbc6b15bcb01be8"
+    },
+    "entities/factions/crossroads-company.md": {
+      "before_sha256": "6b0920fc088fb882c283c4ed81498cb1180cb7aed81271f0bf05400a544371a7",
+      "after_sha256": "9d1fe951dbf9a5276f18933c37572756de0d9f97a12ab77b67e02ba1ae3bba7c"
+    },
+    "entities/items/last-encore.md": {
+      "before_sha256": "4a7220f1eab909e4e34f810e3d5285fc5b92316823f561883fc3ebf910c93ee6",
+      "after_sha256": "c5292bda248861f8e95d88f1c32954d1f48e7b834e6a2603ecc39d0d7555701d"
+    },
+    "entities/items/sovereign-bracer-mk-i.md": {
+      "before_sha256": "8e04a3a1c59de2cfaa08dbb3fadcf5b8172a9292ed222ccb0e18b60c1bd3810a",
+      "after_sha256": "37b51220fd9061034a7001d17b956e590dfcb2c9004a8453959b71bc63512a3c"
+    },
+    "entities/locations/chandlers-house.md": {
+      "before_sha256": "186b6ef3a3880e3ee6d1b30740818c3de6ac063a38d48486b6d2e63909f24beb",
+      "after_sha256": "ed2698e3c321661cc46bbfafa3965fbce4655d59b449adfbfbf12ef6a254950d"
+    },
+    "entities/locations/therons-commercial-estate.md": {
+      "before_sha256": "647fe155d7b9f3ee74b9796551ff1b01aac1fc5a6f8d1a7cde4135ec6f6910fe",
+      "after_sha256": "d8e9767415bee4c6b45e31c552e7ff0cdebf1c1383b9e2c7834c95c01f18fb4c"
+    },
+    "entities/locations/unidentified-ancient-installation.md": {
+      "before_sha256": "dcc68c946ef8ee78dbc8be1f410e8fd6a3e7b7886373073e08e34bb6f0188d29",
+      "after_sha256": "c2837fc4a714e379831a6aa53bb28ed7e9d20528377be9c06c70411e7e108e56"
+    },
+    "entities/quests/forbidden-relic.md": {
+      "before_sha256": "8a8a21482956450e682c4037654908214c774cbc408f54a3c4097376824d8797",
+      "after_sha256": "ce50cc32c204cd66a538f8ba5125eebe5e6d85aee19222b5d20fc31c4c853160"
+    },
+    "entities/quests/venom-commercial-protection-opportunities.md": {
+      "before_sha256": "314772a3850ff9cbfd4c805901f89f7d9abc5580489b0b7c442de59c955b07e4",
+      "after_sha256": "d9910861b9e5f6fa220efe9613638ffce6fe80d1032e7839a49d228c97d74c46"
+    },
+    "scripts/culinary_catering.py": {
+      "before_sha256": "ecba7c3678d424e75725e61d499ef1c51e7b502b56c1812bdf7840c60a98ad4f",
+      "after_sha256": "593abd7201fa615f257c5a199bdf479c21675d949e97320fe160efe08cd3c329"
+    },
+    "scripts/equipment.py": {
+      "before_sha256": "1afdd1dc0b86811eb336bedc687ac5942d902d969eed532f2f27c5a3ee1e57a1",
+      "after_sha256": "fd6da965536e7e65fbcfa58d0acc076417dcb5408db9e2ad450278c2b529447b"
+    },
+    "scripts/finance_v3.py": {
+      "before_sha256": "88b2f073b08531ee7aaaf9a6949e167380e7f7319e7aa1ea7a0661e6932bcbb1",
+      "after_sha256": "8020a112fc957136fc64c3bf1f7efcbb4f8788abf2cb77b06074cde5449395ec"
+    },
+    "scripts/living_world_context.py": {
+      "before_sha256": "074d869b786f8258959bd430e102d4336c03198c862e6654ae7b3e50096730c2",
+      "after_sha256": "f84a0e5448dacc1caeefc2678ffa829cb7146552815a6a26489d407a20452422"
+    },
+    "scripts/seasonal_commerce.py": {
+      "before_sha256": "d9c5d05da146b797e71122925e489b9325d867a82127c57ed0e092238aab2eb3",
+      "after_sha256": "69d877ab81b61f0b07e4fb02249079a6b824d580c1f3df405f1e275b214c5bc8"
+    },
+    "scripts/session6.py": {
+      "before_sha256": "1641a7c58442e90e8ac6fc6cba45dc150aaba3db312bdaa2ce959a0b1bc83ad8",
+      "after_sha256": "1a8088d693006ae3ac3f871b32ef5429f3eb8debcb42803734008b9dc77e7929"
+    },
+    "scripts/session7.py": {
+      "before_sha256": null,
+      "after_sha256": "138b41e96309ae6391adbd43bc4f3705f969d366c6f9e00388df683df9fbd3a3"
+    },
+    "scripts/session_bridge.py": {
+      "before_sha256": "5955c7444f3b08db47b80667b875eec22a0eda7d9156a5f07cf002268b6b9ecf",
+      "after_sha256": "b59bb0fd10e348e3f447081c6f0f6a594aac731665d8370fc0c8d03a84295ba1"
+    },
+    "scripts/validate.py": {
+      "before_sha256": "2643a06188ad8b88905451fbf4d51fcaa738f3c5de53192cbde24834e3ffd592",
+      "after_sha256": "9e02646d35d06de80172ba5fa5391391bd95d0865a9222b34b8c77e18a196022"
+    },
+    "state/checkpoint.json": {
+      "before_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8",
+      "after_sha256": "495d86b90c8f891a648658a81025c859ab05968678b0adb243f79bf6505b8571"
+    },
+    "state/events/registry.json": {
+      "before_sha256": "7333175312a9ac00c60fc3c7d42de6a7f803186e359aa421bb1dc44e70b1b5d9",
+      "after_sha256": "f836f54520d6299c44ec78b7467ee0a68a38b3e92cbc85b162c4fbc0dc5ef750"
+    },
+    "state/finance-ledger.json": {
+      "before_sha256": "71ac588634c28513093597ee7f5b6a4b9408ed582fa1af56897585e63e5de8c4",
+      "after_sha256": "bcd1a34c5249230e77d84aae1e237cad4351a8d28143c5597e0c70bc9465ebc1"
+    },
+    "state/inventory/equipment.json": {
+      "before_sha256": "d434cd98daa39fb8c837c685df748d8cd6c65d2dcbef8f747aa5df3bca08398f",
+      "after_sha256": "21c933e4a1d48a1f52d0217268326fc0494517042e6b79d619fec04ac5df33c8"
+    },
+    "state/next-chat-handoff.md": {
+      "before_sha256": "094bf36c82e17b5eda1c2fce1429890d6344061dd9804f7ac85ba6d223b751d9",
+      "after_sha256": "9785986fe435feddf117465cbd575c2d017879a00e69a0519614a8f4a01b5bbf"
+    },
+    "state/open-verifications.md": {
+      "before_sha256": "37e85b7597254c0b6ef9d2e45466ab5f56be22ff98ed5bdbcb066fe43fc45cb1",
+      "after_sha256": "93e393967c4d7c26a1176d95195f72da1344fde42b70c2d5547e44e65db211e6"
+    },
+    "state/quests/references.json": {
+      "before_sha256": "abe786ac7cb7d89fcd9b91b27789debaf95ba1ea5ef7f6bac1d8ffc0e029ea9c",
+      "after_sha256": "50f8d46f773b3ddf5c74a2602642b8779ae069c3983b40733a993fbba8ea58c2"
+    },
+    "tests/fixtures/revision-order.json": {
+      "before_sha256": "6ee869461865ab813e4bab402895026c1143a87b948fc8ccc619bb527d7a19f6",
+      "after_sha256": "313fac982e272693efe28c6ddd33cdabd6802cda468a6c23f0b887456119a2a3"
+    },
+    "tests/test_campaign_release.py": {
+      "before_sha256": "d3309619f6b1b29ecbbaae836580fe0296f6e4e2437ef61b9d44cbfd302a8ebd",
+      "after_sha256": "a69cd33f41ec5377771a96417cb97efc30dfdae4f25de0ef9669b1cd4fbf5ae3"
+    },
+    "tests/test_culinary_release.py": {
+      "before_sha256": "1344d24ab63126afa0cdea1dc4643e4ea57614784b4421c139b97b5491fcd60c",
+      "after_sha256": "ca92ff5315d4fe21142bdc0914fc0afbb0944c0e4e13c15b2a8a3847a401496a"
+    },
+    "tests/test_culinary_validation.py": {
+      "before_sha256": "f9a802a733ac0f77db5d7ce23a325d3c44dfd1dbb6ca0456abbb3a9f580e7f44",
+      "after_sha256": "befc3ccddc1bf77146c699347b4504105808fa444dd9d2bb83866c15b2db1fe4"
+    },
+    "tests/test_equipment.py": {
+      "before_sha256": "63faec0e31888f23547ea1cb14da9874125fbde32a9d2ef8f6a865b86358c9aa",
+      "after_sha256": "38b4644708b3ebbbaad76258361419f2568f8db6aa74bef16b1544b8bf1c9784"
+    },
+    "tests/test_living_world_integration.py": {
+      "before_sha256": "1a0f3f55a6a6a189fd0862d6703af077981929f57235b58f0347acc2e3022785",
+      "after_sha256": "bc88fd27742cca034c2ae0333de4c57298562345fe8d1984cdf23ea0476d67e1"
+    },
+    "tests/test_seasonal_life.py": {
+      "before_sha256": "623beebbbd20bf61d8faee0537a19de0a92df6fad51e443bf7a9c0ccd3d6cf66",
+      "after_sha256": "3a29e4cd4720ff8d2bd58c0b314138fcdd6e6f566b7ce478c4c35072b2a39a1d"
+    },
+    "tests/test_session6.py": {
+      "before_sha256": "29a79cee98b48d2bfdcd62a2f8eaf68636bf54228a3b926f819e7226fa05ec78",
+      "after_sha256": "2cd5929d5b745cd2f5c68316c3857416d0c27876d5960f807af5a65402606816"
+    },
+    "tests/test_session6_evidence.py": {
+      "before_sha256": "da05a8501dad1c6d01524955d95e6036f3bd244cd4c4faaaea5c251d11a887ec",
+      "after_sha256": "fb7218ca3a10f7dc5980f6d2b0e2479b0794a4d90023d6da36143b354c6de0ab"
+    },
+    "tests/test_session7.py": {
+      "before_sha256": null,
+      "after_sha256": "0449a9d8856654eaa55797eae0b32a2f9bb2637d16574d144005b12aa9b14c3d"
+    },
+    "tools/atlas-viewer/campaign-smoke.mjs": {
+      "before_sha256": "a9132265388fa12b0887d387f43720b1967edc0de09bc6a828ae4de4af282cae",
+      "after_sha256": "2a9321bb45a2434897dd0649e333f0962e767184e2074e08e18f14793a402bb5"
+    }
+  }
+}

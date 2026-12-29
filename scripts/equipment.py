@@ -261,8 +261,8 @@ def equipment_context(root, persona, *, observer=None, expanded=False, checkpoin
         date, time = checkpoint["date"], checkpoint["time"]
         defense.update(natural=checkpoint["theron"]["defense"],
                        reported_equipped=checkpoint["resources"]["equipped_defense"],
-                       physical_resistance=checkpoint["provenance"].get("session6", {}).get("physical_resistance_percent"),
-                       direct_magic_resistance=checkpoint["provenance"].get("session6", {}).get("direct_magic_resistance_percent"))
+                       physical_resistance=checkpoint["provenance"]["wandering_bard"].get("innate_physical_resistance_percent"),
+                       direct_magic_resistance=checkpoint["provenance"]["wandering_bard"].get("tested_direct_magic_resistance_percent"))
     worn = [
         i["id"] for i in scoped if date is not None and time is not None
         and i.get("wearing_status") == "worn" and i.get("wearing_as_of") == f"{date} {time}"

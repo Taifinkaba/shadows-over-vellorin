@@ -1,12 +1,12 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 318",
-  "time": "17:00",
-  "location": "Unidentified ancient installation, central relic chamber",
+  "date": "Year 862 Day 365",
+  "time": "23:00",
+  "location": "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate",
   "theron": {
     "hp": 5470,
     "hp_max": 5470,
-    "mp": 7026,
+    "mp": 7206,
     "mp_max": 7206,
     "defense": 72,
     "rank": "S+",
@@ -32,18 +32,17 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days302-318-session-vi.md",
+  "source": "changes/chronicles/year862-days318-365-session-vii.md",
   "context": {
-    "safety": "Venom reached the central relic chamber. The relic is untouched and unrecovered. Both stationary constructs have unresolved operational status.",
+    "safety": "Duskiel has secured Last Encore and retired to the caravan after the festival. Rest has yet to be completed.",
     "companions_present": [],
     "party_roles": {
-      "maelric-fenward": "Expedition guide. Exact closing position unverified.",
-      "ysmerelle-dawnquill": "Antiquities specialist. Exact closing position unverified."
+      "garrun-flintbeard": "Independent captain of Crossroads Company. His location at 23:00 is unverified."
     },
     "projects": {
-      "next_playable": "Await explicit START SESSION at 17:00. First pending action: Operation Forbidden Ascension.",
+      "next_playable": "Await START SESSION at 23:00. Arrange rest and waking around the 06:00 pottery freight appointment.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
-      "advancement": "Level 17 readings retained. Session VI XP remains unposted pending qualifying receipts."
+      "advancement": "Individual XP awards and cumulative XP await posting evidence."
     },
     "academy": {
       "entity": "dragon-slayer-academy",
@@ -53,16 +52,15 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Investigate relic function, both constructs and complete observable architecture.",
-      "Verify safe independent containment and removal conditions.",
-      "Document unrelated discoveries and prospective salvage separately.",
-      "Forbidden Relic deadline Day 329. Vaustrel offer expires Day 322."
+      "Verify pottery freight at 06:00 on Year 863 Day 1 and textile freight at 08:00 on Day 2 before departure.",
+      "Obtain the latest keeper report.",
+      "Verify the outstanding cottage invoice and earlier workshop receipts."
     ],
     "recent_mp_costs": {},
     "mp_before_recent_casts": null
   },
   "resources": {
-    "equipped_defense": 78,
+    "equipped_defense": 90,
     "bracers_defense_bonus": null,
     "staff_mp": null,
     "staff_mp_max": 100000,
@@ -103,12 +101,12 @@
       }
     },
     "equipped_defense_contributions": {
-      "reported-kit-total-bonus": 6
+      "reported-kit-total-bonus": 18
     }
   },
   "calendar": {
     "season": null,
-    "annual_day": 318,
+    "annual_day": 365,
     "historical_label": "Played endpoint. Local season and weather unverified."
   },
   "custody": {
@@ -122,20 +120,21 @@
   },
   "provenance": {
     "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
-    "adoption_source_ref": "changes/chronicles/year862-days302-318-session-vi.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day302.json",
+    "adoption_source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day318.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Venom is confirmed in the chamber. Expedition specialists’ exact positions are unverified.",
-      "evidence_ref": "changes/chronicles/year862-days302-318-session-vi.md"
+      "status": "Duskiel retired to the caravan. Other occupants at 23:00 are unverified.",
+      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md"
     },
     "current_equipment": {
-      "status": "Venom loadout. Blackfang Shortsword last recorded at 97/100. Independent charges unverified.",
-      "evidence_ref": "changes/chronicles/year862-days302-318-session-vi.md",
-      "night_sovereign_carried_not_equipped": null
+      "status": "Last arena kit observed at DEF 90. Sleeping worn slots unverified. Last Encore secured in musical configuration.",
+      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md"
     },
-    "exact_room": "central relic chamber",
-    "conditional_defense": {},
+    "exact_room": "Sovereign Expedition Caravan",
+    "conditional_defense": {
+      "mana_armor_ii_when_active_with_arena_kit": 108
+    },
     "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
     "mp_bridge": {
       "from_mp": 460,
@@ -223,18 +222,18 @@
       "active_effects": [
         "Ward Sense"
       ],
-      "last_encore_integrity": 97,
+      "last_encore_integrity": 100,
       "research_books": 60,
       "botanical_specimens_last_count": 35,
       "ordinary_recovered_books": 16,
-      "active_persona": "Venom",
+      "active_persona": "Duskiel",
       "venom_public_rank": null,
       "venom_criminal_reputation": null,
       "next_chapter": null,
       "next_meeting": null
     },
-    "session": 6,
-    "chapter": "VI",
+    "session": 7,
+    "chapter": "VII",
     "session4": {
       "migration_xp": 24000,
       "next_level_xp": 27200,
@@ -276,6 +275,30 @@
         "end": 7026,
         "independent_reservoir_spent": 0
       }
+    },
+    "session7": {
+      "individual_xp_postings": null,
+      "rest_completed": false,
+      "sleeping_worn_ids": null,
+      "arena_kit_defense": 90,
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "festival_accounts": "Scoped closing settlement held in the private handoff.",
+      "next_freight": [
+        {
+          "year": 863,
+          "day": 1,
+          "time": "06:00",
+          "cargo": "pottery",
+          "agreed_cp": 1800
+        },
+        {
+          "year": 863,
+          "day": 2,
+          "time": "08:00",
+          "cargo": "textiles",
+          "agreed_cp": 2400
+        }
+      ]
     }
   }
 }

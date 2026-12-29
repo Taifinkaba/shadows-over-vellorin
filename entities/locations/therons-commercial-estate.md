@@ -4,6 +4,7 @@ type: locations
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year860-day60-worldroot-equilibrium.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
@@ -263,3 +264,7 @@ The Day 365 festival used the existing arena, outdoor exhibition area, lodge, ma
 ## Year 853 session
 
 Hosted the [Grand Festival of Dragons](../mechanics/grand-festival-of-dragons-year853.md), with 60 rented plots, temporary daycare and overflow camping. Reusable equipment remains estate property. Permanent entertainment and fair facilities and lodge/spa expansion are still proposals. DSI is separately located in Greyhaven Valley. Restored Chamber Seven is at the Observatory of First Light.
+
+## Session VII
+
+The estate hosted the Year 862 festival and Day 365 finals. All nine Crossroads members attended the healing spa. See the [competition results](../../changes/chronicles/year862-days318-365-session-vii.md).

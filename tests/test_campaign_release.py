@@ -264,6 +264,8 @@ class ReleaseViews(unittest.TestCase):
         amounts = (one["wandering"]["earned_purse_cp"], one["wandering"]["emergency_reserve_cp"])
         expected_finances = (tuple(f"{amount:,}" for amount in amounts) if all(x is not None for x in amounts)
                              else ("Closing purse and reserve unverified",))
+        if one.get("settlement"):
+            expected_finances = (one["settlement"],)
         for word in (one["checkpoint"]["date"], one["checkpoint"]["time"], "START SESSION", "END SESSION",
                      *expected_finances):
             self.assertIn(word,text)

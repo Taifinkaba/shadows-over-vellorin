@@ -140,6 +140,8 @@ class ReleaseTests(unittest.TestCase):
         dusk, venom = [festival_reference(ROOT, p, gm=True) for p in ("duskiel", "venom")]
         self.assertEqual((dusk["proposed_delivery_day"]["day"], dusk["opening_day"]["day"], dusk["closing_day"]["day"]),
                          (359, 361, 365))
+        self.assertEqual(dusk["status"], "completed")
+        dusk, venom = dusk["original_plan"], venom["original_plan"]
         self.assertEqual((dusk["proposed_staff"], dusk["base_budget_cp"], dusk["contingency_cp"],
                           dusk["maximum_budget_cp"], dusk["recorded_aggregate_transfers_cp"]),
                          (95, 758000, 92000, 850000, 0))

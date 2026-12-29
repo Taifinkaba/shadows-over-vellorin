@@ -204,6 +204,95 @@
       "correction_of": null,
       "correction_note": null,
       "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-s7-festival-results",
+      "schema_version": 1,
+      "event_type": "business-operation",
+      "campaign_year": 862,
+      "campaign_day": 365,
+      "campaign_time": "20:30",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 9,
+      "session_id": "session-7",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days318-365-session-vii.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "business",
+      "state_changes": [
+        {
+          "domain": "business",
+          "claim_id": "s7-therons-commercial-estate",
+          "owner_path": "entities/locations/therons-commercial-estate.md",
+          "before_sha256": "647fe155d7b9f3ee74b9796551ff1b01aac1fc5a6f8d1a7cde4135ec6f6910fe",
+          "after_sha256": "d8e9767415bee4c6b45e31c552e7ff0cdebf1c1383b9e2c7834c95c01f18fb4c"
+        },
+        {
+          "domain": "combat",
+          "claim_id": "s7-gorren",
+          "owner_path": "entities/characters/gorren.md",
+          "before_sha256": "e908d3b89e88a9fa660e97c3d47146a000373cf02bc0a96e82f6651ab979541a",
+          "after_sha256": "20db0f10c2d7296e7d62f995fda041fd185520a7678b9625db4599bc3ac89712"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
+    },
+    {
+      "event_id": "y862-s7-close",
+      "schema_version": 1,
+      "event_type": "calendar-progression",
+      "campaign_year": 862,
+      "campaign_day": 365,
+      "campaign_time": "23:00",
+      "timestamp_precision": "confirmed",
+      "chronological_sequence": 12,
+      "session_id": "session-7",
+      "location_id": null,
+      "actor_ids": [],
+      "affected_entity_ids": [],
+      "public_persona_id": null,
+      "visibility": "public",
+      "audience": [],
+      "source_refs": [
+        "changes/chronicles/year862-days318-365-session-vii.md"
+      ],
+      "related_event_ids": [],
+      "originating_system": "calendar",
+      "state_changes": [
+        {
+          "domain": "calendar",
+          "claim_id": "s7-checkpoint",
+          "owner_path": "state/checkpoint.json",
+          "before_sha256": "9c51d2c25f639a17a1adb5cd37318ad8e6cc0f45d56c8c4f41c45a4a5dc7cae8",
+          "after_sha256": "495d86b90c8f891a648658a81025c859ab05968678b0adb243f79bf6505b8571"
+        }
+      ],
+      "resource_changes": [],
+      "financial_transaction_refs": [],
+      "inventory_transaction_refs": [],
+      "relationship_event_refs": [],
+      "quest_refs": [],
+      "faction_refs": [],
+      "confirmation_status": "confirmed",
+      "correction_of": null,
+      "correction_note": null,
+      "reconciliation_status": "reconciled"
     }
   ]
 }

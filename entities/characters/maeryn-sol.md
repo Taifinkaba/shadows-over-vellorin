@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year860-day365-eternal-legacy.md
 - changes/chronicles/year859-day74-beyond-the-veil.md
 - changes/chronicles/year857-day173-sovereign-confluence.md
@@ -108,6 +109,9 @@ Theron’s close combat and field partner. Returned safely and attended the gran
 
 Adventurer tournament runner-up and dragon tournament semifinalist. Assisted the academy assessment and joined the Hollow Veil mission. May assist Vaeltharion with training when available.
 
+## Year 862 festival
+
+Duskiel won their Day 364 quarterfinal. Maeryn recovered Dreadfang and joined the agreed dinner with four guests. The festival adjudication placed her at general Level 8 and Dragon Slayer S35. Her donor and year-end personal pool readings remain unverified.
 
 ## Character sheet
 
