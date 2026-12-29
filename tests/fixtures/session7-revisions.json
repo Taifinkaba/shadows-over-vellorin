@@ -151,7 +151,7 @@
     },
     "tests/test_campaign_release.py": {
       "before_sha256": "d3309619f6b1b29ecbbaae836580fe0296f6e4e2437ef61b9d44cbfd302a8ebd",
-      "after_sha256": "a69cd33f41ec5377771a96417cb97efc30dfdae4f25de0ef9669b1cd4fbf5ae3"
+      "after_sha256": "2bbec7637b89a3a1d9495731ef0f8ad05dba9d65d5f05bf1993dc569f233dfa5"
     },
     "tests/test_culinary_release.py": {
       "before_sha256": "1344d24ab63126afa0cdea1dc4643e4ea57614784b4421c139b97b5491fcd60c",
