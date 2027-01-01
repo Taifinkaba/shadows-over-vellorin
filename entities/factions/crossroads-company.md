@@ -4,6 +4,7 @@ type: factions
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
@@ -83,3 +84,7 @@ Duskiel's handoff reports company and commercial activity, independent correspon
 ## Year 862 festival
 
 All nine members attended the commercial estate spa on Day 365. Garrun retained command. Individual year-end positions, balances and resource readings require separate reports.
+
+## Bellmere Hollow
+
+Crossroads deployed its nine members under Garrun. The company holds 72 Grand Restoration Draughts at the Day 2 close. See [the active relief contract](../quests/silence-of-the-third-bell.md) for the civilian census and the other companies.

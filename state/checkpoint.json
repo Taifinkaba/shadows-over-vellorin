@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
-  "date": "Year 862 Day 365",
-  "time": "23:00",
-  "location": "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate",
+  "date": "Year 863 Day 2",
+  "time": "14:03",
+  "location": "Sovereign Expedition Caravan at Bellmere Hollow",
   "theron": {
     "hp": 5470,
     "hp_max": 5470,
@@ -32,15 +32,15 @@
     "protective_anchors_retained": 7
   },
   "status": "ENDED",
-  "source": "changes/chronicles/year862-days318-365-session-vii.md",
+  "source": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
   "context": {
-    "safety": "Duskiel has secured Last Encore and retired to the caravan after the festival. Rest has yet to be completed.",
+    "safety": "The second convoy reached Harthwick. The evacuation is still active.",
     "companions_present": [],
     "party_roles": {
-      "garrun-flintbeard": "Independent captain of Crossroads Company. His location at 23:00 is unverified."
+      "garrun-flintbeard": "Commands Crossroads and coordinates with the other captains and village authorities."
     },
     "projects": {
-      "next_playable": "Await START SESSION at 23:00. Arrange rest and waking around the 06:00 pottery freight appointment.",
+      "next_playable": "Await START SESSION at Bellmere Hollow, Year 863 Day 2, 14:03.",
       "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
       "advancement": "Individual XP awards and cumulative XP await posting evidence."
     },
@@ -52,7 +52,8 @@
       "included_in_party_total": false
     },
     "outstanding_clues": [
-      "Verify pottery freight at 06:00 on Year 863 Day 1 and textile freight at 08:00 on Day 2 before departure.",
+      "Account for four missing civilians and coordinate evacuation of the 276 still at Bellmere Hollow.",
+      "Verify pottery and textile deliveries before any settlement.",
       "Obtain the latest keeper report.",
       "Verify the outstanding cottage invoice and earlier workshop receipts."
     ],
@@ -106,7 +107,7 @@
   },
   "calendar": {
     "season": null,
-    "annual_day": 365,
+    "annual_day": 2,
     "historical_label": "Played endpoint. Local season and weather unverified."
   },
   "custody": {
@@ -120,16 +121,16 @@
   },
   "provenance": {
     "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
-    "adoption_source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
-    "historical_checkpoint_ref": "archive/checkpoints/year862-day318.json",
+    "adoption_source_ref": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day365.json",
     "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
     "current_presence": {
-      "status": "Duskiel retired to the caravan. Other occupants at 23:00 are unverified.",
-      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md"
+      "status": "Duskiel is in the caravan. Luna, Ragnar and Crag were last accounted for near the village. Exact caravan occupants unverified.",
+      "evidence_ref": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md"
     },
     "current_equipment": {
-      "status": "Last arena kit observed at DEF 90. Sleeping worn slots unverified. Last Encore secured in musical configuration.",
-      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+      "status": "Equipped DEF 90. Last Encore secured at 100/100. Mana Armor II inactive.",
+      "evidence_ref": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
       "night_sovereign_carried_not_equipped": null
     },
     "exact_room": "Sovereign Expedition Caravan",
@@ -204,7 +205,7 @@
     "wandering_bard": {
       "public_identity": "Duskiel",
       "public_rank": "E",
-      "active_contract": null,
+      "active_contract": "silence-of-the-third-bell",
       "captain_id": "garrun-flintbeard",
       "party_id": "crossroads-company",
       "combat_started": false,
@@ -213,7 +214,7 @@
       "residence_id": "chandlers-house",
       "earned_purse_cp": null,
       "emergency_reserve_cp": null,
-      "legion_total": 2619,
+      "legion_total": null,
       "harvest_vitality": null,
       "harvest_threshold": 40,
       "innate_physical_resistance_percent": 16,
@@ -233,8 +234,8 @@
       "next_chapter": null,
       "next_meeting": null
     },
-    "session": 7,
-    "chapter": "VII",
+    "session": 8,
+    "chapter": "VIII",
     "session4": {
       "migration_xp": 24000,
       "next_level_xp": 27200,
@@ -300,6 +301,11 @@
           "agreed_cp": 2400
         }
       ]
+    },
+    "session8": {
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "individual_xp_postings": null,
+      "freight_credited_cp": 0
     }
   }
 }

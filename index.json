@@ -10099,6 +10099,17 @@
       "tags": [
         "session-vi"
       ]
+    },
+    {
+      "id": "silence-of-the-third-bell",
+      "type": "quests",
+      "title": "Silence of the Third Bell",
+      "path": "entities/quests/silence-of-the-third-bell.md",
+      "status": "canon",
+      "visibility": "gm-reference",
+      "tags": [
+        "session-viii"
+      ]
     }
   ],
   "archive_index": "archive/legacy-index.json"

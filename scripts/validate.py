@@ -139,6 +139,7 @@ def copper(value, label="currency"):
     return gp * 100 + sp * 10 + cp
 
 
+VIII_SOURCE = "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md"
 VII_SOURCE = "changes/chronicles/year862-days318-365-session-vii.md"
 VI_SOURCE = "changes/chronicles/year862-days302-318-session-vi.md"
 V_SOURCE = "changes/chronicles/year862-days277-302-session-v.md"
@@ -162,9 +163,9 @@ def validate_state(state):
     session5 = v6 and state.get("source") == V_SOURCE
     year853 = v6 and state.get("source") == YEAR853_SOURCE
     confluence = v6 and state.get("source") == CONFLUENCE_SOURCE
-    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE}
-    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE}
-    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE}
+    late_campaign = v6 and state.get("source") in {ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE, VIII_SOURCE}
+    beyond = v6 and state.get("source") in {BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE, VIII_SOURCE}
+    westbridge = v6 and state.get("source") in {WESTBRIDGE_SOURCE, DAY145_SOURCE, CONFLUENCE_SOURCE, BEYOND_SOURCE, WORLDROOT_SOURCE, ETERNAL_LEGACY_SOURCE, WANDERING_BARD_SOURCE, HIDDEN_TREASURES_SOURCE, MASK_SOURCE, THORN_SOURCE, IV_SOURCE, V_SOURCE, VI_SOURCE, VII_SOURCE, VIII_SOURCE}
     v5 = type(version) is int and version == 5
     v4 = type(version) is int and version == 4
     dated = v4 or v5 or v6
@@ -222,7 +223,7 @@ def validate_state(state):
                     integer(pool["current"], f"{ident} current mana")
                 integer(pool["max"], f"{ident} maximum mana")
                 require(pool["max"] == capacity and (year853 or westbridge or pool["current"] <= pool["max"]), f"{ident}: independent reservoir capacity")
-        unknown_pools = {"staff_mp", "wagon_mp"} if year853 or session5 or state["source"] in (VI_SOURCE, VII_SOURCE) else {"wagon_mp"} if westbridge else set()
+        unknown_pools = {"staff_mp", "wagon_mp"} if year853 or session5 or state["source"] in (VI_SOURCE, VII_SOURCE, VIII_SOURCE) else {"wagon_mp"} if westbridge else set()
         unknown_defense = {"bracers_defense_bonus"} if beyond else set()
         for field in RESOURCES - {"chronos_eye_locked", "dragon_slayer_locked"} - unknown_pools - unknown_defense:
             integer(resources[field], f"resources.{field}", 1 if field.endswith("_max") else 0)
@@ -344,7 +345,11 @@ def validate_finance_ledger_at_session4(root, state, ledger):
 def validate_finance_ledger(root, state):
     """Validate the separately authoritative current cash ledger, without floats."""
     ledger = read_json(root / "state/finance-ledger.json")
-    if state["source"] == VII_SOURCE:
+    if state["source"] == VIII_SOURCE:
+        if __package__: from .session8 import validate_preparation
+        else: from session8 import validate_preparation
+        validate_preparation(ledger)
+    if state["source"] in (VII_SOURCE, VIII_SOURCE):
         if __package__: from .session7 import validate_settlements
         else: from session7 import validate_settlements
         return validate_settlements(root, ledger)

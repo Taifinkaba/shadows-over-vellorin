@@ -1,15 +1,9 @@
-# Session VIII handoff · awaiting START SESSION
+# Session IX handoff · awaiting START SESSION
 
-Resume at **Year 862 Day 365, 23:00** in the Sovereign Expedition Caravan at Theron's Commercial Estate. Duskiel has retired after the festival. Overnight rest is pending. There are seven hours until the pottery appointment.
+Resume at **Year 863 Day 2, 14:03** in the Sovereign Expedition Caravan at Bellmere Hollow. Session VIII is ENDED. Garrun leads Crossroads. Duskiel is its E-rank bard. The second convoy has already reached Harthwick, and Orell and Anwen are under Elira's care.
 
-| Next commitment | Due | Agreed fee |
-|---|---|---|
-| Pottery freight | Year 863 Day 1, 06:00 | 18 GP |
-| Textile freight | Year 863 Day 2, 08:00 | 24 GP |
-| Chandler's House annual fee | Year 863 Day 21 | 1 GP 8 SP |
+**Silence of the Third Bell is active.** Of 386 civilians, 106 are safe in Harthwick, 276 remain in Bellmere Hollow and four are missing. Garrun requires visual confirmation after the false recall. The next escort roster and departure are unconfirmed.
 
-Verify issuer, route, cargo and waking time before departure. The freight payments are prospective. Garrun commands Crossroads independently.
+Duskiel has 5,470/5,470 HP, 7,206/7,206 MP, natural DEF 72 and equipped DEF 90. Ward Sense continues. Mana Armor II is inactive. Last Encore is secured at 100/100. Personal draught stock is 68 and the company holds 72. The pottery and textile appointments have passed. Verify delivery before posting payment. The Chandler's House fee of 1 GP 8 SP falls due on Day 21.
 
-Duskiel is an E-rank bard, Level 17, with 5,470/5,470 HP and 7,206/7,206 personal MP. Natural DEF is 72. The last observed arena kit gave DEF 90. Sleeping equipment is unmeasured. Last Encore is secured at 100/100. Ward Sense continues. Mana Armor II is inactive. Restore the private closing receipts before using financial, research or animal-care details.
-
-[Checkpoint](checkpoint.json) · [Session VII chronicle](../changes/chronicles/year862-days318-365-session-vii.md) · [Equipment](inventory/equipment.json) · [Open verifications](open-verifications.md)
+Restore the matching private Session VIII record for restricted resources and ongoing work. [Checkpoint](checkpoint.json) · [Chronicle](../changes/chronicles/year863-days001-002-silence-of-the-third-bell.md) · [Quest](../entities/quests/silence-of-the-third-bell.md) · [Open verifications](open-verifications.md)

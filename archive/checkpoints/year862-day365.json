@@ -1,0 +1,305 @@
+{
+  "schema_version": 6,
+  "date": "Year 862 Day 365",
+  "time": "23:00",
+  "location": "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate",
+  "theron": {
+    "hp": 5470,
+    "hp_max": 5470,
+    "mp": 7206,
+    "mp_max": 7206,
+    "defense": 72,
+    "rank": "S+",
+    "level": 17,
+    "str": 33,
+    "dex": 33,
+    "con": 38,
+    "int": 35,
+    "wis": 30,
+    "cha": 25,
+    "unspent_attributes": 0
+  },
+  "money": {
+    "total_gp_sp": "558188gp",
+    "provisional_historic_gp_sp": "9gp 1sp 14cp",
+    "office_petty_gp_sp": "6gp 4sp",
+    "allocation_status": "Ashvale domestic last report only. See finance ledger for the separate earned purse and emergency reserve.",
+    "provisional_status": "Earlier approximate report; excluded from current ordinary controlled cash",
+    "office_status": "Earlier house funds report; excluded from current ordinary controlled cash"
+  },
+  "world": {
+    "vaeltharion_chains_attached": 0,
+    "protective_anchors_retained": 7
+  },
+  "status": "ENDED",
+  "source": "changes/chronicles/year862-days318-365-session-vii.md",
+  "context": {
+    "safety": "Duskiel has secured Last Encore and retired to the caravan after the festival. Rest has yet to be completed.",
+    "companions_present": [],
+    "party_roles": {
+      "garrun-flintbeard": "Independent captain of Crossroads Company. His location at 23:00 is unverified."
+    },
+    "projects": {
+      "next_playable": "Await START SESSION at 23:00. Arrange rest and waking around the 06:00 pottery freight appointment.",
+      "wandering_tankard": "Year 861 Day 305 review outcome unverified.",
+      "advancement": "Individual XP awards and cumulative XP await posting evidence."
+    },
+    "academy": {
+      "entity": "dragon-slayer-academy",
+      "latest_reported_cash_gp_sp": "78522gp 5sp",
+      "refundable_lease_deposit_gp_sp": "15gp",
+      "balance_date": "Year 860 Day 326 independent report; later settlement and legacy deposit disposition unverified.",
+      "included_in_party_total": false
+    },
+    "outstanding_clues": [
+      "Verify pottery freight at 06:00 on Year 863 Day 1 and textile freight at 08:00 on Day 2 before departure.",
+      "Obtain the latest keeper report.",
+      "Verify the outstanding cottage invoice and earlier workshop receipts."
+    ],
+    "recent_mp_costs": {},
+    "mp_before_recent_casts": null
+  },
+  "resources": {
+    "equipped_defense": 90,
+    "bracers_defense_bonus": null,
+    "staff_mp": null,
+    "staff_mp_max": 100000,
+    "wagon_mp": null,
+    "wagon_mp_max": 60,
+    "chronos_eye_locked": false,
+    "dragon_slayer_locked": true,
+    "refitted_wagon_mana": {
+      "vanguard-wagon": {
+        "current": null,
+        "max": 120
+      },
+      "ashvale-wagon": {
+        "current": null,
+        "max": 80
+      }
+    },
+    "aux_mana": {
+      "sovereign-eclipse": {
+        "current": null,
+        "max": 100000
+      },
+      "black-runeblade": {
+        "current": null,
+        "max": 8000
+      },
+      "white-runeblade": {
+        "current": null,
+        "max": 8000
+      },
+      "sovereign-infinite-vault-i": {
+        "current": null,
+        "max": 40000
+      },
+      "sovereign-heart-ii": {
+        "current": null,
+        "max": 250
+      }
+    },
+    "equipped_defense_contributions": {
+      "reported-kit-total-bonus": 18
+    }
+  },
+  "calendar": {
+    "season": null,
+    "annual_day": 365,
+    "historical_label": "Played endpoint. Local season and weather unverified."
+  },
+  "custody": {
+    "reviewed": 4,
+    "released": 2,
+    "retained": 1,
+    "medically_transferred": 1,
+    "hearing_pending": true,
+    "identities_status": "Historical custody review from prior continuity; current placements and identities unverified.",
+    "halden_status": "Free, voluntarily protected at Ashvale Estate"
+  },
+  "provenance": {
+    "classification": "PLAYED ENDPOINT FROM PLAYER HANDOFF; EFFECT RECONCILIATION PARTIAL",
+    "adoption_source_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+    "historical_checkpoint_ref": "archive/checkpoints/year862-day318.json",
+    "historical_entity_records_ref": "archive/checkpoints/year848-day156-entity-records.json",
+    "current_presence": {
+      "status": "Duskiel retired to the caravan. Other occupants at 23:00 are unverified.",
+      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md"
+    },
+    "current_equipment": {
+      "status": "Last arena kit observed at DEF 90. Sleeping worn slots unverified. Last Encore secured in musical configuration.",
+      "evidence_ref": "changes/chronicles/year862-days318-365-session-vii.md",
+      "night_sovereign_carried_not_equipped": null
+    },
+    "exact_room": "Sovereign Expedition Caravan",
+    "conditional_defense": {
+      "mana_armor_ii_when_active_with_arena_kit": 108
+    },
+    "carried_forward_world_context_ref": "archive/checkpoints/year848-day156-2015.json",
+    "mp_bridge": {
+      "from_mp": 460,
+      "to_mp": 1200,
+      "difference_mp": 740,
+      "classification": "APPROVED CAPACITY PROGRESSION; detailed expenditure chronology incomplete",
+      "recovery_events": []
+    },
+    "year853_readings": {
+      "day": 28,
+      "hp": 104,
+      "mp": 410,
+      "nexus_mp": 180,
+      "nexus_recharge_source": null,
+      "previous_checkpoint": "archive/checkpoints/year852-day365.json"
+    },
+    "day145_readings": {
+      "hp": 108,
+      "mp": 420,
+      "nexus_mp": 180,
+      "source_ref": "changes/chronicles/year853-day145-reconciliation.md"
+    },
+    "day173_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 6000,
+      "source_ref": "changes/chronicles/year857-day173-sovereign-confluence.md"
+    },
+    "day74_readings": {
+      "hp": 124,
+      "mp": 460,
+      "nexus_mp": 16000,
+      "source_ref": "changes/chronicles/year859-day74-beyond-the-veil.md"
+    },
+    "boundary": {
+      "crossed": true,
+      "original_side_return_completed": true,
+      "protective_anchors": 7
+    },
+    "worldroot": {
+      "living_transit_completed": true,
+      "trials_completed": [
+        "guardian",
+        "reflection",
+        "equilibrium"
+      ],
+      "grimoires_copied": 12,
+      "stage_one_awakened": true,
+      "transformed": false,
+      "suppression_active": true,
+      "next_operation": null,
+      "physical_condition": "Excellent",
+      "mental_condition": "Excellent"
+    },
+    "year860_close": {
+      "armor_buffer": 2500,
+      "armor_buffer_max": 2500,
+      "transformed": false,
+      "suppression_active": true,
+      "chronos_eye_active": false,
+      "celestial_blessing_stage": 5,
+      "original_runeblade_stage": 3,
+      "equipment_integration_mastery": 3,
+      "next_operation": null
+    },
+    "wandering_bard": {
+      "public_identity": "Duskiel",
+      "public_rank": "E",
+      "active_contract": null,
+      "captain_id": "garrun-flintbeard",
+      "party_id": "crossroads-company",
+      "combat_started": false,
+      "mana_suppression_active": true,
+      "ashvale_equipment_equipped": false,
+      "residence_id": "chandlers-house",
+      "earned_purse_cp": null,
+      "emergency_reserve_cp": null,
+      "legion_total": 2619,
+      "harvest_vitality": null,
+      "harvest_threshold": 40,
+      "innate_physical_resistance_percent": 16,
+      "tested_direct_magic_resistance_percent": 6,
+      "internal_mana_armor_active": false,
+      "transformation_active": false,
+      "active_effects": [
+        "Ward Sense"
+      ],
+      "last_encore_integrity": 100,
+      "research_books": 60,
+      "botanical_specimens_last_count": 35,
+      "ordinary_recovered_books": 16,
+      "active_persona": "Duskiel",
+      "venom_public_rank": null,
+      "venom_criminal_reputation": null,
+      "next_chapter": null,
+      "next_meeting": null
+    },
+    "session": 7,
+    "chapter": "VII",
+    "session4": {
+      "migration_xp": 24000,
+      "next_level_xp": 27200,
+      "cha_modifier": 7,
+      "regen_mp_per_second": 54,
+      "fleet_report": {
+        "vehicles": 7,
+        "horses": 21
+      },
+      "permanent_members": 9,
+      "progression_ref": "state/progression/day277-migration.json",
+      "register_ref": "state/session4.json"
+    },
+    "session5": {
+      "individual_xp_postings": null,
+      "last_reconciled_xp": 24000,
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "mana_armor_ii_active": false
+    },
+    "session6": {
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "individual_xp_postings": null,
+      "mental_condition": "stable",
+      "ward_sense_active": true,
+      "physical_resistance_percent": 16,
+      "direct_magic_resistance_percent": 6,
+      "shadow_legion_deployed": false,
+      "region": null,
+      "active_quest_id": "forbidden-relic",
+      "pending_operation": "Operation Forbidden Ascension",
+      "relic_recovered": false,
+      "construct_operational_status": null,
+      "day318_personal_mp": {
+        "start": 7206,
+        "cycle_costs": [
+          90,
+          90
+        ],
+        "end": 7026,
+        "independent_reservoir_spent": 0
+      }
+    },
+    "session7": {
+      "individual_xp_postings": null,
+      "rest_completed": false,
+      "sleeping_worn_ids": null,
+      "arena_kit_defense": 90,
+      "finance_as_of_checkpoint": "archive/checkpoints/year862-day277.json",
+      "festival_accounts": "Scoped closing settlement held in the private handoff.",
+      "next_freight": [
+        {
+          "year": 863,
+          "day": 1,
+          "time": "06:00",
+          "cargo": "pottery",
+          "agreed_cp": 1800
+        },
+        {
+          "year": 863,
+          "day": 2,
+          "time": "08:00",
+          "cargo": "textiles",
+          "agreed_cp": 2400
+        }
+      ]
+    }
+  }
+}

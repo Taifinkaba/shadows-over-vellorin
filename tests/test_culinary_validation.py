@@ -145,7 +145,7 @@ class CulinaryPreservationTests(unittest.TestCase):
         fixtures = ROOT / "tests/fixtures"
         revision_history = [read_json(fixtures / name)["revisions"]
                             for name in ("session6-revisions.json", "session6-recovery-revisions.json",
-                                         "identity-equipment-revisions.json", "session7-revisions.json")]
+                                         "identity-equipment-revisions.json", "session7-revisions.json", "session8-revisions.json")]
         for path, expected in manifest["baseline_sha256"].items():
             with self.subTest(path=path):
                 for revisions in revision_history:

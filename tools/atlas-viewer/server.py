@@ -146,6 +146,7 @@ class Handler(BaseHTTPRequestHandler):
                     checkpoint=atlas["checkpoint"]
                     if (checkpoint["featureId"] is None
                             and checkpoint["location"] in {
+                                "Sovereign Expedition Caravan at Bellmere Hollow",
                                 "Eastern woodland track outside Silverbrook",
                                 "Chandler's House, Caelthorne",
                                 "Hollow Exchange, Caelthorne",

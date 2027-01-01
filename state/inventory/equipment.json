@@ -46,6 +46,15 @@
             "closing-condition"
           ],
           "quote": null
+        },
+        {
+          "source_ref": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
+          "date": "Year 863 Day 2",
+          "grade": "supplied-summary",
+          "supports": [
+            "closing-condition"
+          ],
+          "quote": null
         }
       ],
       "unresolved": [
@@ -57,7 +66,7 @@
       "condition": {
         "integrity": 100,
         "maximum": 100,
-        "as_of": "Year 862 Day 365 23:00"
+        "as_of": "Year 863 Day 2 14:03"
       },
       "damage": {
         "expression": "1d8+2",

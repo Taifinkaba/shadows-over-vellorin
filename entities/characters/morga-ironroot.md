@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
@@ -15,6 +16,10 @@ Permanent Crossroads member. C3. Mace; +1 existing mace damage on current equipm
 ## Day 277 migration
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-morga-ironroot. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
+## Session VIII · Bellmere Hollow
+
+Held the defensive formation in the eastern field. No MP expenditure was recorded for her in the recovered rounds.
 
 ## Character sheet
 
@@ -62,6 +67,7 @@ character_sheet:
     remain unknown.
   recorded_context: Permanent Crossroads member. C3. Mace; +1 existing mace damage on current equipment.
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:
