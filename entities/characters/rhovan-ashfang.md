@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
@@ -15,6 +16,10 @@ Permanent Crossroads member. C3. Longbow; +1 existing longbow damage on current 
 ## Day 277 migration
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-rhovan-ashfang. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
+## Session VIII · Bellmere Hollow
+
+Agreed to train Fenn after the emergency, including stationary and moving targets and work under pressure. Used 8 MP on the recorded operation.
 
 ## Character sheet
 
@@ -61,6 +66,7 @@ character_sheet:
     remain unknown.
   recorded_context: Permanent Crossroads member. C3. Longbow; +1 existing longbow damage on current equipment.
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:

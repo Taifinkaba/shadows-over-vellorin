@@ -7076,5 +7076,37 @@
       "outstanding_cp": 0
     },
     "private_settlement": "Restore the separate year-end accounts before adjudicating funds."
+  },
+  "session8_preparation": {
+    "source_ref": "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
+    "currency": "CP",
+    "purchases": [
+      {
+        "item": "Grand Restoration Draught",
+        "quantity": 120,
+        "unit_cp": 2400
+      },
+      {
+        "item": "Grand Restoration Draught (additional crate)",
+        "quantity": 24,
+        "unit_cp": 2400
+      },
+      {
+        "item": "Dawnsteel Longsword",
+        "quantity": 1,
+        "unit_cp": 18000
+      },
+      {
+        "item": "Quickthorn Shortblade",
+        "quantity": 1,
+        "unit_cp": 6200
+      }
+    ],
+    "gross_cost_cp": 411820,
+    "handler_refund_cp": 500,
+    "net_cost_cp": 411320,
+    "unitemized_medical_cp": 30120,
+    "other_unitemized_net_cp": 11400,
+    "freight_credited_cp": 0
   }
 }

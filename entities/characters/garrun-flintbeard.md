@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -51,6 +52,10 @@ Current equipped DEF 26. Axe 1d8+4, spent 3,200 CP. Earlier equipment remains in
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-garrun-flintbeard. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
 
+## Session VIII · Bellmere Hollow
+
+Coordinated with the other captains and village authorities, directed field cleanup and required visual confirmation after the false recall. Recorded expenditure was 40 MP. Closing MP is unmeasured. Earlier sheet readings were 54 HP and 35 MP. Closing HP and MP were unmeasured.
+
 ## Character sheet
 
 ```yaml
@@ -70,7 +75,7 @@ character_sheet:
   equipment:
   - Battleaxe 1d8+4
   equipped_defense: 26
-  hp: 54
+  hp: null
   hp_max: 80
   id: garrun-flintbeard
   int: 12
@@ -79,12 +84,12 @@ character_sheet:
   progression_refs: [s4-migration-garrun-flintbeard]
   level: 5
   mount: null
-  mp: 35
+  mp: null
   mp_max: 56
   name: Garrun Flintbeard
   personal_cash: null
   rank: C
-  recorded_context: See the preceding narrative record and dated source.
+  recorded_context: Bellmere Hollow, Year 863 Day 2. Closing individual pools unmeasured.
   relationships: []
   role: Independent expedition captain
   sex: male
@@ -95,6 +100,7 @@ character_sheet:
   - Defense 3/5
   - Dungeon Exploration 4/5
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md

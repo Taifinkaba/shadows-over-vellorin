@@ -334,6 +334,11 @@ Relations to people, evidence, locations, factions, legal reviews, optional work
       "knowledge": "requires-discovery-review"
     },
     {
+      "quest_id": "silence-of-the-third-bell",
+      "source_ref": "entities/quests/silence-of-the-third-bell.md",
+      "knowledge": "requires-discovery-review"
+    },
+    {
       "quest_id": "forbidden-relic",
       "source_ref": "entities/quests/forbidden-relic.md",
       "knowledge": "requires-discovery-review"

@@ -89,5 +89,18 @@
     "region": null,
     "owner": "entities/quests/forbidden-relic.md",
     "sha256": "ce50cc32c204cd66a538f8ba5125eebe5e6d85aee19222b5d20fc31c4c853160"
+  },
+  {
+    "key": "silence-of-the-third-bell",
+    "section": "company",
+    "persona": "duskiel",
+    "status": "Active",
+    "fields": {
+      "title": "Silence of the Third Bell",
+      "progress": "Second convoy reached Harthwick. Four civilians missing at close."
+    },
+    "region": null,
+    "owner": "entities/quests/silence-of-the-third-bell.md",
+    "sha256": "0a102d25cfd839a35aaf2fc1a0ba3d7d24c3b42de49a627f55b4252fdb11cba2"
   }
 ]

@@ -241,7 +241,7 @@ class LivingTravel(unittest.TestCase):
         with self.assertRaises(ValueError):
             check([event], b"stale")
         with self.assertRaises(ValueError):
-            check([event | dict(campaign_day=116)])
+            check([event | current_event_stamp(ROOT, minutes=-1)])
         with self.assertRaises(ValueError):
             check([event, event | dict(event_id="retry", chronological_sequence=2)])
 

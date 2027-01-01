@@ -169,7 +169,7 @@ class Integration(unittest.TestCase):
         checkpoint = read_json(ROOT / events.CHECKPOINT)
         day = int(checkpoint["date"].rsplit(" ", 1)[1])
         row.update(visibility="gm-restricted", actor_ids=["duskiel"], public_persona_id="duskiel",
-                   campaign_day=day, campaign_time=checkpoint["time"])
+                   campaign_year=int(checkpoint["date"].split()[1]), campaign_day=day, campaign_time=checkpoint["time"])
         paths = [events.QUEST,events.ITEM,"state/finance-ledger.json","state/relationships/records/rel-aeloryn--theron-ashvale.json"]
         domains = ["quest","inventory","finance","relationship"]
         row["state_changes"] = [dict(owner_path=path,domain=domain,claim_id="test-"+domain,

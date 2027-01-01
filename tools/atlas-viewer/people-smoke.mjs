@@ -20,7 +20,11 @@ try {
   await page.locator("#people-detail summary").filter({hasText:"Appearance"}).click();
   await page.locator("#people-detail summary").filter({hasText:"Combat"}).click();
   assert.equal(await page.locator("#people-detail details[open]").count(),2);
-  assert.equal(await page.locator("#people-detail meter").count(),2);
+  // Veyla's maxima are known, but both current pools were unmeasured at Bellmere.
+  assert.equal(await page.locator("#people-detail meter").count(),0);
+  const combat = page.locator("#people-detail details").filter({has: page.getByText("Combat",{exact:true})});
+  assert.match(await combat.innerText(), /68/);
+  assert.match(await combat.innerText(), /48/);
   await page.getByRole("button",{name:"Rhovan Ashfang",exact:true}).click();
   await page.getByText("Visual attire",{exact:true}).click();
   assert.match(await page.locator("#people-detail details[open]").textContent(), /travel cloak/);

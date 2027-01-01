@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -60,6 +61,10 @@ Current equipped DEF 16. +1 compatible restoration checks, spent 4,600 CP. Owns 
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-elira-dawnpetal. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
 
+## Session VIII · Bellmere Hollow
+
+Restored 9 HP to Fenn and treated Orell and Anwen after their rescue. Recorded expenditure was 48 MP. Prefers a reinforced staff and lightweight protective garments. The gear offer remains open. Earlier sheet readings were 37 HP and 85 MP. Closing HP and MP were unmeasured.
+
 ## Character sheet
 
 ```yaml
@@ -81,7 +86,7 @@ character_sheet:
   dex: 10
   equipment: []
   equipped_defense: 16
-  hp: 37
+  hp: null
   hp_max: 58
   id: elira-dawnpetal
   int: 16
@@ -90,12 +95,12 @@ character_sheet:
   progression_refs: [s4-migration-elira-dawnpetal]
   level: 5
   mount: null
-  mp: 85
+  mp: null
   mp_max: 121
   name: Elira Dawnpetal
   personal_cash: null
   rank: D
-  recorded_context: See the preceding narrative record and dated source.
+  recorded_context: Bellmere Hollow, Year 863 Day 2. Closing individual pools unmeasured.
   relationships: []
   role: Healer and dispensary owner
   sex: female
@@ -107,6 +112,7 @@ character_sheet:
   - Concentration 3/5
   - Dungeon Exploration 2/5
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md

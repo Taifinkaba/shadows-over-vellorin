@@ -514,3 +514,7 @@ See [equipment continuity](../docs/equipment-continuity.md). Original Day 352 se
 ## Session VII · Year 862 close
 
 The Day 365 handoff resolves the previously staged endpoint, intact relic delivery, final housing payment, ordinary boot fitting and festival winners. Recover the early receipts for workshop materials, cottage invoice, boot price and individual inspections. The sleeping worn set, charge readings, complete early bracket, individual XP postings, current keeper report and complete early account movements remain open. Restore the private account settlement before the next session. Verify freight routes and issuer before the two Year 863 appointments.
+
+## Session VIII · Bellmere Hollow
+
+Recover the two-bottle difference between the original purchase and the first count, the disposition of Veyla’s earlier sword and the missing preparation vouchers. Verify both freight deliveries before settlement. Check the nursery keeper’s latest direct observations. Recover early travel times, opening combat rounds, actual healing, final individual party pools, the second escort roster and wagon capacity. Resolve the healer’s reference to Edric and distinguish Jorven Thistlefen from Jorven Varnell. Retain the remaining scoped questions with the Session VIII handoff.

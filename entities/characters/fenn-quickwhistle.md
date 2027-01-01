@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -52,6 +53,10 @@ Current equipped DEF 13. Bow 1d6+2, spent 3,500 CP. Earlier equipment remains in
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-fenn-quickwhistle. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
 
+## Session VIII · Bellmere Hollow
+
+Received the Quickthorn Shortblade (1d6+2). Elira restored the 9 HP he lost before the eastern engagement. Rhovan agreed to future archery training. Fenn is gathering workshop terms and prices as an equal partner. No lease or expense split was settled. Earlier sheet readings were 22 HP and 25 MP. Closing HP and MP were unmeasured.
+
 ## Character sheet
 
 ```yaml
@@ -68,9 +73,10 @@ character_sheet:
   defense: 8
   dex: 19
   equipment:
+  - Quickthorn Shortblade 1d6+2
   - Shortbow 1d6+2
   equipped_defense: 13
-  hp: 22
+  hp: null
   hp_max: 37
   id: fenn-quickwhistle
   int: 17
@@ -78,12 +84,12 @@ character_sheet:
   progression_refs: [s4-migration-fenn-quickwhistle]
   level: 4
   mount: null
-  mp: 25
+  mp: null
   mp_max: 51
   name: Fenn Quickwhistle
   personal_cash: null
   rank: D
-  recorded_context: See the preceding narrative record and dated source.
+  recorded_context: Bellmere Hollow, Year 863 Day 2. Closing individual pools unmeasured.
   relationships: []
   role: Locksmith and joint inventor
   sex: male
@@ -94,6 +100,7 @@ character_sheet:
   - Archery 2/5
   - Tracking 1/5
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md

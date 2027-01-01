@@ -11,7 +11,7 @@
   "indexed_coverage_and_aggregate_audit": {
     "by_type": {
       "mechanics": 103,
-      "quests": 64,
+      "quests": 65,
       "creatures": 104,
       "characters": 297,
       "locations": 187,
@@ -19,10 +19,10 @@
       "rules": 22,
       "items": 46
     },
-    "owners": 858,
-    "named_owners": 854,
-    "distinct_spellings": 857,
-    "distinct_canonical_spellings": 846,
+    "owners": 859,
+    "named_owners": 855,
+    "distinct_spellings": 858,
+    "distinct_canonical_spellings": 847,
     "exact_canonical_group_count": 8,
     "alias_collision_group_count": 0,
     "similar_canonical_pair_count": 16,

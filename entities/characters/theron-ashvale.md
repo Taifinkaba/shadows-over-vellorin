@@ -4,9 +4,9 @@ type: characters
 status: canon
 visibility: gm-reference
 checkpoint_values:
-  date: "Year 862 Day 365"
-  time: "23:00"
-  location: "Sovereign Expedition Caravan, festival caravan grounds at Theron's Commercial Estate"
+  date: "Year 863 Day 2"
+  time: "14:03"
+  location: "Sovereign Expedition Caravan at Bellmere Hollow"
   status: "ENDED"
   theron.hp: 5470
   theron.hp_max: 5470
@@ -31,6 +31,7 @@ checkpoint_values:
   resources.chronos_eye_locked: false
   resources.dragon_slayer_locked: true
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days318-365-session-vii.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days117-241-thornbridge.md
@@ -687,7 +688,7 @@ character_sheet:
     mother: therons-mother
   assessment: Level 17 with both points allocated to INT. Closing XP is provisional.
     Historical Level 13 and 16 numerical resource claims remain open.
-  recorded_context: Year 862 Day 365 at 23:00. Session VII ended. Equipped defense is the last observed arena kit. Sleeping slots and independent charge readings are unverified.
+  recorded_context: Year 863 Day 2 at 14:03. Session VIII ended. Equipped defense is 90. Individual worn slots and independent charge readings are unverified.
   conditional_defense:
     with_frostguard_bracers_and_night_sovereign: null
     currently_worn: null
@@ -734,6 +735,7 @@ character_sheet:
     recorded_at: Year 848 Day 137
   artwork_ref: artwork/player-cards/theron-ashvale.png
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year862-days318-365-session-vii.md
   - changes/chronicles/year860-day365-eternal-legacy.md
   - changes/chronicles/year860-day60-worldroot-equilibrium.md

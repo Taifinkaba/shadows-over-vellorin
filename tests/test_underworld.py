@@ -150,7 +150,7 @@ class UnderworldTests(unittest.TestCase):
         with self.assertRaises(ValidationError):
             run([event, event])
         with self.assertRaises(ValidationError):
-            run([event | dict(campaign_day=116)])
+            run([event | current_event_stamp(ROOT, minutes=-1)])
 
     def test_reference_coverage_and_permanent_boundaries(self):
         u.validate_underworld(ROOT)

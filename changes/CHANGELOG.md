@@ -551,3 +551,7 @@ Recorded the Phase IV merge in #95. Added the [unified campaign journal, referen
 ## Year 862 Day 365 · Session VII
 
 Adopted the [festival close and Session VIII continuation](../changes/chronicles/year862-days318-365-session-vii.md), archived the Day 318 checkpoint and handoff, and reconciled the equipment and contract owners.
+
+## Year 863 Day 2 · Session VIII
+
+Record the [Bellmere evacuation and rescue](chronicles/year863-days001-002-silence-of-the-third-bell.md), company assignments, preparation, supply custody and the 14:03 close. Preserve the [Session VII checkpoint](../archive/checkpoints/year862-day365.json).

@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 ---
@@ -15,6 +16,10 @@ Permanent Crossroads member. C2. +1 compatible pyromancy checks; assisted contai
 ## Day 277 migration
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-sylvara-emberveil. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
+
+## Session VIII · Bellmere Hollow
+
+Finished the eastern Broodguard with Flame Lance at 11:35:36. Recorded operational expenditure was 84 MP.
 
 ## Character sheet
 
@@ -63,6 +68,7 @@ character_sheet:
   recorded_context: Permanent Crossroads member. C2. +1 compatible pyromancy checks; assisted containment
     restoration.
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vlcs-population-enrichment.md
   character_design_profile:

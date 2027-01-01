@@ -24,13 +24,13 @@
     "missing_by_category": {
       "appearance": 743,
       "identity": 340,
-      "combat": 239
+      "combat": 249
     },
     "conflicts": 4,
     "complete_physical": 77,
     "historical_combat_profiles": 40,
     "dedicated_creature_profiles": 78,
-    "complete_combat": 6,
+    "complete_combat": 1,
     "social_profiles": 294,
     "approved_artwork": 215,
     "shipped_artwork_files": 234
@@ -43,6 +43,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/theron-ashvale.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year862-days318-365-session-vii.md",
         "changes/chronicles/year860-day365-eternal-legacy.md",
         "changes/chronicles/year860-day60-worldroot-equilibrium.md",
@@ -14706,6 +14707,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/garrun-flintbeard.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vellorin-living-character-system.md",
@@ -14734,13 +14736,20 @@
       "missing": {
         "identity": [],
         "appearance": [],
-        "combat": []
+        "combat": [
+          "hp",
+          "mp"
+        ]
       },
       "intentional_unknowns": [
-        "personal_cash"
+        "personal_cash",
+        "hp",
+        "mp"
       ],
       "not_applicable": [],
-      "recoverable_candidates": [],
+      "recoverable_candidates": [
+        "Owner has narrative context."
+      ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -14750,9 +14759,9 @@
       "artwork_count": 1,
       "approved_artwork": true,
       "complete_physical": true,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references.",
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
         "adopted": 20,
         "revised": 1,
@@ -14777,6 +14786,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/veyla-thornroot.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vellorin-living-character-system.md",
@@ -14804,13 +14814,20 @@
       "missing": {
         "identity": [],
         "appearance": [],
-        "combat": []
+        "combat": [
+          "hp",
+          "mp"
+        ]
       },
       "intentional_unknowns": [
-        "personal_cash"
+        "personal_cash",
+        "hp",
+        "mp"
       ],
       "not_applicable": [],
-      "recoverable_candidates": [],
+      "recoverable_candidates": [
+        "Owner has narrative context."
+      ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -14825,9 +14842,9 @@
       "artwork_count": 1,
       "approved_artwork": true,
       "complete_physical": true,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references.",
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
         "adopted": 21,
         "revised": 1,
@@ -14852,6 +14869,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/fenn-quickwhistle.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vellorin-living-character-system.md",
@@ -14879,13 +14897,20 @@
       "missing": {
         "identity": [],
         "appearance": [],
-        "combat": []
+        "combat": [
+          "hp",
+          "mp"
+        ]
       },
       "intentional_unknowns": [
-        "personal_cash"
+        "personal_cash",
+        "hp",
+        "mp"
       ],
       "not_applicable": [],
-      "recoverable_candidates": [],
+      "recoverable_candidates": [
+        "Owner has narrative context."
+      ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -14895,9 +14920,9 @@
       "artwork_count": 1,
       "approved_artwork": true,
       "complete_physical": true,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references.",
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
         "adopted": 20,
         "revised": 1,
@@ -14922,6 +14947,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/iselle-moonbrook.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vellorin-living-character-system.md",
@@ -14949,13 +14975,20 @@
       "missing": {
         "identity": [],
         "appearance": [],
-        "combat": []
+        "combat": [
+          "hp",
+          "mp"
+        ]
       },
       "intentional_unknowns": [
-        "personal_cash"
+        "personal_cash",
+        "hp",
+        "mp"
       ],
       "not_applicable": [],
-      "recoverable_candidates": [],
+      "recoverable_candidates": [
+        "Owner has narrative context."
+      ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -14970,9 +15003,9 @@
       "artwork_count": 1,
       "approved_artwork": true,
       "complete_physical": true,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references.",
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
         "adopted": 21,
         "revised": 1,
@@ -14997,6 +15030,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/elira-dawnpetal.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year861-days079-102-wandering-bard.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vellorin-living-character-system.md",
@@ -15025,13 +15059,20 @@
       "missing": {
         "identity": [],
         "appearance": [],
-        "combat": []
+        "combat": [
+          "hp",
+          "mp"
+        ]
       },
       "intentional_unknowns": [
-        "personal_cash"
+        "personal_cash",
+        "hp",
+        "mp"
       ],
       "not_applicable": [],
-      "recoverable_candidates": [],
+      "recoverable_candidates": [
+        "Owner has narrative context."
+      ],
       "intentional_mysteries": [],
       "historical_combat_fields": [],
       "restricted_fields": [],
@@ -15046,9 +15087,9 @@
       "artwork_count": 1,
       "approved_artwork": true,
       "complete_physical": true,
-      "complete_combat": true,
+      "complete_combat": false,
       "pending_design": false,
-      "next_review": "Review provenance before promoting references.",
+      "next_review": "Compare owner prose and historical candidates before adopting values.",
       "phase_iv_adoption": {
         "adopted": 20,
         "revised": 1,
@@ -17536,9 +17577,9 @@
         "changes/chronicles/year862-day61-hidden-treasures.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/year862-days117-241-thornbridge.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "archive/session-handoffs/year861-day102-user-handoff.txt",
-        "archive/checkpoints/year861-day102-finance-ledger.json",
-        "archive/checkpoints/year861-day102-handoff.md"
+        "archive/checkpoints/year861-day102-finance-ledger.json"
       ],
       "conflicts": [],
       "missing": {
@@ -21621,6 +21662,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/rhovan-ashfang.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vlcs-population-enrichment.md"
       ],
@@ -21692,6 +21734,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/morga-ironroot.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vlcs-population-enrichment.md"
       ],
@@ -21772,6 +21815,7 @@
       "status": "reviewed",
       "sources": [
         "entities/characters/sylvara-emberveil.md",
+        "changes/chronicles/year863-days001-002-silence-of-the-third-bell.md",
         "changes/chronicles/year862-days062-117-mind-behind-the-mask.md",
         "changes/chronicles/vlcs-population-enrichment.md"
       ],

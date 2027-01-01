@@ -153,6 +153,7 @@ class EquipmentTests(unittest.TestCase):
         revisions = read_json(ROOT / "tests/fixtures/session6-recovery-revisions.json")["revisions"]
         ledger = read_json(ROOT / "state/finance-ledger.json")
         ledger.pop("session7_settlements")
+        ledger.pop("session8_preparation")
         prior_bytes = (json.dumps(ledger, ensure_ascii=False, indent=2) + "\n").encode()
         self.assertEqual(sha256(prior_bytes).hexdigest(),
                          revisions["state/finance-ledger.json"]["after_sha256"])

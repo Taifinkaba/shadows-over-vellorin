@@ -1,6 +1,7 @@
 """Guard the year-end boundary across the checkpoint, journal and equipment readers."""
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 from scripts.living_world_context import continuation_sheet, domain_context, essential_context
 from scripts.quest_context import references
@@ -10,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class SessionVIIEndTests(unittest.TestCase):
+    @patch("scripts.living_world_context.CHECKPOINT", "archive/checkpoints/year862-day365.json")
     def test_next_session_starts_before_the_first_freight_deadline(self):
         sheet = continuation_sheet(ROOT)
         self.assertIn("Session VIII continuation", sheet)

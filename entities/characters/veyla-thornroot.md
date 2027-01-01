@@ -4,6 +4,7 @@ type: characters
 status: canon
 visibility: gm-reference
 source_refs:
+- changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
 - changes/chronicles/year862-days241-277-ashen-mile.md
 - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
 - changes/chronicles/year862-day61-hidden-treasures.md
@@ -51,6 +52,10 @@ Current equipped DEF 25. Sword 1d8+3, spent 4,400 CP. Earlier equipment remains 
 
 See [administrative receipt](/state/progression/day277-migration.json) s4-migration-veyla-thornroot. Earlier readings remain historical. Provisional maxima. Individual level sequence unknown. No documented growth override.
 
+## Session VIII · Bellmere Hollow
+
+Received the Dawnsteel Longsword (1d8+5). Disposition of the earlier blade is unknown. Recorded field expenditure was 24 MP. Earlier sheet readings were 42 HP and 30 MP. Closing HP and MP were unmeasured.
+
 ## Character sheet
 
 ```yaml
@@ -68,9 +73,10 @@ character_sheet:
   defense: 15
   dex: 12
   equipment:
+  - Dawnsteel Longsword 1d8+5
   - Longsword 1d8+3
   equipped_defense: 25
-  hp: 42
+  hp: null
   hp_max: 68
   id: veyla-thornroot
   int: 10
@@ -79,12 +85,12 @@ character_sheet:
   progression_refs: [s4-migration-veyla-thornroot]
   level: 5
   mount: null
-  mp: 30
+  mp: null
   mp_max: 48
   name: Veyla Thornroot
   personal_cash: null
   rank: C
-  recorded_context: See the preceding narrative record and dated source.
+  recorded_context: Bellmere Hollow, Year 863 Day 2. Closing individual pools unmeasured.
   relationships: []
   role: Expedition sword and shield fighter
   sex: female
@@ -95,6 +101,7 @@ character_sheet:
   - Reinforcement 1/5
   - Dungeon Exploration 1/5
   source_refs:
+  - changes/chronicles/year863-days001-002-silence-of-the-third-bell.md
   - changes/chronicles/year861-days079-102-wandering-bard.md
   - changes/chronicles/year862-days062-117-mind-behind-the-mask.md
   - changes/chronicles/vellorin-living-character-system.md

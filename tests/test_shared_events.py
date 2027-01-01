@@ -6,6 +6,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from snapshot_helpers import current_event_stamp
 from scripts.session_bridge import finance_checkpoint
 from scripts.migrate_shared_events import export, historical_event, historical_references
 from scripts.reconcile_events import CHECKPOINT, verify_batch
@@ -141,14 +142,13 @@ class SharedEventTests(unittest.TestCase):
         second = live("parallel", "independent-asset", owner=ITEM, domain="inventory", seq=2)
         checkpoint = (ROOT / CHECKPOINT).read_bytes()
         snapshot = json.loads(checkpoint)
-        day = int(snapshot["date"].rsplit(" ", 1)[1])
         for fixture_event in (row, second):
-            fixture_event.update(campaign_day=day, campaign_time=snapshot["time"])
+            fixture_event.update(current_event_stamp(ROOT))
         base = {QUEST: b"before", ITEM: b"before", CHECKPOINT: checkpoint}
         complete = {QUEST: b"after", ITEM: b"after", CHECKPOINT: checkpoint}
         self.assertEqual(verify_batch(ledger(), ledger(row, second), base.get, complete.get), 2)
         prior_play = deepcopy(row)
-        prior_play["campaign_day"] = 116
+        prior_play.update(current_event_stamp(ROOT, minutes=-1))
         with self.assertRaisesRegex(ValueError, "historical gameplay"):
             verify_batch(ledger(), ledger(prior_play), base.get, complete.get)
         complete[ITEM] = b"before"
@@ -156,14 +156,13 @@ class SharedEventTests(unittest.TestCase):
             verify_batch(ledger(), ledger(row, second), base.get, complete.get)
         with self.assertRaisesRegex(ValueError, "immutable"):
             verify_batch(ledger(row), ledger(second), base.get, complete.get)
-        hour, minute = map(int, snapshot["time"].split(":"))
-        minute_after = hour * 60 + minute + 1
-        later = f"{minute_after // 60:02d}:{minute_after % 60:02d}"
-        snapshot["time"] = later
+        next_stamp = current_event_stamp(ROOT, minutes=1)
+        snapshot["date"] = f"Year {next_stamp['campaign_year']} Day {next_stamp['campaign_day']}"
+        snapshot["time"] = next_stamp["campaign_time"]
         complete[CHECKPOINT] = json.dumps(snapshot).encode()
         with self.assertRaisesRegex(ValueError, "unauthorized"):
             verify_batch(ledger(), ledger(row), base.get, complete.get)
         future = live("future", "forward")
-        future.update(campaign_day=day, campaign_time=later)
+        future.update(next_stamp)
         with self.assertRaisesRegex(ValueError, "later than"):
             validate_ledger(ROOT, ledger(future))

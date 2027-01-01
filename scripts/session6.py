@@ -51,6 +51,7 @@ def historical_finance_view(ledger):
     """Project the separate domestic ledger before the two Session VI purse scopes."""
     historical = dict(ledger)
     historical.pop("session7_settlements", None)
+    historical.pop("session8_preparation", None)
     scopes = [historical.pop(key, {}) for key in ("session6_venom", "session6_duskiel")]
     transaction_ids = {ident for scope in scopes for ident in scope.get("transaction_ids", ())}
     historical["transactions"] = [row for row in ledger["transactions"] if row["id"] not in transaction_ids]

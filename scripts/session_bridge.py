@@ -100,7 +100,9 @@ def startup(root, *, scene=False, participants=(),
                                                     location=cp["location"], current=info["weather"]["current"],
                                                     gm=True)
 
-    if cp["provenance"].get("session") == 7:
+    if cp["provenance"].get("session") == 8:
+        info["settlement"] = "Restore the private Session VIII closing accounts."
+    elif cp["provenance"].get("session") == 7:
         info["settlement"] = cp["provenance"]["session7"]["festival_accounts"]
     if cp["provenance"].get("session") == 3:
         info["session3"] = read_json(root / "state/session3.json")
@@ -161,7 +163,7 @@ def handoff(root, *, scene=False, participants=(), weather_path=None, weather_re
         "Equipment and permitted effects — " + ", ".join(policy.get("approved", [])),
         "Restricted — " + ", ".join(policy.get("restricted", [])),
         "Objectives — " + " / ".join(s["objectives"]), s["verification"],
-        f'Legion {b["legion_total"]} · verify individual orders and resources. No automatic progress.',
+        f'Legion {b["legion_total"] if b["legion_total"] is not None else "see private record"} · verify individual orders and resources. No automatic progress.',
         "Settings out of five — " + ", ".join(f"{k} {v}" for k, v in s["settings"].items()),
         "START SESSION — verify main and these owners, then resume here on player instruction. No replay or time skip.",
         "END SESSION — stop at the last played instant. Reconcile evidence once and produce both handoffs.",
