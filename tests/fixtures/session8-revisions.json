@@ -121,6 +121,10 @@
       "before_sha256": "21c933e4a1d48a1f52d0217268326fc0494517042e6b79d619fec04ac5df33c8",
       "after_sha256": "f6e8735b3f1301bc260686b002b71e4758d3a96147626f024e163519b3e957d2"
     },
+    "state/naming/frequency-audit.json": {
+      "before_sha256": "0ee14ba0cff1c47452503ed26bfba75d4d6d9d7a94af360ff62cddd4ae193126",
+      "after_sha256": "7e4887b6b52bc329cdf82f832493611c31567dd377f398ac68a4066ebc825761"
+    },
     "state/next-chat-handoff.md": {
       "before_sha256": "9785986fe435feddf117465cbd575c2d017879a00e69a0519614a8f4a01b5bbf",
       "after_sha256": "c985345f85b1238467e0d2c83f7bfbbde1e75a7ad0566e7237da8626c2ee743c"
@@ -137,6 +141,10 @@
       "before_sha256": "313fac982e272693efe28c6ddd33cdabd6802cda468a6c23f0b887456119a2a3",
       "after_sha256": "7e03eb70d941b16e20602242bc2d65a6567a6398c0bcf5679f3c7a33e3f4bd89"
     },
+    "tests/snapshot_helpers.py": {
+      "before_sha256": "67cf522402a5bbe4c726cb3d540531c3fe52fb848073e69b505d5b249d4a022d",
+      "after_sha256": "4bad12bfbb5dadd466b61205612eb70ed6273cd44888b786042a17cab88dabe4"
+    },
     "tests/test_campaign_release.py": {
       "before_sha256": "2bbec7637b89a3a1d9495731ef0f8ad05dba9d65d5f05bf1993dc569f233dfa5",
       "after_sha256": "1464158c4f15936932556f6dd8801ffa8f4938fc8aa9b33ee31c24255d520164"
@@ -149,9 +157,37 @@
       "before_sha256": "38b4644708b3ebbbaad76258361419f2568f8db6aa74bef16b1544b8bf1c9784",
       "after_sha256": "ade3973d0466bb6287f6ea165d3bc4fa06e91122ca7cad72152015c226dfc870"
     },
+    "tests/test_living_characters.py": {
+      "before_sha256": "f80de6b0623e1afaa7641db6711b2e389fe1e92b8831b0e2852c8183125cfa39",
+      "after_sha256": "cea0be5b6673bf67e8f03e78be019afe23e59f50146e8b6caa1cdb37d91d5e0b"
+    },
+    "tests/test_living_guilds.py": {
+      "before_sha256": "f911998b2f95a434e99c0ec33e8764b7d5559db2d637eea506dc0e3b9e96bd03",
+      "after_sha256": "0f35a84113f905318828847b0b3086cea6024ab3ff47fa3f7e840a3fc4be909c"
+    },
+    "tests/test_living_travel.py": {
+      "before_sha256": "4ef126dbe9dad7983e874089c4d9d0ee0b091b21c909d47e60198c991464a243",
+      "after_sha256": "998acf4abdd20e423e7697d489217feba0a8a52a86961c25b6530d0baf118852"
+    },
+    "tests/test_quests.py": {
+      "before_sha256": "4e4822278a5e80b53d14de534878b966c1e79f95b6d7cf2b8113852c898f6e4f",
+      "after_sha256": "ec7af67b3dd4e1c017f954131d3bf6de0a96119a85b21cd4fb9f133c4fb8c300"
+    },
     "tests/test_session7.py": {
       "before_sha256": "0449a9d8856654eaa55797eae0b32a2f9bb2637d16574d144005b12aa9b14c3d",
       "after_sha256": "64f3141843ff214e265e1fbdef168b2cdf4a7701a8b61221becd8ad999a86c29"
+    },
+    "tests/test_shared_events.py": {
+      "before_sha256": "eb31b295dddb781ca1c06be64461f82a1af59f1d511da2e736f65daf2389d565",
+      "after_sha256": "5c063df518755c0752460e793eb8b50e48f5e7d420e82e07cc6b77c86c12b560"
+    },
+    "tests/test_underworld.py": {
+      "before_sha256": "5b9cd4fcd008669feec27f2681c16b436d61586f805daae3cbacfe16ce648ae7",
+      "after_sha256": "be62eba2a41fde98056222a1fa84b736784257fbbe9568d826f7ae6ab3711d3a"
+    },
+    "tools/atlas-viewer/people-smoke.mjs": {
+      "before_sha256": "f09712c31c46d15bcf84d121a401dcd3145273c534f5208d4682608c2befe5ea",
+      "after_sha256": "23027c71b50c625e4fe7e40ac67dc86e76c807f7e62a13096f8f9562e2d58fed"
     },
     "tools/atlas-viewer/server.py": {
       "before_sha256": "1558d00434aa840a9ad76abf395b1a135fe441ed3e23075d6bbbe810d8839d2a",

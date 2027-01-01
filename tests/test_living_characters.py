@@ -132,6 +132,13 @@ class LivingCharacterTests(unittest.TestCase):
             expected["count_by_kind"][owner["kind"]] += 1
             for category, gaps in owner["missing"].items():
                 expected["missing_by_category"][category] += len(gaps)
+        # These five previously complete sheets have unmeasured closing pools at Bellmere.
+        for ident in ("garrun-flintbeard", "veyla-thornroot", "fenn-quickwhistle",
+                      "iselle-moonbrook", "elira-dawnpetal"):
+            self.assertEqual(owners[ident]["missing"]["combat"], ["hp", "mp"])
+            self.assertFalse(owners[ident]["complete_combat"])
+            expected["missing_by_category"]["combat"] += 2
+            expected["complete_combat"] -= 1
         self.assertEqual(expected, current)
         self.assertGreater(metrics["after"]["complete_physical"], metrics["before"]["complete_physical"])
         self.assertIn("current combat assessment not required", owners["harlan-wheatmere"]["not_applicable"])

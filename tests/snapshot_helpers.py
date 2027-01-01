@@ -5,6 +5,8 @@ import re
 
 import yaml
 
+from scripts.campaign_calendar import CampaignMoment
+
 
 def restore_pre_session_events(root):
     """Use the registry before Day 241 for historical checkpoint fixtures."""
@@ -74,8 +76,10 @@ def current_scene(root):
     return {key: cp[key] for key in ("date", "time", "location", "status")}
 
 
-def current_event_stamp(root):
-    """Date synthetic reconciliation events at the checkout's current instant."""
+def current_event_stamp(root, *, minutes=0):
+    """Date synthetic events relative to the checkpoint, including year rollovers."""
     checkpoint = current_scene(root)
     year, day = map(int, checkpoint["date"].split()[1::2])
-    return {"campaign_year": year, "campaign_day": day, "campaign_time": checkpoint["time"]}
+    moment = CampaignMoment.from_stamp(dict(year=year, day=day, time=checkpoint["time"]))
+    stamp = moment.add(minutes=minutes).stamp()
+    return {f"campaign_{key}": value for key, value in stamp.items()}
